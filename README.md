@@ -15,6 +15,14 @@ Repo này chỉ giữ giao diện. Game, bài viết, ảnh và bản dịch l�
 
 Thêm vào lapakgim như bình thường rồi đẩy lên GitHub. Mỗi giờ, workflow ở đây kiểm tra lapakgim; có gì mới thì dựng lại và tải lên. Muốn đăng ngay: tab **Actions** > **Dang bai len Yandex Cloud** > **Run workflow**.
 
+### Thêm nhanh game của mình bằng link
+
+```
+node them.mjs https://ten-game.pages.dev/
+```
+
+Lệnh này đọc bốn bản ngôn ngữ của trang game (`/`, `/ja/`, `/th/`, `/zh-tw/`), tự lấy tên, mô tả, cách chơi, ghép bìa, rồi ghi vào `them/`. Thêm `--simulasi` nếu không phải game nấu ăn. Xong thì commit và đẩy lên. Game thêm kiểu này chỉ có ở bốn trang Yandex; lapakgim có cùng game thì bản của lapakgim được dùng.
+
 Khi gỡ game hoặc bài, trang cũ vẫn còn trong bucket. Bấm **Run workflow** và chọn ô xóa file cũ. Ô này xóa **toàn bộ** bốn bucket rồi tải lại, nên đừng để file khác trong đó.
 
 GitHub tự tắt lịch hằng giờ nếu repo này không có commit nào trong 60 ngày. Khi đó vào tab Actions bật lại.

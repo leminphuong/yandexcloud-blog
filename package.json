@@ -4,6 +4,7 @@
   "type": "module",
   "scripts": {
     "build": "node build.mjs",
+    "them": "node them.mjs",
     "check": "node check.mjs"
   },
   "dependencies": {

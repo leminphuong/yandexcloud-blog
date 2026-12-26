@@ -13,6 +13,7 @@ if (!existsSync(path.join(src, 'locales.mjs'))) throw new Error(`Không thấy m
 const load = async (f) => (await import(pathToFileURL(path.join(src, f)).href));
 const read = async (f) => JSON.parse(await readFile(path.join(src, 'data', f), 'utf8'));
 const locales = (await load('locales.mjs')).default;
+const extra = JSON.parse(await readFile('them/games.json', 'utf8'));
 const base = await load('config.mjs');
 
 const e = (s = '') => String(s).replace(/[&<>"']/g, (c) => `&#${c.charCodeAt(0)};`);
@@ -36,6 +37,11 @@ async function build(site) {
   const own = site === 'id' ? await read('own.json') : [];
   const ownPosts = site === 'id' ? await read('own-articles.json') : [];
   const games = [...own, ...synced.filter((g) => !own.some((o) => o.slug === g.slug))];
+  // Game thêm bằng them.mjs: chèn theo ngày; lapakgim có cùng game thì dùng bản của lapakgim.
+  for (const g of extra[site].filter((x) => !games.some((o) => o.slug === x.slug))) {
+    const at = games.findIndex((o) => Date.parse(o.addedAt) <= Date.parse(g.addedAt));
+    games.splice(at < 0 ? games.length : at, 0, { ...g });
+  }
   const gameUrl = (g) => `/game/${g.slug}/`;
   const articles = [...ownPosts, ...posts.filter((a) => !ownPosts.some((o) => o.slug === a.slug))]
     .map((a) => ({ ...a, image: a.image || games.find((g) => g.image && a.links?.some((l) => l.url === g.play || l.url === gameUrl(g)))?.image }))
@@ -60,7 +66,7 @@ async function build(site) {
   const pic = async (image, w, h) => {
     if (!image) return '';
     if (/^https:\/\//.test(image)) return image;
-    const file = path.join(src, 'static', image.split('?')[0]);
+    const file = image.startsWith('/anh/') ? path.join('them', image) : path.join(src, 'static', image.split('?')[0]);
     if (!existsSync(file)) return '';
     const key = `${image}|${w}|${h}`;
     if (!jobs.has(key)) {
@@ -78,12 +84,13 @@ async function build(site) {
   for (const s of [180, 192, 512]) await sharp(path.join(src, 'static/icon.svg'), { density: 1200 }).resize(s).flatten({ background: '#ffc83d' }).png().toFile(path.join(out, `icon-${s}.png`));
   await writeFile(path.join(out, 'app.webmanifest'), JSON.stringify({ name: cfg.name, short_name: cfg.name, lang: L.lang, start_url: '/', display: 'standalone', background_color: '#15131c', theme_color: '#15131c', icons: [192, 512].map((s) => ({ src: `/icon-${s}.png`, sizes: `${s}x${s}`, type: 'image/png' })) }));
 
-  const share = async (p, image) => {
+  const share = async (p, image, og) => {
     const slug = p.startsWith('/game/') && p.split('/')[2];
-    const jpg = [slug && `${slug}-${site}`, slug && slug, !image && `home-${site}`].find((n) => n && existsSync(path.join(src, 'static/og', `${n}.jpg`)));
+    if (og) await mkdir(path.join(out, 'og'), { recursive: true }).then(() => copyFile(path.join('them', og), path.join(out, 'og', path.basename(og))));
+    const jpg = og ? path.basename(og, '.jpg') : [slug && `${slug}-${site}`, slug && slug, !image && `home-${site}`].find((n) => n && existsSync(path.join(src, 'static/og', `${n}.jpg`)));
     if (jpg) {
       await mkdir(path.join(out, 'og'), { recursive: true });
-      await copyFile(path.join(src, 'static/og', `${jpg}.jpg`), path.join(out, 'og', `${jpg}.jpg`));
+      if (!og) await copyFile(path.join(src, 'static/og', `${jpg}.jpg`), path.join(out, 'og', `${jpg}.jpg`));
       return `<meta property="og:image" content="${cfg.siteUrl}/og/${jpg}.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">`;
     }
     return image ? `<meta property="og:image" content="${e(new URL(image, cfg.siteUrl).href)}">` : '';
@@ -101,13 +108,13 @@ async function build(site) {
   const cats = [...new Set(games.map((g) => g.category))];
 
   const analytics = cfg.analyticsId ? `<script async src="https://www.googletagmanager.com/gtag/js?id=${cfg.analyticsId}"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','${cfg.analyticsId}');</script>` : '';
-  const page = async ({ path: p, title, desc, nav, body, image, game }) => {
+  const page = async ({ path: p, title, desc, nav, body, image, game, og }) => {
     const cur = (h) => (nav === h ? ' aria-current="page"' : '');
     const tab = (h, i, n, x = '') => `<a href="${h}"${cur(h)}${x}><svg viewBox="0 0 24 24" aria-hidden="true">${icon[i]}</svg>${n}</a>`;
     return `<!doctype html>
 <html lang="${L.lang}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">${analytics}
 <title>${e(title)}</title><meta name="description" content="${e(desc)}">${p === '/404' ? '<meta name="robots" content="noindex">' : `<link rel="canonical" href="${e(cfg.siteUrl + p)}">`}<meta name="theme-color" content="#15131c">
-<meta property="og:title" content="${e(title)}"><meta property="og:description" content="${e(desc)}"><meta property="og:type" content="website"><meta property="og:site_name" content="${e(cfg.name)}"><meta property="og:url" content="${cfg.siteUrl}${p}">${await share(p, image)}
+<meta property="og:title" content="${e(title)}"><meta property="og:description" content="${e(desc)}"><meta property="og:type" content="website"><meta property="og:site_name" content="${e(cfg.name)}"><meta property="og:url" content="${cfg.siteUrl}${p}">${await share(p, image, og)}
 <link rel="icon" href="/icon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/icon-180.png"><link rel="manifest" href="/app.webmanifest"><link rel="preload" href="/font.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="${hash['style.css']}"></head>
 <body${game ? ` data-game="${game}"` : ''}><a class="skip" href="#isi">${L.skip}</a>
 <header><div class="wrap bar"><a class="brand" href="/"><img src="/icon.svg" width="36" height="36" alt=""><span>${e(cfg.name)}<small>${e(cfg.tagline)}</small></span></a>
@@ -159,7 +166,7 @@ async function build(site) {
     const about = (a) => a.links?.some((l) => l.url === gameUrl(g));
     const same = [...games.filter((x) => x !== g && x.category === g.category), ...games.filter((x) => x.category !== g.category)].slice(0, 8);
     await write({
-      path: gameUrl(g), nav: '/#game', game: g.slug, title: `${g.name} | ${cfg.name}`, desc: g.excerpt || t(L.gameDesc, { name: g.name, cat: g.category.toLowerCase() }), image: g.m,
+      path: gameUrl(g), nav: '/#game', game: g.slug, title: `${g.name} | ${cfg.name}`, desc: g.excerpt || t(L.gameDesc, { name: g.name, cat: g.category.toLowerCase() }), image: g.m, og: g.og,
       body: `<div class="wrap layout"><div>${crumb([g.category, `/?k=${encodeURIComponent(g.category)}`], [g.name])}
 ${stage(g)}
 <div class="info"><h1>${e(g.name)}</h1>${g.excerpt ? `<p>${e(g.excerpt)}</p>` : ''}${g.embed ? `<p>${visit(g)}</p>` : ''}${g.about ? g.about.split('\n\n').map((p) => `<p>${e(p)}</p>`).join('') : ''}${g.how ? `<h2>${L.how}</h2><ol>${g.how.map((s) => `<li>${e(s)}</li>`).join('')}</ol>` : ''}${g.developer ? `<h2>${L.maker}</h2><p>${t(L.madeBy, { dev: e(g.developer) })}</p>` : ''}</div>
