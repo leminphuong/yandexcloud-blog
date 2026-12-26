@@ -1,0 +1,116 @@
+const $ = (s, r = document) => r.querySelector(s);
+const store = {
+  get() { try { return JSON.parse(localStorage.getItem('recent')) || []; } catch { return []; } },
+  add(slug) { try { localStorage.setItem('recent', JSON.stringify([slug, ...this.get().filter((s) => s !== slug)].slice(0, 12))); } catch {} },
+};
+
+const input = $('input[type=search]');
+$('#find')?.addEventListener('click', (ev) => {
+  ev.preventDefault();
+  input.focus();
+  input.select();
+});
+
+const grid = $('#grid');
+if (grid) {
+  const count = $('#count');
+  const more = $('#more');
+  const chips = [...document.querySelectorAll('[data-f]')];
+  const params = new URLSearchParams(location.search);
+  const flat = (s) => s.normalize('NFKC').toLowerCase().trim();
+  let cat = params.get('k') || '';
+  if (!chips.some((c) => c.dataset.f === cat)) cat = '';
+  input.value = params.get('q') || '';
+
+  const draw = () => {
+    const q = flat(input.value);
+    let n = 0;
+    for (const li of grid.children) {
+      const ok = (!cat || li.dataset.cat === cat) && flat(li.dataset.name).includes(q);
+      li.hidden = !ok;
+      n += ok;
+    }
+    if (cat || q) grid.classList.remove('short');
+    more.hidden = !grid.classList.contains('short');
+    chips.forEach((c) => c.setAttribute('aria-pressed', c.dataset.f === cat));
+    count.textContent = count.dataset.t.replace('{n}', n);
+    $('#none').hidden = n > 0;
+  };
+  const jump = () => $('#game').scrollIntoView();
+  chips.forEach((c) => c.addEventListener('click', () => {
+    cat = c.dataset.f;
+    draw();
+    c.scrollIntoView({ inline: 'center', block: 'nearest' });
+    if ($('#game').getBoundingClientRect().top < 0) jump();
+  }));
+  more.addEventListener('click', () => {
+    const next = [...grid.children].find((li) => !li.offsetParent);
+    grid.classList.remove('short');
+    draw();
+    $('a', next)?.focus({ preventScroll: true });
+  });
+  let typed = false;
+  input.addEventListener('input', () => {
+    draw();
+    if (input.value && !typed) jump();
+    typed = !!input.value;
+  });
+  input.form.addEventListener('submit', (ev) => { ev.preventDefault(); draw(); jump(); input.blur(); });
+  draw();
+  if (cat || input.value) jump();
+
+  const seen = store.get().map((s) => $(`[data-slug="${CSS.escape(s)}"]`, grid)).filter(Boolean);
+  if (seen.length) {
+    $('#recent ul').append(...seen.map((li) => {
+      const copy = li.cloneNode(true);
+      copy.hidden = false;
+      return copy;
+    }));
+    $('#recent').hidden = false;
+  }
+}
+
+const slug = document.body.dataset.game;
+if (slug) document.querySelectorAll('[data-play]').forEach((a) => a.addEventListener('click', () => store.add(slug)));
+
+// Game chơi trong trang: khung phủ kín cửa sổ trước, rồi xin toàn màn hình thật. Máy không cho
+// (iPhone, trình duyệt trong app) thì vẫn phủ kín. Nút Back của điện thoại thoát game, không rời trang.
+const start = $('#main');
+if (start) {
+  const game = $('#play');
+  const full = $('#full');
+  const poster = start.parentElement;
+  const label = full.textContent;
+  const root = document.documentElement;
+  const fill = (on) => {
+    root.classList.toggle('fill', on);
+    full.textContent = on ? full.dataset.x : label;
+    if (!on && document.fullscreenElement) document.exitFullscreen().catch(() => {});
+  };
+  const close = () => {
+    if (!root.classList.contains('fill')) return;
+    if (history.state?.play) history.back();
+    else fill(false);
+  };
+  const open = () => {
+    if (!game.src) {
+      game.src = game.dataset.src;
+      game.hidden = full.hidden = false;
+      poster.hidden = true;
+    }
+    store.add(slug);
+    if (!history.state?.play) history.pushState({ play: 1 }, '');
+    fill(true);
+    game.focus();
+    poster.parentElement.requestFullscreen?.().catch(() => {});
+  };
+  poster.addEventListener('click', (ev) => { ev.preventDefault(); open(); });
+  addEventListener('popstate', () => fill(false));
+  document.addEventListener('fullscreenchange', () => document.fullscreenElement || close());
+  full.addEventListener('click', () => (root.classList.contains('fill') ? close() : open()));
+  if (history.state?.play) history.replaceState(null, '');
+  if (location.hash === '#main') {
+    history.replaceState(null, '', location.pathname);
+    open();
+  }
+}

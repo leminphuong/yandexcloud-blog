@@ -2,10 +2,12 @@ name: Dang bai len Yandex Cloud
 on:
   push:
     branches: [main]
+  schedule:
+    - cron: '47 * * * *' # mỗi giờ, sau khi lapakgim đồng bộ ở phút 17
   workflow_dispatch:
     inputs:
       don-sach:
-        description: 'Xóa hết file trong bucket trước khi tải lên (dùng khi đã gỡ hoặc đổi tên bài)'
+        description: 'Xóa hết file trong bốn bucket trước khi tải lên (dùng khi đã gỡ game hoặc bài)'
         type: boolean
         default: false
 
@@ -20,39 +22,80 @@ concurrency:
 jobs:
   dang-bai:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 20
+    strategy:
+      fail-fast: false # một trang lỗi thì ba trang kia vẫn đăng
+      matrix:
+        site: [id, jp, th, tw]
+    env:
+      SITE: ${{ matrix.site }}
     steps:
       - uses: actions/checkout@v7
-      - uses: actions/setup-node@v7
+      - name: Lay game va bai viet tu lapakgim
+        uses: actions/checkout@v7
         with:
-          node-version: 24
-      - run: npm ci
-      - run: npm run build
+          repository: leminphuong/lapakgim
+          path: nguon
 
       # Giá trị cần dán vào Yandex Cloud. Không phải bí mật; token thì không được in ra.
       - name: Hien gia tri ket noi
+        if: vars.YC_SA_ID == '' && matrix.site == 'id'
         run: |
           curl -sSf -H "Authorization: bearer $ACTIONS_ID_TOKEN_REQUEST_TOKEN" "$ACTIONS_ID_TOKEN_REQUEST_URL" | node -e '
             const { value } = JSON.parse(require("fs").readFileSync(0, "utf8"))
             const c = JSON.parse(Buffer.from(value.split(".")[1], "base64url"))
             console.log(`### Dán vào Yandex Cloud\n\n- Issuer: \`${c.iss}\`\n- Audience: \`${c.aud}\`\n- Subject: \`${c.sub}\``)
           ' | tee -a "$GITHUB_STEP_SUMMARY"
+          echo "::warning::Chưa đăng lên Yandex Cloud - thiếu biến YC_SA_ID. Xem README.md."
 
-      - name: Bao chua cau hinh
-        if: vars.YC_SA_ID == '' || vars.YC_BUCKET == ''
-        run: echo "::warning::Chưa đăng bài - thiếu biến YC_SA_ID hoặc YC_BUCKET. Xem README.md, bước 3 và 4."
+      # Lịch hằng giờ chỉ đăng khi mã hoặc nội dung đã đổi so với lần đăng thành công trước.
+      - name: Tinh phien ban
+        id: ban
+        run: |
+          echo "key=da-dang-$SITE-$GITHUB_SHA-$(git -C nguon rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+          mkdir -p .da-dang && date > .da-dang/luc
+      - name: Da dang ban nay chua
+        id: cu
+        if: github.event_name == 'schedule'
+        uses: actions/cache/restore@v6
+        with:
+          path: .da-dang
+          key: ${{ steps.ban.outputs.key }}
+          lookup-only: true
+
+      - uses: actions/setup-node@v7
+        if: steps.cu.outputs.cache-hit != 'true'
+        with:
+          node-version: 24
+      - name: Dung va kiem tra
+        id: dung
+        if: steps.cu.outputs.cache-hit != 'true'
+        run: |
+          npm ci
+          node build.mjs "$SITE"
+          node check.mjs "$SITE"
+          node -e "import('./config.mjs').then((m) => console.log('bucket=' + m.default[process.env.SITE].bucket))" >> "$GITHUB_OUTPUT"
 
       - name: Tai len Object Storage
-        if: vars.YC_SA_ID != '' && vars.YC_BUCKET != ''
+        if: vars.YC_SA_ID != '' && steps.cu.outputs.cache-hit != 'true'
         uses: yc-actions/yc-obj-storage-upload@47e8131e61b8c84857806333bfd8c954506a73f9 # v5.0.0
         with:
           yc-sa-id: ${{ vars.YC_SA_ID }}
-          bucket: ${{ vars.YC_BUCKET }}
-          root: dist
+          bucket: ${{ steps.dung.outputs.bucket }}
+          root: dist/${{ matrix.site }}
           include: '**/*'
           clear: ${{ inputs.don-sach || false }}
           skip-unchanged: true
           fail-on-error: true
           cache-control: |
+            i/*: public, max-age=31536000, immutable
             *.html: no-cache
-            *: max-age=3600
+            *: public, max-age=3600
+
+      - name: Ghi nho ban da dang
+        if: vars.YC_SA_ID != '' && steps.cu.outputs.cache-hit != 'true'
+        continue-on-error: true # chạy tay lại đúng phiên bản cũ thì khóa đã có sẵn
+        uses: actions/cache/save@v6
+        with:
+          path: .da-dang
+          key: ${{ steps.ban.outputs.key }}

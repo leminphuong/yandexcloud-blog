@@ -1,60 +1,66 @@
-# Tự động đăng bài lên Yandex Cloud
+# Trang game trên Yandex Cloud
 
-Viết bài trong `bai-viet/`, đẩy lên nhánh `main` trên GitHub. GitHub Actions dựng trang web rồi tải lên Yandex Object Storage. Không có mật khẩu hay key nào phải lưu trên GitHub.
+Bốn trang tĩnh, mỗi trang một bucket Yandex Object Storage:
 
-## Kết nối (làm một lần)
+| Mã | Bucket | Địa chỉ |
+|---|---|---|
+| `id` | `crazygames-id` | <https://crazygames-id.website.yandexcloud.net> |
+| `jp` | `crazygames-jp` | <https://crazygames-jp.website.yandexcloud.net> |
+| `th` | `crazygames-th` | <https://crazygames-th.website.yandexcloud.net> |
+| `tw` | `crazygames-tw` | <https://crazygames-tw.website.yandexcloud.net> |
 
-### 1. Tạo repo GitHub
+Repo này chỉ giữ giao diện. Game, bài viết, ảnh và bản dịch lấy từ [lapakgim](https://github.com/leminphuong/lapakgim).
 
-Tạo repo trống tại <https://github.com/new>, rồi đẩy thư mục này lên nhánh `main`.
+## Đăng game và bài viết
 
-Mở tab **Actions**, bấm vào lần chạy đầu tiên. Cuối trang có mục **Dán vào Yandex Cloud** với ba giá trị Issuer, Audience, Subject. Giữ trang này để dùng ở bước 3. Lần chạy này chỉ cảnh báo chưa cấu hình, chưa đăng gì.
+Thêm vào lapakgim như bình thường rồi đẩy lên GitHub. Mỗi giờ, workflow ở đây kiểm tra lapakgim; có gì mới thì dựng lại và tải lên. Muốn đăng ngay: tab **Actions** > **Dang bai len Yandex Cloud** > **Run workflow**.
 
-### 2. Tạo bucket
+Khi gỡ game hoặc bài, trang cũ vẫn còn trong bucket. Bấm **Run workflow** và chọn ô xóa file cũ. Ô này xóa **toàn bộ** bốn bucket rồi tải lại, nên đừng để file khác trong đó.
 
-Trong <https://console.yandex.cloud>, nên tạo một folder riêng cho trang web, rồi mở **Object Storage** và tạo bucket:
+GitHub tự tắt lịch hằng giờ nếu repo này không có commit nào trong 60 ngày. Khi đó vào tab Actions bật lại.
 
-- **Read objects**: For all (ai cũng xem được trang).
-- Không bật mã hóa (encryption), vì bucket mã hóa không làm web được.
-- Vào cài đặt **Website** của bucket, bật **Hosting**, trang chủ là `index.html`.
+## Kết nối Yandex Cloud (làm một lần)
 
-### 3. Cho phép GitHub tải lên
+### 1. Bốn bucket
 
-Trong **Identity and Access Management** của cùng folder:
+Trong từng bucket trên <https://console.yandex.cloud>:
 
-1. **Service accounts**: tạo một tài khoản, ví dụ `github-dang-bai`. Trong **Access bindings** của folder, gán cho nó vai trò `storage.editor`.
-2. **Workload identity federations** > **Create federation**:
-   - Issuer: giá trị Issuer ở bước 1
-   - Audience: giá trị Audience ở bước 1
-   - JWKS address: `https://token.actions.githubusercontent.com/.well-known/jwks`
-3. Mở service account vừa tạo > **Link to federation**, chọn federation đó và dán giá trị **Subject**.
+- **Settings** > **General**: **Read objects** và **Read object list** chọn **For all**.
+- **Settings** > **Website**: chọn **Hosting**, trang chủ `index.html`, trang lỗi `404.html`.
+- Không bật mã hóa (encryption).
 
-Dán đúng Subject mà GitHub in ra. Repo mới có thêm ID số trong giá trị này, nên khác với ví dụ trong tài liệu của Yandex.
+### 2. Cho phép GitHub tải lên
 
-### 4. Khai báo cho GitHub
+Mở lần chạy mới nhất trong tab **Actions**, cuối trang có mục **Dán vào Yandex Cloud** với Issuer, Audience và Subject. Sau đó trong **Identity and Access Management** của folder chứa bốn bucket:
 
-Trong repo: **Settings** > **Secrets and variables** > **Actions** > tab **Variables**, thêm:
+1. **Service accounts**: tạo `github-dang-bai`. Trong **Access bindings** của folder, gán cho nó vai trò `storage.editor`.
+2. **Workload identity federations** > **Create federation**: dán Issuer, Audience. JWKS address là `https://token.actions.githubusercontent.com/.well-known/jwks`.
+3. Mở service account > **Link to federation**, chọn federation vừa tạo và dán Subject. Dán đúng giá trị GitHub in ra, vì repo mới có thêm ID số, khác ví dụ trong tài liệu của Yandex.
 
-| Tên | Giá trị |
-|---|---|
-| `YC_SA_ID` | ID của service account |
-| `YC_BUCKET` | Tên bucket |
+### 3. Khai báo cho GitHub
 
-Vào **Actions** > **Dang bai len Yandex Cloud** > **Run workflow**. Trang web nằm ở `https://<tên-bucket>.website.yandexcloud.net`.
+**Settings** > **Secrets and variables** > **Actions** > tab **Variables**: thêm `YC_SA_ID` là ID của service account. Rồi bấm **Run workflow**.
 
-## Đăng bài mới
+## Sửa giao diện
 
-1. Chép `bai-viet/_mau.md` thành `bai-viet/ten-bai.md`. Tên file là địa chỉ của bài.
-2. Sửa nội dung, ảnh để trong `bai-viet/anh/`.
-3. Commit và đẩy lên `main`. Cũng có thể tạo file ngay trên trang web GitHub.
+- Tên trang, bucket, mã Google Analytics: `config.mjs`. Tên và khẩu hiệu bỏ trống thì lấy theo lapakgim.
+- Màu và bố cục: `static/style.css`. Thao tác: `static/app.js`. Khung HTML: `build.mjs`.
+- `check.mjs` chạy trước mỗi lần đăng. Có link hỏng hoặc dữ liệu lỗi thì trang đó không được đăng, bản cũ giữ nguyên.
 
-- File bắt đầu bằng `_` không được đăng. Repo công khai thì người khác vẫn đọc được file đó trên GitHub.
-- Đổi tên trang: `cau-hinh.json`. File trong `static/` được chép nguyên ra gốc trang web.
-- Gỡ hoặc đổi tên bài: đẩy lên xong thì bấm **Run workflow** và chọn ô xóa file cũ. Ô này xóa **toàn bộ** bucket rồi tải lại, nên đừng để file khác trong bucket.
-- Xem thử trên máy: `npm install`, `npm run build`, rồi mở `dist/index.html`.
+## Chạy thử trên máy
+
+Cần Node 20.9 trở lên. Chép lapakgim vào `nguon/` rồi dựng:
+
+```
+git clone https://github.com/leminphuong/lapakgim nguon
+npm install
+npm run build
+npm run check
+npx serve dist/id
+```
 
 ## Khi bị lỗi
 
 - `Failed to exchange token`: Issuer, Audience hoặc Subject chưa khớp, hoặc `YC_SA_ID` sai.
 - `AccessDenied` khi tải lên: service account chưa có vai trò `storage.editor` ở folder chứa bucket.
-- Mở trang web bị 403: bucket chưa cho đọc công khai.
+- `NoSuchWebsiteConfiguration`: bucket chưa bật Hosting. Lỗi 403: bucket chưa cho đọc công khai.
