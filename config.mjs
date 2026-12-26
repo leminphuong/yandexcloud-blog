@@ -3,7 +3,7 @@
 const trang = (bucket) => ({ bucket, siteUrl: `https://${bucket}.website.yandexcloud.net`, name: '', tagline: '', analyticsId: '' });
 
 export default {
-  id: trang('crazygames-id'),
+  id: { ...trang('crazygames-id'), analyticsId: 'G-3GTJB17WLG' },
   jp: trang('crazygames-jp'),
   th: trang('crazygames-th'),
   tw: trang('crazygames-tw'),
