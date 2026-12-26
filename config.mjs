@@ -2,40 +2,76 @@
 // name, tagline: bỏ trống thì lấy theo lapakgim. analyticsId: mã Google Analytics, để trống để tắt.
 const trang = (bucket) => ({ bucket, siteUrl: `https://${bucket}.website.yandexcloud.net`, name: '', tagline: '', analyticsId: '' });
 
-// SEO của trang Đài Loan: tiêu đề, mô tả, trang thể loại /category/<slug>/, dữ liệu có cấu trúc.
-// Thể loại cần ít nhất 3 game mới có trang riêng. Muốn bật cho trang khác thì viết một khối như vầy bằng tiếng nước đó.
+// SEO của trang Đài Loan, viết theo cách người Đài Loan tìm game: 小遊戲, 免費小遊戲線上玩, 雙人小遊戲...
+// "CrazyGames" là thương hiệu của công ty khác, nên trang dùng tên riêng và không tự nhận là CrazyGames.
+// text: thay chữ của lapakgim. cats, topics: trang /category/<slug>/, cần ít nhất 3 game mới hiện. topics chọn game theo slug.
 const seoTw = {
   locale: 'zh_TW',
   currency: 'TWD',
-  homeTitle: '網頁遊戲線上玩：模擬、料理、競速小遊戲免下載 | Simulator',
-  homeH1: '網頁遊戲與模擬遊戲，免下載直接玩',
-  homeDesc: '精選 {n} 款台灣製作與支援繁體中文的網頁遊戲，有料理、模擬經營、競速、運動和動作遊戲。免下載、免安裝，打開瀏覽器就能玩，還有食譜與攻略文章。',
-  introTitle: '免下載的繁體中文網頁遊戲',
-  intro: [
-    'Simulator 收錄 {n} 款台灣製作或支援繁體中文的網頁遊戲。不用下載，也不用安裝，選一款遊戲，打開瀏覽器就能開始。',
-    '想經營小吃攤，可以從料理遊戲挑起；喜歡體驗不同工作，就看模擬遊戲；想來點刺激的，還有競速、運動和動作遊戲。每款遊戲的頁面都有玩法說明，部分遊戲另有食譜和攻略文章。',
-  ],
-  listTitle: '網頁遊戲攻略、食譜與遊戲推薦',
-  listH1: '遊戲攻略與最新文章',
-  listDesc: '繁體中文網頁遊戲攻略：料理模擬器的完整食譜、火候與五星技巧、隱藏配方解鎖條件，還有免下載遊戲推薦與台灣遊戲消息。',
-  aboutDesc: '關於 {name}：整理台灣製作或支援繁體中文的網頁遊戲與模擬遊戲，提供玩法說明、攻略文章，以及遊戲開發者的官方連結。',
-  freeTitle: '{name} 線上玩｜免費{cat}網頁遊戲',
-  gameTitle: '{name} 線上玩｜{cat}網頁遊戲',
-  coverAlt: '{name} 遊戲封面',
-  cats: {
-    料理: { slug: 'cooking', title: '料理遊戲線上玩：煮飯、小吃攤模擬器免下載', h1: '料理網頁遊戲', desc: '{n} 款料理網頁遊戲免下載直接玩：章魚燒、牛排、鐵板燒、珍珠奶茶、印尼炒飯等煮飯與小吃攤模擬器，附玩法說明與食譜攻略。', text: '從台灣夜市牛排、珍珠奶茶，到章魚燒、鐵板燒和印尼街頭小吃，這裡的料理遊戲都能在瀏覽器裡玩。備料、控制火候、調味，再把餐點端給客人。' },
-    模擬: { slug: 'simulation', title: '模擬遊戲線上玩：職業體驗與經營網頁遊戲', h1: '模擬網頁遊戲', desc: '{n} 款模擬網頁遊戲免下載直接玩：手搖飲店員、護理師、牙醫、晶圓廠、夜市經營與魔法藥水，體驗不同工作與生活，附玩法說明。', text: '當一天手搖飲店員、護理師或晶圓廠工程師，也可以經營夜市小吃店，或調製魔法藥水。這些模擬遊戲免下載，打開瀏覽器就能玩。' },
-    競速: { slug: 'racing', title: '競速遊戲線上玩：賽車、機車網頁遊戲免下載', h1: '競速網頁遊戲', desc: '{n} 款競速網頁遊戲免下載直接玩：台灣卡丁車、北宜公路騎速克達、世界夜騎，用瀏覽器就能上路，附操作方式與玩法說明。', text: '開卡丁車環島、騎速克達跑北宜公路，或在夜裡騎車看世界。這些競速遊戲免下載，打開瀏覽器就能上路。' },
-    運動: { slug: 'sports', title: '運動遊戲線上玩：羽球、棒球網頁遊戲免下載', h1: '運動網頁遊戲', desc: '{n} 款運動網頁遊戲免下載直接玩：羽球對決、棒球人生養成、肥貓殺球，打開瀏覽器就能上場，附操作方式與玩法說明。', text: '打一場羽球、養成一位棒球員，或跟肥貓一起殺球。這些運動遊戲免下載，打開瀏覽器就能上場。' },
-    動作: { slug: 'action', title: '動作遊戲線上玩：閃避、反應網頁遊戲免下載', h1: '動作網頁遊戲', desc: '{n} 款動作網頁遊戲免下載直接玩：從 101 一路往下跳、操控颱風閃避台灣，或用鏡頭比手勢施法，附操作方式與玩法說明。', text: '從 101 樓往下跳、操控颱風在海上閃避，或用網路攝影機比手勢施法。這些動作遊戲考驗反應，打開瀏覽器就能玩。' },
+  og: '/anh/share-tw.jpg',
+  kw: '小遊戲',
+  homeTitle: '免費小遊戲線上玩｜網頁遊戲免下載、免安裝',
+  freeTitle: '{name}｜免費{kw}線上玩',
+  gameTitle: '{name}｜{kw}線上玩',
+  longTitle: '{name}｜{kw}',
+  coverAlt: '{name} 小遊戲封面',
+  moreTitle: '更多同類小遊戲',
+  text: {
+    search: '搜尋小遊戲',
+    games: '小遊戲',
+    articles: '攻略',
+    hero: '免費小遊戲線上玩，打開網頁就開始',
+    homeDesc: '{n} 款網頁小遊戲線上玩，免下載、免安裝。料理、模擬、賽車、動作、雙人和台灣夜市小遊戲一次找齊，手機、電腦打開瀏覽器就能開始，還有中文玩法與攻略。',
+    allGames: '全部小遊戲',
+    count: '{n} 款小遊戲',
+    more: '顯示全部 {n} 款小遊戲',
+    none: '找不到符合的小遊戲。換個關鍵字，或選「全部」。',
+    latest: '小遊戲攻略與推薦',
+    allArticles: '所有攻略',
+    listTitle: '小遊戲攻略與網頁遊戲推薦',
+    listDesc: '網頁小遊戲中文攻略：完整食譜、隱藏配方、過關與五星技巧，還有免下載小遊戲推薦和台灣遊戲消息，玩之前先看這裡。',
+    similar: '類似小遊戲',
+    seeGames: '看全部小遊戲',
+    otherArticles: '其他攻略',
+    readAlso: '攻略與延伸閱讀',
+    category: '小遊戲分類',
+    footer: '{name} 是給台灣玩家的小遊戲網站，收錄免下載的網頁小遊戲和中文攻略。',
+    copy: '更新日期：{date}。所有遊戲名稱與商標均屬各自權利人所有。本站為獨立網站，與 CrazyGames.com 無關。',
+    aboutNav: '關於本站',
+    aboutTitle: '關於{name}',
+    aboutDesc: '{name}是給台灣玩家的免下載小遊戲網站，收錄台灣製作與支援繁體中文的網頁遊戲，提供玩法說明、攻略和開發者官方連結。',
+    aboutText: [
+      '{name}是給台灣玩家的小遊戲網站，收錄台灣製作或支援繁體中文的網頁遊戲，並撰寫玩法說明和攻略。',
+      '每款小遊戲都不用下載或安裝。有些可以直接在本站玩，其他會開啟開發者的官方頁面。',
+      '本站為獨立網站，與 CrazyGames.com 沒有任何關係。遊戲名稱、標誌與商標均屬各自權利人所有。',
+    ],
   },
+  introTitle: '不用下載的線上小遊戲網站',
+  intro: ['瘋玩小遊戲收錄 {n} 款網頁小遊戲，有台灣開發者的作品，也有支援繁體中文的海外遊戲。通勤、午休或無聊的時候，選一款就能開始。'],
+  faq: [
+    ['玩小遊戲需要下載或安裝嗎？', '不用。所有小遊戲都在瀏覽器裡執行，點「開始玩」就會載入。部分遊戲會開啟開發者的官方網頁。'],
+    ['手機可以玩嗎？', '大部分小遊戲支援手機和電腦。少數遊戲需要較新的瀏覽器、網路攝影機或橫向畫面，遊戲頁面會說明。'],
+    ['有可以兩個人一起玩的小遊戲嗎？', '有。雙人小遊戲分類裡有同機對戰、雙人合作，也有開房間或傳連結跟朋友比的遊戲。'],
+  ],
+  cats: {
+    料理: { slug: 'cooking', title: '料理小遊戲線上玩｜煮飯、做菜遊戲免下載', h1: '料理小遊戲', desc: '{n} 款料理小遊戲線上玩，免下載：煎牛排、烤章魚燒、煮珍珠奶茶、炒飯、炸雞，還能經營自己的小吃攤，附中文玩法與食譜攻略。', text: '想煮飯、做菜或開小吃攤，都可以從這裡挑。牛排、章魚燒、珍珠奶茶、炒飯和炸雞，備料、顧火、調味全部自己來，再端給客人評分。' },
+    模擬: { slug: 'simulation', title: '模擬小遊戲線上玩｜經營、職業體驗網頁遊戲', h1: '模擬小遊戲', desc: '{n} 款模擬小遊戲線上玩，免下載：手搖飲店員、護理師、牙醫、收銀員、晶圓廠工程師，還有夜市經營和魔法藥水，附中文玩法說明。', text: '到手搖飲店上班、當一天護理師、替客人結帳，或經營自己的夜市小吃店。這些模擬小遊戲打開網頁就能體驗。' },
+    競速: { slug: 'racing', title: '賽車小遊戲線上玩｜機車、卡丁車網頁遊戲', h1: '賽車小遊戲', desc: '{n} 款賽車、機車小遊戲線上玩，免下載：開卡丁車環島、騎速克達跑北宜公路、重機夜騎台北，附操作方式與中文玩法說明。', text: '開卡丁車環島、騎速克達挑戰九彎十八拐，或跨上重機夜騎台北。賽車和機車小遊戲打開網頁就能上路。' },
+    運動: { slug: 'sports', title: '運動小遊戲線上玩｜羽球、棒球網頁遊戲', h1: '運動小遊戲', desc: '{n} 款運動小遊戲線上玩，免下載：羽球單打雙打、動物羽球大亂鬥、台灣棒球員養成，附操作方式與中文玩法說明，打開網頁就能上場。', text: '想打羽球，可以認真對決，也可以看肥貓亂殺一通；喜歡棒球，就從高中球員一路打到職業。' },
+    動作: { slug: 'action', title: '動作小遊戲線上玩｜格鬥、闖關網頁遊戲免下載', h1: '動作小遊戲', desc: '{n} 款動作小遊戲線上玩，免下載：街貓格鬥、下樓梯挑戰、操控颱風閃避，還有對著鏡頭比手勢施法，附操作方式與中文玩法說明。', text: '跟街貓打架、從 101 樓一路往下跳，或化身颱風到處閃避。這些動作小遊戲規則簡單，考驗的是反應。' },
+  },
+  topics: [
+    { slug: 'two-player', title: '雙人小遊戲線上玩｜跟朋友對戰、合作免下載', h1: '雙人小遊戲', desc: '{n} 款雙人小遊戲線上玩，免下載：同機對戰、雙人合作划船、開房間打羽球，或傳連結跟朋友比分數，附操作方式與中文玩法說明。', text: '跟朋友、情侶或家人一起玩的小遊戲。有的兩個人共用一台裝置，有的開房間或傳連結就能對戰，玩法寫在各遊戲頁面。', games: ['animalsmash', 'badminton-duel-25d', 'singking', 'bloodmoon-jelly', 'alchemy-simulator-3d'] },
+    { slug: 'taiwan', title: '台灣小遊戲線上玩｜台灣主題網頁遊戲推薦', h1: '台灣小遊戲', desc: '{n} 款台灣主題小遊戲線上玩，免下載：逛夜市、跑北宜公路、猜北捷站名、在基隆當街貓老大，都是台灣玩家一看就懂的網頁遊戲。', text: '夜市、手搖飲、機車、捷運和颱風，全都變成小遊戲。這裡整理以台灣為舞台或主題的網頁遊戲，打開就能玩。', games: ['taiwan-kart', 'taipei-rush', 'sunset-moto', 'keelung-planet', 'hachimi-fight', 'taipei-metro-quiz', 'taistorm', 'kids-down-101', 'night-market-snack-king', 'taiwan-night-market-park', 'night-market-steak', 'taiwanese-rice-roll', 'zhennai-bubble-tea', 'sweet-potato-balls', 'yakyolife-baseball', '55-nan-shouyaoyin', 'yaqilai-dental', 'fab24hr', 'busy-nurse', 'pos-cashier-simulator'] },
+    { slug: 'night-market', title: '夜市小遊戲線上玩｜撈金魚、套圈圈、小吃攤', h1: '夜市小遊戲', desc: '{n} 款夜市小遊戲線上玩，免下載：撈金魚、套圈圈、釣蝦、棒球九宮格，還能煎夜市牛排、炸地瓜球、顧炒飯攤，附中文玩法說明。', text: '撈金魚、釣蝦、套圈圈，再去煎牛排、炸地瓜球。不用出門，打開網頁就能逛夜市，也能自己擺攤當老闆。', games: ['taiwan-night-market-park', 'night-market-snack-king', 'night-market-steak', 'sweet-potato-balls', 'mie-goreng-simulator-3d', 'nasi-goreng-simulator-3d'] },
+  ],
 };
 
 export default {
   id: { ...trang('crazygames-id'), analyticsId: 'G-3GTJB17WLG' },
   jp: { ...trang('crazygames-jp'), analyticsId: 'G-ELTHX0JWKM' },
   th: { ...trang('crazygames-th'), analyticsId: 'G-PY0SJ9H2QT' },
-  tw: { ...trang('crazygames-tw'), analyticsId: 'G-JC51L33386', seo: seoTw },
+  tw: { ...trang('crazygames-tw'), name: '瘋玩小遊戲', tagline: '免費小遊戲線上玩', analyticsId: 'G-JC51L33386', seo: seoTw },
 };
 
 // Chữ mà giao diện này có thêm so với locales.mjs của lapakgim.
