@@ -908,6 +908,66 @@
    "image": "/anh/kiru-mosaic-tw.webp",
    "og": "/anh/kiru-mosaic-tw.jpg",
    "addedAt": "2026-12-26T09:24:26.841Z"
+  },
+  {
+   "slug": "animalsmash",
+   "name": "肥貓殺球",
+   "category": "運動",
+   "play": "https://animalsmash.pages.dev/",
+   "embed": "https://animalsmash.pages.dev/",
+   "excerpt": "大肥貓、河馬姐、豬明信和忍者鴨上場打羽球！搞笑的 3D 動物羽球遊戲，可以單人對電腦、雙人同機，也能跟朋友連線對戰。",
+   "about": "四位動物選手各有一招怪技能：大肥貓一屁股坐下震得對手跑不動，河馬姐把球吞掉再噴回去，豬明信丟出滿地節瓜，忍者鴨瞬移到球前殺球。連續打幾拍把氣集滿就能使出來。\n\n比賽場地有台北、貓島、東京和洛杉磯，電腦強度和獲勝分數都能自己選。想跟朋友比，就開房間把連結傳過去；想拚名次，也可以取個暱稱參加世界排名。",
+   "how": [
+    "選好角色、地圖、電腦強度和幾分獲勝，再選單人、雙人或連線對戰",
+    "看地上的光圈，跑到附近再揮拍",
+    "電腦左邊選手用 WASD 移動、空白鍵跳、F 強擊、G 輕擊、R 放技能",
+    "同一個鍵盤雙人玩時，右邊選手用方向鍵移動、J 跳、K 強擊、L 輕擊、O 放技能",
+    "球在高處時強擊就是殺球，跳起來打角度更陡",
+    "手機左邊搖桿移動，右邊按鈕揮拍、跳和放技能；手機可玩單人和連線對戰"
+   ],
+   "image": "/anh/animalsmash-tw.webp",
+   "og": "/anh/animalsmash-tw.jpg",
+   "addedAt": "2026-12-26T09:31:09.666Z"
+  },
+  {
+   "slug": "world-night-ride",
+   "name": "世界夜騎",
+   "category": "競速",
+   "play": "https://world-night-ride.pages.dev/",
+   "embed": "https://world-night-ride.pages.dev/",
+   "excerpt": "跨上重機，沿著真實道路夜騎台北、香港、曼谷、上海和吉隆坡。3D 光影細膩，打開瀏覽器就能騎。",
+   "about": "從台北車站出發，沿著高架道路一路騎到南港，兩旁是夜裡的大樓和車流。路線依照 OpenStreetMap 的真實地圖製作，換個城市就是另一片夜景。\n\n想放鬆就自由騎，車流多少、路面乾濕都能自己調。想要刺激就挑戰關卡，有計時衝刺、外送、鑽車陣、趕時間，還要甩掉後面的警車。\n\n這款遊戲需要支援 WebGPU 的瀏覽器，請用新版 Chrome、Edge 或 Safari 26 開啟，第一次載入會久一點。",
+   "how": [
+    "在主選單選路線或關卡，再按「出發」",
+    "電腦用 W 或 ↑ 催油門，S、↓ 或空白鍵煞車",
+    "A、D 或 ←、→ 點一下換車道，按住就能自由轉向",
+    "按 C 鳴喇叭、B 切換視角、P 進入拍照模式",
+    "手機用畫面上的按鈕操作",
+    "留意測速照相，超速可能會收到罰單"
+   ],
+   "image": "/anh/world-night-ride-tw.webp",
+   "og": "/anh/world-night-ride-tw.jpg",
+   "addedAt": "2026-12-26T09:33:49.089Z"
+  },
+  {
+   "slug": "bbx-arena",
+   "name": "戰鬥陀螺 BBX Arena",
+   "category": "模擬",
+   "play": "https://bbxarena.com/",
+   "embed": "https://bbxarena.com/",
+   "developer": "Gallocode",
+   "excerpt": "自己組合戰鬥陀螺的上蓋、固鎖和軸心，調好發射力道和角度，再放進 3D 競技場看誰撐到最後。",
+   "about": "左右兩邊各組一顆陀螺，可以直接選現成組合，也能一個零件一個零件搭配。重量和攻擊、防守等數值會跟著變，很適合拿來比較不同的配法。\n\n除了一對一，還有團隊對戰和用陀螺踢足球的模式，也能把對戰錄成影片。遊戲介面是英文。\n\n這是玩家自製的非官方模擬器，與 Takara Tomy 及 Hasbro 無關。",
+   "how": [
+    "在 Player 1 和 Player 2 的 PRESET 選現成組合，或自己換 BLADE、RATCHET、BIT",
+    "往下捲調整發射方式、力道和角度",
+    "按「LAUNCH!」發射，看兩顆陀螺對撞",
+    "用畫面上方的按鈕切換視角",
+    "想換玩法，打開「Simulation」選 Team Battle 或 Soccer"
+   ],
+   "image": "/anh/bbx-arena-tw.webp",
+   "og": "/anh/bbx-arena-tw.jpg",
+   "addedAt": "2026-12-26T09:35:56.465Z"
   }
  ]
 }
