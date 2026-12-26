@@ -53,6 +53,7 @@ Mở lần chạy mới nhất trong tab **Actions**, cuối trang có mục **D
 
 - Tên trang, bucket, mã Google Analytics: `config.mjs`. Tên và khẩu hiệu bỏ trống thì lấy theo lapakgim.
 - Màu và bố cục: `static/style.css`. Thao tác: `static/app.js`. Khung HTML: `build.mjs`.
+- SEO: khối `seo` trong `config.mjs` (tiêu đề, mô tả, trang thể loại `/category/...`). Hiện chỉ trang `tw` bật; trang không có khối này giữ khung cơ bản.
 - `check.mjs` chạy trước mỗi lần đăng. Có link hỏng hoặc dữ liệu lỗi thì trang đó không được đăng, bản cũ giữ nguyên.
 
 ## Chạy thử trên máy
