@@ -4,9 +4,9 @@ const trang = (bucket) => ({ bucket, siteUrl: `https://${bucket}.website.yandexc
 
 export default {
   id: { ...trang('crazygames-id'), analyticsId: 'G-3GTJB17WLG' },
-  jp: trang('crazygames-jp'),
-  th: trang('crazygames-th'),
-  tw: trang('crazygames-tw'),
+  jp: { ...trang('crazygames-jp'), analyticsId: 'G-ELTHX0JWKM' },
+  th: { ...trang('crazygames-th'), analyticsId: 'G-PY0SJ9H2QT' },
+  tw: { ...trang('crazygames-tw'), analyticsId: 'G-JC51L33386' },
 };
 
 // Chữ mà giao diện này có thêm so với locales.mjs của lapakgim.
