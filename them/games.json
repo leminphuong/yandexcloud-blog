@@ -1007,6 +1007,26 @@
    "image": "/anh/marumete-korogashite-tw.webp",
    "og": "/anh/marumete-korogashite-tw.jpg",
    "addedAt": "2026-12-26T09:44:31.025Z"
+  },
+  {
+   "slug": "carpet-cleaning",
+   "name": "髒毯救星",
+   "category": "模擬",
+   "play": "https://carpet.kogfu.com/",
+   "embed": "https://carpet.kogfu.com/",
+   "developer": "kogfu",
+   "excerpt": "沖泥、上泡、刷地、刮水，把髒到看不出樣子的地毯洗乾淨，才知道底下是什麼圖案。一共有 36 條神祕地毯。",
+   "about": "每條地毯都裹著厚厚的泥巴，也都有一段好笑的來歷。洗著洗著，長頸鹿、荷包蛋或聖誕樹就慢慢露出來了。\n\n後面的地毯越來越大，還會遇到貓狗搗蛋、黑油、漏墨水和停電。洗完拿到的金幣可以升級水槍、泡沫、刷地機和刮水板，讓下一條洗得更快，還能登記成績上排行榜。",
+   "how": [
+    "選一條地毯，按「開始洗」",
+    "先用水槍把泥巴沖掉，泡沫才吃得進去",
+    "噴上泡沫，再用刷地機刷掉汙漬",
+    "最後用刮水板把髒水推出地毯",
+    "在時限內洗完可以拿 S，用金幣升級工具再挑戰下一條"
+   ],
+   "image": "/anh/carpet-cleaning-tw.webp",
+   "og": "/anh/carpet-cleaning-tw.jpg",
+   "addedAt": "2026-12-26T10:00:34.270Z"
   }
  ]
 }
