@@ -869,6 +869,24 @@
    "image": "/anh/jamu-simulator-3d-tw.webp",
    "og": "/anh/jamu-simulator-3d-tw.jpg",
    "addedAt": "2026-12-26T08:01:29.799Z"
+  },
+  {
+   "slug": "sunset-moto",
+   "name": "黃昏山道",
+   "category": "競速",
+   "play": "https://sunset-moto.pages.dev/",
+   "developer": "PorscheLin",
+   "excerpt": "在夕陽下騎機車跑台灣山路的 3D 網頁遊戲，有池畔山道、北宜九彎十八拐和北宜公路三條路線。",
+   "about": "可以選自由模式慢慢騎，也可以跑計時賽挑戰自己的最佳紀錄。出發前還能到「賞車」畫面，從各個角度看車。\n\n覺得過彎太難，可以在主畫面打開過彎輔助；想少顧一件事，也可以打開自動油門，只管煞車和轉向。",
+   "how": [
+    "在主畫面選擇自由模式或計時賽，再選路線，按「出發」",
+    "手機在畫面左側拖曳轉向，右側拉桿上油門、下煞車",
+    "電腦用方向鍵騎車",
+    "進彎前先減速，小心摔車"
+   ],
+   "image": "/anh/sunset-moto-tw.webp",
+   "og": "/anh/sunset-moto-tw.jpg",
+   "addedAt": "2026-12-26T09:15:40.903Z"
   }
  ]
 }
