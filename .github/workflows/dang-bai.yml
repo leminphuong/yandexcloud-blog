@@ -1,0 +1,58 @@
+name: Dang bai len Yandex Cloud
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+    inputs:
+      don-sach:
+        description: 'Xóa hết file trong bucket trước khi tải lên (dùng khi đã gỡ hoặc đổi tên bài)'
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+  id-token: write # để đăng nhập Yandex Cloud mà không cần lưu key
+
+concurrency:
+  group: dang-bai
+  cancel-in-progress: false
+
+jobs:
+  dang-bai:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+      - run: npm ci
+      - run: npm run build
+
+      # Giá trị cần dán vào Yandex Cloud. Không phải bí mật; token thì không được in ra.
+      - name: Hien gia tri ket noi
+        run: |
+          curl -sSf -H "Authorization: bearer $ACTIONS_ID_TOKEN_REQUEST_TOKEN" "$ACTIONS_ID_TOKEN_REQUEST_URL" | node -e '
+            const { value } = JSON.parse(require("fs").readFileSync(0, "utf8"))
+            const c = JSON.parse(Buffer.from(value.split(".")[1], "base64url"))
+            console.log(`### Dán vào Yandex Cloud\n\n- Issuer: \`${c.iss}\`\n- Audience: \`${c.aud}\`\n- Subject: \`${c.sub}\``)
+          ' | tee -a "$GITHUB_STEP_SUMMARY"
+
+      - name: Bao chua cau hinh
+        if: vars.YC_SA_ID == '' || vars.YC_BUCKET == ''
+        run: echo "::warning::Chưa đăng bài - thiếu biến YC_SA_ID hoặc YC_BUCKET. Xem README.md, bước 3 và 4."
+
+      - name: Tai len Object Storage
+        if: vars.YC_SA_ID != '' && vars.YC_BUCKET != ''
+        uses: yc-actions/yc-obj-storage-upload@47e8131e61b8c84857806333bfd8c954506a73f9 # v5.0.0
+        with:
+          yc-sa-id: ${{ vars.YC_SA_ID }}
+          bucket: ${{ vars.YC_BUCKET }}
+          root: dist
+          include: '**/*'
+          clear: ${{ inputs.don-sach || false }}
+          skip-unchanged: true
+          fail-on-error: true
+          cache-control: |
+            *.html: no-cache
+            *: max-age=3600
