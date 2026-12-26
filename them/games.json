@@ -968,6 +968,45 @@
    "image": "/anh/bbx-arena-tw.webp",
    "og": "/anh/bbx-arena-tw.jpg",
    "addedAt": "2026-12-26T09:35:56.465Z"
+  },
+  {
+   "slug": "hachimi-fight",
+   "name": "哈基米戰鬥：街貓霸王",
+   "category": "動作",
+   "play": "https://hachimi-fight.pages.dev/",
+   "embed": "https://hachimi-fight.pages.dev/",
+   "excerpt": "3D 貓咪格鬥遊戲。帶著橘貓在基隆港邊到處跑、到處爬，跟別的貓老吳一輪再開打，收服五區老大當上街貓霸王。",
+   "about": "街景依照基隆的真實地圖打造，有騎樓、鐵捲門、機車和港邊小巷。看到牆就能推著往上爬，路上還藏著 12 個罐頭等你找。\n\n遇到別的貓就原地開打。對手出招前會發光，橘光可以擋也可以閃，紅光只能閃。看準時機完美閃避，下一擊傷害會加倍。打贏五區的老大，整片街區就是你的地盤。",
+   "how": [
+    "按 W A S D 移動，空白鍵跳，推著牆走就能攀爬",
+    "用 Q、E 或拖曳滑鼠轉鏡頭",
+    "J 輕攻擊、K 重攻擊、I 必殺技、U 抓、O 大招",
+    "看到橘光按 L 防禦或 Shift 閃避，看到紅光一定要閃",
+    "按住 H 跟對手老吳，可以集氣",
+    "手機用左邊搖桿移動，右邊按鈕出招"
+   ],
+   "image": "/anh/hachimi-fight-tw.webp",
+   "og": "/anh/hachimi-fight-tw.jpg",
+   "addedAt": "2026-12-26T09:42:45.918Z"
+  },
+  {
+   "slug": "marumete-korogashite",
+   "name": "磨圓石頭滾出去",
+   "category": "模擬",
+   "play": "https://caen.games/zh-hant/marumete-korogashite",
+   "developer": "CAEN Games",
+   "excerpt": "把凹凸不平的原石慢慢磨圓、磨平、拋光，再從走廊斜坡滾出去，看看能滾多遠。",
+   "about": "石頭磨得越圓、越大、越光滑，就滾得越遠。往裡面磨，外皮底下還會露出孔雀石、青金石等 9 種礦物，可以收集到圖鑑裡。\n\n滾完覺得不滿意，同一塊石頭可以繼續打磨再滾一次，次數不限。免註冊就能玩，還有排行榜可以比距離。",
+   "how": [
+    "在石頭上拖曳打磨，拖曳背景可以轉動石頭",
+    "先用「粗磨」把石頭磨成接近球形",
+    "再用「細磨」磨平小凹凸，最後用「拋光」讓表面變光滑",
+    "按「滾出去」，看石頭能滾幾公尺",
+    "在結果畫面按「繼續打磨」，修整同一塊石頭再挑戰"
+   ],
+   "image": "/anh/marumete-korogashite-tw.webp",
+   "og": "/anh/marumete-korogashite-tw.jpg",
+   "addedAt": "2026-12-26T09:44:31.025Z"
   }
  ]
 }
