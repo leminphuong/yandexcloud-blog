@@ -1027,6 +1027,65 @@
    "image": "/anh/carpet-cleaning-tw.webp",
    "og": "/anh/carpet-cleaning-tw.jpg",
    "addedAt": "2026-12-26T10:00:34.270Z"
+  },
+  {
+   "slug": "xiaolongbao-stack",
+   "name": "小籠包疊疊樂",
+   "category": "動作",
+   "play": "https://bao.gamepartys.com/",
+   "excerpt": "Q 彈小籠包一顆一顆滑過來，看準時機點一下停住，從白天一路疊到滿天星空，看你能疊多高。",
+   "about": "沒對齊的部分會被切掉，小籠包越疊越小，也越來越難對準。連續完美 3 次會長回來，連續 6 次就進入 FEVER，分數加倍。\n\n疊的時候還會遇到三倍分的黃金小籠包、加分的鮮蝦和顧客訂單。每疊 10 層解鎖一種新口味，每天都有新任務和排行榜可以挑戰。",
+   "how": [
+    "小籠包滑到正上方時，點一下畫面讓它停住",
+    "盡量對齊下面那一顆，超出的部分會被切掉",
+    "連續完美 3 次讓小籠包變大，6 次進入 FEVER",
+    "疊到黃金小籠包和鮮蝦可以多拿分數",
+    "留意顧客訂單和今日任務，拿更多經驗值"
+   ],
+   "embed": "https://bao.gamepartys.com/",
+   "image": "/anh/xiaolongbao-stack-tw.webp",
+   "og": "/anh/xiaolongbao-stack-tw.jpg",
+   "addedAt": "2026-12-26T10:04:24.059Z"
+  },
+  {
+   "slug": "singking",
+   "name": "怪你划歪",
+   "category": "動作",
+   "play": "https://sylvia8813.github.io/Singking/",
+   "developer": "sylvia8813",
+   "excerpt": "一個浴桶，兩支槳，一人只能划一邊。水豚和鴨鴨要合力划到溫泉，考驗默契的雙人合作遊戲。",
+   "about": "左槳往前划會右轉，右槳往前划會左轉，兩個人同時划才走得直。河道兩旁長滿荊棘，中間還有石頭、河豚和漩渦，撞到就少一顆心。\n\n一共有 6 關，從暖身泡澡一路划到感情大峽谷。兩支手機輸入房號就能連線，也可以兩個人擠在同一支手機前面玩。划不動的時候，還能放屁加速。",
+   "how": [
+    "選「兩支手機連線玩」開房間，把房號傳給朋友，或選「同一支手機一起玩」",
+    "手機一人按左半邊，一人按右半邊，用「往前划」和「倒退」控制方向",
+    "電腦左邊用 W、S，右邊用 ↑、↓",
+    "按「放屁」可以加速，電腦左邊按 E，右邊按 /",
+    "閃開荊棘、石頭和河豚，愛心扣完就要重來"
+   ],
+   "embed": "https://sylvia8813.github.io/Singking/",
+   "image": "/anh/singking-tw.webp",
+   "og": "/anh/singking-tw.jpg",
+   "addedAt": "2026-12-26T10:04:25.059Z"
+  },
+  {
+   "slug": "bloodmoon-jelly",
+   "name": "凍彈不得",
+   "category": "動作",
+   "play": "https://bloodmoon-jelly.pages.dev/",
+   "embed": "https://bloodmoon-jelly.pages.dev/",
+   "developer": "xingyue0414",
+   "excerpt": "按住蓄力，放開就跳！帶著 Q 彈果凍在巨大的甜點桌上，從蛋糕跳到布丁再跳到馬卡龍。",
+   "about": "只有一個動作，難就難在每次都要剛剛好。落在甜點正中央分數最高，連續正中 5 次會進入糖分爆衝，正中的分數直接加倍。\n\n六種果凍一開始就能選，各有不同能力：草莓果凍失準時連擊只減半，檸檬氣泡會畫出前半段路線，蘇打冰塊每局有一次冰盾保護。想找朋友較量，也有雙人模式可以同場比賽。",
+   "how": [
+    "手機按住畫面任何地方，電腦按住滑鼠左鍵或空白鍵蓄力",
+    "放開就跳，按得越久跳得越遠",
+    "盡量落在甜點上那圈圓點裡，連續正中加分更多",
+    "掉到桌上這局就結束",
+    "用左右箭頭換果凍，挑一個適合自己的能力"
+   ],
+   "image": "/anh/bloodmoon-jelly-tw.webp",
+   "og": "/anh/bloodmoon-jelly-tw.jpg",
+   "addedAt": "2026-12-26T10:05:18.291Z"
   }
  ]
 }
