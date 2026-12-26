@@ -56,7 +56,9 @@ const results = await Promise.all(urls.map(async (base) => {
   const slug = new URL(base).hostname.split('.')[0];
   if (known.has(slug)) return { slug, skip: true };
   const pages = await Promise.all(Object.entries(langs).map(async ([site, dir]) => {
-    const u = base + dir;
+    // Bản id có thể nằm ở /play/, khi trang gốc đã 301 về trang giới thiệu.
+    const moved = site === 'id' && (await fetch(base, { method: 'HEAD', redirect: 'manual', signal: AbortSignal.timeout(20000) })).status === 301;
+    const u = base + (moved ? 'play/' : dir);
     const h = await (await get(u)).text();
     const abs = (s) => new URL(s, h.match(/<base href="([^"]+)"/)?.[1] ? new URL(h.match(/<base href="([^"]+)"/)[1], u) : u).href;
     const graph = JSON.parse(need(h.match(/application\/ld\+json[^>]*>([\s\S]*?)<\/script>/)?.[1], 'dữ liệu JSON-LD', u));
