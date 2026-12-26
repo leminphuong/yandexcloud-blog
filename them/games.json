@@ -889,6 +889,25 @@
    "image": "/anh/jamu-simulator-3d-tw.webp",
    "og": "/anh/jamu-simulator-3d-tw.jpg",
    "addedAt": "2026-12-26T08:01:29.799Z"
+  },
+  {
+   "slug": "kiru-mosaic",
+   "name": "越切越清晰的馬賽克",
+   "category": "模擬",
+   "play": "https://kiru-mosaic.pages.dev/",
+   "embed": "https://kiru-mosaic.pages.dev/",
+   "excerpt": "用菜刀把果凍方塊越切越小，每切一刀，藏在馬賽克裡的圖片就更清楚一點。免下載，打開瀏覽器就能玩。",
+   "about": "砧板上一開始只有幾塊大大的果凍，看不出是什麼。菜刀會一下縱切、一下橫切，方塊越切越細，原本的圖片也慢慢浮現。\n\n你也可以選自己的照片來切，設定完成時要顯示的文字，再把整個過程匯出成影片。",
+   "how": [
+    "點一下畫面，或按空白鍵，菜刀就會開始切",
+    "看著方塊越切越小，猜猜藏在裡面的是什麼圖",
+    "按「選圖片」換成自己的照片",
+    "按「文字」設定完成時要顯示的字",
+    "按「再來一次」重新切，或按「匯出」存成影片"
+   ],
+   "image": "/anh/kiru-mosaic-tw.webp",
+   "og": "/anh/kiru-mosaic-tw.jpg",
+   "addedAt": "2026-12-26T09:24:26.841Z"
   }
  ]
 }
