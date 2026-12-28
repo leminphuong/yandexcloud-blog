@@ -1165,6 +1165,26 @@
    "image": "/anh/jade-tycoon-tw.webp",
    "og": "/anh/jade-tycoon-tw.jpg",
    "addedAt": "2026-12-28T02:03:03.952Z"
+  },
+  {
+   "slug": "thanks-potato-solo",
+   "name": "Thanks, Potato 單人版",
+   "category": "模擬",
+   "play": "https://thanks-potato-peel.perky-finch-6868.chatgpt.site/",
+   "embed": "https://thanks-potato-peel.perky-finch-6868.chatgpt.site/",
+   "developer": "han-dot（原作者）",
+   "excerpt": "一個人安靜地削一顆超大的馬鈴薯，不用下載，在本頁就能玩。改自 han-dot 的原作 Thanks, Potato。",
+   "about": "這是 Thanks, Potato 的單人版，原作者是 han-dot，官方網站是 potato.han-dot.com。\n\n玩法很單純：削皮刀放在馬鈴薯頂端，往下滑，一條長長的皮就會捲下來。這個版本沒有線上人數，也沒有各國家和地區的排行，適合想自己放空一下的時候玩。\n\n想跟世界各地的人一起削同一顆馬鈴薯，請玩本站另外收錄的官方多人版 Thanks, Potato。",
+   "how": [
+    "按住馬鈴薯往下滑，把皮削成一長條",
+    "電腦也可以按住 ↓ 或空白鍵削皮",
+    "削完後拖曳馬鈴薯，看看削得漂不漂亮",
+    "電腦按 Enter 就能再削一次",
+    "從左上角的選單可以調整音樂和音效"
+   ],
+   "image": "/anh/thanks-potato-solo-tw.webp",
+   "og": "/anh/thanks-potato-solo-tw.jpg",
+   "addedAt": "2026-12-28T02:52:58.420Z"
   }
  ]
 }
