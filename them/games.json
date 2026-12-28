@@ -1125,6 +1125,25 @@
    "image": "/anh/thanks-potato-tw.webp",
    "og": "/anh/thanks-potato-tw.jpg",
    "addedAt": "2026-12-28T01:45:21.723Z"
+  },
+  {
+   "slug": "shinobi-ten-days",
+   "name": "忍術演武",
+   "category": "動作",
+   "play": "https://shinobi-ten-days-82k6.unitedmelon4.chatgpt.site/",
+   "note": "需要邀請連結才能玩：新玩家要先向朋友拿到完整的邀請連結。",
+   "excerpt": "忍者主題的單機網頁遊戲，有 31 位忍者、186 招忍術和 15 區連戰。目前是好友限定的十日體驗，需要邀請連結才能玩。",
+   "about": "《忍術演武》目前只開放好友體驗，不是公開遊戲。新玩家要打開朋友傳來的完整邀請連結，輸入暱稱後才能開始，體驗期間是十天。直接點本頁的按鈕，只會看到邀請畫面。\n\n如果以前玩過，可以用自己的個人碼登入原本的帳號。",
+   "how": [
+    "先向已經在玩的朋友拿到完整的邀請連結",
+    "打開邀請連結，輸入暱稱，就能開始十日體驗",
+    "玩過的人按「已有個人碼」，登入原本的帳號",
+    "第一次安裝需要連上網路",
+    "用手機玩時，請把手機橫著放"
+   ],
+   "image": "/anh/shinobi-ten-days-tw.webp",
+   "og": "/anh/shinobi-ten-days-tw.jpg",
+   "addedAt": "2026-12-28T01:55:49.552Z"
   }
  ]
 }

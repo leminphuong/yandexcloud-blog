@@ -201,7 +201,7 @@ async function build(site) {
   const visit = (g) => `<a class="btn alt" data-play href="${e(g.play)}" ${out_}>${t(L.visit, { host: e(new URL(g.play).host) })}</a>`;
   const stage = (g) => {
     const art = `${g.m ? ` style="--p:url('${e(g.m)}')"` : ''}>${cover(g.slug, g.name, g.m, true, S && t(S.coverAlt, g))}`;
-    if (!g.embed) return g.play ? `<div class="stage"><div class="poster"${art}<a class="btn big" data-play href="${e(g.play)}" ${out_}>${L.play}</a><p>${t(L.opens, { host: e(new URL(g.play).host) })}</p></div></div>` : `<div class="stage"><div class="poster"${art}</div></div>`;
+    if (!g.embed) return g.play ? `<div class="stage"><div class="poster"${art}<a class="btn big" data-play href="${e(g.play)}" ${out_}>${L.play}</a><p>${t(L.opens, { host: e(new URL(g.play).host) })}${g.note ? `<br><strong>${e(g.note)}</strong>` : ''}</p></div></div>` : `<div class="stage"><div class="poster"${art}</div></div>`;
     return `<div class="stage frame"><div class="poster"${art}<a class="btn big" id="main" href="${e(g.play)}" ${out_}>${L.play}</a></div><iframe id="play" hidden data-src="${e(g.embed)}" title="${e(g.name)}" allow="autoplay; fullscreen; gamepad; screen-wake-lock${g.camera ? '; camera' : ''}" allowfullscreen></iframe><div class="under"><strong>${e(g.name)}</strong><button class="btn" id="full" hidden data-x="${L.exit}">${L.full}</button></div></div>`;
   };
   for (const g of games) {
