@@ -1086,6 +1086,45 @@
    "image": "/anh/bloodmoon-jelly-tw.webp",
    "og": "/anh/bloodmoon-jelly-tw.jpg",
    "addedAt": "2026-12-26T10:05:18.291Z"
+  },
+  {
+   "slug": "geng-rempit",
+   "name": "GENG Rempit",
+   "category": "競速",
+   "play": "https://egg.network/geng-rempit",
+   "embed": "https://egg.network/geng-rempit",
+   "developer": "egg.network",
+   "excerpt": "深夜的吉隆坡街頭飆車！改裝自己的愛車，在高速公路和雲頂山路甩尾超車，還要小心警察追捕。",
+   "about": "來自馬來西亞的 3D 賽車遊戲，場景就是雙子星塔下的夜間公路。先選好駕駛的長相和服裝，再開著車參加街頭賽、甩尾賽，或是找頭目單挑。\n\n路上會遇到警察，車速太快就會被追。贏得比賽可以拿遊戲裡的錢來買車和改裝，也能邀朋友一起跑。遊戲只有馬來文和英文，進去後按右上角的語言按鈕就能切換成英文。",
+   "how": [
+    "W 或 ↑ 加速，S 或 ↓ 煞車和倒車",
+    "A、D 或 ←、→ 控制方向",
+    "空白鍵拉手煞車甩尾，左 Shift 使用加速",
+    "手機請橫著拿，用畫面上的按鈕操作",
+    "按右上角的語言按鈕可以切換成英文"
+   ],
+   "image": "/anh/geng-rempit-tw.webp",
+   "og": "/anh/geng-rempit-tw.jpg",
+   "addedAt": "2026-12-28T01:41:43.703Z"
+  },
+  {
+   "slug": "thanks-potato",
+   "name": "Thanks, Potato",
+   "category": "模擬",
+   "play": "https://potato.han-dot.com/zh-Hant",
+   "developer": "handot",
+   "excerpt": "和世界各地的人一起削同一顆超巨大的馬鈴薯！往下滑就能削皮，輕鬆又療癒的多人線上小遊戲。",
+   "about": "田野中央躺著一顆像山一樣大的馬鈴薯，大家拿著各自的削皮刀，一條一條把皮削下來。整顆削完之後，就換下一顆繼續。\n\n畫面上看得到目前有多少人在線、馬鈴薯已經削了多少，還有各國家和地區削掉的格數排行。不用搶快，也沒有輸贏，想放空的時候最適合。",
+   "how": [
+    "手指按住馬鈴薯往下滑，就能削掉一條皮",
+    "電腦可以按住 ↓ 或空白鍵削皮",
+    "拖曳可以轉動馬鈴薯，找還沒削的地方",
+    "在選單裡選一把喜歡的削皮刀",
+    "看看排行，幫自己的國家或地區多削幾格"
+   ],
+   "image": "/anh/thanks-potato-tw.webp",
+   "og": "/anh/thanks-potato-tw.jpg",
+   "addedAt": "2026-12-28T01:45:21.723Z"
   }
  ]
 }
