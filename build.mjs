@@ -14,6 +14,8 @@ const load = async (f) => (await import(pathToFileURL(path.join(src, f)).href));
 const read = async (f) => JSON.parse(await readFile(path.join(src, 'data', f), 'utf8'));
 const locales = (await load('locales.mjs')).default;
 const extra = JSON.parse(await readFile('them/games.json', 'utf8'));
+// Bài viết chỉ có ở trang Yandex: them/articles.json, cùng cấu trúc với bài của lapakgim, body là mảng đoạn văn.
+const extraPosts = JSON.parse(await readFile('them/articles.json', 'utf8'));
 const base = await load('config.mjs');
 
 const e = (s = '') => String(s).replace(/[&<>"']/g, (c) => `&#${c.charCodeAt(0)};`);
@@ -44,7 +46,8 @@ async function build(site) {
     games.splice(at < 0 ? games.length : at, 0, { ...g });
   }
   const gameUrl = (g) => `/game/${g.slug}/`;
-  const articles = [...ownPosts, ...posts.filter((a) => !ownPosts.some((o) => o.slug === a.slug))]
+  const basePosts = [...ownPosts, ...posts.filter((a) => !ownPosts.some((o) => o.slug === a.slug))];
+  const articles = [...basePosts, ...(extraPosts[site] ?? []).filter((a) => !basePosts.some((o) => o.slug === a.slug))]
     .map((a) => ({ ...a, image: a.image || games.find((g) => g.image && a.links?.some((l) => l.url === g.play || l.url === gameUrl(g)))?.image }))
     .sort((a, b) => (Date.parse(b.date) || 0) - (Date.parse(a.date) || 0));
   for (const x of [...games, ...articles]) if (!/^[a-z0-9-]+$/.test(x.slug)) throw new Error(`${site}: slug sai "${x.slug}"`);
