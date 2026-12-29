@@ -1223,6 +1223,26 @@
    "image": "/anh/taipei-main-station-tw.webp",
    "og": "/anh/taipei-main-station-tw.jpg",
    "addedAt": "2026-12-29T01:28:16.726Z"
+  },
+  {
+   "slug": "night-cat",
+   "name": "NIGHT CAT",
+   "category": "動作",
+   "play": "https://junzzy827.itch.io/nightcat",
+   "developer": "Junzzy827",
+   "excerpt": "霓虹夜城的屋頂跑酷遊戲。看準時機起跳、落在光圈上，一路空翻衝到終點，再想辦法把紀錄縮短半秒。",
+   "about": "《NIGHT CAT》的主角是 Nanami，她在半夜的霓虹城市裡從一棟大樓跳到另一棟大樓。滑行、空翻、飛簷走壁，還能抓著起重機盪過去。\n\n玩法重點是時機。落地時剛好對準光圈，就會出現 PERFECT，速度也能保持住。按得太早或太晚都會慢下來，所以同一關會讓人想一直重跑。\n\n目前是搶先試玩版，只有一個關卡，跑得順大約 40 秒就能到終點。遊戲介面是英文，作者建議用電腦玩。",
+   "how": [
+    "在 itch.io 頁面按下執行遊戲，等遊戲載入",
+    "用 WASD 跑步，滑鼠控制視角",
+    "按空白鍵起跳，落地時對準光圈，拿到 PERFECT",
+    "按 Shift 衝刺，按 C 滑行或俐落落地",
+    "按 E 後空翻，按 Q 踢翻",
+    "掉下去就按 R 回到檢查點，長按 R 從頭開始"
+   ],
+   "image": "/anh/night-cat-tw.webp",
+   "og": "/anh/night-cat-tw.jpg",
+   "addedAt": "2026-12-29T01:39:45.370Z"
   }
  ]
 }
