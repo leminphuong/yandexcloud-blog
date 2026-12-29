@@ -1,3 +1,4 @@
+import seoId from './seo-id.mjs';
 // Bốn trang, mỗi trang một bucket Yandex Object Storage.
 // name, tagline: bỏ trống thì lấy theo lapakgim. analyticsId: mã Google Analytics, để trống để tắt.
 const trang = (bucket) => ({ bucket, siteUrl: `https://${bucket}.website.yandexcloud.net`, name: '', tagline: '', analyticsId: '' });
@@ -73,10 +74,11 @@ const posterId = {
   pilihan: ['tumbuk-mochi-simulator-3d', 'ramuan-ajaib-simulator', 'takoyaki-abang-simulator-3d', 'lobster-simulator-3d', 'small-magic'],
   kanan: ['tumbuk-mochi-simulator-3d', 'ramuan-ajaib-simulator', 'lobster-simulator-3d'],
   tambahan: 'them/localgames.json',
+  blog: 'them/blog-id.json', // mỗi game một bài: { game, title, excerpt, body, faq, date }
 };
 
 export default {
-  id: { ...trang('crazygames-id'), analyticsId: 'G-3GTJB17WLG', poster: posterId },
+  id: { ...trang('crazygames-id'), analyticsId: 'G-3GTJB17WLG', poster: posterId, seo: seoId },
   jp: { ...trang('crazygames-jp'), analyticsId: 'G-ELTHX0JWKM' },
   th: { ...trang('crazygames-th'), analyticsId: 'G-PY0SJ9H2QT' },
   tw: { ...trang('crazygames-tw'), name: '瘋玩小遊戲', tagline: '免費小遊戲線上玩', analyticsId: 'G-JC51L33386', seo: seoTw },

@@ -22,10 +22,10 @@ const i = (n) => svg(ic[n]);
 const label = { Mobile: 'HP', PC: 'PC', Web: 'Web', Roblox: 'Roblox' };
 export const platforms = (g) => g.platforms ?? (/play\.google|apps\.apple/.test(g.play ?? '') ? ['Mobile'] : /roblox\.com/.test(g.play ?? '') ? ['Roblox'] : ['Web']);
 
-export default ({ e, L, t, cfg, conf, games, articles, gameUrl, catUrl, catCount, post, hue }) => {
+export default ({ e, L, t, cfg, conf, games, articles, gameUrl, catUrl, catCount, post, hue, S, hubs, hubLinks }) => {
   const by = (g) => g.developer || g.category;
   const plats = (g) => `<span class="plats">${platforms(g).map((p) => `<i title="${label[p] ?? p}">${i(p)}</i>`).join('')}</span>`;
-  const art = (g, eager) => `<span class="cover" style="--h:${hue(g.slug)}"><b aria-hidden="true">${e(g.name)}</b>${g.k ? `<img src="${e(g.k)}" alt="" ${eager ? '' : 'loading="lazy" '}decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">` : ''}</span>`;
+  const art = (g, eager, alt = '') => `<span class="cover" style="--h:${hue(g.slug)}"><b aria-hidden="true">${e(g.name)}</b>${g.k ? `<img src="${e(g.k)}" alt="${e(alt)}" ${eager ? '' : 'loading="lazy" '}decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">` : ''}</span>`;
   const heart = (g) => `<button class="heart" data-heart="${g.slug}" aria-pressed="false" aria-label="Simpan ${e(g.name)}">${i('heart')}</button>`;
   const tile = (g, n) => `<li data-slug="${g.slug}" data-cat="${e(g.category)}" data-plat="${platforms(g).join(' ')}" data-at="${Date.parse(g.addedAt) || 0}" data-name="${e(`${g.name} ${g.slug.replaceAll('-', ' ')} ${g.developer ?? ''} ${g.category}`)}"><a class="card" href="${gameUrl(g)}">${art(g, n < 3)}${n >= 0 ? `<em aria-hidden="true">${n + 1}</em>` : ''}<strong>${e(g.name)}</strong><small><span>${e(by(g))}</span>${plats(g)}</small></a>${heart(g)}</li>`;
   const list = (gs) => gs.map((g) => tile(g)).join('');
@@ -51,23 +51,26 @@ export default ({ e, L, t, cfg, conf, games, articles, gameUrl, catUrl, catCount
 <section class="wrap">${head('grid', 'Jelajahi genre', '<a href="#game" id="allgenre">Semua genre</a>')}<ul class="genres">${genres.slice(0, 8).map(([c, n], k) => {
     const g = games.find((x) => x.category === c && x.k && !cover.has(x.slug));
     cover.add(g?.slug);
-    return `<li><a href="${catUrl(c)}" data-g="${e(c)}" style="--c:${[12, 226, 92, 34, 338, 168, 262, 204][k]}">${g ? `<img src="${e(g.k)}" alt="" loading="lazy" decoding="async">` : ''}<strong>${e(c)}</strong><small>${n} game</small>${i('out')}</a></li>`;
+    return `<li><a href="${catUrl(c)}" style="--c:${[12, 226, 92, 34, 338, 168, 262, 204][k]}">${g ? `<img src="${e(g.k)}" alt="" loading="lazy" decoding="async">` : ''}<strong>${e(c)}</strong><small>${n} game</small>${i('out')}</a></li>`;
   }).join('')}</ul></section>
 ${inside.length ? `<section class="wrap" id="inside">${inside.map((g, n) => `<article class="in"${n ? ' hidden' : ''}><ul class="shots">${g.shotUrls.map((s, k) => `<li><img src="${s.u}" alt="${e(g.name)}, gambar ${k + 1}" loading="lazy" decoding="async"></li>`).join('')}</ul><div><p class="kick">${i('pad')}Di dalam game</p><h2>${e(g.name)}</h2><p>${e(by(g))} · ${e(g.category)}</p><div class="do">${play(g)}<a class="btn alt" href="${gameUrl(g)}">Detail</a>${heart(g)}</div><div class="pickers">${inside.map((x, k) => `<button data-in="${k}" aria-label="${e(x.name)}"${k === n ? ' aria-current="true"' : ''}><img src="${e(x.k)}" alt="" loading="lazy" decoding="async"></button>`).join('')}</div></div></article>`).join('')}</section>` : ''}
 ${makers.length ? `<section class="wrap">${head('user', 'Kenali pembuatnya', steps)}<ul class="shelf makers">${makers.map(([d, gs]) => `<li><a href="/?q=${encodeURIComponent(d)}" data-q="${e(d)}"><span class="fan">${gs.slice(0, 3).map((g) => `<img src="${e(g.k)}" alt="" loading="lazy" decoding="async">`).join('')}</span><strong>${e(d)}</strong><small>${gs.length} game</small></a></li>`).join('')}</ul></section>` : ''}
 <section class="wrap" id="game">${head('pad', `<span id="kt">${L.allGames}</span> <mark id="jml" aria-live="polite">${games.length}</mark>`, `<button class="link" data-acak>${i('mix')}Pilihkan untuk saya</button>`)}
 <div class="bar2"><div class="seg" role="group" aria-label="Platform"><button data-p="" aria-pressed="true">${L.all}</button>${['Mobile', 'PC', 'Web', 'Roblox'].map((p) => `<button data-p="${p}" aria-pressed="false">${i(p)}${label[p]}</button>`).join('')}<button data-p="simpan" aria-pressed="false">${i('heart')}Disimpan</button></div><div class="sel"><select id="genre" aria-label="${L.category}"><option value="">Semua genre</option>${genres.map(([c, n]) => `<option value="${e(c)}">${e(c)} (${n})</option>`).join('')}</select><select id="urut" aria-label="Urutkan"><option value="">Disarankan</option><option value="baru">Terbaru</option><option value="az">Nama A–Z</option></select></div></div>
 <ul class="wall short" id="katalog">${list(games)}</ul><button class="more" id="semua">${t(L.more, { n: games.length })}</button><p id="kosong" hidden></p></section>
-<section class="wrap">${head('read', L.latest, `<a href="${L.article}">${L.allArticles}</a>`)}<ul class="posts">${articles.slice(0, 4).map(post).join('')}</ul></section>`;
+<section class="wrap">${head('read', L.latest, `<a href="${L.article}">${L.allArticles}</a>`)}<ul class="posts">${articles.slice(0, 4).map(post).join('')}</ul></section>${S ? `
+<section class="wrap prose"><h2>${S.introTitle}</h2>${S.intro.map((p) => `<p>${e(t(p, { n: games.length }))}</p>`).join('')}<ul class="links">${hubLinks(hubs)}</ul>${S.faq.map(([q, x]) => `<h3>${e(q)}</h3><p>${e(x)}</p>`).join('')}</section>` : ''}`;
   };
 
-  const game = (g, { crumb, stage, reads }) => {
+  const shots = (g) => (g.shotUrls?.length ? `<div class="grup"><ul class="shelf pics">${g.shotUrls.map((s, k) => `<li><button data-zoom="${s.u}" aria-label="Perbesar gambar ${k + 1}"><img src="${s.u}" width="${s.w}" height="${s.h}" alt="Tampilan game ${e(g.name)}, gambar ${k + 1}" loading="lazy" decoding="async"></button></li>`).join('')}</ul></div>` : '');
+
+  const game = (g, { crumb, stage, reads, guide }) => {
     const mine = g.developer ? games.filter((x) => x !== g && x.developer === g.developer).slice(0, 12) : [];
     const same = games.filter((x) => x !== g && x.category === g.category && !mine.includes(x)).slice(0, 12);
     const host = g.play ? new URL(g.play).host.replace(/^www\./, '') : '';
-    const info = `<div class="det">${g.embed ? '' : `<div class="big-art">${art(g, true)}</div>`}<div><p class="kick">${e(g.category)}</p><h1>${e(g.name)}</h1>${g.developer ? `<p class="dev">${i('user')}<a href="/?q=${encodeURIComponent(g.developer)}#game">${e(g.developer)}</a></p>` : ''}<p class="tags">${platforms(g).map((p) => `<span>${i(p)}${label[p] ?? e(p)}</span>`).join('')}</p><div class="do">${g.embed ? '' : g.play ? play(g) : ''}${heart(g)}<button class="heart" data-share aria-label="Bagikan">${i('share')}</button></div>${host ? `<p class="host"><a data-play href="${e(g.play)}" target="_blank" rel="noopener">${i('out')}${e(host)}</a></p>` : ''}</div></div>`;
+    const info = `<div class="det">${g.embed ? '' : `<div class="big-art">${art(g, true, `Sampul game ${g.name}`)}</div>`}<div><p class="kick">${e(g.category)}</p><h1>${e(g.name)}</h1>${g.developer ? `<p class="dev">${i('user')}<a href="/?q=${encodeURIComponent(g.developer)}#game">${e(g.developer)}</a></p>` : ''}<p class="tags">${platforms(g).map((p) => `<span>${i(p)}${label[p] ?? e(p)}</span>`).join('')}</p><div class="do">${g.embed ? '' : g.play ? play(g) : ''}${heart(g)}<button class="heart" data-share aria-label="Bagikan">${i('share')}</button></div>${host ? `<p class="host"><a data-play href="${e(g.play)}" target="_blank" rel="noopener">${i('out')}${e(host)}</a></p>` : ''}</div></div>`;
     return `<div class="wrap gp">${crumb}${g.embed ? stage : ''}${info}
-<div class="info">${g.excerpt ? `<p>${e(g.excerpt)}</p>` : ''}${g.about ? g.about.split('\n\n').map((p) => `<p>${e(p)}</p>`).join('') : ''}${g.how ? `<h2>${L.how}</h2><ol>${g.how.map((s) => `<li>${e(s)}</li>`).join('')}</ol>` : ''}</div>
+<div class="info">${g.excerpt ? `<p>${e(g.excerpt)}</p>` : ''}${g.about ? g.about.split('\n\n').map((p) => `<p>${e(p)}</p>`).join('') : ''}${g.how ? `<h2>${L.how}</h2><ol>${g.how.map((s) => `<li>${e(s)}</li>`).join('')}</ol>` : ''}${guide ? `<p class="pandu"><a href="${L.article}${guide.slug}/">${i('read')}<span>${e(guide.title)}</span></a></p>` : ''}${hubs.some((x) => x.games.includes(g)) ? `<ul class="links">${hubLinks(hubs.filter((x) => x.games.includes(g)))}</ul>` : ''}</div>
 ${g.shotUrls?.length ? `<section>${head('pad', 'Di dalam game', g.shotUrls.length > 2 ? steps : '')}<ul class="shelf pics">${g.shotUrls.map((s, k) => `<li><button data-zoom="${s.u}" aria-label="Perbesar gambar ${k + 1}"><img src="${s.u}" width="${s.w}" height="${s.h}" alt="${e(g.name)}, gambar ${k + 1}" loading="lazy" decoding="async"></button></li>`).join('')}</ul></section>` : ''}
 ${mine.length ? `<section>${head('user', 'Lainnya dari pembuat ini', mine.length > 5 ? steps : '')}<ul class="shelf">${list(mine)}</ul></section>` : ''}
 ${same.length ? `<section>${head('grid', L.similar, same.length > 5 ? steps : '')}<ul class="shelf">${list(same)}</ul></section>` : ''}
@@ -79,5 +82,5 @@ ${same.length ? `<section>${head('grid', L.similar, same.length > 5 ? steps : ''
 <form action="/" role="search">${svg('<circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/>')}<input type="search" name="q" placeholder="Cari game, pembuat, atau genre" aria-label="${L.search}" autocomplete="off" enterkeyhint="search"><kbd>/</kbd><ul id="saran" hidden></ul></form>
 <a class="circle fav" href="/?p=simpan#game" aria-label="Disimpan">${i('heart')}</a><a class="btn acak" href="/?acak=1" data-acak>${i('mix')}<span>Acak</span></a></div></header>`;
   const tabs = (cur) => `<nav class="tabs" aria-label="${L.nav}">${[['/', 'home', L.home], ['/#game', 'grid', 'Katalog'], [L.article, 'read', L.articles], ['/?p=simpan#game', 'heart', 'Disimpan']].map(([h, n, x]) => `<a href="${h}"${cur(h)}>${i(n)}${x}</a>`).join('')}</nav>`;
-  return { home, game, header, tabs, tile };
+  return { home, game, header, tabs, tile, shots, platforms };
 };

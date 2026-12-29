@@ -48,6 +48,12 @@ async function build(site) {
   }
   const gameUrl = (g) => `/game/${g.slug}/`;
   const P = cfg.poster; // giao diện poster, khai báo ở config.mjs
+  if (P?.blog && existsSync(P.blog)) {
+    for (const b of JSON.parse(await readFile(P.blog, 'utf8'))) {
+      const g = games.find((x) => x.slug === b.game);
+      if (g) ownPosts.push({ ...b, slug: `cara-main-${g.slug}`, image: g.image, links: [{ text: `Halaman ${g.name}`, url: gameUrl(g) }, ...(g.play ? [{ text: `Situs resmi ${g.name}`, url: g.play }] : [])] });
+    }
+  }
   const basePosts = [...ownPosts, ...posts.filter((a) => !ownPosts.some((o) => o.slug === a.slug))];
   const articles = [...basePosts, ...(extraPosts[site] ?? []).filter((a) => !basePosts.some((o) => o.slug === a.slug))]
     .map((a) => ({ ...a, image: a.image || games.find((g) => g.image && a.links?.some((l) => l.url === g.play || l.url === gameUrl(g)))?.image }))
@@ -80,7 +86,10 @@ async function build(site) {
     const key = `${image}|${w}|${h}`;
     if (!jobs.has(key)) {
       jobs.set(key, (async () => {
-        const buf = await sharp(file).resize(w, h, { fit: 'cover', withoutEnlargement: true }).webp({ quality: 76 }).toBuffer();
+        const { width, height } = P && w > h ? await sharp(file).metadata() : {};
+        const buf = width < height * 1.25 // poster dọc hay vuông vào khung ngang: giữ nguyên ảnh, hai bên là chính ảnh làm mờ
+          ? await sharp(await sharp(await sharp(file).resize(w >> 3, h >> 3, { fit: 'cover' }).blur(2.5).modulate({ brightness: 0.6 }).png().toBuffer()).resize(w, h, { fit: 'fill' }).png({ compressionLevel: 0 }).toBuffer()).composite([{ input: await sharp(file).resize(w, h, { fit: 'inside' }).png({ compressionLevel: 0 }).toBuffer() }]).webp({ quality: 76 }).toBuffer()
+          : await sharp(file).resize(w, h, { fit: 'cover', withoutEnlargement: true }).webp({ quality: 76 }).toBuffer();
         const name = `/i/${path.parse(file).name}-${w}-${createHash('sha256').update(buf).digest('hex').slice(0, 8)}.webp`;
         await writeFile(path.join(out, name), buf);
         return name;
@@ -102,9 +111,23 @@ async function build(site) {
       if (!file) return;
       // Bìa 4:5. Poster dọc thì cắt vừa khung; ảnh vuông hoặc ngang giữ nguyên, phần thừa lấp bằng chính ảnh đó làm mờ.
       const W = 400, H = 500, img = sharp(file), { width, height } = await img.metadata(), r = width / height;
-      const back = () => sharp(file).resize(W, H, { fit: 'cover' }).blur(22).modulate({ brightness: 0.62 });
-      const buf = r > 0.6 && r < 0.92 ? await img.resize(W, H, { fit: 'cover' }).webp({ quality: 76 }).toBuffer()
-        : await sharp(await back().toBuffer()).composite([{ input: await sharp(file).resize(W, H, { fit: 'inside' }).toBuffer() }]).webp({ quality: 76 }).toBuffer();
+      const poster = async () => {
+        // Phần thừa là chính mép ảnh soi gương rồi làm mờ, mép ảnh tan dần vào đó nên không lộ đường ghép.
+        const wide = r > W / H, z = r > 0.95 && r < 1.05 ? 1.06 : 1;
+        const w = Math.round((wide ? W : H * r) * z), h = Math.round((wide ? W / r : H) * z);
+        let front = await sharp(file).resize(w, h, { fit: 'fill' }).flatten({ background: '#111' }).toBuffer();
+        const cw = Math.min(w, W), ch = Math.min(h, H);
+        front = await sharp(front).extract({ left: (w - cw) >> 1, top: (h - ch) >> 1, width: cw, height: ch }).png({ compressionLevel: 0 }).toBuffer();
+        const x = W - cw, y = H - ch, l = x >> 1, u = y >> 1;
+        const mirror = Math.max(l, x - l) <= cw && Math.max(u, y - u) <= ch;
+        const back = mirror ? await sharp(front).extend({ top: u, bottom: y - u, left: l, right: x - l, extendWith: 'mirror' }).png({ compressionLevel: 0 }).toBuffer() : await sharp(file).resize(W, H, { fit: 'cover' }).png({ compressionLevel: 0 }).toBuffer();
+        const blurred = await sharp(back).blur(mirror ? 9 : 22).modulate({ brightness: 0.88 }).png({ compressionLevel: 0 }).toBuffer();
+        const f = 26, across = y > x, len = across ? ch : cw;
+        const fade = Buffer.from(`<svg xmlns="http://www.w3.org/2000/svg" width="${cw}" height="${ch}"><linearGradient id="a" x2="${across ? 0 : 1}" y2="${across ? 1 : 0}"><stop stop-opacity="0"/><stop offset="${f / len}"/><stop offset="${1 - f / len}"/><stop offset="1" stop-opacity="0"/></linearGradient><rect width="100%" height="100%" fill="url(#a)"/></svg>`);
+        const soft = await sharp(front).ensureAlpha().composite([{ input: fade, blend: 'dest-in' }]).png({ compressionLevel: 0 }).toBuffer();
+        return sharp(blurred).composite([{ input: soft, left: l, top: u }]).webp({ quality: 78 }).toBuffer();
+      };
+      const buf = r > 0.6 && r < 0.92 ? await img.resize(W, H, { fit: 'cover' }).webp({ quality: 76 }).toBuffer() : await poster();
       g.k = await put(buf, `${g.slug}-k`);
       const shots = (g.shots ?? []).map(local).filter(Boolean);
       if (shots.length) {
@@ -121,19 +144,28 @@ async function build(site) {
       }
     }));
   }
-  for (const a of articles) [a.s, a.m] = await Promise.all([pic(a.image, 480, 300), pic(a.image, 1080, 608)]);
+  if (P) await Promise.all(games.map(async (g) => { g.l = await pic(g.shots?.[0] && g.landscape ? g.shots[0] : g.image, 1080, 608); }));
+  await Promise.all(articles.map(async (a) => { [a.s, a.m] = await Promise.all([pic(a.image, 480, 300), pic(a.image, 1080, 608)]); }));
+  for (const a of articles) if (a.game) a.m = games.find((g) => g.slug === a.game).l || a.m;
   for (const s of [180, 192, 512]) await sharp(path.join(src, 'static/icon.svg'), { density: 1200 }).resize(s).flatten({ background: '#ffc83d' }).png().toFile(path.join(out, `icon-${s}.png`));
   await writeFile(path.join(out, 'app.webmanifest'), JSON.stringify({ name: cfg.name, short_name: cfg.name, lang: L.lang, start_url: '/', display: 'standalone', background_color: '#15131c', theme_color: '#15131c', icons: [192, 512].map((s) => ({ src: `/icon-${s}.png`, sizes: `${s}x${s}`, type: 'image/png' })) }));
 
+  const shared = new Set(); // giao diện poster: bài và game dùng chung ảnh chia sẻ, làm sẵn song song
+  if (P && S) {
+    const own = (g) => g.og || [`${g.slug}-${site}`, g.slug].some((n) => existsSync(path.join(src, 'static/og', `${n}.jpg`)));
+    const need = new Set([...games.filter((g) => !own(g)).map((g) => g.l || g.m), ...articles.map((a) => a.m)].filter((x) => x && !/^https:/.test(x)));
+    await mkdir(path.join(out, 'og'), { recursive: true });
+    await Promise.all([...need].map((x) => sharp(path.join(out, x)).resize(1200, 630, { fit: 'cover' }).jpeg({ quality: 80 }).toFile(path.join(out, 'og', `${path.parse(x).name}.jpg`)).then(() => shared.add(x))));
+  }
   const share = async (p, image, og) => {
     if (!image && !og) og = S?.og;
     const slug = p.startsWith('/game/') && p.split('/')[2];
     if (og) await mkdir(path.join(out, 'og'), { recursive: true }).then(() => copyFile(path.join('them', og), path.join(out, 'og', path.basename(og))));
     const jpg = og ? path.basename(og, '.jpg') : [slug && `${slug}-${site}`, slug && slug, !image && `home-${site}`].find((n) => n && existsSync(path.join(src, 'static/og', `${n}.jpg`)));
     if (S && !jpg && image && !/^https:/.test(image)) { // mạng xã hội cần jpg 1200x630, không phải webp
-      const name = `/og/${p.split('/').filter(Boolean).join('-')}.jpg`;
+      const name = P ? `/og/${path.parse(image).name}.jpg` : `/og/${p.split('/').filter(Boolean).join('-')}.jpg`;
       await mkdir(path.join(out, 'og'), { recursive: true });
-      await sharp(path.join(out, image)).resize(1200, 630, { fit: 'cover' }).jpeg({ quality: 80, mozjpeg: true }).toFile(path.join(out, name));
+      if (!P || !shared.has(image)) await sharp(path.join(out, image)).resize(1200, 630, { fit: 'cover' }).jpeg({ quality: 80, mozjpeg: true }).toFile(path.join(out, name));
       return `<meta property="og:image" content="${cfg.siteUrl}${name}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">`;
     }
     if (jpg) {
@@ -156,7 +188,7 @@ async function build(site) {
   const cats = [...new Set(games.map((g) => g.category))];
   // Trang thể loại có địa chỉ riêng để công cụ tìm kiếm lập chỉ mục; thể loại quá ít game thì vẫn dùng bộ lọc trang chủ.
   const inCat = (c) => games.filter((g) => g.category === c);
-  const hubs = !S ? [] : [...cats.filter((c) => S.cats[c]).map((c) => ({ ...S.cats[c], cat: c, games: inCat(c) })), ...S.topics.map((x) => ({ ...x, games: games.filter((g) => x.games.includes(g.slug)) }))]
+  const hubs = !S ? [] : [...cats.filter((c) => S.cats[c]).map((c) => ({ ...S.cats[c], cat: c, games: inCat(c) })), ...S.topics.map((x) => ({ ...x, games: games.filter((g) => (x.pilih ? x.pilih(g) : x.games.includes(g.slug))) }))]
     .filter((x) => x.games.length >= 3).map((x) => ({ ...x, url: `/category/${x.slug}/` }));
   const catUrl = (c) => hubs.find((x) => x.cat === c)?.url ?? `/?k=${encodeURIComponent(c)}`;
   const hubLinks = (list) => list.map((x) => `<li><a href="${x.url}">${e(x.h1)}</a></li>`).join('');
@@ -169,6 +201,8 @@ async function build(site) {
   const postUrl = (a) => `${L.article}${a.slug}/`;
 
   const analytics = cfg.analyticsId ? `<script async src="https://www.googletagmanager.com/gtag/js?id=${cfg.analyticsId}"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','${cfg.analyticsId}');</script>` : '';
+  // Công cụ tìm kiếm cắt tiêu đề quá khoảng 60 ký tự: bài dài thì bỏ tên trang ở cuối.
+  const short = (x) => (P && x.length > 60 ? x.replace(` | ${cfg.name}`, '') : x);
   const page = async ({ path: p, title, desc, nav, body, image, game, og, ld, date }) => {
     const cur = (h) => (nav === h ? ' aria-current="page"' : '');
     const tab = (h, i, n, x = '') => `<a href="${h}"${cur(h)}${x}><svg viewBox="0 0 24 24" aria-hidden="true">${icon[i]}</svg>${n}</a>`;
@@ -177,7 +211,7 @@ async function build(site) {
 <script type="application/ld+json">${JSON.stringify({ '@context': 'https://schema.org', '@graph': ld }).replace(/</g, '\\u003c')}</script>` : ''}` : '';
     return `<!doctype html>
 <html lang="${L.lang}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">${analytics}
-<title>${e(title)}</title><meta name="description" content="${e(desc)}">${p === '/404' ? '<meta name="robots" content="noindex">' : `<link rel="canonical" href="${e(cfg.siteUrl + p)}">`}<meta name="theme-color" content="#15131c">
+<title>${e(short(title))}</title><meta name="description" content="${e(desc)}">${p === '/404' ? '<meta name="robots" content="noindex">' : `<link rel="canonical" href="${e(cfg.siteUrl + p)}">`}<meta name="theme-color" content="#15131c">
 <meta property="og:title" content="${e(title)}"><meta property="og:description" content="${e(desc)}"><meta property="og:type" content="${S && date ? 'article' : 'website'}"><meta property="og:site_name" content="${e(cfg.name)}"><meta property="og:url" content="${cfg.siteUrl}${p}">${await share(p, image, og)}${more}
 <link rel="icon" href="/icon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/icon-180.png"><link rel="manifest" href="/app.webmanifest"><link rel="preload" href="/font.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="${hash['style.css']}"></head>
 <body${game ? ` data-game="${game}"` : ''}><a class="skip" href="#isi">${L.skip}</a>
@@ -192,7 +226,7 @@ ${view ? view.header(cur) : `<header><div class="wrap bar"><a class="brand" href
 ${view ? view.tabs(cur) : `<nav class="tabs" aria-label="${L.nav}">${tab('/', 'home', L.home)}${tab('/#game', 'games', L.games)}${tab('/?q=', 'find', L.searchTab ?? L.search, ' id="find"')}${tab(L.article, 'read', L.articles)}</nav>`}
 <script src="${hash['app.js']}" defer></script></body></html>`;
   };
-  const view = P && posterView({ e, L, t, cfg, conf: P, games, articles, gameUrl, catUrl, catCount: Object.fromEntries(cats.map((c) => [c, inCat(c).length])), post, hue });
+  const view = P && posterView({ e, L, t, cfg, conf: P, games, articles, gameUrl, catUrl, catCount: Object.fromEntries(cats.map((c) => [c, inCat(c).length])), post, hue, S, hubs, hubLinks });
   const urls = [];
   const write = async (p) => {
     const dir = path.join(out, p.path);
@@ -215,7 +249,7 @@ ${view ? view.tabs(cur) : `<nav class="tabs" aria-label="${L.nav}">${tab('/', 'h
   await write({
     path: L.article, nav: L.article, title: `${L.listTitle} | ${cfg.name}`, desc: L.listDesc, mod: newest(articles, 'date'),
     ld: S && [trail([L.articles, L.article]), list(articles, postUrl, 'title')],
-    body: `<section class="wrap"><div class="head"><h1>${L.latest}</h1><span>${t(L.articleCount, { n: articles.length })}</span></div><ul class="posts">${articles.map(post).join('')}</ul></section>`,
+    body: `<section class="wrap"><div class="head"><h1>${L.latest}</h1><span>${t(L.articleCount, { n: articles.length })}</span></div><ul class="posts${view ? ' short' : ''}">${articles.map(post).join('')}</ul>${view ? `<button class="more" data-buka>Tampilkan semua ${articles.length} artikel</button>` : ''}</section>`,
   });
   await write({
     path: L.about, nav: L.about, title: `${L.aboutNav} | ${cfg.name}`, desc: t(L.aboutDesc), ld: S && [org, trail([L.aboutNav, L.about])],
@@ -228,11 +262,18 @@ ${view ? view.tabs(cur) : `<nav class="tabs" aria-label="${L.nav}">${tab('/', 'h
     await write({
       path: x.url, nav: '/#game', title: `${x.title} | ${cfg.name}`, desc: t(x.desc, { n: own.length }), mod: newest(own, 'addedAt'),
       ld: [{ '@type': 'CollectionPage', name: x.h1, url: abs(x.url), inLanguage: L.lang, isPartOf: { '@id': `${cfg.siteUrl}/#site` } }, trail([x.h1, x.url]), list(own, gameUrl, 'name')],
-      body: `<section class="wrap">${crumb([x.h1])}<div class="head"><h1>${e(x.h1)}</h1><span>${t(L.count, { n: own.length })}</span></div><p class="note">${e(x.text)}</p><ul class="grid">${own.map(tile).join('')}</ul></section>${reads.length ? `
+      body: `<section class="wrap">${crumb([x.h1])}<div class="head"><h1>${e(x.h1)}</h1><span>${t(L.count, { n: own.length })}</span></div><p class="note">${e(x.text)}</p><ul class="${view ? 'wall' : 'grid'}">${own.map((g) => (view ? view.tile(g) : tile(g))).join('')}</ul></section>${reads.length ? `
 <section class="wrap"><div class="head"><h2>${L.readAlso}</h2><a href="${L.article}">${L.allArticles}</a></div><ul class="posts">${reads.map(post).join('')}</ul></section>` : ''}
 <section class="wrap prose"><h2>${L.category}</h2><ul class="links">${hubLinks(hubs.filter((y) => y !== x))}</ul></section>`,
     });
   }
+
+  // Bài cùng thể loại lên trước, bắt đầu từ vị trí khác nhau theo từng game để bài nào cũng được dẫn tới.
+  const genre = new Map(articles.map((a) => [a, games.find((g) => a.links?.some((l) => l.url === gameUrl(g)))?.category]));
+  const near = (g, list) => {
+    const kin = list.filter((a) => g && genre.get(a) === g.category), at = g ? games.indexOf(g) % (kin.length || 1) : 0;
+    return [...kin.slice(at), ...kin.slice(0, at), ...list.filter((a) => !kin.includes(a))];
+  };
 
   const out_ = 'target="_blank" rel="noopener"';
   const visit = (g) => `<a class="btn alt" data-play href="${e(g.play)}" ${out_}>${t(L.visit, { host: e(new URL(g.play).host) })}</a>`;
@@ -247,9 +288,9 @@ ${view ? view.tabs(cur) : `<nav class="tabs" aria-label="${L.nav}">${tab('/', 'h
     const same = [...games.filter((x) => x !== g && x.category === g.category), ...games.filter((x) => x.category !== g.category)].slice(0, 8);
     await write({
       path: gameUrl(g), nav: '/#game', game: g.slug, title: `${S ? t(g.name.length > 20 ? S.longTitle : g.embed ? S.freeTitle : S.gameTitle, { name: g.name, kw: S.cats[g.category]?.h1 ?? `${g.category}${S.kw}` }) : g.name} | ${cfg.name}`, mod: iso(g.addedAt),
-      ld: S && [{ '@type': 'VideoGame', name: g.name, url: abs(gameUrl(g)), description: g.excerpt, image: g.m ? abs(g.m) : undefined, genre: g.category, gamePlatform: 'Web browser', applicationCategory: 'GameApplication', operatingSystem: 'Any', sameAs: g.play, author: g.developer ? { '@type': 'Organization', name: g.developer } : undefined, offers: g.embed ? { '@type': 'Offer', price: '0', priceCurrency: S.currency, availability: 'https://schema.org/InStock' } : undefined }, trail([g.category, catUrl(g.category)], [g.name, gameUrl(g)])],
-      desc: g.excerpt || t(L.gameDesc, { name: g.name, cat: g.category.toLowerCase() }), image: g.m, og: g.og,
-      body: view ? view.game(g, { crumb: crumb([g.category, catUrl(g.category)], [g.name]), stage: stage(g), reads: [...articles.filter(about), ...articles.filter((a) => !about(a))].slice(0, 3).map(post).join('') }) : `<div class="wrap layout"><div>${crumb([g.category, catUrl(g.category)], [g.name])}
+      ld: S && [{ '@type': 'VideoGame', name: g.name, url: abs(gameUrl(g)), description: g.excerpt, image: g.m ? abs(g.m) : undefined, genre: g.category, gamePlatform: P ? view.platforms(g).map((p) => ({ Web: 'Web browser', Mobile: 'Mobile device' })[p] ?? p) : 'Web browser', applicationCategory: 'GameApplication', operatingSystem: 'Any', sameAs: g.play, author: g.developer ? { '@type': 'Organization', name: g.developer } : undefined, offers: g.embed ? { '@type': 'Offer', price: '0', priceCurrency: S.currency, availability: 'https://schema.org/InStock' } : undefined }, trail([g.category, catUrl(g.category)], [g.name, gameUrl(g)])],
+      desc: g.excerpt || t(L.gameDesc, { name: g.name, cat: g.category.toLowerCase() }), image: P && !/^https:/.test(g.m) ? g.l || g.m : g.m, og: g.og,
+      body: view ? view.game(g, { crumb: crumb([g.category, catUrl(g.category)], [g.name]), stage: stage(g), guide: articles.find(about), reads: [...articles.filter(about), ...near(g, articles.filter((a) => !about(a)))].slice(0, 4).map(post).join('') }) : `<div class="wrap layout"><div>${crumb([g.category, catUrl(g.category)], [g.name])}
 ${stage(g)}
 <div class="info"><h1>${e(g.name)}</h1>${g.excerpt ? `<p>${e(g.excerpt)}</p>` : ''}${g.embed ? `<p>${visit(g)}</p>` : ''}${g.about ? g.about.split('\n\n').map((p) => `<p>${e(p)}</p>`).join('') : ''}${g.how ? `<h2>${L.how}</h2><ol>${g.how.map((s) => `<li>${e(s)}</li>`).join('')}</ol>` : ''}${g.developer ? `<h2>${L.maker}</h2><p>${t(L.madeBy, { dev: e(g.developer) })}</p>` : ''}${hubs.some((x) => x.games.includes(g)) ? `<h2>${S.moreTitle}</h2><ul class="links">${hubLinks(hubs.filter((x) => x.games.includes(g)))}</ul>` : ''}</div>
 <h2>${L.readAlso}</h2><ul class="posts">${[...articles.filter(about), ...articles.filter((a) => !about(a))].slice(0, 2).map(post).join('')}</ul></div>
@@ -276,16 +317,16 @@ ${stage(g)}
     const links = (a.links ?? []).filter((l) => safe(l.url));
     await write({
       path: `${L.article}${a.slug}/`, nav: L.article, title: S ? `${a.title.replace(/（[\x20-\x7e]+）$/, '')} | ${cfg.name}` : `${a.title} | ${cfg.name}`, desc: a.excerpt, image: a.m, date: iso(a.date), mod: iso(a.date),
-      ld: S && [{ '@type': 'BlogPosting', headline: a.title, description: a.excerpt, image: a.m ? abs(a.m) : undefined, datePublished: iso(a.date), inLanguage: L.lang, mainEntityOfPage: abs(postUrl(a)), author: org, publisher: org, about: g ? { '@type': 'VideoGame', name: g.name, url: abs(gameUrl(g)) } : undefined }, trail([L.articles, L.article], [a.title, postUrl(a)])],
-      body: `<article class="wrap article">${crumb([L.articles, L.article], [a.title])}<h1>${e(a.title)}</h1><time datetime="${e(a.date)}">${day(a.date)}</time>${a.m ? cover(a.slug, a.title, a.m, true, S && a.title) : ''}${a.excerpt ? `<p class="lead">${e(a.excerpt)}</p>` : ''}${prose(a.body ?? [])}${links.length ? `<h2>${L.links}</h2><ul class="links">${links.map((l) => `<li><a href="${e(l.url)}"${l.url.startsWith('/') ? '' : ` ${out_}`}>${e(l.text)}</a></li>`).join('')}</ul>` : ''}<div class="acts">${g?.play ? `<a class="btn big" href="${gameUrl(g)}${g.embed ? '#main' : ''}">${e(t(L.heroPlay, g))}</a>` : ''}<a class="btn alt" href="/#game">${L.seeGames}</a></div></article>
-<section class="wrap"><div class="head"><h2>${L.otherArticles}</h2><a href="${L.article}">${L.allArticles}</a></div><ul class="posts">${articles.filter((x) => x !== a).slice(0, 3).map(post).join('')}</ul></section>`,
+      ld: S && [{ '@type': 'BlogPosting', headline: a.title, description: a.excerpt, image: a.m ? abs(a.m) : undefined, datePublished: iso(a.date), inLanguage: L.lang, mainEntityOfPage: abs(postUrl(a)), author: org, publisher: org, about: g ? { '@type': 'VideoGame', name: g.name, url: abs(gameUrl(g)) } : undefined }, trail([L.articles, L.article], [a.title, postUrl(a)]), ...(a.faq ? [{ '@type': 'FAQPage', mainEntity: a.faq.map((x) => ({ '@type': 'Question', name: x.q, acceptedAnswer: { '@type': 'Answer', text: x.a } })) }] : [])],
+      body: `<article class="wrap article">${crumb([L.articles, L.article], [a.title])}<h1>${e(a.title)}</h1><time datetime="${e(a.date)}">${day(a.date)}</time>${a.m ? cover(a.slug, a.title, a.m, true, S && a.title) : ''}${a.excerpt ? `<p class="lead">${e(a.excerpt)}</p>` : ''}${prose(a.body ?? [])}${view && g ? view.shots(g) : ''}${a.faq ? `<h2>Pertanyaan umum</h2>${a.faq.map((x) => `<h3>${e(x.q)}</h3><p>${e(x.a)}</p>`).join('')}` : ''}${links.length ? `<h2>${L.links}</h2><ul class="links">${links.map((l) => `<li><a href="${e(l.url)}"${l.url.startsWith('/') ? '' : ` ${out_}`}>${e(l.text)}</a></li>`).join('')}</ul>` : ''}<div class="acts">${g?.play ? `<a class="btn big" href="${gameUrl(g)}${g.embed ? '#main' : ''}">${e(t(L.heroPlay, g))}</a>` : ''}<a class="btn alt" href="/#game">${L.seeGames}</a></div></article>
+<section class="wrap"><div class="head"><h2>${L.otherArticles}</h2><a href="${L.article}">${L.allArticles}</a></div><ul class="posts">${(P ? near(g, articles.filter((x) => x !== a)).slice(0, 4) : articles.filter((x) => x !== a).slice(0, 3)).map(post).join('')}</ul></section>`,
     });
   }
 
   await writeFile(path.join(out, '404.html'), await page({ path: '/404', title: `${L.lost} | ${cfg.name}`, desc: '', body: `<section class="wrap prose"><h1>${L.lost}</h1><p>${L.lostText} <a href="/">${L.seeGames}</a></p></section>` }));
   await writeFile(path.join(out, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"${S ? ' xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"' : ''}>${urls.map(({ u, mod, image }) => `<url><loc>${cfg.siteUrl}${u}</loc>${S && mod ? `<lastmod>${e(mod)}</lastmod>` : ''}${S && image ? `<image:image><image:loc>${e(abs(image))}</image:loc></image:image>` : ''}</url>`).join('')}</urlset>\n`);
   await writeFile(path.join(out, 'robots.txt'), `User-agent: *\nAllow: /\nSitemap: ${cfg.siteUrl}/sitemap.xml\n`);
-  console.log(`${site}: ${games.length} game, ${articles.length} bài, ${urls.length} trang, ${jobs.size} ảnh`);
+  console.log(`${Math.round(performance.now() / 1000)}s ${site}: ${games.length} game, ${articles.length} bài, ${urls.length} trang, ${jobs.size} ảnh`);
 }
 
 const pick = process.argv.slice(2);

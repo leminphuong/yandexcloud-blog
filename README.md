@@ -81,3 +81,7 @@ npx serve dist/id
 Trang `id` dùng giao diện poster: `poster.mjs` (khung trang), `static/poster.css`, `static/poster.js`. Bật bằng `poster` trong `config.mjs`; `pilihan` là các game trong băng chuyền đầu trang. Ba trang còn lại vẫn dùng giao diện cũ.
 
 Game Malaysia lấy từ localgames.duabitstudio.com, lưu ở `them/localgames.json` và `them/lg/`. Muốn cập nhật thì chạy `node localgames.mjs`, rồi đẩy lên.
+
+Bài viết theo từng game nằm ở `them/blog-id.json`: `{ game, title, excerpt, body, faq, date }`, địa chỉ là `/artikel/cara-main-<slug game>/`. Ảnh, link và nút chơi tự lấy theo game; xóa game thì bài cũng ẩn.
+
+SEO của trang Indonesia nằm ở `seo-id.mjs`: tiêu đề, mô tả, câu hỏi thường gặp, trang thể loại (`cats`) và trang chủ đề (`topics`). Trang nào có dưới 3 game thì không dựng.

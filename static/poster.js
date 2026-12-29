@@ -36,6 +36,7 @@ document.addEventListener('click', async (ev) => {
     try { if (navigator.share) await navigator.share(x); else { await navigator.clipboard.writeText(x.url); toast('Tautan disalin'); } } catch {}
   }
 });
+$('[data-buka]')?.addEventListener('click', (ev) => { $('.posts.short').classList.remove('short'); ev.target.remove(); });
 hearts();
 addEventListener('pageshow', hearts);
 addEventListener('keydown', (ev) => { if (ev.key === '/' && !/INPUT|SELECT|TEXTAREA/.test(document.activeElement.tagName)) { ev.preventDefault(); input.focus(); } });
@@ -96,7 +97,6 @@ if (wall) {
   genre.addEventListener('change', () => redraw());
   order.addEventListener('change', sort);
   more.addEventListener('click', () => { const next = cards.find((li) => !li.offsetParent); open = true; redraw(); $('a', next)?.focus({ preventScroll: true }); });
-  all('[data-g]').forEach((a) => a.addEventListener('click', (ev) => { ev.preventDefault(); p = ''; input.value = ''; genre.value = a.dataset.g; redraw(); jump(); }));
   all('[data-q]').forEach((a) => a.addEventListener('click', (ev) => { ev.preventDefault(); p = genre.value = ''; input.value = a.dataset.q; redraw(); jump(); }));
   all('a[href="/?p=simpan#game"]').forEach((a) => a.addEventListener('click', (ev) => { ev.preventDefault(); genre.value = input.value = ''; p = 'simpan'; redraw(); jump(); }));
   $('#allgenre').addEventListener('click', () => { genre.value = input.value = p = ''; redraw(); });
