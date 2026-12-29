@@ -25,6 +25,17 @@ Lệnh này đọc bốn bản ngôn ngữ của trang game (`/`, `/ja/`, `/th/`
 
 Bài viết chỉ dành cho trang Yandex nằm trong `them/articles.json`, chia theo mã trang. `body` là mảng đoạn văn: `## ` và `### ` là tiêu đề, các dòng `1. `, `2. ` liền nhau thành danh sách. Link đầu tiên trong `links` trỏ tới `/game/<slug>/` để bài gắn với game. Lapakgim có bài cùng slug thì bản của lapakgim được dùng.
 
+### Tự thêm game từ 6767games.com
+
+Workflow **Them game moi tu 6767games** chạy mỗi 6 giờ: đọc <https://6767games.com/sitemap.xml>, chọn tối đa 4 game chưa có (mới nhất trước), nhờ Claude viết trang game và bài hướng dẫn tiếng Trung, rồi commit và đăng lên trang Đài Loan. Bìa lấy từ ảnh chia sẻ của game. Game chặn nhúng hoặc dùng camera thì mở ở tab mới. Bài chép nguyên văn trang gốc bị loại.
+
+Cần một secret trong **Settings** > **Secrets and variables** > **Actions**, chọn một trong hai:
+
+- `CLAUDE_CODE_OAUTH_TOKEN`: chạy `claude setup-token` trên máy rồi dán token. Dùng hạn mức gói Claude đang có.
+- `ANTHROPIC_API_KEY`: trả tiền theo lượng dùng.
+
+Chưa có secret thì workflow chỉ báo còn bao nhiêu game chưa thêm. Chạy trên máy: `node 6767.mjs`, hoặc `node 6767.mjs peel egg` để chọn game. Muốn thay bìa thì ghi đè ảnh `them/anh/6767-*`. Muốn bỏ hẳn một game thì thêm mã của nó vào `skip` trong `6767.mjs`, vì chỉ xóa khỏi `them/games.json` thì lần sau nó được thêm lại.
+
 Khi gỡ game hoặc bài, trang cũ vẫn còn trong bucket. Bấm **Run workflow** và chọn ô xóa file cũ. Ô này xóa **toàn bộ** bốn bucket rồi tải lại, nên đừng để file khác trong đó.
 
 GitHub tự tắt lịch hằng giờ nếu repo này không có commit nào trong 60 ngày. Khi đó vào tab Actions bật lại.

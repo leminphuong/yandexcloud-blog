@@ -1,0 +1,60 @@
+name: Them game moi tu 6767games
+on:
+  schedule:
+    - cron: '23 */6 * * *' # mỗi 6 giờ
+  workflow_dispatch:
+    inputs:
+      so-game:
+        description: 'Thêm nhiều nhất bao nhiêu game trong lần này'
+        type: number
+        default: 4
+
+permissions:
+  contents: write # commit game và bài mới
+  actions: write # gọi workflow đăng bài, vì commit của GITHUB_TOKEN không tự kích hoạt
+
+concurrency:
+  group: 6767games
+  cancel-in-progress: false
+
+jobs:
+  them-game:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/checkout@v7
+        with:
+          repository: leminphuong/lapakgim
+          path: nguon
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+      - run: npm ci
+      - run: npm install -g @anthropic-ai/claude-code@2.1.351
+
+      - name: Doc sitemap va viet bai
+        env:
+          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          SO_GAME: ${{ inputs.so-game || 4 }}
+        run: |
+          [ -n "$CLAUDE_CODE_OAUTH_TOKEN" ] || unset CLAUDE_CODE_OAUTH_TOKEN
+          [ -n "$ANTHROPIC_API_KEY" ] || unset ANTHROPIC_API_KEY
+          node 6767.mjs
+
+      # Trang dựng không đạt thì dừng ở đây, không commit gì.
+      - name: Dung thu, commit va dang
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git add them
+          if git diff --cached --quiet; then echo 'Không có game mới.'; exit 0; fi
+          node build.mjs tw
+          node check.mjs tw
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Tu dong them game moi tu 6767games vao trang Dai Loan'
+          git pull --rebase origin main
+          git push origin HEAD:main
+          gh workflow run dang-bai.yml --ref main
