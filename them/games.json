@@ -1264,6 +1264,26 @@
    "image": "/anh/b60f-tw.webp",
    "og": "/anh/b60f-tw.jpg",
    "addedAt": "2026-12-29T01:53:04.897Z"
+  },
+  {
+   "slug": "too-many-lemons",
+   "name": "Too Many Lemons 檸檬太多了",
+   "category": "模擬",
+   "play": "https://patch.gg/play/jakey/too-many-lemons",
+   "developer": "jakey",
+   "excerpt": "十億顆檸檬把整條街埋住了。先用手榨檸檬汁來賣，再買推車、輸送帶和挖土機，把檸檬山一點一點清光。",
+   "about": "送貨卡車剛走，你家車道就不見了。《Too Many Lemons》一開始只有一塊砧板和一個檸檬水攤，你要撿檸檬、榨汁、端去賣，一杯賺一塊錢。\n\n賺到的錢可以在車庫升級。從手動榨汁器、推車，到輸送帶、鏟土車和巨型壓榨機，原本一次一顆，後來一秒就能處理好幾十萬顆，看著檸檬山變小很療癒。\n\n可以自己玩，也能開房間和朋友一起清，最多四個人。遊戲沒有中文，不過操作很好懂，畫面上會有箭頭帶路。",
+   "how": [
+    "用 WASD 走路，滑鼠看四周，按住 Shift 跑步",
+    "走到檸檬山，按滑鼠左鍵或 E 撿檸檬",
+    "到工作台按住 E 榨汁，再把杯子端到攤位賣掉",
+    "按 G 找到車庫，用賺到的錢買升級",
+    "迷路的話按 F，畫面會轉向下一個要去的地方",
+    "想一起玩就選 Co-op，開房間或輸入六碼房號"
+   ],
+   "image": "/anh/too-many-lemons-tw.webp",
+   "og": "/anh/too-many-lemons-tw.jpg",
+   "addedAt": "2026-12-29T02:02:36.451Z"
   }
  ]
 }
