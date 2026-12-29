@@ -1305,6 +1305,27 @@
    "image": "/anh/night-market-bottle-tw.webp",
    "og": "/anh/night-market-bottle-tw.jpg",
    "addedAt": "2026-12-29T07:25:04.345Z"
+  },
+  {
+   "slug": "solo-pool-hall",
+   "name": "一個人的撞球間",
+   "category": "運動",
+   "play": "https://yoyoman-1.github.io/kanpai/pool/",
+   "embed": "https://yoyoman-1.github.io/kanpai/pool/",
+   "developer": "乾杯遊戲機",
+   "excerpt": "一個人、一張檯、九顆球。在台灣老撞球間打 9 號球，看你幾桿可以把 9 號球送進袋。",
+   "about": "綠色浪板牆、紅色塑膠椅、一小時 150 元的牌子，這裡是阿財的老撞球間。沒有對手，也沒有時間限制，只有你和檯上的九顆球。\n\n規則是 9 號球：每一桿都要先碰到檯面上號碼最小的球，把 9 號球打進就結束。白球可以加塞，也能切換俯視看整張檯。\n\n旁邊的客人會看你打球，打得好還會誇你兩句。提醒一下，在別人的店裡出桿不要太大力。",
+   "how": [
+    "在畫面上拖曳，或按 ← → 瞄準",
+    "往下拉右邊的拉桿再放開就能出桿，電腦也能按住空白鍵",
+    "先碰到號碼最小的球，畫面左上角會提示",
+    "點左下角的白球圖示可以加塞",
+    "左邊的滾輪用來微調角度，按「俯視」看整張檯",
+    "犯規後可以拖曳白球，換個好位置再打"
+   ],
+   "image": "/anh/solo-pool-hall-tw.webp",
+   "og": "/anh/solo-pool-hall-tw.jpg",
+   "addedAt": "2026-12-29T07:32:51.333Z"
   }
  ]
 }
