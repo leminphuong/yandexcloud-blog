@@ -75,3 +75,9 @@ npx serve dist/id
 - `Failed to exchange token`: Issuer, Audience hoặc Subject chưa khớp, hoặc `YC_SA_ID` sai.
 - `AccessDenied` khi tải lên: service account chưa có vai trò `storage.editor` ở folder chứa bucket.
 - `NoSuchWebsiteConfiguration`: bucket chưa bật Hosting. Lỗi 403: bucket chưa cho đọc công khai.
+
+## Giao diện riêng của trang Indonesia
+
+Trang `id` dùng giao diện poster: `poster.mjs` (khung trang), `static/poster.css`, `static/poster.js`. Bật bằng `poster` trong `config.mjs`; `pilihan` là các game trong băng chuyền đầu trang. Ba trang còn lại vẫn dùng giao diện cũ.
+
+Game Malaysia lấy từ localgames.duabitstudio.com, lưu ở `them/localgames.json` và `them/lg/`. Muốn cập nhật thì chạy `node localgames.mjs`, rồi đẩy lên.

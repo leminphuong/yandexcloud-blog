@@ -1,0 +1,1984 @@
+[
+ {
+  "slug": "sulap",
+  "name": "Sulap",
+  "category": "Santai",
+  "developer": "Kokon Studio",
+  "platforms": [
+   "Mobile",
+   "PC",
+   "Web"
+  ],
+  "play": "https://sulap-9zl.pages.dev/",
+  "excerpt": "Main Sulap, game santai buatan Malaysia oleh Kokon Studio untuk HP, PC, dan browser.",
+  "image": "/lg/sulap.webp",
+  "shots": [
+   "/lg/sulap-1.webp"
+  ],
+  "addedAt": "2026-12-28T23:21:08.666Z"
+ },
+ {
+  "slug": "purrlo",
+  "name": "Purrlo",
+  "category": "Simulasi",
+  "developer": "Leo",
+  "platforms": [
+   "Web"
+  ],
+  "play": "https://purrlo.nuzzlegame.workers.dev/",
+  "excerpt": "Main Purrlo, game simulasi buatan Malaysia oleh Leo untuk browser.",
+  "image": "/lg/purrlo.webp",
+  "shots": [
+   "/lg/purrlo-1.webp",
+   "/lg/purrlo-2.webp",
+   "/lg/purrlo-3.webp",
+   "/lg/purrlo-4.webp",
+   "/lg/purrlo-5.webp",
+   "/lg/purrlo-6.webp"
+  ],
+  "addedAt": "2026-12-28T05:57:58.295Z"
+ },
+ {
+  "slug": "gerai-kecoh",
+  "name": "Gerai Kecoh",
+  "category": "Kasual",
+  "developer": "BanDeat",
+  "platforms": [
+   "Mobile",
+   "Web"
+  ],
+  "play": "https://gerai-kecoh.bandeat.workers.dev/",
+  "excerpt": "Main Gerai Kecoh, game kasual buatan Malaysia oleh BanDeat untuk HP dan browser.",
+  "image": "/lg/gerai-kecoh.webp",
+  "shots": [
+   "/lg/gerai-kecoh-1.webp",
+   "/lg/gerai-kecoh-2.webp",
+   "/lg/gerai-kecoh-3.webp"
+  ],
+  "addedAt": "2026-12-28T04:30:25.407Z"
+ },
+ {
+  "slug": "adda-romping-corner",
+  "name": "Adda Romping Corner",
+  "category": "Simulasi",
+  "developer": "Amirul Farihin",
+  "platforms": [
+   "Mobile",
+   "PC",
+   "Web"
+  ],
+  "play": "https://addarompingcorner.my/",
+  "excerpt": "Main Adda Romping Corner, game simulasi buatan Malaysia oleh Amirul Farihin untuk HP, PC, dan browser.",
+  "image": "/lg/adda-romping-corner.webp",
+  "shots": [
+   "/lg/adda-romping-corner-1.webp",
+   "/lg/adda-romping-corner-2.webp",
+   "/lg/adda-romping-corner-3.webp"
+  ],
+  "addedAt": "2026-12-27T16:38:00.673Z"
+ },
+ {
+  "slug": "maple-cebun-bug-haven-3d",
+  "name": "Maple & Cebun: Bug Haven 3D",
+  "category": "Santai",
+  "developer": "THAQIF",
+  "platforms": [
+   "Mobile",
+   "PC",
+   "Web"
+  ],
+  "play": "https://t16q.github.io/MC-HAVEN-/",
+  "excerpt": "Main Maple & Cebun: Bug Haven 3D, game santai buatan Malaysia oleh THAQIF untuk HP, PC, dan browser.",
+  "image": "/lg/maple-cebun-bug-haven-3d.webp",
+  "shots": [
+   "/lg/maple-cebun-bug-haven-3d-1.webp",
+   "/lg/maple-cebun-bug-haven-3d-2.webp",
+   "/lg/maple-cebun-bug-haven-3d-3.webp",
+   "/lg/maple-cebun-bug-haven-3d-4.webp",
+   "/lg/maple-cebun-bug-haven-3d-5.webp",
+   "/lg/maple-cebun-bug-haven-3d-6.webp"
+  ],
+  "addedAt": "2026-12-27T09:47:35.307Z"
+ },
+ {
+  "slug": "sumi-no-machi",
+  "name": "Sumi No Machi",
+  "category": "Simulasi",
+  "developer": "LunaeQuinx",
+  "platforms": [
+   "Web"
+  ],
+  "play": "https://sumi-no-machi.vercel.app/",
+  "excerpt": "Main Sumi No Machi, game simulasi buatan Malaysia oleh LunaeQuinx untuk browser.",
+  "image": "/lg/sumi-no-machi.webp",
+  "shots": [
+   "/lg/sumi-no-machi-1.webp",
+   "/lg/sumi-no-machi-2.webp",
+   "/lg/sumi-no-machi-3.webp",
+   "/lg/sumi-no-machi-4.webp"
+  ],
+  "addedAt": "2026-12-27T09:40:57.885Z"
+ },
+ {
+  "slug": "warung-tycoon-3d",
+  "name": "Warung Tycoon 3D",
+  "category": "Tycoon",
+  "developer": "Akhmal Azmi",
+  "platforms": [
+   "Mobile",
+   "PC",
+   "Web"
+  ],
+  "play": "https://warung-tycoon-3d.pages.dev/",
+  "excerpt": "Main Warung Tycoon 3D, game tycoon buatan Malaysia oleh Akhmal Azmi untuk HP, PC, dan browser.",
+  "image": "/lg/warung-tycoon-3d.webp",
+  "shots": [],
+  "addedAt": "2026-12-27T05:53:35.387Z"
+ },
+ {
+  "slug": "maple-evolution-3d",
+  "name": "MAPLE EVOLUTION 3D",
+  "category": "Aksi",
+  "developer": "MIRZA",
+  "platforms": [
+   "Mobile",
+   "PC",
+   "Web"
+  ],
+  "play": "https://tsaqib7163-hue.github.io/MAPLE-EVOLUTION-3D/",
+  "excerpt": "Main MAPLE EVOLUTION 3D, game aksi buatan Malaysia oleh MIRZA untuk HP, PC, dan browser.",
+  "image": "/lg/maple-evolution-3d.webp",
+  "shots": [
+   "/lg/maple-evolution-3d-1.webp",
+   "/lg/maple-evolution-3d-2.webp",
+   "/lg/maple-evolution-3d-3.webp",
+   "/lg/maple-evolution-3d-4.webp",
+   "/lg/maple-evolution-3d-5.webp",
+   "/lg/maple-evolution-3d-6.webp"
+  ],
+  "addedAt": "2026-12-26T23:16:13.422Z"
+ },
+ {
+  "slug": "akurider",
+  "name": "akurider",
+  "category": "Simulasi",
+  "developer": "Lubok Maju",
+  "platforms": [
+   "Mobile",
+   "PC",
+   "Web"
+  ],
+  "play": "https://lubokmaju.github.io/akurider",
+  "excerpt": "Main akurider, game simulasi buatan Malaysia oleh Lubok Maju untuk HP, PC, dan browser.",
+  "image": "/lg/akurider.webp",
+  "shots": [
+   "/lg/akurider-1.webp",
+   "/lg/akurider-2.webp",
+   "/lg/akurider-3.webp"
+  ],
+  "addedAt": "2026-12-26T14:24:43.455Z"
+ },
+ {
+  "slug": "game-shop-simulator",
+  "name": "Game Shop Simulator",
+  "category": "Simulasi",
+  "developer": "Vey",
+  "platforms": [
+   "Mobile",
+   "PC",
+   "Web"
+  ],
+  "play": "https://www.spawn.co/@vey/game-store-simulator/play",
+  "excerpt": "Main Game Shop Simulator, game simulasi buatan Malaysia oleh Vey untuk HP, PC, dan browser.",
+  "image": "/lg/game-shop-simulator.webp",
+  "shots": [],
+  "addedAt": "2026-12-26T11:17:55.801Z"
+ },
+ {
+  "slug": "konvoi",
+  "name": "Konvoi",
+  "category": "Simulasi",
+  "developer": "Rizen Space Studio",
+  "platforms": [
+   "Web"
+  ],
+  "play": "https://konvoi.rizen.space/",
+  "excerpt": "Main Konvoi, game simulasi buatan Malaysia oleh Rizen Space Studio untuk browser.",
+  "image": "/lg/konvoi.webp",
+  "shots": [
+   "/lg/konvoi-1.webp",
+   "/lg/konvoi-2.webp",
+   "/lg/konvoi-3.webp"
+  ],
+  "addedAt": "2026-12-26T08:44:04.492Z"
+ },
+ {
+  "slug": "lead-uni",
+  "name": "LEAD@Uni",
+  "category": "Simulasi",
+  "developer": "aimanhm",
+  "platforms": [
+   "Mobile",
+   "Web"
+  ],
+  "play": "https://aimandesk.com/leaduni/",
+  "excerpt": "Main LEAD@Uni, game simulasi buatan Malaysia oleh aimanhm untuk HP dan browser.",
+  "image": "/lg/lead-uni.webp",
+  "shots": [
+   "/lg/lead-uni-1.webp",
+   "/lg/lead-uni-2.webp",
+   "/lg/lead-uni-3.webp",
+   "/lg/lead-uni-4.webp",
+   "/lg/lead-uni-5.webp"
+  ],
+  "addedAt": "2026-12-25T17:40:23.138Z"
+ },
+ {
+  "slug": "redline",
+  "name": "Redline",
+  "category": "Simulasi",
+  "developer": "KedaiPabz",
+  "platforms": [
+   "Mobile",
+   "PC",
+   "Web"
+  ],
+  "play": "https://jet.kedaipabz.xyz/",
+  "excerpt": "Main Redline, game simulasi buatan Malaysia oleh KedaiPabz untuk HP, PC, dan browser.",
+  "image": "/lg/redline.webp",
+  "shots": [
+   "/lg/redline-1.webp",
+   "/lg/redline-2.webp",
+   "/lg/redline-3.webp",
+   "/lg/redline-4.webp",
+   "/lg/redline-5.webp",
+   "/lg/redline-6.webp"
+  ],
+  "addedAt": "2026-12-25T13:54:14.859Z"
+ },
+ {
+  "slug": "nuzzle",
+  "name": "Nuzzle",
+  "category": "Simulasi",
+  "developer": "wandaniel",
+  "platforms": [
+   "Web"
+  ],
+  "play": "https://nuzzle.nuzzlegame.workers.dev/",
+  "excerpt": "Main Nuzzle, game simulasi buatan Malaysia oleh wandaniel untuk browser.",
+  "image": "/lg/nuzzle.webp",
+  "shots": [
+   "/lg/nuzzle-1.webp",
+   "/lg/nuzzle-2.webp",
+   "/lg/nuzzle-3.webp",
+   "/lg/nuzzle-4.webp"
+  ],
+  "addedAt": "2026-12-25T13:06:06.455Z"
+ },
+ {
+  "slug": "gepuk-boss-empayar-ayam-gepuk",
+  "name": "GEPUK BOSS — Empayar Ayam Gepuk",
+  "category": "Simulasi",
+  "developer": "Artworkmyway",
+  "platforms": [
+   "Web"
+  ],
+  "play": "https://gepuk-bos.edgeone.dev/",
+  "excerpt": "Main GEPUK BOSS — Empayar Ayam Gepuk, game simulasi buatan Malaysia oleh Artworkmyway untuk browser.",
+  "image": "/lg/gepuk-boss-empayar-ayam-gepuk.webp",
+  "shots": [
+   "/lg/gepuk-boss-empayar-ayam-gepuk-1.webp",
+   "/lg/gepuk-boss-empayar-ayam-gepuk-2.webp",
+   "/lg/gepuk-boss-empayar-ayam-gepuk-3.webp",
+   "/lg/gepuk-boss-empayar-ayam-gepuk-4.webp"
+  ],
+  "addedAt": "2026-12-25T12:10:45.423Z"
+ },
+ {
+  "slug": "chess",
+  "name": "Chess",
+  "category": "Asah Otak",
+  "developer": "BudakJepun",
+  "platforms": [
+   "Mobile",
+   "PC",
+   "Web"
+  ],
+  "play": "https://azrizdanial-sketch.github.io/Chess/",
+  "excerpt": "Main Chess, game asah otak buatan Malaysia oleh BudakJepun untuk HP, PC, dan browser.",
+  "image": "/lg/chess.webp",
+  "shots": [
+   "/lg/chess-1.webp",
+   "/lg/chess-2.webp"
+  ],
+  "addedAt": "2026-12-25T11:51:49.342Z"
+ },
+ {
+  "slug": "kampung-merong-the-last-escape",
+  "name": "Kampung Merong : The Last Escape",
+  "category": "Strategi",
+  "developer": "SkyPlay @META",
+  "platforms": [
+   "PC",
+   "Web"
+  ],
+  "play": "https://play.unity.com/en/games/fc706c69-3035-474f-99dd-dbcebf95bdb5/kampung-merong-the-last-escape",
+  "excerpt": "Main Kampung Merong : The Last Escape, game strategi buatan Malaysia oleh SkyPlay @META untuk PC dan browser.",
+  "image": "/lg/kampung-merong-the-last-escape.webp",
+  "shots": [
+   "/lg/kampung-merong-the-last-escape-1.webp",
+   "/lg/kampung-merong-the-last-escape-2.webp",
+   "/lg/kampung-merong-the-last-escape-3.webp",
+   "/lg/kampung-merong-the-last-escape-4.webp"
+  ],
+  "addedAt": "2026-12-25T02:11:03.258Z"
+ },
+ {
+  "slug": "case-pending-reformasi-unchained",
+  "name": "Case Pending: Reformasi Unchained",
+  "category": "Platformer",
+  "developer": "bluefelix",
+  "platforms": [
+   "Mobile",
+   "PC",
+   "Web"
+  ],
+  "play": "https://bluefelix.itch.io/case-pending",
+  "excerpt": "Main Case Pending: Reformasi Unchained, game platformer buatan Malaysia oleh bluefelix untuk HP, PC, dan browser.",
+  "image": "/lg/case-pending-reformasi-unchained.webp",
+  "shots": [
+   "/lg/case-pending-reformasi-unchained-1.webp",
+   "/lg/case-pending-reformasi-unchained-2.webp",
+   "/lg/case-pending-reformasi-unchained-3.webp"
+  ],
+  "addedAt": "2026-12-24T12:32:31.006Z"
+ },
+ {
+  "slug": "do-you-smell-what-im-cooking",
+  "name": "DO YOU SMELL WHAT IM COOKING",
+  "category": "Edukasi",
+  "developer": "FSF",
+  "platforms": [
+   "Mobile",
+   "PC",
+   "Web"
+  ],
+  "play": "https://doyousmellcooking.fsfapps.workers.dev/",
+  "excerpt": "Main DO YOU SMELL WHAT IM COOKING, game edukasi buatan Malaysia oleh FSF untuk HP, PC, dan browser.",
+  "image": "/lg/do-you-smell-what-im-cooking.webp",
+  "shots": [],
+  "addedAt": "2026-12-24T03:59:28.043Z"
+ },
+ {
+  "slug": "muat-tak-rumah-mak-penuh",
+  "name": "Muat Tak? Rumah Mak Penuh!",
+  "category": "Asah Otak",
+  "developer": "Kicks",
+  "platforms": [
+   "Mobile",
+   "PC",
+   "Web"
+  ],
+  "play": "https://kicksgames.pages.dev/raya/",
+  "excerpt": "Main Muat Tak? Rumah Mak Penuh!, game asah otak buatan Malaysia oleh Kicks untuk HP, PC, dan browser.",
+  "image": "/lg/muat-tak-rumah-mak-penuh.webp",
+  "shots": [
+   "/lg/muat-tak-rumah-mak-penuh-1.webp",
+   "/lg/muat-tak-rumah-mak-penuh-2.webp",
+   "/lg/muat-tak-rumah-mak-penuh-3.webp",
+   "/lg/muat-tak-rumah-mak-penuh-4.webp",
+   "/lg/muat-tak-rumah-mak-penuh-5.webp"
+  ],
+  "addedAt": "2026-12-24T01:57:38.175Z"
+ },
+ {
+  "slug": "simulasi-kebun",
+  "name": "Simulasi Kebun",
+  "category": "Simulasi",
+  "developer": "Aizzul Luqman",
+  "platforms": [
+   "Mobile",
+   "PC",
+   "Web"
+  ],
+  "play": "https://simulasi-kebun.pages.dev/",
+  "excerpt": "Main Simulasi Kebun, game simulasi buatan Malaysia oleh Aizzul Luqman untuk HP, PC, dan browser.",
+  "image": "/lg/simulasi-kebun.webp",
+  "shots": [
+   "/lg/simulasi-kebun-1.webp",
+   "/lg/simulasi-kebun-2.webp",
+   "/lg/simulasi-kebun-3.webp",
+   "/lg/simulasi-kebun-4.webp",
+   "/lg/simulasi-kebun-5.webp"
+  ],
+  "addedAt": "2026-12-23T19:57:31.999Z"
+ },
+ {
+  "slug": "dam-haji-warung",
+  "name": "Dam Haji Warung",
+  "category": "Asah Otak",
+  "developer": "BudakJepun",
+  "platforms": [
+   "Mobile",
+   "PC",
+   "Web"
+  ],
+  "play": "https://azrizdanial-sketch.github.io/Dam_Haji/",
+  "excerpt": "Main Dam Haji Warung, game asah otak buatan Malaysia oleh BudakJepun untuk HP, PC, dan browser.",
+  "image": "/lg/dam-haji-warung.webp",
+  "shots": [
+   "/lg/dam-haji-warung-1.webp",
+   "/lg/dam-haji-warung-2.webp"
+  ],
+  "addedAt": "2026-12-20T13:41:26.176Z"
+ },
+ {
+  "slug": "arachnyct",
+  "name": "ArachNyct",
+  "category": "Petualangan",
+  "developer": "Aksi Quest",
+  "platforms": [
+   "PC"
+  ],
+  "play": "https://aksiquest.itch.io/arachnyct",
+  "excerpt": "Main ArachNyct, game petualangan buatan Malaysia oleh Aksi Quest untuk PC.",
+  "image": "/lg/arachnyct.webp",
+  "shots": [
+   "/lg/arachnyct-1.webp",
+   "/lg/arachnyct-2.webp",
+   "/lg/arachnyct-3.webp",
+   "/lg/arachnyct-4.webp"
+  ],
+  "addedAt": "2026-12-20T06:07:06.741Z"
+ },
+ {
+  "slug": "zerohour",
+  "name": "Zerohour",
+  "category": "Tembak-tembakan",
+  "developer": "Rizen Space Studios",
+  "platforms": [
+   "Mobile",
+   "PC",
+   "Web"
+  ],
+  "play": "https://zerohour.rizen.space/",
+  "excerpt": "Main Zerohour, game tembak-tembakan buatan Malaysia oleh Rizen Space Studios untuk HP, PC, dan browser.",
+  "image": "/lg/zerohour.webp",
+  "shots": [
+   "/lg/zerohour-1.webp",
+   "/lg/zerohour-2.webp",
+   "/lg/zerohour-3.webp",
+   "/lg/zerohour-4.webp",
+   "/lg/zerohour-5.webp"
+  ],
+  "addedAt": "2026-12-18T09:15:48.141Z"
+ },
+ {
+  "slug": "pulih-painting-restoration",
+  "name": "Pulih - Painting Restoration",
+  "category": "Simulasi",
+  "developer": "Postbox Games",
+  "platforms": [
+   "Mobile"
+  ],
+  "play": "https://apps.apple.com/my/app/pulih-painting-restoration/id6842841617",
+  "excerpt": "Main Pulih - Painting Restoration, game simulasi buatan Malaysia oleh Postbox Games untuk HP.",
+  "image": "/lg/pulih-painting-restoration.webp",
+  "shots": [
+   "/lg/pulih-painting-restoration-1.webp",
+   "/lg/pulih-painting-restoration-2.webp",
+   "/lg/pulih-painting-restoration-3.webp",
+   "/lg/pulih-painting-restoration-4.webp",
+   "/lg/pulih-painting-restoration-5.webp",
+   "/lg/pulih-painting-restoration-6.webp"
+  ],
+  "addedAt": "2026-12-16T09:10:21.614Z"
+ },
+ {
+  "slug": "halfway-rock",
+  "name": "Halfway Rock",
+  "category": "Petualangan",
+  "developer": "Postbox Games",
+  "platforms": [
+   "Mobile",
+   "Web"
+  ],
+  "play": "https://apps.apple.com/my/app/halfway-rock/id6836226172",
+  "excerpt": "Main Halfway Rock, game petualangan buatan Malaysia oleh Postbox Games untuk HP dan browser.",
+  "image": "/lg/halfway-rock.webp",
+  "shots": [
+   "/lg/halfway-rock-1.webp",
+   "/lg/halfway-rock-2.webp",
+   "/lg/halfway-rock-3.webp",
+   "/lg/halfway-rock-4.webp",
+   "/lg/halfway-rock-5.webp"
+  ],
+  "addedAt": "2026-12-16T08:57:32.694Z"
+ },
+ {
+  "slug": "makan-sudoku",
+  "name": "Makan Sudoku",
+  "category": "Asah Otak",
+  "developer": "Postbox Games",
+  "platforms": [
+   "Mobile"
+  ],
+  "play": "https://apps.apple.com/my/app/makan-sudoku-offline-puzzle/id6833801428",
+  "excerpt": "Main Makan Sudoku, game asah otak buatan Malaysia oleh Postbox Games untuk HP.",
+  "image": "/lg/makan-sudoku.webp",
+  "shots": [
+   "/lg/makan-sudoku-1.webp",
+   "/lg/makan-sudoku-2.webp",
+   "/lg/makan-sudoku-3.webp"
+  ],
+  "addedAt": "2026-12-16T08:53:08.416Z"
+ },
+ {
+  "slug": "makan-tiga",
+  "name": "Makan Tiga",
+  "category": "Asah Otak",
+  "developer": "Postbox Games",
+  "platforms": [
+   "Mobile"
+  ],
+  "play": "https://apps.apple.com/my/app/makan-tiga-tile-match-puzzle/id6833801451",
+  "excerpt": "Main Makan Tiga, game asah otak buatan Malaysia oleh Postbox Games untuk HP.",
+  "image": "/lg/makan-tiga.webp",
+  "shots": [
+   "/lg/makan-tiga-1.webp",
+   "/lg/makan-tiga-2.webp",
+   "/lg/makan-tiga-3.webp"
+  ],
+  "addedAt": "2026-12-16T08:52:46.656Z"
+ },
+ {
+  "slug": "makan-match",
+  "name": "Makan Match",
+  "category": "Asah Otak",
+  "developer": "Postbox Games",
+  "platforms": [
+   "Mobile"
+  ],
+  "play": "https://apps.apple.com/my/app/makan-match-match-3-puzzle/id6833801706",
+  "excerpt": "Main Makan Match, game asah otak buatan Malaysia oleh Postbox Games untuk HP.",
+  "image": "/lg/makan-match.webp",
+  "shots": [
+   "/lg/makan-match-1.webp",
+   "/lg/makan-match-2.webp",
+   "/lg/makan-match-3.webp"
+  ],
+  "addedAt": "2026-12-16T08:52:24.456Z"
+ },
+ {
+  "slug": "tunas-a-little-sprout-journey",
+  "name": "Tunas: A Little Sprout Journey",
+  "category": "Platformer",
+  "developer": "Kerol Games",
+  "platforms": [
+   "Mobile",
+   "Web"
+  ],
+  "play": "https://kerolgames.itch.io/tunas",
+  "excerpt": "Main Tunas: A Little Sprout Journey, game platformer buatan Malaysia oleh Kerol Games untuk HP dan browser.",
+  "image": "/lg/tunas-a-little-sprout-journey.webp",
+  "shots": [
+   "/lg/tunas-a-little-sprout-journey-1.webp",
+   "/lg/tunas-a-little-sprout-journey-2.webp",
+   "/lg/tunas-a-little-sprout-journey-3.webp",
+   "/lg/tunas-a-little-sprout-journey-4.webp",
+   "/lg/tunas-a-little-sprout-journey-5.webp",
+   "/lg/tunas-a-little-sprout-journey-6.webp"
+  ],
+  "addedAt": "2026-12-16T01:58:58.521Z"
+ },
+ {
+  "slug": "one-little-life",
+  "name": "One Little Life",
+  "category": "Santai",
+  "developer": "MustanizMY",
+  "platforms": [
+   "Web"
+  ],
+  "play": "https://claude.ai/artifact/3AX1b7kdXS517DCYDuvCSU",
+  "excerpt": "Main One Little Life, game santai buatan Malaysia oleh MustanizMY untuk browser.",
+  "image": "/lg/one-little-life.webp",
+  "shots": [
+   "/lg/one-little-life-1.webp",
+   "/lg/one-little-life-2.webp",
+   "/lg/one-little-life-3.webp",
+   "/lg/one-little-life-4.webp",
+   "/lg/one-little-life-5.webp",
+   "/lg/one-little-life-6.webp"
+  ],
+  "addedAt": "2026-12-15T15:43:48.597Z"
+ },
+ {
+  "slug": "sawit-tycoon",
+  "name": "Sawit Tycoon",
+  "category": "Tycoon",
+  "developer": "Artworkmyway",
+  "platforms": [
+   "Web"
+  ],
+  "play": "https://malaysian.forumotion.net/",
+  "excerpt": "Main Sawit Tycoon, game tycoon buatan Malaysia oleh Artworkmyway untuk browser.",
+  "image": "/lg/sawit-tycoon.webp",
+  "shots": [
+   "/lg/sawit-tycoon-1.webp",
+   "/lg/sawit-tycoon-2.webp",
+   "/lg/sawit-tycoon-3.webp",
+   "/lg/sawit-tycoon-4.webp",
+   "/lg/sawit-tycoon-5.webp",
+   "/lg/sawit-tycoon-6.webp"
+  ],
+  "addedAt": "2026-12-13T16:22:32.316Z"
+ },
+ {
+  "slug": "betty-meow-fighter-from-the-future",
+  "name": "Betty: Meow Fighter From the Future",
+  "category": "Pertarungan",
+  "developer": "Kerol Games",
+  "platforms": [
+   "Mobile",
+   "Web"
+  ],
+  "play": "https://kerolgames.itch.io/betty-meow-fighter",
+  "excerpt": "Main Betty: Meow Fighter From the Future, game pertarungan buatan Malaysia oleh Kerol Games untuk HP dan browser.",
+  "image": "/lg/betty-meow-fighter-from-the-future.webp",
+  "shots": [
+   "/lg/betty-meow-fighter-from-the-future-1.webp",
+   "/lg/betty-meow-fighter-from-the-future-2.webp",
+   "/lg/betty-meow-fighter-from-the-future-3.webp",
+   "/lg/betty-meow-fighter-from-the-future-4.webp",
+   "/lg/betty-meow-fighter-from-the-future-5.webp",
+   "/lg/betty-meow-fighter-from-the-future-6.webp"
+  ],
+  "addedAt": "2026-12-09T06:46:34.062Z"
+ },
+ {
+  "slug": "kb-town",
+  "name": "KB Town",
+  "category": "Simulasi",
+  "developer": "Roryjack",
+  "platforms": [
+   "Web"
+  ],
+  "play": "https://arena-juara-6x0y.onrender.com/kbtown/",
+  "excerpt": "Main KB Town, game simulasi buatan Malaysia oleh Roryjack untuk browser.",
+  "image": "/lg/kb-town.webp",
+  "shots": [
+   "/lg/kb-town-1.webp",
+   "/lg/kb-town-2.webp",
+   "/lg/kb-town-3.webp",
+   "/lg/kb-town-4.webp",
+   "/lg/kb-town-5.webp",
+   "/lg/kb-town-6.webp"
+  ],
+  "addedAt": "2026-12-08T06:41:17.056Z"
+ },
+ {
+  "slug": "arena-juara",
+  "name": "Arena Juara",
+  "category": "Olahraga",
+  "developer": "Roryjack",
+  "platforms": [
+   "Web"
+  ],
+  "play": "https://arena-juara-6x0y.onrender.com/",
+  "excerpt": "Main Arena Juara, game olahraga buatan Malaysia oleh Roryjack untuk browser.",
+  "image": "/lg/arena-juara.webp",
+  "shots": [
+   "/lg/arena-juara-1.webp",
+   "/lg/arena-juara-2.webp",
+   "/lg/arena-juara-3.webp",
+   "/lg/arena-juara-4.webp",
+   "/lg/arena-juara-5.webp",
+   "/lg/arena-juara-6.webp"
+  ],
+  "addedAt": "2026-12-08T06:40:16.385Z"
+ },
+ {
+  "slug": "floor-14",
+  "name": "Floor 14",
+  "category": "Asah Otak",
+  "developer": "Dushy",
+  "platforms": [
+   "Mobile",
+   "Web"
+  ],
+  "play": "https://floor14.app/",
+  "excerpt": "Main Floor 14, game asah otak buatan Malaysia oleh Dushy untuk HP dan browser.",
+  "image": "/lg/floor-14.webp",
+  "shots": [
+   "/lg/floor-14-1.webp",
+   "/lg/floor-14-2.webp",
+   "/lg/floor-14-3.webp"
+  ],
+  "addedAt": "2026-12-07T16:07:27.963Z"
+ },
+ {
+  "slug": "kliniktaikun",
+  "name": "Kliniktaikun",
+  "category": "Aksi",
+  "developer": "Dr Farhan",
+  "platforms": [
+   "Web"
+  ],
+  "play": "https://kliniktaikun.com/",
+  "excerpt": "Main Kliniktaikun, game aksi buatan Malaysia oleh Dr Farhan untuk browser.",
+  "image": "/lg/kliniktaikun.webp",
+  "shots": [
+   "/lg/kliniktaikun-1.webp",
+   "/lg/kliniktaikun-2.webp"
+  ],
+  "addedAt": "2026-12-05T01:39:29.170Z"
+ },
+ {
+  "slug": "natey-virtual-pet",
+  "name": "Natey - Virtual Pet",
+  "category": "Simulasi",
+  "developer": "Jactsadje Mobile Studio",
+  "platforms": [
+   "Web"
+  ],
+  "play": "https://natey.jactsadje.workers.dev/",
+  "excerpt": "Main Natey - Virtual Pet, game simulasi buatan Malaysia oleh Jactsadje Mobile Studio untuk browser.",
+  "image": "/lg/natey-virtual-pet.webp",
+  "shots": [
+   "/lg/natey-virtual-pet-1.webp",
+   "/lg/natey-virtual-pet-2.webp",
+   "/lg/natey-virtual-pet-3.webp",
+   "/lg/natey-virtual-pet-4.webp"
+  ],
+  "addedAt": "2026-12-04T01:58:57.823Z"
+ },
+ {
+  "slug": "nightclubtown",
+  "name": "NightClubTown",
+  "category": "Aksi",
+  "developer": "hansfiq",
+  "platforms": [
+   "Web"
+  ],
+  "play": "https://nightclub.hansfiq.com/",
+  "excerpt": "Main NightClubTown, game aksi buatan Malaysia oleh hansfiq untuk browser.",
+  "image": "/lg/nightclubtown.webp",
+  "shots": [],
+  "addedAt": "2026-12-03T05:44:10.410Z"
+ },
+ {
+  "slug": "garagetown",
+  "name": "GarageTown",
+  "category": "Aksi",
+  "developer": "hansfiq",
+  "platforms": [
+   "Web"
+  ],
+  "play": "https://garage.hansfiq.com/",
+  "excerpt": "Main GarageTown, game aksi buatan Malaysia oleh hansfiq untuk browser.",
+  "image": "/lg/garagetown.webp",
+  "shots": [],
+  "addedAt": "2026-12-03T05:43:41.925Z"
+ },
+ {
+  "slug": "kuih-empire",
+  "name": "Kuih Empire",
+  "category": "Asah Otak",
+  "developer": "Keribang Studio Sdn Bhd",
+  "platforms": [
+   "Mobile"
+  ],
+  "play": "https://play.google.com/store/apps/details?id=com.kuihempire.kuihempire",
+  "excerpt": "Main Kuih Empire, game asah otak buatan Malaysia oleh Keribang Studio Sdn Bhd untuk HP.",
+  "image": "/lg/kuih-empire.webp",
+  "shots": [],
+  "addedAt": "2026-12-02T04:05:34.192Z"
+ },
+ {
+  "slug": "jomcamping",
+  "name": "JomCamping",
+  "category": "Bertahan Hidup",
+  "developer": "DuaBit Studio",
+  "platforms": [
+   "Mobile",
+   "PC",
+   "Web"
+  ],
+  "play": "https://duabitstudio.com/play/jomcamping/",
+  "excerpt": "Main JomCamping, game bertahan hidup buatan Malaysia oleh DuaBit Studio untuk HP, PC, dan browser.",
+  "image": "/lg/jomcamping.webp",
+  "shots": [
+   "/lg/jomcamping-1.webp",
+   "/lg/jomcamping-2.webp",
+   "/lg/jomcamping-3.webp",
+   "/lg/jomcamping-4.webp",
+   "/lg/jomcamping-5.webp",
+   "/lg/jomcamping-6.webp"
+  ],
+  "addedAt": "2026-11-28T14:23:09.713Z"
+ },
+ {
+  "slug": "rumah-hantu-tycoon",
+  "name": "Rumah Hantu Tycoon",
+  "category": "Simulasi",
+  "developer": "pitri",
+  "platforms": [
+   "Web"
+  ],
+  "play": "https://rumah-hantu-tycoon.rumahhantu.workers.dev/",
+  "excerpt": "Main Rumah Hantu Tycoon, game simulasi buatan Malaysia oleh pitri untuk browser.",
+  "image": "/lg/rumah-hantu-tycoon.webp",
+  "shots": [
+   "/lg/rumah-hantu-tycoon-1.webp"
+  ],
+  "addedAt": "2026-11-26T15:58:09.388Z"
+ },
+ {
+  "slug": "geng-bas-sekolah",
+  "name": "Geng Bas Sekolah",
+  "category": "Strategi",
+  "developer": "Xpyonedge",
+  "platforms": [
+   "Mobile",
+   "PC",
+   "Web"
+  ],
+  "play": "https://play.google.com/store/apps/details?id=com.gengbassekolah.app",
+  "excerpt": "Main Geng Bas Sekolah, game strategi buatan Malaysia oleh Xpyonedge untuk HP, PC, dan browser.",
+  "image": "/lg/geng-bas-sekolah.webp",
+  "shots": [],
+  "addedAt": "2026-11-25T03:32:09.353Z"
+ },
+ {
+  "slug": "look-at-them-growing",
+  "name": "Look at them growing",
+  "category": "Santai",
+  "developer": "Muhammad Ridhuan Daud",
+  "platforms": [
+   "Web"
+  ],
+  "play": "https://game.lookatthemgrowing.app/",
+  "excerpt": "Main Look at them growing, game santai buatan Malaysia oleh Muhammad Ridhuan Daud untuk browser.",
+  "image": "/lg/look-at-them-growing.webp",
+  "shots": [],
+  "addedAt": "2026-11-24T14:06:36.076Z"
+ },
+ {
+  "slug": "langkah-fit",
+  "name": "Langkah Fit",
+  "category": "Olahraga",
+  "developer": "Muhammad Ridhuan Daud",
+  "platforms": [
+   "Web"
+  ],
+  "play": "https://langkahfit.app/",
+  "excerpt": "Main Langkah Fit, game olahraga buatan Malaysia oleh Muhammad Ridhuan Daud untuk browser.",
+  "image": "/lg/langkah-fit.webp",
+  "shots": [],
+  "addedAt": "2026-11-24T14:03:39.105Z"
+ },
+ {
+  "slug": "air-pasang-perbani",
+  "name": "Air Pasang Perbani",
+  "category": "Bertahan Hidup",
+  "developer": "Muhammad Ridhuan Daud",
+  "platforms": [
+   "Web"
+  ],
+  "play": "https://air-pasang.perbani.app/",
+  "excerpt": "Main Air Pasang Perbani, game bertahan hidup buatan Malaysia oleh Muhammad Ridhuan Daud untuk browser.",
+  "image": "/lg/air-pasang-perbani.webp",
+  "shots": [],
+  "addedAt": "2026-11-24T14:01:03.741Z"
+ },
+ {
+  "slug": "spellblocks",
+  "name": "Spellblocks",
+  "category": "Aksi",
+  "developer": "GilaGames",
+  "platforms": [
+   "Mobile",
+   "PC",
+   "Web"
+  ],
+  "play": "https://spellbricks.gilagames.com/",
+  "excerpt": "Main Spellblocks, game aksi buatan Malaysia oleh GilaGames untuk HP, PC, dan browser.",
+  "image": "/lg/spellblocks.webp",
+  "shots": [],
+  "addedAt": "2026-11-24T12:50:57.712Z"
+ },
+ {
+  "slug": "warung-wars",
+  "name": "Warung Wars",
+  "category": "Simulasi",
+  "developer": "GilaGames",
+  "platforms": [
+   "Mobile",
+   "PC",
+   "Web"
+  ],
+  "play": "https://warungwars.gilagames.com/",
+  "excerpt": "Main Warung Wars, game simulasi buatan Malaysia oleh GilaGames untuk HP, PC, dan browser.",
+  "image": "/lg/warung-wars.webp",
+  "shots": [],
+  "addedAt": "2026-11-24T12:44:24.345Z"
+ },
+ {
+  "slug": "little-lifetime",
+  "name": "Little Lifetime",
+  "category": "Kasual",
+  "developer": "Moonshot Studio",
+  "platforms": [
+   "Mobile",
+   "PC",
+   "Web"
+  ],
+  "play": "https://littlelifetime.app/",
+  "excerpt": "Main Little Lifetime, game kasual buatan Malaysia oleh Moonshot Studio untuk HP, PC, dan browser.",
+  "image": "/lg/little-lifetime.webp",
+  "shots": [],
+  "addedAt": "2026-11-22T07:41:58.281Z"
+ },
+ {
+  "slug": "super-takraw-league",
+  "name": "Super Takraw League",
+  "category": "Olahraga",
+  "developer": "Gerhana Studio",
+  "platforms": [
+   "PC",
+   "Web"
+  ],
+  "play": "https://super-takraw-league.vercel.app/",
+  "excerpt": "Main Super Takraw League, game olahraga buatan Malaysia oleh Gerhana Studio untuk PC dan browser.",
+  "image": "/lg/super-takraw-league.webp",
+  "shots": [],
+  "addedAt": "2026-11-19T03:35:40.130Z"
+ },
+ {
+  "slug": "goldies",
+  "name": "Goldies",
+  "category": "Simulasi",
+  "developer": "DuaBit Studio",
+  "platforms": [
+   "Mobile",
+   "PC",
+   "Web"
+  ],
+  "play": "https://duabitstudio.com/play/goldies/",
+  "excerpt": "Main Goldies, game simulasi buatan Malaysia oleh DuaBit Studio untuk HP, PC, dan browser.",
+  "image": "/lg/goldies.webp",
+  "shots": [],
+  "addedAt": "2026-11-18T03:27:22.464Z"
+ },
+ {
+  "slug": "kalutlah",
+  "name": "KalutLah",
+  "category": "Simulasi",
+  "developer": "DuaBit Studio",
+  "platforms": [
+   "Mobile",
+   "PC",
+   "Web"
+  ],
+  "play": "https://duabitstudio.com/play/kalutlah/",
+  "excerpt": "Main KalutLah, game simulasi buatan Malaysia oleh DuaBit Studio untuk HP, PC, dan browser.",
+  "image": "/lg/kalutlah.webp",
+  "shots": [],
+  "addedAt": "2026-11-14T07:55:37.568Z"
+ },
+ {
+  "slug": "imancity",
+  "name": "ImanCity",
+  "category": "Simulasi",
+  "developer": "Mohammad Alif Zabri",
+  "platforms": [
+   "Web"
+  ],
+  "play": "https://iman.alifdc.com.de/",
+  "excerpt": "Main ImanCity, game simulasi buatan Malaysia oleh Mohammad Alif Zabri untuk browser.",
+  "image": "/lg/imancity.webp",
+  "shots": [],
+  "addedAt": "2026-11-12T02:41:07.339Z"
+ },
+ {
+  "slug": "golek-roll-against-nature",
+  "name": "Golek: Roll Against Nature",
+  "category": "Kasual",
+  "developer": "Kerol Games",
+  "platforms": [
+   "Mobile",
+   "Web"
+  ],
+  "play": "https://kerolgames.itch.io/golek-demo",
+  "excerpt": "Main Golek: Roll Against Nature, game kasual buatan Malaysia oleh Kerol Games untuk HP dan browser.",
+  "image": "/lg/golek-roll-against-nature.webp",
+  "shots": [],
+  "addedAt": "2026-11-11T04:42:48.311Z"
+ },
+ {
+  "slug": "banjir-flood-rescue",
+  "name": "Banjir: Flood Rescue",
+  "category": "Kasual",
+  "developer": "Kerol Games",
+  "platforms": [
+   "Mobile",
+   "Web"
+  ],
+  "play": "https://kerolgames.itch.io/banjir-demo",
+  "excerpt": "Main Banjir: Flood Rescue, game kasual buatan Malaysia oleh Kerol Games untuk HP dan browser.",
+  "image": "/lg/banjir-flood-rescue.webp",
+  "shots": [],
+  "addedAt": "2026-11-11T04:40:53.933Z"
+ },
+ {
+  "slug": "cozy-room",
+  "name": "Cozy Room",
+  "category": "Santai",
+  "developer": "Musidev Games",
+  "platforms": [
+   "Mobile"
+  ],
+  "play": "https://play.google.com/store/apps/details?id=com.MusidevGames.CozyRoom",
+  "excerpt": "Main Cozy Room, game santai buatan Malaysia oleh Musidev Games untuk HP.",
+  "image": "/lg/cozy-room.webp",
+  "shots": [],
+  "addedAt": "2026-11-10T02:07:26.640Z"
+ },
+ {
+  "slug": "typerush",
+  "name": "TypeRush",
+  "category": "Balapan",
+  "developer": "Musidev Games",
+  "platforms": [
+   "Roblox"
+  ],
+  "play": "https://www.roblox.com/games/117316392555309",
+  "excerpt": "Main TypeRush, game balapan buatan Malaysia oleh Musidev Games untuk Roblox.",
+  "image": "/lg/typerush.webp",
+  "shots": [],
+  "addedAt": "2026-11-10T02:07:11.339Z"
+ },
+ {
+  "slug": "dapur-kalut",
+  "name": "Dapur Kalut",
+  "category": "Kasual",
+  "developer": "Musidev Games",
+  "platforms": [
+   "Roblox"
+  ],
+  "play": "https://www.roblox.com/games/80806732940928",
+  "excerpt": "Main Dapur Kalut, game kasual buatan Malaysia oleh Musidev Games untuk Roblox.",
+  "image": "/lg/dapur-kalut.webp",
+  "shots": [],
+  "addedAt": "2026-11-10T02:06:46.751Z"
+ },
+ {
+  "slug": "majlis-rendah-1968",
+  "name": "Majlis Rendah 1968",
+  "category": "Pertarungan",
+  "developer": "Musidev Games",
+  "platforms": [
+   "Roblox"
+  ],
+  "play": "https://www.roblox.com/games/82910942528782",
+  "excerpt": "Main Majlis Rendah 1968, game pertarungan buatan Malaysia oleh Musidev Games untuk Roblox.",
+  "image": "/lg/majlis-rendah-1968.webp",
+  "shots": [],
+  "addedAt": "2026-11-10T02:05:29.143Z"
+ },
+ {
+  "slug": "ronda-malam",
+  "name": "Ronda Malam",
+  "category": "Horor",
+  "developer": "Musidev Games",
+  "platforms": [
+   "Roblox"
+  ],
+  "play": "https://www.roblox.com/games/135608329800176",
+  "excerpt": "Main Ronda Malam, game horor buatan Malaysia oleh Musidev Games untuk Roblox.",
+  "image": "/lg/ronda-malam.webp",
+  "shots": [],
+  "addedAt": "2026-11-10T02:04:34.490Z"
+ },
+ {
+  "slug": "hullbreaker",
+  "name": "Hullbreaker",
+  "category": "Tembak-tembakan",
+  "developer": "Ace Lab",
+  "platforms": [
+   "Mobile"
+  ],
+  "play": "https://play.google.com/store/apps/details?id=com.submarineace.ace",
+  "excerpt": "Main Hullbreaker, game tembak-tembakan buatan Malaysia oleh Ace Lab untuk HP.",
+  "image": "/lg/hullbreaker.webp",
+  "shots": [],
+  "addedAt": "2026-11-08T10:26:36.842Z"
+ },
+ {
+  "slug": "card-shop-pocket",
+  "name": "CARD SHOP POCKET",
+  "category": "Simulasi",
+  "developer": "xzuxn",
+  "platforms": [
+   "Web"
+  ],
+  "play": "https://devzuan.2bd.net/tcgsimulator/",
+  "excerpt": "Main CARD SHOP POCKET, game simulasi buatan Malaysia oleh xzuxn untuk browser.",
+  "image": "/lg/card-shop-pocket.webp",
+  "shots": [],
+  "addedAt": "2026-11-06T11:33:12.772Z"
+ },
+ {
+  "slug": "shoppa",
+  "name": "Shoppa",
+  "category": "Simulasi",
+  "developer": "Ikmal Azis",
+  "platforms": [
+   "Mobile",
+   "PC",
+   "Web"
+  ],
+  "play": "https://shoppa-game.netlify.app/",
+  "excerpt": "Main Shoppa, game simulasi buatan Malaysia oleh Ikmal Azis untuk HP, PC, dan browser.",
+  "image": "/lg/shoppa.webp",
+  "shots": [],
+  "addedAt": "2026-11-05T12:56:22.638Z"
+ },
+ {
+  "slug": "bitsurvival",
+  "name": "BitSurvival",
+  "category": "Tycoon",
+  "developer": "DuaBit Studio",
+  "platforms": [
+   "Mobile",
+   "PC",
+   "Web"
+  ],
+  "play": "https://duabitstudio.com/play/bitsurvival/",
+  "excerpt": "Main BitSurvival, game tycoon buatan Malaysia oleh DuaBit Studio untuk HP, PC, dan browser.",
+  "image": "/lg/bitsurvival.webp",
+  "shots": [],
+  "addedAt": "2026-11-05T08:51:55.974Z"
+ },
+ {
+  "slug": "didik-app",
+  "name": "Didik App",
+  "category": "Edukasi",
+  "developer": "Nota Tech",
+  "platforms": [
+   "Mobile",
+   "PC",
+   "Web"
+  ],
+  "play": "https://didik.app/",
+  "excerpt": "Main Didik App, game edukasi buatan Malaysia oleh Nota Tech untuk HP, PC, dan browser.",
+  "image": "/lg/didik-app.webp",
+  "shots": [],
+  "addedAt": "2026-11-03T07:05:06.271Z"
+ },
+ {
+  "slug": "hariaku",
+  "name": "HariAku",
+  "category": "Simulasi",
+  "developer": "DuaBit Studio",
+  "platforms": [
+   "Mobile",
+   "PC",
+   "Web"
+  ],
+  "play": "https://duabitstudio.com/play/hariaku/",
+  "excerpt": "Main HariAku, game simulasi buatan Malaysia oleh DuaBit Studio untuk HP, PC, dan browser.",
+  "image": "/lg/hariaku.webp",
+  "shots": [],
+  "addedAt": "2026-11-01T08:03:46.416Z"
+ },
+ {
+  "slug": "jual2",
+  "name": "JUAL2",
+  "category": "Simulasi",
+  "developer": "DuaBit Studio",
+  "platforms": [
+   "Mobile",
+   "PC",
+   "Web"
+  ],
+  "play": "https://duabitstudio.com/play/jual2/",
+  "excerpt": "Main JUAL2, game simulasi buatan Malaysia oleh DuaBit Studio untuk HP, PC, dan browser.",
+  "image": "/lg/jual2.webp",
+  "shots": [],
+  "addedAt": "2026-10-30T14:01:55.550Z"
+ },
+ {
+  "slug": "nusantara-perang-kampung",
+  "name": "Nusantara: Perang Kampung",
+  "category": "Strategi",
+  "developer": "Lux Labs Technology",
+  "platforms": [
+   "Mobile"
+  ],
+  "play": "https://nusantara.luxlabstech.com/",
+  "excerpt": "Main Nusantara: Perang Kampung, game strategi buatan Malaysia oleh Lux Labs Technology untuk HP.",
+  "image": "/lg/nusantara-perang-kampung.webp",
+  "shots": [],
+  "addedAt": "2026-10-28T09:27:17.345Z"
+ },
+ {
+  "slug": "soloist",
+  "name": "Soloist",
+  "category": "Tembak-tembakan",
+  "developer": "DuaBit Studio",
+  "platforms": [
+   "Mobile",
+   "PC",
+   "Web"
+  ],
+  "play": "https://duabitstudio.com/play/soloist/",
+  "excerpt": "Main Soloist, game tembak-tembakan buatan Malaysia oleh DuaBit Studio untuk HP, PC, dan browser.",
+  "image": "/lg/soloist.webp",
+  "shots": [],
+  "addedAt": "2026-10-28T08:33:15.364Z"
+ },
+ {
+  "slug": "elements",
+  "name": "ELEMENTS",
+  "category": "Pertarungan",
+  "developer": "Kerol Games",
+  "platforms": [
+   "Mobile",
+   "Web"
+  ],
+  "play": "https://kerolgames.itch.io/elements",
+  "excerpt": "Main ELEMENTS, game pertarungan buatan Malaysia oleh Kerol Games untuk HP dan browser.",
+  "image": "/lg/elements.webp",
+  "shots": [],
+  "addedAt": "2026-10-27T12:03:38.661Z"
+ },
+ {
+  "slug": "legenda-takraw",
+  "name": "Legenda Takraw",
+  "category": "Simulasi",
+  "developer": "Gerhana Studio",
+  "platforms": [
+   "Web"
+  ],
+  "play": "https://sepak-takraw-stl.surge.sh/",
+  "excerpt": "Main Legenda Takraw, game simulasi buatan Malaysia oleh Gerhana Studio untuk browser.",
+  "image": "/lg/legenda-takraw.webp",
+  "shots": [],
+  "addedAt": "2026-10-27T06:12:00.975Z"
+ },
+ {
+  "slug": "bitbarista",
+  "name": "BitBarista",
+  "category": "Simulasi",
+  "developer": "DuaBit Studio",
+  "platforms": [
+   "Mobile",
+   "PC",
+   "Web"
+  ],
+  "play": "https://duabitstudio.com/play/kedaikopi/",
+  "excerpt": "Main BitBarista, game simulasi buatan Malaysia oleh DuaBit Studio untuk HP, PC, dan browser.",
+  "image": "/lg/bitbarista.webp",
+  "shots": [],
+  "addedAt": "2026-10-26T08:16:24.042Z"
+ },
+ {
+  "slug": "kamus-wanita",
+  "name": "Kamus Wanita",
+  "category": "Edukasi",
+  "developer": "Nairo",
+  "platforms": [
+   "Mobile",
+   "Web"
+  ],
+  "play": "https://kamus-wanita.pages.dev/",
+  "excerpt": "Main Kamus Wanita, game edukasi buatan Malaysia oleh Nairo untuk HP dan browser.",
+  "image": "/lg/kamus-wanita.webp",
+  "shots": [],
+  "addedAt": "2026-10-26T08:03:02.013Z"
+ },
+ {
+  "slug": "bola-tepuk",
+  "name": "Bola Tepuk",
+  "category": "Olahraga",
+  "developer": "Muazzim MS / Rekakod",
+  "platforms": [
+   "Web"
+  ],
+  "play": "https://bolatepuk.com/",
+  "excerpt": "Main Bola Tepuk, game olahraga buatan Malaysia oleh Muazzim MS / Rekakod untuk browser.",
+  "image": "/lg/bola-tepuk.webp",
+  "shots": [],
+  "addedAt": "2026-10-25T16:39:41.071Z"
+ },
+ {
+  "slug": "cybercafe-simulator",
+  "name": "CYBERCAFE SIMULATOR",
+  "category": "Simulasi",
+  "developer": "Akhmal Azmi",
+  "platforms": [
+   "Mobile",
+   "PC",
+   "Web"
+  ],
+  "play": "https://cybercafe-sim.pages.dev/",
+  "excerpt": "Main CYBERCAFE SIMULATOR, game simulasi buatan Malaysia oleh Akhmal Azmi untuk HP, PC, dan browser.",
+  "image": "/lg/cybercafe-simulator.webp",
+  "shots": [],
+  "addedAt": "2026-10-25T14:52:37.402Z"
+ },
+ {
+  "slug": "anti-scammer-jangan-terpedaya",
+  "name": "Anti Scammer - Jangan Terpedaya!",
+  "category": "Simulasi",
+  "developer": "Nairo",
+  "platforms": [
+   "Mobile"
+  ],
+  "play": "https://jangan-terpedaya.pages.dev/",
+  "excerpt": "Main Anti Scammer - Jangan Terpedaya!, game simulasi buatan Malaysia oleh Nairo untuk HP.",
+  "image": "/lg/anti-scammer-jangan-terpedaya.webp",
+  "shots": [],
+  "addedAt": "2026-10-25T08:28:49.187Z"
+ },
+ {
+  "slug": "memory-rush",
+  "name": "Memory Rush",
+  "category": "Asah Otak",
+  "developer": "zrain.dev",
+  "platforms": [
+   "Mobile",
+   "PC",
+   "Web"
+  ],
+  "play": "https://memoryrush-zrain.web.app/",
+  "excerpt": "Main Memory Rush, game asah otak buatan Malaysia oleh zrain.dev untuk HP, PC, dan browser.",
+  "image": "/lg/memory-rush.webp",
+  "shots": [],
+  "addedAt": "2026-10-25T08:12:52.360Z"
+ },
+ {
+  "slug": "guess-the-flag",
+  "name": "Guess The Flag",
+  "category": "Asah Otak",
+  "developer": "zrain.dev",
+  "platforms": [
+   "Mobile",
+   "PC",
+   "Web"
+  ],
+  "play": "https://guesstheflag-zrain.web.app/",
+  "excerpt": "Main Guess The Flag, game asah otak buatan Malaysia oleh zrain.dev untuk HP, PC, dan browser.",
+  "image": "/lg/guess-the-flag.webp",
+  "shots": [],
+  "addedAt": "2026-10-25T08:11:31.643Z"
+ },
+ {
+  "slug": "waris-relik-tanah-melayu",
+  "name": "Waris: Relik Tanah Melayu",
+  "category": "Strategi",
+  "developer": "Nairo",
+  "platforms": [
+   "Mobile",
+   "PC"
+  ],
+  "play": "https://waris-relik-tanah-melayu.pages.dev/",
+  "excerpt": "Main Waris: Relik Tanah Melayu, game strategi buatan Malaysia oleh Nairo untuk HP dan PC.",
+  "image": "/lg/waris-relik-tanah-melayu.webp",
+  "shots": [],
+  "addedAt": "2026-10-25T06:00:05.178Z"
+ },
+ {
+  "slug": "janaka",
+  "name": "Janaka",
+  "category": "Aksi",
+  "developer": "DuaBit Studio",
+  "platforms": [
+   "Mobile",
+   "PC",
+   "Web"
+  ],
+  "play": "https://duabitstudio.com/play/janaka/",
+  "excerpt": "Main Janaka, game aksi buatan Malaysia oleh DuaBit Studio untuk HP, PC, dan browser.",
+  "image": "/lg/janaka.webp",
+  "shots": [],
+  "addedAt": "2026-10-25T01:03:24.229Z"
+ },
+ {
+  "slug": "the-brick-break",
+  "name": "The Brick Break",
+  "category": "Asah Otak",
+  "developer": "Ghulam Rusli",
+  "platforms": [
+   "Mobile",
+   "Web"
+  ],
+  "play": "https://thebrickbreak.vercel.app/",
+  "excerpt": "Main The Brick Break, game asah otak buatan Malaysia oleh Ghulam Rusli untuk HP dan browser.",
+  "image": "/lg/the-brick-break.webp",
+  "shots": [],
+  "addedAt": "2026-10-25T00:31:25.560Z"
+ },
+ {
+  "slug": "word-shooter",
+  "name": "Word Shooter",
+  "category": "Edukasi",
+  "developer": "Ghulam Rusli",
+  "platforms": [
+   "Mobile",
+   "Web"
+  ],
+  "play": "https://wordshooter.vercel.app/",
+  "excerpt": "Main Word Shooter, game edukasi buatan Malaysia oleh Ghulam Rusli untuk HP dan browser.",
+  "image": "/lg/word-shooter.webp",
+  "shots": [],
+  "addedAt": "2026-10-25T00:23:37.407Z"
+ },
+ {
+  "slug": "oncall",
+  "name": "Oncall",
+  "category": "Simulasi",
+  "developer": "Bijoko Venture",
+  "platforms": [
+   "Web"
+  ],
+  "play": "https://oncall.bijoko.com/",
+  "excerpt": "Main Oncall, game simulasi buatan Malaysia oleh Bijoko Venture untuk browser.",
+  "image": "/lg/oncall.webp",
+  "shots": [],
+  "addedAt": "2026-10-24T15:13:28.137Z"
+ },
+ {
+  "slug": "pentas-digital",
+  "name": "Pentas Digital",
+  "category": "Tycoon",
+  "developer": "FP Tech",
+  "platforms": [
+   "Mobile",
+   "PC",
+   "Web"
+  ],
+  "play": "https://pentas.digital/",
+  "excerpt": "Main Pentas Digital, game tycoon buatan Malaysia oleh FP Tech untuk HP, PC, dan browser.",
+  "image": "/lg/pentas-digital.webp",
+  "shots": [],
+  "addedAt": "2026-10-24T12:52:27.814Z"
+ },
+ {
+  "slug": "my-little-cashier-v2-pack-order",
+  "name": "My Little Cashier V2 PACK ORDER",
+  "category": "Simulasi",
+  "developer": "Sazrella Brand Design Studio",
+  "platforms": [
+   "Mobile",
+   "PC",
+   "Web"
+  ],
+  "play": "https://pack.littlecashier.my/",
+  "excerpt": "Main My Little Cashier V2 PACK ORDER, game simulasi buatan Malaysia oleh Sazrella Brand Design Studio untuk HP, PC, dan browser.",
+  "image": "/lg/my-little-cashier-v2-pack-order.webp",
+  "shots": [],
+  "addedAt": "2026-10-24T05:04:16.797Z"
+ },
+ {
+  "slug": "warung-tycoon",
+  "name": "WARUNG TYCOON",
+  "category": "Tycoon",
+  "developer": "Akhmal Azmi",
+  "platforms": [
+   "Mobile",
+   "PC",
+   "Web"
+  ],
+  "play": "https://warung-tycoon.pages.dev/",
+  "excerpt": "Main WARUNG TYCOON, game tycoon buatan Malaysia oleh Akhmal Azmi untuk HP, PC, dan browser.",
+  "image": "/lg/warung-tycoon.webp",
+  "shots": [],
+  "addedAt": "2026-10-23T16:59:35.907Z"
+ },
+ {
+  "slug": "jom-bina-masjid",
+  "name": "Jom! Bina Masjid.",
+  "category": "Simulasi",
+  "developer": "Nairo",
+  "platforms": [
+   "Mobile",
+   "PC",
+   "Web"
+  ],
+  "play": "https://bina-masjid.pages.dev/",
+  "excerpt": "Main Jom! Bina Masjid., game simulasi buatan Malaysia oleh Nairo untuk HP, PC, dan browser.",
+  "image": "/lg/jom-bina-masjid.webp",
+  "shots": [],
+  "addedAt": "2026-10-23T11:27:38.436Z"
+ },
+ {
+  "slug": "rani",
+  "name": "RANI",
+  "category": "Simulasi",
+  "developer": "DuaBit Studio",
+  "platforms": [
+   "Mobile",
+   "PC",
+   "Web"
+  ],
+  "play": "https://duabitstudio.com/play/rani/",
+  "excerpt": "Main RANI, game simulasi buatan Malaysia oleh DuaBit Studio untuk HP, PC, dan browser.",
+  "image": "/lg/rani.webp",
+  "shots": [],
+  "addedAt": "2026-10-23T08:42:25.329Z"
+ },
+ {
+  "slug": "the-journey-cabin-crew",
+  "name": "THE JOURNEY : CABIN CREW",
+  "category": "Aksi",
+  "developer": "Naseem Farhan",
+  "platforms": [
+   "Mobile",
+   "Web"
+  ],
+  "play": "https://efarhan100.ozem.my/cabin-crew-the-journey",
+  "excerpt": "Main THE JOURNEY : CABIN CREW, game aksi buatan Malaysia oleh Naseem Farhan untuk HP dan browser.",
+  "image": "/lg/the-journey-cabin-crew.webp",
+  "shots": [],
+  "addedAt": "2026-10-21T16:01:01.426Z"
+ },
+ {
+  "slug": "kampung-1998",
+  "name": "Kampung 1998",
+  "category": "Petualangan",
+  "developer": "Adis",
+  "platforms": [
+   "Mobile",
+   "PC",
+   "Web"
+  ],
+  "play": "https://kampung1998.my/",
+  "excerpt": "Main Kampung 1998, game petualangan buatan Malaysia oleh Adis untuk HP, PC, dan browser.",
+  "image": "/lg/kampung-1998.webp",
+  "shots": [],
+  "addedAt": "2026-10-21T09:34:05.048Z"
+ },
+ {
+  "slug": "bitbubble",
+  "name": "BitBubble",
+  "category": "Strategi",
+  "developer": "DuaBit Studio",
+  "platforms": [
+   "Mobile",
+   "PC",
+   "Web"
+  ],
+  "play": "https://duabitstudio.com/play/bitbubble/",
+  "excerpt": "Main BitBubble, game strategi buatan Malaysia oleh DuaBit Studio untuk HP, PC, dan browser.",
+  "image": "/lg/bitbubble.webp",
+  "shots": [],
+  "addedAt": "2026-10-21T06:06:14.838Z"
+ },
+ {
+  "slug": "kenduri-empire",
+  "name": "Kenduri Empire",
+  "category": "Simulasi",
+  "developer": "Thvndernun",
+  "platforms": [
+   "PC",
+   "Web"
+  ],
+  "play": "https://kenduri-empire.vercel.app/",
+  "excerpt": "Main Kenduri Empire, game simulasi buatan Malaysia oleh Thvndernun untuk PC dan browser.",
+  "image": "/lg/kenduri-empire.webp",
+  "shots": [],
+  "addedAt": "2026-10-20T14:33:03.515Z"
+ },
+ {
+  "slug": "deko-kek",
+  "name": "Deko Kek",
+  "category": "Simulasi",
+  "developer": "DuaBit Studio",
+  "platforms": [
+   "Mobile",
+   "PC",
+   "Web"
+  ],
+  "play": "https://duabitstudio.com/play/decokek/",
+  "excerpt": "Main Deko Kek, game simulasi buatan Malaysia oleh DuaBit Studio untuk HP, PC, dan browser.",
+  "image": "/lg/deko-kek.webp",
+  "shots": [],
+  "addedAt": "2026-10-20T11:48:57.041Z"
+ },
+ {
+  "slug": "detektif-shadow-of-the-truth",
+  "name": "DETEKTIF SHADOW OF THE TRUTH",
+  "category": "Asah Otak",
+  "developer": "Akhmal Azmi",
+  "platforms": [
+   "Mobile",
+   "PC",
+   "Web"
+  ],
+  "play": "https://detektifbaharu.pages.dev/",
+  "excerpt": "Main DETEKTIF SHADOW OF THE TRUTH, game asah otak buatan Malaysia oleh Akhmal Azmi untuk HP, PC, dan browser.",
+  "image": "/lg/detektif-shadow-of-the-truth.webp",
+  "shots": [],
+  "addedAt": "2026-10-20T08:48:24.475Z"
+ },
+ {
+  "slug": "cik-matcha-run",
+  "name": "Cik Matcha Run!",
+  "category": "Platformer",
+  "developer": "Aurell (Threads: @matcha.rell)",
+  "platforms": [
+   "Web"
+  ],
+  "play": "https://cikmatcharun.netlify.app/",
+  "excerpt": "Main Cik Matcha Run!, game platformer buatan Malaysia oleh Aurell (Threads: @matcha.rell) untuk browser.",
+  "image": "/lg/cik-matcha-run.webp",
+  "shots": [],
+  "addedAt": "2026-10-20T01:17:46.672Z"
+ },
+ {
+  "slug": "trainrun",
+  "name": "TrainRun",
+  "category": "Simulasi",
+  "developer": "Ben.devmax",
+  "platforms": [
+   "Mobile",
+   "PC",
+   "Web"
+  ],
+  "play": "https://trainrun.app/",
+  "excerpt": "Main TrainRun, game simulasi buatan Malaysia oleh Ben.devmax untuk HP, PC, dan browser.",
+  "image": "/lg/trainrun.webp",
+  "shots": [],
+  "addedAt": "2026-10-19T09:47:57.562Z"
+ },
+ {
+  "slug": "traffic-life-3d",
+  "name": "Traffic Life 3D",
+  "category": "Simulasi",
+  "developer": "Khuzaii",
+  "platforms": [
+   "Mobile",
+   "PC",
+   "Web"
+  ],
+  "play": "https://play.khuzaii.my/trafficlife/",
+  "excerpt": "Main Traffic Life 3D, game simulasi buatan Malaysia oleh Khuzaii untuk HP, PC, dan browser.",
+  "image": "/lg/traffic-life-3d.webp",
+  "shots": [],
+  "addedAt": "2026-10-19T09:39:09.901Z"
+ },
+ {
+  "slug": "farmasi-jona",
+  "name": "Farmasi Jona",
+  "category": "Edukasi",
+  "developer": "arief akmal",
+  "platforms": [
+   "Mobile",
+   "PC",
+   "Web"
+  ],
+  "play": "https://farmasijona.testariefakmal.workers.dev/",
+  "excerpt": "Main Farmasi Jona, game edukasi buatan Malaysia oleh arief akmal untuk HP, PC, dan browser.",
+  "image": "/lg/farmasi-jona.webp",
+  "shots": [],
+  "addedAt": "2026-10-19T09:24:11.768Z"
+ },
+ {
+  "slug": "surgeon-hero",
+  "name": "Surgeon Hero",
+  "category": "Edukasi",
+  "developer": "arief akmal",
+  "platforms": [
+   "Mobile",
+   "PC",
+   "Web"
+  ],
+  "play": "https://surgeonhero.ariefakmal265.workers.dev/",
+  "excerpt": "Main Surgeon Hero, game edukasi buatan Malaysia oleh arief akmal untuk HP, PC, dan browser.",
+  "image": "/lg/surgeon-hero.webp",
+  "shots": [],
+  "addedAt": "2026-10-19T09:14:10.971Z"
+ },
+ {
+  "slug": "carat-counter",
+  "name": "Carat Counter",
+  "category": "Edukasi",
+  "developer": "UNIVA",
+  "platforms": [
+   "Mobile",
+   "Web"
+  ],
+  "play": "https://univa.my/caratcounter/",
+  "excerpt": "Main Carat Counter, game edukasi buatan Malaysia oleh UNIVA untuk HP dan browser.",
+  "image": "/lg/carat-counter.webp",
+  "shots": [],
+  "addedAt": "2026-10-19T09:07:11.997Z"
+ },
+ {
+  "slug": "budak-penyiaran",
+  "name": "Budak Penyiaran",
+  "category": "Simulasi",
+  "developer": "Ayie Studio",
+  "platforms": [
+   "Web"
+  ],
+  "play": "https://budak-penyiaran-tv-malaysia.pages.dev/",
+  "excerpt": "Main Budak Penyiaran, game simulasi buatan Malaysia oleh Ayie Studio untuk browser.",
+  "image": "/lg/budak-penyiaran.webp",
+  "shots": [],
+  "addedAt": "2026-10-18T05:01:44.991Z"
+ },
+ {
+  "slug": "bit-junkyard",
+  "name": "Bit JunkYard",
+  "category": "Tycoon",
+  "developer": "DuaBit Studio",
+  "platforms": [
+   "Mobile",
+   "PC",
+   "Web"
+  ],
+  "play": "https://duabitstudio.com/play/bitjunkyard/",
+  "excerpt": "Main Bit JunkYard, game tycoon buatan Malaysia oleh DuaBit Studio untuk HP, PC, dan browser.",
+  "image": "/lg/bit-junkyard.webp",
+  "shots": [],
+  "addedAt": "2026-10-17T15:39:51.719Z"
+ },
+ {
+  "slug": "dentist-hero",
+  "name": "Dentist Hero",
+  "category": "Edukasi",
+  "developer": "arief akmal",
+  "platforms": [
+   "Mobile",
+   "PC",
+   "Web"
+  ],
+  "play": "https://dentisthero.ariefakmal265.workers.dev/",
+  "excerpt": "Main Dentist Hero, game edukasi buatan Malaysia oleh arief akmal untuk HP, PC, dan browser.",
+  "image": "/lg/dentist-hero.webp",
+  "shots": [],
+  "addedAt": "2026-10-17T15:09:41.212Z"
+ },
+ {
+  "slug": "last-shift",
+  "name": "Last Shift",
+  "category": "Horor",
+  "developer": "DuaBit Studio",
+  "platforms": [
+   "Mobile",
+   "PC",
+   "Web"
+  ],
+  "play": "https://duabitstudio.com/play/lastshift",
+  "excerpt": "Main Last Shift, game horor buatan Malaysia oleh DuaBit Studio untuk HP, PC, dan browser.",
+  "image": "/lg/last-shift.webp",
+  "shots": [],
+  "addedAt": "2026-10-15T12:38:14.376Z"
+ },
+ {
+  "slug": "my-little-island",
+  "name": "My Little Island",
+  "category": "Kasual",
+  "developer": "Amirul",
+  "platforms": [
+   "Mobile",
+   "PC",
+   "Web"
+  ],
+  "play": "https://mylittleisland.merakistore.app/",
+  "excerpt": "Main My Little Island, game kasual buatan Malaysia oleh Amirul untuk HP, PC, dan browser.",
+  "image": "/lg/my-little-island.webp",
+  "shots": [],
+  "addedAt": "2026-10-10T01:33:32.091Z"
+ },
+ {
+  "slug": "tommytrace",
+  "name": "TommyTrace",
+  "category": "Edukasi",
+  "developer": "TommyStrats",
+  "platforms": [
+   "Mobile",
+   "PC",
+   "Web"
+  ],
+  "play": "https://tommytrace.com/",
+  "excerpt": "Main TommyTrace, game edukasi buatan Malaysia oleh TommyStrats untuk HP, PC, dan browser.",
+  "image": "/lg/tommytrace.webp",
+  "shots": [],
+  "addedAt": "2026-10-09T22:45:57.248Z"
+ },
+ {
+  "slug": "jeli",
+  "name": "Jeli",
+  "category": "Kasual",
+  "developer": "Zozozo",
+  "platforms": [
+   "Mobile",
+   "PC",
+   "Web"
+  ],
+  "play": "https://jeli.zozozo.xyz/",
+  "excerpt": "Main Jeli, game kasual buatan Malaysia oleh Zozozo untuk HP, PC, dan browser.",
+  "image": "/lg/jeli.webp",
+  "shots": [],
+  "addedAt": "2026-10-09T15:49:52.133Z"
+ },
+ {
+  "slug": "hr-life",
+  "name": "HR Life",
+  "category": "Simulasi",
+  "developer": "Thvndernun",
+  "platforms": [
+   "Web"
+  ],
+  "play": "https://funhr.netlify.app/",
+  "excerpt": "Main HR Life, game simulasi buatan Malaysia oleh Thvndernun untuk browser.",
+  "image": "/lg/hr-life.webp",
+  "shots": [],
+  "addedAt": "2026-10-09T15:23:05.735Z"
+ },
+ {
+  "slug": "kaunterlah",
+  "name": "KaunterLah",
+  "category": "Simulasi",
+  "developer": "DuaBit Studio",
+  "platforms": [
+   "Mobile",
+   "PC",
+   "Web"
+  ],
+  "play": "https://kaunterlah.com/",
+  "excerpt": "Main KaunterLah, game simulasi buatan Malaysia oleh DuaBit Studio untuk HP, PC, dan browser.",
+  "image": "/lg/kaunterlah.webp",
+  "shots": [
+   "/lg/kaunterlah-1.webp",
+   "/lg/kaunterlah-2.webp",
+   "/lg/kaunterlah-3.webp"
+  ],
+  "addedAt": "2026-10-09T14:12:54.845Z"
+ },
+ {
+  "slug": "luukis",
+  "name": "Luukis",
+  "category": "Kasual",
+  "developer": "Rekakod",
+  "platforms": [
+   "Web"
+  ],
+  "play": "https://luukis.com/",
+  "excerpt": "Main Luukis, game kasual buatan Malaysia oleh Rekakod untuk browser.",
+  "image": "/lg/luukis.webp",
+  "shots": [],
+  "addedAt": "2026-10-08T20:30:16.037Z"
+ },
+ {
+  "slug": "wardrun",
+  "name": "WardRun",
+  "category": "Simulasi",
+  "developer": "Ben.devmax",
+  "platforms": [
+   "Mobile",
+   "PC",
+   "Web"
+  ],
+  "play": "https://wardrun.app/",
+  "excerpt": "Main WardRun, game simulasi buatan Malaysia oleh Ben.devmax untuk HP, PC, dan browser.",
+  "image": "/lg/wardrun.webp",
+  "shots": [],
+  "addedAt": "2026-10-08T14:30:58.443Z"
+ },
+ {
+  "slug": "case-zero",
+  "name": "Case Zero",
+  "category": "Strategi",
+  "developer": "Thvndernun",
+  "platforms": [
+   "Web"
+  ],
+  "play": "https://www.casezero.website/",
+  "excerpt": "Main Case Zero, game strategi buatan Malaysia oleh Thvndernun untuk browser.",
+  "image": "/lg/case-zero.webp",
+  "shots": [],
+  "addedAt": "2026-10-08T13:37:15.652Z"
+ },
+ {
+  "slug": "institute-of-merapu",
+  "name": "Institute of Merapu",
+  "category": "RPG",
+  "developer": "Gohead Gaucho",
+  "platforms": [
+   "Mobile",
+   "PC",
+   "Web"
+  ],
+  "play": "https://merapu.app/",
+  "excerpt": "Main Institute of Merapu, game RPG buatan Malaysia oleh Gohead Gaucho untuk HP, PC, dan browser.",
+  "image": "/lg/institute-of-merapu.webp",
+  "shots": [],
+  "addedAt": "2026-10-08T07:20:55.677Z"
+ },
+ {
+  "slug": "the-twilight-shadow-warrior-pendekar-bayang-senja",
+  "name": "The Twilight Shadow Warrior (Pendekar Bayang Senja)",
+  "category": "RPG",
+  "developer": "S.Bahrin",
+  "platforms": [
+   "Mobile"
+  ],
+  "play": "https://play.google.com/store/apps/details?id=my.sbahrin.bayangsenja",
+  "excerpt": "Main The Twilight Shadow Warrior (Pendekar Bayang Senja), game RPG buatan Malaysia oleh S.Bahrin untuk HP.",
+  "image": "/lg/the-twilight-shadow-warrior-pendekar-bayang-senja.webp",
+  "shots": [],
+  "addedAt": "2026-10-07T23:36:50.085Z"
+ },
+ {
+  "slug": "fotografer-kalit",
+  "name": "Fotografer Kalit",
+  "category": "Simulasi",
+  "developer": "Tira Zulkifli",
+  "platforms": [
+   "Mobile",
+   "Web"
+  ],
+  "play": "https://fotograferkalut.tiraz.workers.dev/",
+  "excerpt": "Main Fotografer Kalit, game simulasi buatan Malaysia oleh Tira Zulkifli untuk HP dan browser.",
+  "image": "/lg/fotografer-kalit.webp",
+  "shots": [],
+  "addedAt": "2026-10-07T15:25:17.832Z"
+ },
+ {
+  "slug": "matrider",
+  "name": "MatRider",
+  "category": "Petualangan",
+  "developer": "DuaBit Studio",
+  "platforms": [
+   "Mobile",
+   "PC",
+   "Web"
+  ],
+  "play": "https://duabitstudio.com/play/matrider/",
+  "excerpt": "Main MatRider, game petualangan buatan Malaysia oleh DuaBit Studio untuk HP, PC, dan browser.",
+  "image": "/lg/matrider.webp",
+  "shots": [],
+  "addedAt": "2026-10-07T14:33:45.437Z"
+ },
+ {
+  "slug": "mossbell",
+  "name": "MossBell",
+  "category": "Santai",
+  "developer": "DuaBit Studio",
+  "platforms": [
+   "Mobile",
+   "PC",
+   "Web"
+  ],
+  "play": "https://duabitstudio.com/play/mossbell/",
+  "excerpt": "Main MossBell, game santai buatan Malaysia oleh DuaBit Studio untuk HP, PC, dan browser.",
+  "image": "/lg/mossbell.webp",
+  "shots": [],
+  "addedAt": "2026-10-07T13:28:34.140Z"
+ }
+]
