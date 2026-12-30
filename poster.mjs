@@ -39,17 +39,21 @@ export default ({ e, L, t, cfg, conf, games, articles, gameUrl, catUrl, catCount
 <div class="ctl"><span class="dots">${gs.map((g, n) => `<button data-go="${n}" aria-label="${e(g.name)}"${n ? '' : ' aria-current="true"'}></button>`).join('')}</span><button id="pause" aria-label="Jeda" aria-pressed="false"></button><span class="num"><b>01</b> / ${String(gs.length).padStart(2, '0')}</span><button class="circle" data-turn="-1" aria-label="Sebelumnya">${i('left')}</button><button class="circle" data-turn="1" aria-label="Berikutnya">${i('right')}</button></div></section>`;
   };
 
+  // Game có nhiều người vào đứng trước, phần còn lại giữ thứ tự mới nhất.
+  const rank = new Map(conf.populer.map((s, n) => [s, n]));
+  const ramai = [...games].sort((a, b) => (rank.get(a.slug) ?? 1e6) - (rank.get(b.slug) ?? 1e6));
+
   const home = () => {
     const genres = Object.entries(catCount).sort((a, b) => b[1] - a[1]);
     const cover = new Set();
     const makers = Object.entries(Object.groupBy(games.filter((g) => g.developer && g.k), (g) => g.developer)).filter(([, gs]) => gs.length > 2).sort((a, b) => b[1].length - a[1].length).slice(0, 10);
-    const inside = games.filter((g) => g.shotUrls?.length > 2 && g.landscape).slice(0, 4);
+    const inside = ramai.filter((g) => g.shotUrls?.length > 2 && g.landscape).slice(0, 4);
     return `<h1 class="vh">${L.hero}</h1>${hero()}
 <section class="wrap" id="recent" hidden>${head('clock', L.recent)}<ul class="shelf"></ul></section>
-<section class="wrap">${head('flame', 'Main langsung di sini', steps)}<ul class="shelf top">${games.filter((g) => g.embed && !conf.pilihan.includes(g.slug)).slice(0, 10).map(tile).join('')}</ul></section>
-<section class="wrap">${head('clock', 'Baru ditambahkan', `<a href="/?s=baru#game">Semua</a>${steps}`)}<ul class="shelf">${list(games.filter((g) => !g.embed).slice(0, 14))}</ul></section>
+<section class="wrap">${head('flame', 'Paling banyak dimainkan', steps)}<ul class="shelf top">${ramai.slice(0, 12).map(tile).join('')}</ul></section>
+<section class="wrap">${head('clock', 'Baru ditambahkan', `<a href="/?s=baru#game">Semua</a>${steps}`)}<ul class="shelf">${list(games.slice(0, 14))}</ul></section>
 <section class="wrap">${head('grid', 'Jelajahi genre', '<a href="#game" id="allgenre">Semua genre</a>')}<ul class="genres">${genres.slice(0, 8).map(([c, n], k) => {
-    const g = games.find((x) => x.category === c && x.k && !cover.has(x.slug));
+    const g = ramai.find((x) => x.category === c && x.k && !cover.has(x.slug));
     cover.add(g?.slug);
     return `<li><a href="${catUrl(c)}" style="--c:${[12, 226, 92, 34, 338, 168, 262, 204][k]}">${g ? `<img src="${e(g.k)}" alt="" loading="lazy" decoding="async">` : ''}<strong>${e(c)}</strong><small>${n} game</small>${i('out')}</a></li>`;
   }).join('')}</ul></section>
@@ -57,7 +61,7 @@ ${inside.length ? `<section class="wrap" id="inside">${inside.map((g, n) => `<ar
 ${makers.length ? `<section class="wrap">${head('user', 'Kenali pembuatnya', steps)}<ul class="shelf makers">${makers.map(([d, gs]) => `<li><a href="/?q=${encodeURIComponent(d)}" data-q="${e(d)}"><span class="fan">${gs.slice(0, 3).map((g) => `<img src="${e(g.k)}" alt="" loading="lazy" decoding="async">`).join('')}</span><strong>${e(d)}</strong><small>${gs.length} game</small></a></li>`).join('')}</ul></section>` : ''}
 <section class="wrap" id="game">${head('pad', `<span id="kt">${L.allGames}</span> <mark id="jml" aria-live="polite">${games.length}</mark>`, `<button class="link" data-acak>${i('mix')}Pilihkan untuk saya</button>`)}
 <div class="bar2"><div class="seg" role="group" aria-label="Platform"><button data-p="" aria-pressed="true">${L.all}</button>${['Mobile', 'PC', 'Web', 'Roblox'].map((p) => `<button data-p="${p}" aria-pressed="false">${i(p)}${label[p]}</button>`).join('')}<button data-p="simpan" aria-pressed="false">${i('heart')}Disimpan</button></div><div class="sel"><select id="genre" aria-label="${L.category}"><option value="">Semua genre</option>${genres.map(([c, n]) => `<option value="${e(c)}">${e(c)} (${n})</option>`).join('')}</select><select id="urut" aria-label="Urutkan"><option value="">Disarankan</option><option value="baru">Terbaru</option><option value="az">Nama A–Z</option></select></div></div>
-<ul class="wall short" id="katalog">${list(games)}</ul><button class="more" id="semua">${t(L.more, { n: games.length })}</button><p id="kosong" hidden></p></section>
+<ul class="wall short" id="katalog">${list(ramai)}</ul><button class="more" id="semua">${t(L.more, { n: games.length })}</button><p id="kosong" hidden></p></section>
 <section class="wrap">${head('read', L.latest, `<a href="${L.article}">${L.allArticles}</a>`)}<ul class="posts">${articles.slice(0, 4).map(post).join('')}</ul></section>${S ? `
 <section class="wrap prose"><h2>${S.introTitle}</h2>${S.intro.map((p) => `<p>${e(t(p, { n: games.length }))}</p>`).join('')}<ul class="links">${hubLinks(hubs)}</ul>${S.faq.map(([q, x]) => `<h3>${e(q)}</h3><p>${e(x)}</p>`).join('')}</section>` : ''}`;
   };
@@ -67,7 +71,7 @@ ${makers.length ? `<section class="wrap">${head('user', 'Kenali pembuatnya', ste
   const game = (g, { crumb, stage, reads, guide }) => {
     const mine = g.developer ? games.filter((x) => x !== g && x.developer === g.developer).slice(0, 12) : [];
     const same = games.filter((x) => x !== g && x.category === g.category && !mine.includes(x)).slice(0, 12);
-    const host = g.play ? new URL(g.play).host.replace(/^www\./, '') : '';
+    const host = g.play && !g.dalam ? new URL(g.play).host.replace(/^www\./, '') : '';
     const info = `<div class="det">${g.embed ? '' : `<div class="big-art">${art(g, true, `Sampul game ${g.name}`)}</div>`}<div><p class="kick">${e(g.category)}</p><h1>${e(g.name)}</h1>${g.developer ? `<p class="dev">${i('user')}<a href="/?q=${encodeURIComponent(g.developer)}#game">${e(g.developer)}</a></p>` : ''}<p class="tags">${platforms(g).map((p) => `<span>${i(p)}${label[p] ?? e(p)}</span>`).join('')}</p><div class="do">${g.embed ? '' : g.play ? play(g) : ''}${heart(g)}<button class="heart" data-share aria-label="Bagikan">${i('share')}</button></div>${host ? `<p class="host"><a data-play href="${e(g.play)}" target="_blank" rel="noopener">${i('out')}${e(host)}</a></p>` : ''}</div></div>`;
     return `<div class="wrap gp">${crumb}${g.embed ? stage : ''}${info}
 <div class="info">${g.excerpt ? `<p>${e(g.excerpt)}</p>` : ''}${g.about ? g.about.split('\n\n').map((p) => `<p>${e(p)}</p>`).join('') : ''}${g.how ? `<h2>${L.how}</h2><ol>${g.how.map((s) => `<li>${e(s)}</li>`).join('')}</ol>` : ''}${guide ? `<p class="pandu"><a href="${L.article}${guide.slug}/">${i('read')}<span>${e(guide.title)}</span></a></p>` : ''}${hubs.some((x) => x.games.includes(g)) ? `<ul class="links">${hubLinks(hubs.filter((x) => x.games.includes(g)))}</ul>` : ''}</div>

@@ -1,5 +1,72 @@
 [
  {
+  "game": "ronda-sabah",
+  "title": "Ronda Sabah: Panduan Game Balapan Online dengan 23 Kendaraan",
+  "date": "2026-12-30T08:46:04.853Z",
+  "excerpt": "Panduan Ronda Sabah versi 1.1: 23 kendaraan dari Myvi sampai ekskavator, kontrol HP dan PC, cara isi bensin, mode naga, dan tempat yang bisa dikunjungi.",
+  "body": [
+   "Ronda Sabah adalah game mengemudi 3D di browser yang memakai peta jalan asli Kota Kinabalu dan Sandakan di Sabah, Malaysia. Kamu bebas berkeliling dengan mobil, motor, bus, truk, atau alat berat. Bosan di jalan? Ganti jadi naga dan terbang di atas kotanya.",
+   "Di sini game ini masuk kategori balapan, tetapi isinya lebih dekat ke jelajah bebas. Tidak ada garis finis yang harus dikejar, jadi kamu menentukan sendiri mau ke mana.",
+   "## Yang baru di versi 1.1",
+   "Versi 1.1 terbit pada Desember 2026 dan menambah cukup banyak hal:",
+   "1. Motor, bus, truk, dan alat berat. Lengan backhoe dan ekskavatornya bisa digerakkan.",
+   "2. Lobi baru untuk memilih kendaraan dan warna, ditambah panduan main dalam tiga gambar.",
+   "3. Tempat baru di Sandakan seperti Taman Sandakan, Ujana Elopura, dan Sandakan Central, serta KK Sentral di Kota Kinabalu.",
+   "4. Tangki bensin yang harus diisi, lampu sein, dan pilihan jalan macet.",
+   "## Daftar 23 kendaraan",
+   "### Mobil",
+   "Ada 13 pilihan: Perodua Myvi, Myvi KING, Bezza, dan Ativa; Proton X50 dan Iswara; Honda City, HR-V, dan Civic Polis; Toyota Vios dan Hilux; Ford Ranger; serta Hyundai Tucson.",
+   "### Motor, bus, dan truk",
+   "Motornya Yamaha Y15ZR. Untuk bus ada Toyota Coaster, Sida, dan Tung Ma. Truknya Mitsubishi Fuso, Hino 500, dan Isuzu Tipper.",
+   "### Alat berat",
+   "JCB Backhoe, ekskavator Hitachi (di game disebut Jengkaut), dan mesin gilas Bomag. Di komputer, gerakkan lengannya dengan Q dan E, ganti bagian dengan X, dan pakai Z supaya alat bekerja sendiri.",
+   "Lobi menampilkan kecepatan, akselerasi, dan cengkeraman tiap kendaraan. Perodua Myvi, misalnya, tertulis 150 km/jam. Untuk percobaan pertama, mobil kecil lebih mudah dikendalikan di jalan kota daripada bus.",
+   "## Kontrol di komputer",
+   "W untuk gas, S untuk rem lalu mundur kalau terus ditahan, A dan D untuk belok. Spasi adalah rem tangan dan Shift untuk memacu mobil. C mengganti kamera, N mengganti kendaraan, Q dan E menyalakan sein, H klakson, dan R mengembalikan mobil ke jalan.",
+   "Ingat, Malaysia sama seperti Indonesia: kamu menyetir di sebelah kiri.",
+   "## Kontrol di HP",
+   "Miringkan HP ke posisi mendatar. Ibu jari kiri untuk belok, ibu jari kanan untuk gas. Tombol rem juga dipakai untuk mundur kalau terus ditahan. Seret layar untuk melihat sekeliling.",
+   "## Jangan sampai kehabisan bensin",
+   "Tangki hanya terisi sekitar seperempat saat kamu mulai, jadi cari pom bensin lebih dulu. Buka peta dengan B dan lihat tanda pompa hijau. Berhenti di bawah atap Petronas atau Petron tanpa menginjak gas, dan tangki terisi sendiri dalam beberapa detik.",
+   "Memacu mobil dengan Shift membuat bensin lebih cepat habis. Kalau terlanjur kosong, tekan R. Mobilmu akan dipindahkan ke pom terdekat.",
+   "## Tempat yang menarik dikunjungi",
+   "### Kota Kinabalu",
+   "Mulai dari bandara KKIA, Jalan Gaya, Sutera Harbour, atau Likas. Cari juga Bulatan Ikan Todak, bundaran dengan patung ikan todak biru di tepi laut, lalu Menara Tun Mustapha dan Suria Sabah.",
+   "### Sandakan",
+   "Lihat Menara Jam Sandakan, Tokong Puu Jih Shih, Hutan Sepilok, dan Bulatan Orang Utan.",
+   "### Malas menyetir jauh?",
+   "Letakkan pin di peta, lalu tekan G. Mobil berjalan sendiri ke tujuan, dan kendali kembali ke tanganmu begitu kamu menyentuh gas, rem, atau setir.",
+   "## Mode naga",
+   "Pilih Terbang naga di lobi, lalu tentukan Naga Merah atau Naga Lava. Arahkan dengan mouse atau tombol panah, W untuk lebih cepat, S untuk melambat, dan H untuk melayang di tempat.",
+   "Klik kiri menyemburkan api. Klik kanan melepaskan bola api yang mengejar sasaran setelah lingkarannya berubah merah. Musuhnya drone yang datang bergelombang: tiga pada gelombang pertama, lalu bertambah. Nyawamu pulih sedikit setiap gelombang baru. Mau santai menikmati pemandangan? Tekan X untuk mematikan musuh.",
+   "## Kalau terasa berat",
+   "Kunjungan pertama mengunduh sekitar 13 MB. Kalau gambarnya patah-patah, turunkan tingkat grafis lewat Tetapan atau tombol angka 0 sampai 9. Buka juga langsung di browser, bukan dari dalam aplikasi media sosial, karena di sana game lebih berat dan tidak bisa layar penuh.",
+   "Tombol L mengganti suasana siang, senja, malam, atau mengikuti waktu sebenarnya. Radio di mobil memakai T dan Y, menyiarkan stasiun sungguhan seperti Sabah FM dan Sandakan FM, dan butuh internet."
+  ],
+  "faq": [
+   {
+    "q": "Apakah Ronda Sabah gratis?",
+    "a": "Ya. Game ini gratis dan berjalan di browser tanpa instalasi."
+   },
+   {
+    "q": "Bisa dimainkan di HP?",
+    "a": "Bisa. Buka lewat browser HP dan miringkan layar ke posisi mendatar untuk menyetir."
+   },
+   {
+    "q": "Apakah Ronda Sabah punya mode balapan?",
+    "a": "Lobi versi 1.1 hanya menampilkan dua pilihan, yaitu menyetir dan terbang sebagai naga. Permainannya jelajah bebas, bukan lomba dengan garis finis."
+   },
+   {
+    "q": "Bagaimana cara mengisi bensin?",
+    "a": "Cari tanda pompa hijau di peta, lalu berhenti di bawah atap Petronas atau Petron. Kalau sudah kosong, tekan R untuk dipindahkan ke pom terdekat."
+   },
+   {
+    "q": "Bagaimana cara jadi naga?",
+    "a": "Pilih Terbang naga di lobi, lalu pilih Naga Merah atau Naga Lava."
+   }
+  ]
+ },
+ {
   "game": "slice-that-fish",
   "title": "Cara Main Iris Ikan Itu!: Trik Tiap Ikan dan Mode Bertahan",
   "date": "2026-12-30T08:01:10.815Z",
@@ -843,41 +910,6 @@
    {
     "q": "Di mana Pengarah IPT bisa dimainkan?",
     "a": "Game ini dibuka lewat browser di situs resminya, pengarahipt.pages.dev."
-   }
-  ]
- },
- {
-  "game": "ronda-sabah",
-  "title": "Cara Main Ronda Sabah: Menyetir atau Terbang Jadi Naga",
-  "date": "2026-12-29T02:56:55.164Z",
-  "excerpt": "Panduan Ronda Sabah, game dunia terbuka 3D di Kota Kinabalu dan Sandakan. Lihat kontrol mobil, mode naga, peta, dan mengemudi otomatis.",
-  "body": [
-   "Ronda Sabah adalah game dunia terbuka 3D yang mengajakmu berkeliling Kota Kinabalu dan Sandakan di Sabah, Malaysia. Kamu bisa menyusuri jalannya dengan mobil atau melihat kota dari atas sebagai naga penyembur api.",
-   "Jalannya mengikuti data peta OpenStreetMap, jadi rutenya mengacu pada jalan yang benar-benar ada. Lokasi yang muncul antara lain Jalan Gaya, bandara KKIA, Sutera Harbour, Likas, dan Bulatan Ikan Todak di Sandakan. Tinggi sebagian besar bangunannya berupa perkiraan.",
-   "## Kontrol saat membawa mobil",
-   "Di komputer, W untuk gas dan S untuk rem lalu mundur. A dan D membelokkan setir, Spasi untuk rem tangan, dan Shift ditahan untuk memacu mobil. Tekan C untuk mengganti kamera, N untuk mengganti mobil, dan R kalau mobil perlu dikembalikan ke jalan.",
-   "Di HP, belok memakai ibu jari kiri, sedangkan gas dan rem ada di ibu jari kanan. Putar layar ke posisi mendatar sebelum mulai menyetir.",
-   "### Biarkan mobil jalan sendiri",
-   "Buka peta dengan B, cari lokasi, lalu letakkan pin. Tekan G dan mobil akan menuju pin itu secara otomatis. Begitu kamu menyentuh gas, rem, atau setir, kendali kembali ke tanganmu.",
-   "## Mode naga: api, bola api, dan musuh",
-   "Ada Naga Merah dan Naga Lava. Arahkan terbang dengan mouse atau tombol panah, atur kecepatan dengan W dan S, lalu tekan H untuk melayang di satu tempat. Klik kiri menyemburkan api, sedangkan klik kanan melepaskan bola api yang mengejar sasaran ketika lingkarannya merah.",
-   "Musuh bisa dimatikan atau dihidupkan dengan X. Kalau kamu cuma ingin menikmati pemandangan, matikan saja.",
-   "## Sebelum membuka game",
-   "Situsnya memberi tahu bahwa kunjungan pertama mengunduh sekitar 40 MB, jadi lebih baik memakai Wi-Fi. Suasana bisa diganti antara siang, senja, dan malam dengan tombol L, dan tingkat grafis bisa dipilih dengan angka 0 sampai 9.",
-   "Radio di mobil dioperasikan dengan T dan Y, tetapi membutuhkan internet. Tekan M saat menjadi naga untuk mematikan suara, dan Esc atau P untuk menjeda permainan."
-  ],
-  "faq": [
-   {
-    "q": "Apakah Ronda Sabah gratis?",
-    "a": "Ya. Situs resminya menyebut game ini gratis dan bisa dimainkan tanpa instalasi."
-   },
-   {
-    "q": "Bisa dimainkan di HP?",
-    "a": "Bisa di telepon atau komputer lewat browser. Di HP, posisi layar harus mendatar untuk menyetir."
-   },
-   {
-    "q": "Bagaimana cara jadi naga di Ronda Sabah?",
-    "a": "Pilih \"Terbang naga\" di layar awal, bukan \"Pandu kereta\". Setelah itu kamu bisa memilih Naga Merah atau Naga Lava."
    }
   ]
  },

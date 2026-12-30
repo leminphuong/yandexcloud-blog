@@ -68,10 +68,10 @@ const seoTw = {
   ],
 };
 
-// Giao diện poster của trang Indonesia. pilihan: game trong băng chuyền đầu trang; kanan: game có ảnh chia sẻ đặt logo bên trái.
+// Giao diện poster của trang Indonesia. populer: slug xếp theo số người vào (nhiều nhất trước), 5 game đầu lên băng chuyền; kanan: game có ảnh chia sẻ đặt logo bên trái.
 // tambahan: danh sách game Malaysia, cập nhật bằng node localgames.mjs.
 const posterId = {
-  pilihan: ['tumbuk-mochi-simulator-3d', 'ramuan-ajaib-simulator', 'takoyaki-abang-simulator-3d', 'lobster-simulator-3d', 'small-magic'],
+  populer: 'them/populer-id.json',
   kanan: ['tumbuk-mochi-simulator-3d', 'ramuan-ajaib-simulator', 'lobster-simulator-3d'],
   tambahan: 'them/localgames.json',
   blog: 'them/blog-id.json', // mỗi game một bài: { game, title, excerpt, body, faq, date }
@@ -79,7 +79,8 @@ const posterId = {
 
 // ganti: đổi link hay thông tin của game có sẵn trong lapakgim, theo slug.
 const gantiId = {
-  'loket-2': { play: 'https://loket-2-indo.balancedtuna20.chatgpt.site/', developer: 'Syech Pranata' },
+  'loket-2': { play: 'https://loket-2-indo.balancedtuna20.chatgpt.site/', embed: 'https://loket-2-indo.balancedtuna20.chatgpt.site/', developer: 'Syech Pranata' },
+  'ronda-sabah': { shots: ['/anh/ronda-sabah-1.webp', '/anh/ronda-sabah-2.webp', '/anh/ronda-sabah-3.webp'] },
 };
 
 export default {

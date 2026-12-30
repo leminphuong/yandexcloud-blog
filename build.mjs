@@ -52,11 +52,17 @@ async function build(site) {
     else games[g] = { ...games[g], ...moi };
   }
   const gameUrl = (g) => `/game/${g.slug}/`;
-  const P = cfg.poster; // giao diện poster, khai báo ở config.mjs
+  let P = cfg.poster; // giao diện poster, khai báo ở config.mjs
+  if (P) {
+    const populer = JSON.parse(await readFile(P.populer, 'utf8')).filter((s) => games.some((g) => g.slug === s));
+    P = { ...P, populer, pilihan: populer.slice(0, 5) };
+    // Bản chơi riêng trên chatgpt.site: mọi nút đều mở game ngay trong trang, không sang tab mới.
+    for (const g of games) g.dalam = !!g.embed && /\.chatgpt\.site$/.test(new URL(g.embed).host);
+  }
   if (P?.blog && existsSync(P.blog)) {
     for (const b of JSON.parse(await readFile(P.blog, 'utf8'))) {
       const g = games.find((x) => x.slug === b.game);
-      if (g) ownPosts.push({ ...b, slug: `cara-main-${g.slug}`, image: g.image, links: [{ text: `Halaman ${g.name}`, url: gameUrl(g) }, ...(g.play ? [{ text: `${/\.chatgpt\.site$/.test(new URL(g.play).host) ? 'Main' : 'Situs resmi'} ${g.name}`, url: g.play }] : [])] });
+      if (g) ownPosts.push({ ...b, slug: `cara-main-${g.slug}`, image: g.image, links: [{ text: `Halaman ${g.name}`, url: gameUrl(g) }, ...(g.dalam ? [{ text: `Main ${g.name}`, url: `${gameUrl(g)}#main` }] : g.play ? [{ text: `Situs resmi ${g.name}`, url: g.play }] : [])] });
     }
   }
   const basePosts = [...ownPosts, ...posts.filter((a) => !ownPosts.some((o) => o.slug === a.slug))];
@@ -285,7 +291,7 @@ ${view ? view.tabs(cur) : `<nav class="tabs" aria-label="${L.nav}">${tab('/', 'h
   const stage = (g) => {
     const art = `${g.m ? ` style="--p:url('${e(g.m)}')"` : ''}>${cover(g.slug, g.name, g.m, true, S && t(S.coverAlt, g))}`;
     if (!g.embed) return g.play ? `<div class="stage"><div class="poster"${art}<a class="btn big" data-play href="${e(g.play)}" ${out_}>${L.play}</a><p>${t(L.opens, { host: e(new URL(g.play).host) })}${g.note ? `<br><strong>${e(g.note)}</strong>` : ''}</p></div></div>` : `<div class="stage"><div class="poster"${art}</div></div>`;
-    return `<div class="stage frame"><div class="poster"${art}<a class="btn big" id="main" href="${e(g.play)}" ${out_}>${L.play}</a></div><iframe id="play" hidden data-src="${e(g.embed)}" title="${e(g.name)}" allow="autoplay; fullscreen; gamepad; screen-wake-lock${g.camera ? '; camera' : ''}" allowfullscreen></iframe><div class="under"><strong>${e(g.name)}</strong><button class="btn" id="full" hidden data-x="${L.exit}">${L.full}</button></div></div>`;
+    return `<div class="stage frame"><div class="poster"${art}<a class="btn big" id="main" href="${e(g.play)}"${g.dalam ? '' : ` ${out_}`}>${L.play}</a></div><iframe id="play" hidden data-src="${e(g.embed)}" title="${e(g.name)}" allow="autoplay; fullscreen; gamepad; screen-wake-lock${g.camera ? '; camera' : ''}" allowfullscreen></iframe><div class="under"><strong>${e(g.name)}</strong><button class="btn" id="full" hidden data-x="${L.exit}">${L.full}</button></div></div>`;
   };
   for (const g of games) {
     for (const u of [g.play, g.embed]) if (u && !/^https:\/\//.test(u)) throw new Error(`${site}: link game phải là https: ${g.slug}`);
