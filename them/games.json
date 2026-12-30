@@ -1,6 +1,36 @@
 {
  "id": [
   {
+   "slug": "uphill",
+   "name": "Uphill: Simulator Naik Gunung",
+   "category": "Simulasi",
+   "developer": "Lawustudio",
+   "platforms": [
+    "Mobile",
+    "PC",
+    "Web"
+   ],
+   "play": "https://uphill.id/",
+   "excerpt": "Main Uphill, simulator naik gunung 3D di browser. Daki 13 gunung dari Andong sampai Everest, sendiri atau bareng teman, lalu selfie di puncak. Gratis.",
+   "about": "Uphill adalah game mendaki gunung 3D buatan Lawustudio. Kamu mengemas ransel, berjalan dari gerbang, berkemah semalam, lalu naik ke puncak sebelum matahari terbit.\n\nBentuk gunungnya memakai data satelit dan jalurnya memakai peta OpenStreetMap, dengan ukuran yang dikecilkan. Kamu bisa ditemani Bagas dan Nisa, atau mendaki bareng teman dalam rombongan sampai empat orang.",
+   "how": [
+    "Pilih gunung, lalu kemas ransel. Air, makanan, jaket, dan senter paling sering terpakai.",
+    "Di HP, geser jempol kiri untuk jalan dan jempol kanan untuk menoleh. Di laptop, pakai WASD dan tahan klik untuk menoleh.",
+    "Tekan Otomatis atau tombol Q supaya pendakimu berjalan sendiri mengikuti jalur.",
+    "Dekati orang, mata air, atau tempat kemah, lalu tekan tombol tangan atau E.",
+    "Minum saat haus, makan saat lapar, pakai jaket saat dingin, dan duduk kalau napas habis.",
+    "Dirikan tenda, tidur, lalu bangun sebelum subuh untuk naik ke puncak dan berfoto."
+   ],
+   "image": "/anh/uphill.webp",
+   "og": "/anh/uphill.jpg",
+   "shots": [
+    "/anh/uphill-1.webp",
+    "/anh/uphill-2.webp",
+    "/anh/uphill-3.webp"
+   ],
+   "addedAt": "2026-12-30T06:38:39.540Z"
+  },
+  {
    "slug": "ramuan-ajaib-simulator",
    "name": "Ramuan Ajaib Simulator",
    "category": "Simulasi",

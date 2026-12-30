@@ -1,5 +1,57 @@
 [
  {
+  "game": "uphill",
+  "title": "Uphill: Simulator Naik Gunung, Panduan 13 Gunung",
+  "date": "2026-12-30T06:38:39.540Z",
+  "excerpt": "Panduan Uphill: Simulator Naik Gunung. Bandingkan 13 gunung, cek jalur yang punya mata air, isi ransel, kontrol HP dan laptop, serta cara mendaki bareng.",
+  "body": [
+   "Uphill adalah simulator naik gunung 3D buatan Lawustudio yang berjalan langsung di browser. Kamu mulai dari gerbang, berkemah semalam, lalu mengejar matahari terbit di puncak. Panduan ini membantu memilih gunung pertama dan menyiapkan bekalnya.",
+   "## Pilih gunung dari durasinya",
+   "Bentuk gunung dibuat dari data satelit dan jalurnya dari OpenStreetMap, tetapi ukurannya dikecilkan. Karena itu, sebagian besar pendakian selesai dalam 8 sampai 15 menit.",
+   "### Untuk pendakian pertama",
+   "Mulai dari Andong, 1.726 mdpl, yang butuh sekitar 8 menit. Sesudah itu coba Prau, sekitar 9 menit, dengan bukit rumput yang bergelombang dan pemandangan Sindoro serta Sumbing.",
+   "### Untuk jalur menengah",
+   "Merbabu, Lawu, dan Sindoro masing-masing sekitar 11 menit. Merbabu punya sabana luas, Lawu hampir seluruhnya tangga batu, dan Sindoro dimulai dari ladang tembakau. Slamet dan Bromo sekitar 12 menit.",
+   "### Untuk perjalanan yang lebih panjang",
+   "Kerinci sekitar 14 menit. Semeru, Rinjani, dan Fuji sekitar 15 menit. Semeru melewati Ranu Kumbolo, padang bunga ungu, dan pasir yang merosot menjelang Mahameru. Everest paling lama, sekitar 60 menit, dan tabung oksigen mulai dipakai dari South Col.",
+   "### Arjuno berbeda sendiri",
+   "Arjuno adalah gunung horor. Kamu naik sendirian pada malam hari, dan game memperingatkan soal kejutan mendadak, gambar berkedip, serta suara keras. Mode ini untuk usia 16 tahun ke atas. Lewati kalau kamu punya sakit jantung, epilepsi, sedang hamil, atau mudah panik.",
+   "## Cek mata air sebelum berangkat",
+   "Tidak semua jalur punya tempat isi ulang. Ini yang perlu diingat:",
+   "### Ada mata air",
+   "Di Andong, isi botol di Pos 3 Watu Wayang. Di Lawu, airnya ada di Sendang Drajat. Di Slamet, isi di Pos 5 sebelum bermalam. Di Semeru, isi di Kalimati sebelum gelap.",
+   "### Tidak ada mata air",
+   "Merbabu, Prau, dan Sindoro tidak punya mata air di jalurnya. Bawa air dari bawah dan minum sedikit demi sedikit. Kalau botol terlanjur kosong, buka ransel dan minta air ke Bagas.",
+   "## Jaga kondisi badan",
+   "Haus diatasi dengan minum, lapar dengan makan, dan dingin dengan jaket. Kalau garis Napas habis, lepas tombol jalan dan tunggu sampai naik lagi. Kalau mengantuk, tidur di tenda. Baju yang basah membuat badan cepat dingin, jadi pakai jas hujan begitu gerimis turun.",
+   "Bawa baterai cadangan untuk senter, karena perjalanan ke puncak sering dimulai saat masih gelap. Di pasir Semeru, jalan biasa saja dan jangan tekan Cepat.",
+   "## Kontrol di HP dan laptop",
+   "Di HP, jempol kiri untuk berjalan dan jempol kanan untuk menoleh. Tombol Otomatis membuat pendakimu mengikuti jalur sendiri.",
+   "Di laptop, pakai WASD atau tombol panah, dan tahan Shift untuk jalan cepat. Q menyalakan jalan otomatis, E untuk berinteraksi, R minum, B membuka ransel, C duduk, F senter, M peta, dan K kamera.",
+   "## Mendaki bareng sampai empat orang",
+   "Buat rombongan, lalu kirim link atau kode enam karakter ke teman. Kamu juga bisa memasang rombongan di papan umum supaya pemain lain bergabung. Mengobrol bebas dan memakai mikrofon hanya untuk pemain berusia 16 tahun ke atas. Yang lebih muda memakai kalimat siap pakai.",
+   "Uphill masih dalam masa coba, jadi isinya bisa berubah dan simpanan pendakian mungkin perlu diulang. Pembuatnya juga mengingatkan bahwa ini permainan, bukan panduan mendaki gunung sungguhan."
+  ],
+  "faq": [
+   {
+    "q": "Apakah Uphill gratis?",
+    "a": "Ya. Uphill gratis dan dibuka lewat browser di uphill.id, baik di HP maupun laptop."
+   },
+   {
+    "q": "Gunung apa yang cocok untuk pemula di Uphill?",
+    "a": "Gunung Andong. Durasinya sekitar 8 menit dan game sendiri menyebutnya cocok buat pertama kali."
+   },
+   {
+    "q": "Berapa orang yang bisa mendaki bareng?",
+    "a": "Satu rombongan berisi paling banyak empat orang. Kalau bermain sendiri, kamu ditemani Bagas dan Nisa, kecuali di Arjuno."
+   },
+   {
+    "q": "Apakah semua gunung di Uphill seram?",
+    "a": "Tidak. Mode horor hanya ada di Gunung Arjuno, dan peringatannya muncul sebelum kamu mulai."
+   }
+  ]
+ },
+ {
   "game": "ramuan-ajaib-simulator",
   "title": "Ramuan Ajaib Simulator: Isi 26 Resep dan Cara Dapat Bintang 5",
   "date": "2026-12-29T03:00:55.164Z",
