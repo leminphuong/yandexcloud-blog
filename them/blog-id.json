@@ -1521,19 +1521,27 @@
  },
  {
   "game": "puncak",
-  "title": "Puncak: Jelajah Nusantara, Mendaki Lawu, Prau, dan Merbabu",
+  "title": "Puncak: Jelajah Nusantara, Panduan 7 Gunung dan Jalurnya",
   "date": "2026-12-29T02:49:15.164Z",
-  "excerpt": "Panduan Puncak: Jelajah Nusantara, game mendaki gunung 3D. Simak pilihan jalur, cara menjaga tenaga dan suhu, serta mendaki bareng teman.",
+  "excerpt": "Panduan Puncak: Jelajah Nusantara, game mendaki gunung 3D. Bandingkan 7 gunung dari Prau sampai Rinjani, sumber air, bekal, dan cara mendaki bareng teman.",
   "body": [
    "Puncak: Jelajah Nusantara adalah game mendaki gunung 3D di jalur-jalur Indonesia. Kamu menyiapkan bekal, berjalan dari pos ke pos, mendirikan tenda, mencapai puncak, lalu harus turun lagi dengan selamat.",
    "Bagian pulang itu penting. Slogannya sendiri menyebut mendaki gunung Indonesia lalu kembali dengan selamat, sehingga puncak baru setengah dari perjalanan.",
-   "## Pilih gunung sesuai kemampuan",
+   "## Tujuh gunung, dari Santai sampai Menantang",
    "### Prau lewat Patak Banteng",
    "Jalur ini diberi tingkat Santai dengan perkiraan 20 sampai 30 menit. Kamu melewati tanjakan Cacingan sebelum tiba di Bukit Teletubbies, tempat melihat matahari terbit dengan latar Sindoro dan Sumbing.",
    "### Lawu lewat Cetho",
    "Tingkatnya Sedang, sekitar 45 sampai 60 menit. Rutenya melintasi hutan lumut, sabana Bulak Peperangan, dan warung Mbok Yem menuju Hargo Dumilah di 3.265 mdpl.",
    "### Merbabu lewat Selo",
    "Jalur ini berlabel Menantang dengan durasi 40 sampai 50 menit. Setelah Batu Tulis, medannya terbuka dan berangin. Gunung Merapi terlihat dari sabana sampai Puncak Kenteng Songo.",
+   "### Semeru lewat Ranu Pani",
+   "Tingkat Menantang, sekitar 50 sampai 65 menit. Kamu singgah di Danau Ranu Kumbolo, melewati Tanjakan Cinta dan Oro-oro Ombo, lalu bermalam di Kalimati. Isi penuh botol di Sumber Mani, karena di atasnya tidak ada air sampai Puncak Mahameru di 3.676 mdpl.",
+   "### Rinjani lewat Sembalun",
+   "Gunung tertinggi di game ini, 3.726 mdpl, dengan durasi 50 sampai 65 menit. Setelah sabana dan Bukit Penyesalan, kamu meniti punggungan pasir yang sempit di atas Segara Anak. Penuhi botol di Pelawangan sebelum menuju puncak.",
+   "### Raung lewat Kalibaru",
+   "Jalur terpanjang, 55 sampai 70 menit, dan tidak punya mata air sama sekali. Bawa semua air dari bawah. Di atas ada tebing yang dipanjat dengan tali dan punggungan sempit menuju Puncak Sejati, 3.344 mdpl. Saat terdengar angin datang, tunduk dan tunggu supaya tidak terdorong ke tepi.",
+   "### Agung lewat Besakih",
+   "Tanjakannya hampir tanpa jeda selama 50 sampai 60 menit. Jangan berlari di lereng lava, karena batunya mudah lepas dan kamu bisa ikut merosot. Puncak pertama yang terlihat adalah puncak semu. Puncak Agung yang sebenarnya ada di 3.142 mdpl.",
    "## Tiga hal yang harus dijaga",
    "Pantau Tenaga, Air, dan Hangat. Nasi bungkus memberi banyak tenaga tetapi basi setelah pukul 18.00. Mi instan dan kopi menghangatkan badan, tetapi membutuhkan kompor dan air. Isi botol ketika menemukan sumber air, karena tidak semua pos memilikinya.",
    "Kalau ragu di persimpangan, cari pita merah atau papan arah. Baju basah membuat badan cepat dingin, jadi ganti sebelum bermalam. Permainan juga mengingatkan pendaki untuk membawa turun sampah dan tidak memetik edelweiss.",
@@ -1549,6 +1557,10 @@
    {
     "q": "Gunung mana yang cocok untuk pemula?",
     "a": "Gunung Prau lewat Patak Banteng, karena jalurnya diberi tingkat Santai dan durasinya paling singkat."
+   },
+   {
+    "q": "Ada berapa gunung di Puncak: Jelajah Nusantara?",
+    "a": "Ada tujuh: Prau, Lawu, Merbabu, Semeru, Rinjani, Raung, dan Agung."
    },
    {
     "q": "Main Puncak: Jelajah Nusantara di mana?",
