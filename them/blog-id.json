@@ -7812,5 +7812,99 @@
     "a": "Game ini dirancang santai. Pesan di layarnya menyebut antaran bisa menunggu dan tidak perlu terburu-buru."
    }
   ]
+ },
+ {
+  "game": "bird-to-dragon-2048",
+  "title": "Cara Main Bird to Dragon 2048: Gerbang, Evolusi, Fever",
+  "date": "2026-12-30T15:09:45.306Z",
+  "excerpt": "Panduan Bird to Dragon 2048 3D: arti warna gerbang, urutan evolusi sampai Naga Dewa, cara menjaga kombo dan Fever, serta mode yang cocok untuk pemula.",
+  "body": [
+   "Bird to Dragon 2048 3D adalah 2048 yang dimainkan sambil terbang. Kamu mulai sebagai Anak Ayam bernilai 2, lalu menggandakan angka di setiap gerbang yang cocok. Sepuluh kali penggabungan sudah cukup untuk sampai ke 2048.",
+   "## Arti warna gerbang",
+   "Lihat warnanya dulu, baru angkanya. Dari jauh, warna lebih cepat terbaca.",
+   "### Gerbang yang dicari",
+   "Hijau berisi angkamu sendiri, jadi nilaimu naik dua kali lipat. Kuning ×2 juga menggandakan, sedangkan oranye ×4 melipatkannya empat kali. Biru memberi perisai, dan kamu bisa menyimpan sampai dua. Mahkota emas menggandakan nilai dan memberi wujud kerajaan selama 12 detik.",
+   "### Gerbang yang dihindari",
+   "Merah berisi angka lebih kecil dan menurunkan nilaimu ke angka itu. Merah tua ÷2 memotong nilaimu jadi setengah. Hitam bergambar tengkorak mengakhiri permainan. Ketiganya bisa ditahan dengan perisai.",
+   "### Gerbang ungu",
+   "Tanda tanya memberi efek acak. Hasilnya bisa bagus, seperti ×2 atau perisai, tetapi bisa juga ÷2. Kalau gerbang hijau masih terjangkau, pilih yang hijau.",
+   "## Urutan evolusi",
+   "Anak Ayam (2), Burung Gereja (4), Nuri Tropis (8), Alap-alap (16), Elang Emas (32), Elang Es (64), Burung Petir (128), Phoenix (256), Naga Kecil (512), Naga Purba (1024), Naga Dewa (2048).",
+   "Setelah 2048 kamu bisa terus terbang. Naga Kosmik muncul di 4096, Pencipta Langit di 8192, dan Naga Tak Hingga di 16384.",
+   "## Kombo dan Fever",
+   "Setiap penggabungan beruntun menambah kombo, dan pengali skornya berhenti di ×10. Kombo hilang kalau kamu melewatkan gerbang, masuk gerbang merah, atau menabrak.",
+   "Terbanglah tepat lewat tengah gerbang untuk mendapat penggabungan sempurna. Skornya dua kali lipat dan bar Fever terisi lebih cepat.",
+   "Fever menyala selama 5 detik saat barnya penuh. Selama itu skor digandakan lagi, gerbang buruk tidak berpengaruh, dan rintangan tidak menghentikanmu.",
+   "## Gerbang bos",
+   "Gerbang bos muncul setiap 25 rombongan gerbang. Melewatinya memberi bonus skor, satu perisai, dan membuka jalan ke peta berikutnya.",
+   "## Mode untuk pemula",
+   "Mulai dari Zen kalau ingin belajar mengepak, karena kamu tidak bisa gagal di sana. Setelah terbiasa, pindah ke Klasik. Di Klasik dan Tanpa Batas kamu bisa bangkit sekali per permainan dengan 30 koin.",
+   "Bertahan Hidup memberi tiga nyawa, tetapi rintangannya jauh lebih rapat. Di Hardcore satu kesalahan langsung mengakhiri permainan, termasuk masuk gerbang merah.",
+   "Balap Tarung dan papan peringkat butuh server game. Saat panduan ini ditulis servernya belum merespons, jadi andalkan mode lain dulu.",
+   "## Kalau game terasa berat",
+   "Buka Pengaturan dan turunkan Kualitas, lalu matikan blur gerak. Opsi Efek dikurangi juga membuat kilatan cahaya lebih sedikit."
+  ],
+  "faq": [
+   {
+    "q": "Apakah Bird to Dragon 2048 gratis?",
+    "a": "Ya. Game ini berjalan langsung di browser HP dan komputer tanpa diunduh."
+   },
+   {
+    "q": "Bagaimana cara menjadi naga?",
+    "a": "Capai angka 512 untuk menjadi Naga Kecil. Naga Purba ada di 1024 dan Naga Dewa di 2048."
+   },
+   {
+    "q": "Apa yang terjadi kalau melewatkan gerbang?",
+    "a": "Permainan tidak berakhir. Nilaimu tetap, tetapi kombo kembali ke nol."
+   },
+   {
+    "q": "Apakah ada bahasa Indonesia?",
+    "a": "Ada. Bahasa juga bisa diganti dari menu Bahasa di layar utama."
+   }
+  ]
+ },
+ {
+  "game": "hyperrealistic-3d-flying-bird",
+  "title": "Cara Main Hyperrealistic 3D Flying Bird dan Tips Skor",
+  "date": "2026-12-30T15:09:45.306Z",
+  "excerpt": "Panduan Hyperrealistic 3D Flying Bird: kontrol, enam wilayah sungai, kapan pilar makin sempit, cara menjaga ketinggian, dan setelan grafis untuk HP.",
+  "body": [
+   "Hyperrealistic 3D Flying Bird hanya memakai satu tombol, tetapi butuh irama yang rapi. Burung selalu maju sendiri, dan tugasmu cuma memilih kapan mengepak.",
+   "## Kontrol",
+   "Tekan Spasi, panah atas, W, atau Enter untuk mengepak. Klik mouse dan ketukan layar juga bisa. Tombol P untuk jeda, M untuk suara, dan F untuk menampilkan FPS.",
+   "## Aturan skor",
+   "Setiap pasang pilar yang dilewati bernilai satu poin. Permainan selesai kalau burung menyentuh pilar atau jatuh ke air. Terbang terlalu tinggi tidak membuatmu kalah, tetapi celah berikutnya jadi lebih sulit dikejar.",
+   "## Enam wilayah",
+   "Kamu mulai di Padang Bunga, lalu masuk Ngarai dengan tebing tinggi, Jeram yang berbatu, dan Hutan Purba yang lebih gelap. Setelah itu ada Danau Cermin dan Lembah Air Terjun. Sesudahnya rute berulang dari Padang Bunga.",
+   "## Kapan game makin sulit",
+   "Kecepatan dan ukuran celah berubah sedikit demi sedikit. Sekitar poin ke-70, burung mencapai kecepatan tertinggi dan celah menjadi paling sempit. Sesudah itu tingkat kesulitannya tetap, jadi yang diuji tinggal konsistensi.",
+   "## Tips menjaga ketinggian",
+   "### Mengepak dari bawah celah",
+   "Tunggu burung turun mendekati tepi bawah celah, baru mengepak sekali. Satu kepakan mengangkat burung jauh lebih sedikit dari tinggi celah, jadi masih aman.",
+   "### Lihat pilar berikutnya",
+   "Begitu burung lewat, langsung lihat celah setelahnya. Kalau letaknya lebih rendah, biarkan burung jatuh. Kalau lebih tinggi, mengepak dua atau tiga kali dengan jeda pendek.",
+   "### Jangan panik setelah jatuh",
+   "Setelah kalah, tunggu sekitar satu detik lalu ketuk lagi. Kamu mulai dari nol, tetapi pemandangannya berlanjut dari tempat burung jatuh.",
+   "## Setelan grafis",
+   "Di HP, game memakai kualitas rendah secara otomatis. Di komputer, tekan Q untuk berpindah antara tinggi, sedang, dan rendah. Halaman akan dimuat ulang, jadi jangan menekannya di tengah permainan."
+  ],
+  "faq": [
+   {
+    "q": "Apakah Hyperrealistic 3D Flying Bird gratis?",
+    "a": "Ya. Buka di browser HP atau komputer dan langsung main tanpa mengunduh."
+   },
+   {
+    "q": "Apakah rekor saya tersimpan?",
+    "a": "Rekor disimpan di browser yang kamu pakai. Kalau data situs dihapus atau kamu pindah perangkat, rekornya tidak ikut."
+   },
+   {
+    "q": "Apakah permainannya punya akhir?",
+    "a": "Tidak. Enam wilayahnya berulang terus sampai burung menabrak pilar atau jatuh ke air."
+   },
+   {
+    "q": "Kenapa gambarnya patah-patah?",
+    "a": "Tekan Q untuk menurunkan kualitas grafis, lalu tutup tab lain yang berat."
+   }
+  ]
  }
 ]

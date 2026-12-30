@@ -1,6 +1,65 @@
 {
  "id": [
   {
+   "slug": "bird-to-dragon-2048",
+   "name": "Bird to Dragon 2048 3D",
+   "category": "Aksi",
+   "platforms": [
+    "Mobile",
+    "PC",
+    "Web"
+   ],
+   "play": "https://bird-to-dragon-2048.pages.dev/?country=ID",
+   "embed": "https://bird-to-dragon-2048.pages.dev/?country=ID",
+   "excerpt": "Main Bird to Dragon 2048 3D gratis di browser. Terbang lewat gerbang dengan angkamu, gabungkan angka, dan ubah anak ayam menjadi Naga Dewa.",
+   "about": "Bird to Dragon 2048 3D menggabungkan game terbang dengan 2048. Kamu mulai sebagai Anak Ayam bernilai 2 dan menyusuri sungai di antara tebing. Lewati gerbang dengan angka yang sama, nilaimu naik dua kali lipat, dan burungmu berubah wujud.\n\nWujudnya naik dari Burung Gereja, Elang Emas, dan Phoenix sampai Naga Dewa di angka 2048. Setelah itu masih ada Naga Kosmik, Pencipta Langit, dan Naga Tak Hingga.\n\nAda delapan peta, termasuk Candi Kuno dan Cyber Jakarta, serta mode santai Zen, Adu Waktu 60 detik, dan Hardcore. Game ini tersedia dalam bahasa Indonesia.",
+   "how": [
+    "Tekan Spasi, klik, atau ketuk layar untuk mengepak.",
+    "Belok dengan tombol panah atau A dan D. Di HP, pakai joystick atau geser layar.",
+    "Lewati gerbang hijau yang angkanya sama dengan angkamu.",
+    "Hindari gerbang merah, karena nilaimu turun ke angka itu.",
+    "Jauhi gerbang hitam bergambar tengkorak. Tanpa perisai atau Fever, permainan langsung selesai.",
+    "Tekan Esc untuk jeda dan R untuk mengulang."
+   ],
+   "image": "/anh/bird-to-dragon-2048.webp",
+   "og": "/anh/bird-to-dragon-2048.jpg",
+   "shots": [
+    "/anh/bird-to-dragon-2048-1.webp",
+    "/anh/bird-to-dragon-2048-2.webp",
+    "/anh/bird-to-dragon-2048-3.webp"
+   ],
+   "addedAt": "2026-12-30T15:09:45.306Z"
+  },
+  {
+   "slug": "hyperrealistic-3d-flying-bird",
+   "name": "Hyperrealistic 3D Flying Bird",
+   "category": "Aksi",
+   "platforms": [
+    "Mobile",
+    "PC",
+    "Web"
+   ],
+   "play": "https://hyperrealistic-3d-flying-bird.pages.dev/?lang=id",
+   "embed": "https://hyperrealistic-3d-flying-bird.pages.dev/?lang=id",
+   "excerpt": "Main Hyperrealistic 3D Flying Bird gratis di browser. Kepakkan sayap burung kuning di antara pilar batu, lewati enam wilayah sungai, dan kejar rekor.",
+   "about": "Hyperrealistic 3D Flying Bird adalah game terbang satu tombol dengan pemandangan 3D. Burung kuning kecil melaju di atas sungai zamrud, dan kamu menjaga ketinggiannya supaya lolos dari celah antara pilar batu.\n\nPerjalanannya melewati Padang Bunga, Ngarai, Jeram, Hutan Purba, Danau Cermin, dan Lembah Air Terjun, lalu berputar lagi dari awal. Makin banyak pilar yang dilewati, burung makin cepat dan celahnya makin sempit.\n\nGame ini tersedia dalam bahasa Indonesia dan bisa dimainkan di HP maupun komputer.",
+   "how": [
+    "Tekan Spasi, klik, atau ketuk layar untuk mulai dan mengepak.",
+    "Lewati celah di antara pilar atas dan bawah. Satu pilar bernilai satu poin.",
+    "Jangan menyentuh pilar dan jangan jatuh ke air.",
+    "Ketuk pendek satu per satu, jangan beruntun, supaya burung tidak terlalu tinggi.",
+    "Tekan M untuk suara, P untuk jeda, dan Q untuk mengganti kualitas grafis."
+   ],
+   "image": "/anh/hyperrealistic-3d-flying-bird.webp",
+   "og": "/anh/hyperrealistic-3d-flying-bird.jpg",
+   "shots": [
+    "/anh/hyperrealistic-3d-flying-bird-1.webp",
+    "/anh/hyperrealistic-3d-flying-bird-2.webp",
+    "/anh/hyperrealistic-3d-flying-bird-3.webp"
+   ],
+   "addedAt": "2026-12-30T15:09:45.306Z"
+  },
+  {
    "slug": "slice-that-fish",
    "name": "Iris Ikan Itu!",
    "category": "Aksi",
@@ -279,6 +338,45 @@
  ],
  "jp": [
   {
+   "slug": "bird-to-dragon-2048",
+   "name": "Bird to Dragon 2048 3D",
+   "category": "アクション",
+   "play": "https://bird-to-dragon-2048.pages.dev/?country=JP",
+   "embed": "https://bird-to-dragon-2048.pages.dev/?country=JP",
+   "excerpt": "同じ数字のゲートをくぐって、ひよこを神竜まで進化させる3Dフライトゲーム「Bird to Dragon 2048 3D」。ブラウザで無料、日本語で遊べます。",
+   "about": "「Bird to Dragon 2048 3D」は、空を飛ぶアクションと2048を組み合わせたゲームです。最初は数字「2」のひよこ。自分と同じ数字のゲートをくぐると数字が2倍になり、姿も変わります。\n\nスズメ、黄金ワシ、フェニックスと進化し、2048で神竜になります。その先には宇宙竜、天の創造主、無限竜も待っています。\n\nマップはトロピカルバレーや古代神殿、サイバージャカルタなど8種類。のんびり飛べるゼンや、60秒勝負のタイムアタックもあります。",
+   "how": [
+    "スペースキー、クリック、タップで羽ばたきます。",
+    "矢印キーかA・Dキーで左右に動きます。スマホはジョイスティックか画面のドラッグです。",
+    "自分と同じ数字の緑のゲートをくぐります。",
+    "赤いゲートは避けましょう。その小さい数字まで下がってしまいます。",
+    "黒いドクロのゲートは、シールドもフィーバーもないとそこで終了です。",
+    "Escで一時停止、Rでリスタートします。"
+   ],
+   "image": "/anh/bird-to-dragon-2048-kotak.webp",
+   "og": "/anh/bird-to-dragon-2048.jpg",
+   "addedAt": "2026-12-30T15:09:45.306Z"
+  },
+  {
+   "slug": "hyperrealistic-3d-flying-bird",
+   "name": "Hyperrealistic 3D Flying Bird",
+   "category": "アクション",
+   "play": "https://hyperrealistic-3d-flying-bird.pages.dev/?lang=ja",
+   "embed": "https://hyperrealistic-3d-flying-bird.pages.dev/?lang=ja",
+   "excerpt": "黄色い小鳥を羽ばたかせ、石柱のすき間を抜けていくワンボタンの3Dゲーム「Hyperrealistic 3D Flying Bird」。ブラウザで無料で遊べます。",
+   "about": "「Hyperrealistic 3D Flying Bird」は、ボタンひとつで遊べる3Dフライトゲームです。黄色い小鳥がエメラルド色の川の上を進むので、高さを調整して石柱のすき間を抜けます。\n\n景色は花の草原、峡谷、急流、太古の森、鏡の湖、滝の谷の順に変わり、一周すると最初に戻ります。柱を抜けるほど速くなり、すき間も狭くなります。\n\n画面の文字は日本語に対応し、スマホでもパソコンでも遊べます。",
+   "how": [
+    "スペースキー、クリック、タップでスタートし、同じ操作で羽ばたきます。",
+    "上下の柱のすき間を抜けます。1組につき1点です。",
+    "柱にぶつかるか、水面に落ちると終了です。",
+    "連打せず、1回ずつ間を置いて羽ばたくと高さが安定します。",
+    "Mで音の切り替え、Pで一時停止、Qで画質の変更ができます。"
+   ],
+   "image": "/anh/hyperrealistic-3d-flying-bird-kotak.webp",
+   "og": "/anh/hyperrealistic-3d-flying-bird.jpg",
+   "addedAt": "2026-12-30T15:09:45.306Z"
+  },
+  {
    "slug": "ramuan-ajaib-simulator",
    "name": "魔法の薬シミュレーター",
    "category": "シミュレーション",
@@ -497,6 +595,45 @@
  ],
  "th": [
   {
+   "slug": "bird-to-dragon-2048",
+   "name": "Bird to Dragon 2048 3D",
+   "category": "แอ็กชัน",
+   "play": "https://bird-to-dragon-2048.pages.dev/?country=TH",
+   "embed": "https://bird-to-dragon-2048.pages.dev/?country=TH",
+   "excerpt": "เล่น Bird to Dragon 2048 3D ฟรีบนเบราว์เซอร์ บินผ่านประตูที่มีเลขเดียวกับคุณ รวมตัวเลข แล้วพาลูกเจี๊ยบวิวัฒน์เป็นมังกรเทพ มีภาษาไทย",
+   "about": "Bird to Dragon 2048 3D คือเกมบินที่ผสมกับ 2048 คุณเริ่มเป็นลูกเจี๊ยบเลข 2 เมื่อบินผ่านประตูที่มีเลขเดียวกัน ตัวเลขจะเพิ่มเป็นสองเท่าและร่างก็เปลี่ยนไปด้วย\n\nคุณจะได้เป็นนกกระจอก อินทรีทอง ฟีนิกซ์ จนถึงมังกรเทพที่เลข 2048 หลังจากนั้นยังมีมังกรจักรวาล ผู้สร้างสวรรค์ และมังกรอนันต์รออยู่\n\nเกมมี 8 แผนที่ เช่น หุบเขาเขตร้อน วิหารโบราณ และไซเบอร์จาการ์ตา อยากบินสบาย ๆ ก็เลือกโหมดเซน อยากลุ้นก็มีโหมดแข่งกับเวลา 60 วินาที",
+   "how": [
+    "กด Space คลิก หรือแตะหน้าจอเพื่อกระพือปีก",
+    "เลี้ยวด้วยปุ่มลูกศรหรือ A กับ D บนมือถือใช้จอยสติ๊กหรือลากนิ้ว",
+    "บินผ่านประตูสีเขียวที่มีเลขเดียวกับคุณ",
+    "เลี่ยงประตูสีแดง เพราะเลขของคุณจะลดลงไปเท่ากับเลขนั้น",
+    "อย่าเข้าประตูหัวกะโหลกสีดำ ถ้าไม่มีโล่หรือฟีเวอร์ เกมจะจบทันที",
+    "กด Esc เพื่อหยุดชั่วคราว และ R เพื่อเริ่มใหม่"
+   ],
+   "image": "/anh/bird-to-dragon-2048-kotak.webp",
+   "og": "/anh/bird-to-dragon-2048.jpg",
+   "addedAt": "2026-12-30T15:09:45.306Z"
+  },
+  {
+   "slug": "hyperrealistic-3d-flying-bird",
+   "name": "Hyperrealistic 3D Flying Bird",
+   "category": "แอ็กชัน",
+   "play": "https://hyperrealistic-3d-flying-bird.pages.dev/?lang=th",
+   "embed": "https://hyperrealistic-3d-flying-bird.pages.dev/?lang=th",
+   "excerpt": "เล่น Hyperrealistic 3D Flying Bird ฟรีบนเบราว์เซอร์ กระพือปีกพานกสีเหลืองลอดช่องเสาหิน ชมวิวแม่น้ำ 6 แบบ แล้วทำสถิติใหม่ มีภาษาไทย",
+   "about": "Hyperrealistic 3D Flying Bird เป็นเกมบิน 3D ที่ใช้ปุ่มเดียว นกสีเหลืองตัวน้อยจะบินไปตามแม่น้ำสีมรกต คุณมีหน้าที่คุมความสูงให้ลอดช่องระหว่างเสาหินไปได้\n\nวิวจะเปลี่ยนไปเรื่อย ๆ ตั้งแต่ทุ่งดอกไม้ หุบผา แก่งน้ำเชี่ยว ป่าโบราณ ทะเลสาบกระจก จนถึงหุบเขาน้ำตก แล้ววนกลับมาใหม่ ยิ่งผ่านเสามาก นกยิ่งบินเร็วและช่องยิ่งแคบ\n\nข้อความในเกมมีภาษาไทย เล่นได้ทั้งมือถือและคอมพิวเตอร์",
+   "how": [
+    "กด Space คลิก หรือแตะหน้าจอเพื่อเริ่มและกระพือปีก",
+    "ลอดช่องระหว่างเสาบนกับเสาล่าง ผ่านหนึ่งคู่ได้หนึ่งคะแนน",
+    "อย่าชนเสาและอย่าตกน้ำ",
+    "แตะทีละครั้ง อย่ากดรัว นกจะได้ไม่ลอยสูงเกินไป",
+    "กด M เปิดหรือปิดเสียง P หยุดชั่วคราว และ Q เปลี่ยนคุณภาพกราฟิก"
+   ],
+   "image": "/anh/hyperrealistic-3d-flying-bird-kotak.webp",
+   "og": "/anh/hyperrealistic-3d-flying-bird.jpg",
+   "addedAt": "2026-12-30T15:09:45.306Z"
+  },
+  {
    "slug": "ramuan-ajaib-simulator",
    "name": "เกมปรุงยาวิเศษ",
    "category": "จำลอง",
@@ -714,6 +851,45 @@
   }
  ],
  "tw": [
+  {
+   "slug": "bird-to-dragon-2048",
+   "name": "Bird to Dragon 2048 3D",
+   "category": "動作",
+   "play": "https://bird-to-dragon-2048.pages.dev/?country=TW",
+   "embed": "https://bird-to-dragon-2048.pages.dev/?country=TW",
+   "excerpt": "免費 3D 飛行遊戲《Bird to Dragon 2048 3D》：穿過和你數字相同的光門，讓小雞一路進化成 2048 神龍。打開瀏覽器就能玩，支援繁體中文。",
+   "about": "《Bird to Dragon 2048 3D》把飛行遊戲和 2048 結合在一起。你從數字 2 的小雞開始，穿過數字相同的光門，數字就會加倍，外型也跟著改變。\n\n途中會變成麻雀、金鷹、鳳凰，到 2048 時化身神龍。再往上還有宇宙龍、天界創世者和無限龍。\n\n遊戲有八張地圖，包括熱帶山谷、遠古神殿和賽博雅加達。想放鬆可以選「禪」模式，想挑戰就試試 60 秒的限時挑戰。",
+   "how": [
+    "按空白鍵、點擊或觸碰畫面來拍動翅膀",
+    "用方向鍵或 A、D 左右移動，手機用搖桿或拖曳畫面",
+    "穿過和你數字相同的綠色光門",
+    "避開紅色光門，不然數字會降到門上的數字",
+    "別碰黑色骷髏門，沒有護盾或狂熱時會直接結束",
+    "按 Esc 暫停，按 R 重新開始"
+   ],
+   "image": "/anh/bird-to-dragon-2048-kotak.webp",
+   "og": "/anh/bird-to-dragon-2048.jpg",
+   "addedAt": "2026-12-30T15:09:45.306Z"
+  },
+  {
+   "slug": "hyperrealistic-3d-flying-bird",
+   "name": "Hyperrealistic 3D Flying Bird",
+   "category": "動作",
+   "play": "https://hyperrealistic-3d-flying-bird.pages.dev/?lang=zh-TW",
+   "embed": "https://hyperrealistic-3d-flying-bird.pages.dev/?lang=zh-TW",
+   "excerpt": "免費 3D 飛行遊戲《Hyperrealistic 3D Flying Bird》：拍動翅膀，帶黃色小鳥穿過石柱縫隙，飛越六種溪谷景色。手機和電腦都能玩，支援繁體中文。",
+   "about": "《Hyperrealistic 3D Flying Bird》是只用一個按鍵的 3D 飛行遊戲。黃色小鳥沿著翡翠色的溪流往前飛，你要控制高度，從上下石柱之間的縫隙穿過去。\n\n沿途會經過花海草原、峽谷、急流、遠古森林、鏡湖和瀑布谷，飛完一輪再從頭開始。穿過的石柱越多，速度越快，縫隙也越窄。\n\n遊戲文字支援繁體中文，手機和電腦都能玩。",
+   "how": [
+    "按空白鍵、點擊或觸碰畫面開始，之後用同樣的操作拍翅膀",
+    "從上下石柱之間穿過去，每穿過一組得 1 分",
+    "撞到石柱或掉進水裡就結束",
+    "一下一下慢慢點，不要連點，小鳥才不會飛太高",
+    "按 M 開關聲音，按 P 暫停，按 Q 切換畫質"
+   ],
+   "image": "/anh/hyperrealistic-3d-flying-bird-kotak.webp",
+   "og": "/anh/hyperrealistic-3d-flying-bird.jpg",
+   "addedAt": "2026-12-30T15:09:45.306Z"
+  },
   {
    "slug": "sunset-moto",
    "name": "黃昏山道",
