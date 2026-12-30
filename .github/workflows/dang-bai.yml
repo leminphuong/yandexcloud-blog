@@ -77,7 +77,28 @@ jobs:
           node -e "import('./config.mjs').then((m) => console.log('bucket=' + m.default[process.env.SITE].bucket))" >> "$GITHUB_OUTPUT"
 
       - name: Tai len Object Storage
+        id: tai
         if: vars.YC_SA_ID != '' && steps.cu.outputs.cache-hit != 'true'
+        continue-on-error: true # Yandex thỉnh thoảng từ chối đăng nhập trong chốc lát; bước dưới thử lại
+        uses: yc-actions/yc-obj-storage-upload@47e8131e61b8c84857806333bfd8c954506a73f9 # v5.0.0
+        with:
+          yc-sa-id: ${{ vars.YC_SA_ID }}
+          bucket: ${{ steps.dung.outputs.bucket }}
+          root: dist/${{ matrix.site }}
+          include: '**/*'
+          clear: ${{ inputs.don-sach || false }}
+          skip-unchanged: true
+          fail-on-error: true
+          cache-control: |
+            i/*: public, max-age=31536000, immutable
+            *.html: no-cache
+            *: public, max-age=3600
+
+      - name: Cho roi thu lai
+        if: steps.tai.outcome == 'failure'
+        run: sleep 30
+      - name: Tai len lan hai
+        if: steps.tai.outcome == 'failure'
         uses: yc-actions/yc-obj-storage-upload@47e8131e61b8c84857806333bfd8c954506a73f9 # v5.0.0
         with:
           yc-sa-id: ${{ vars.YC_SA_ID }}
