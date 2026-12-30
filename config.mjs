@@ -1,5 +1,5 @@
 import seoId from './seo-id.mjs';
-// Bốn trang, mỗi trang một bucket Yandex Object Storage.
+// Hai trang, mỗi trang một bucket Yandex Object Storage.
 // name, tagline: bỏ trống thì lấy theo lapakgim. analyticsId: mã Google Analytics, để trống để tắt.
 const trang = (bucket) => ({ bucket, siteUrl: `https://${bucket}.website.yandexcloud.net`, name: '', tagline: '', analyticsId: '' });
 
@@ -85,8 +85,6 @@ const gantiId = {
 
 export default {
   id: { ...trang('crazygames-id'), analyticsId: 'G-3GTJB17WLG', poster: posterId, seo: seoId, ganti: gantiId },
-  jp: { ...trang('crazygames-jp'), analyticsId: 'G-ELTHX0JWKM' },
-  th: { ...trang('crazygames-th'), analyticsId: 'G-PY0SJ9H2QT' },
   tw: { ...trang('crazygames-tw'), name: '瘋玩小遊戲', tagline: '免費小遊戲線上玩', analyticsId: 'G-JC51L33386', seo: seoTw },
 };
 
@@ -96,7 +94,5 @@ export const chu = {
     homeDesc: '{n} game browser, HP, dan PC dari Indonesia dan Malaysia. Cari menurut genre, platform, atau pembuatnya, lalu langsung main.',
     footer: '{name} merangkum game Indonesia dan Malaysia, plus artikel game, di satu tempat.',
     gameDesc: '{name}, game {cat}.' },
-  jp: { fresh2: '新着ゲーム', recent: '最近遊んだゲーム', more: '全{n}本を表示', go: '遊ぶ', searchTab: '検索' },
-  th: { fresh2: 'เกมมาใหม่', recent: 'เล่นล่าสุด', more: 'แสดงทั้งหมด {n} เกม', go: 'เล่น', searchTab: 'ค้นหา' },
   tw: { fresh2: '最新遊戲', recent: '最近玩過', more: '顯示全部 {n} 款遊戲', go: '開始玩', searchTab: '搜尋' },
 };

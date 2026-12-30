@@ -7,7 +7,7 @@ on:
   workflow_dispatch:
     inputs:
       don-sach:
-        description: 'Xóa hết file trong bốn bucket trước khi tải lên (dùng khi đã gỡ game hoặc bài)'
+        description: 'Xóa hết file trong hai bucket trước khi tải lên (dùng khi đã gỡ game hoặc bài)'
         type: boolean
         default: false
 
@@ -24,9 +24,9 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 20
     strategy:
-      fail-fast: false # một trang lỗi thì ba trang kia vẫn đăng
+      fail-fast: false # một trang lỗi thì trang kia vẫn đăng
       matrix:
-        site: [id, jp, th, tw]
+        site: [id, tw]
     env:
       SITE: ${{ matrix.site }}
     steps:

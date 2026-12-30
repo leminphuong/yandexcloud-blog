@@ -1,4 +1,4 @@
-// Dựng trang tĩnh vào dist/<mã>/. "node build.mjs" dựng cả bốn, "node build.mjs id jp" dựng vài trang.
+// Dựng trang tĩnh vào dist/<mã>/. "node build.mjs" dựng cả hai, "node build.mjs id" dựng một trang.
 // Game, bài viết, ảnh và chữ dịch lấy từ repo lapakgim: thư mục nguon/, hoặc đường dẫn trong biến NGUON.
 import { createHash } from 'node:crypto';
 import { existsSync } from 'node:fs';

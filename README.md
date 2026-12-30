@@ -1,12 +1,10 @@
 # Trang game trên Yandex Cloud
 
-Bốn trang tĩnh, mỗi trang một bucket Yandex Object Storage:
+Hai trang tĩnh, mỗi trang một bucket Yandex Object Storage:
 
 | Mã | Bucket | Địa chỉ |
 |---|---|---|
 | `id` | `crazygames-id` | <https://crazygames-id.website.yandexcloud.net> |
-| `jp` | `crazygames-jp` | <https://crazygames-jp.website.yandexcloud.net> |
-| `th` | `crazygames-th` | <https://crazygames-th.website.yandexcloud.net> |
 | `tw` | `crazygames-tw` | <https://crazygames-tw.website.yandexcloud.net> |
 
 Repo này chỉ giữ giao diện. Game, bài viết, ảnh và bản dịch lấy từ [lapakgim](https://github.com/leminphuong/lapakgim).
@@ -21,7 +19,7 @@ Thêm vào lapakgim như bình thường rồi đẩy lên GitHub. Mỗi giờ, 
 node them.mjs https://ten-game.pages.dev/
 ```
 
-Lệnh này đọc bốn bản ngôn ngữ của trang game (`/`, `/ja/`, `/th/`, `/zh-tw/`), tự lấy tên, mô tả, cách chơi, ghép bìa, rồi ghi vào `them/`. Thêm `--simulasi` nếu không phải game nấu ăn. Xong thì commit và đẩy lên. Game thêm kiểu này chỉ có ở bốn trang Yandex; lapakgim có cùng game thì bản của lapakgim được dùng.
+Lệnh này đọc hai bản ngôn ngữ của trang game (`/`, `/zh-tw/`), tự lấy tên, mô tả, cách chơi, ghép bìa, rồi ghi vào `them/`. Thêm `--simulasi` nếu không phải game nấu ăn. Xong thì commit và đẩy lên. Game thêm kiểu này chỉ có ở hai trang Yandex; lapakgim có cùng game thì bản của lapakgim được dùng.
 
 Bài viết chỉ dành cho trang Yandex nằm trong `them/articles.json`, chia theo mã trang. `body` là mảng đoạn văn: `## ` và `### ` là tiêu đề, các dòng `1. `, `2. ` liền nhau thành danh sách. Link đầu tiên trong `links` trỏ tới `/game/<slug>/` để bài gắn với game. Lapakgim có bài cùng slug thì bản của lapakgim được dùng.
 
@@ -36,13 +34,13 @@ Cần một secret trong **Settings** > **Secrets and variables** > **Actions**,
 
 Chưa có secret thì workflow chỉ báo còn bao nhiêu game chưa thêm. Chạy trên máy: `node 6767.mjs`, hoặc `node 6767.mjs peel egg` để chọn game. Muốn thay bìa thì ghi đè ảnh `them/anh/6767-*`. Muốn bỏ hẳn một game thì thêm mã của nó vào `skip` trong `6767.mjs`, vì chỉ xóa khỏi `them/games.json` thì lần sau nó được thêm lại.
 
-Khi gỡ game hoặc bài, trang cũ vẫn còn trong bucket. Bấm **Run workflow** và chọn ô xóa file cũ. Ô này xóa **toàn bộ** bốn bucket rồi tải lại, nên đừng để file khác trong đó.
+Khi gỡ game hoặc bài, trang cũ vẫn còn trong bucket. Bấm **Run workflow** và chọn ô xóa file cũ. Ô này xóa **toàn bộ** hai bucket rồi tải lại, nên đừng để file khác trong đó.
 
 GitHub tự tắt lịch hằng giờ nếu repo này không có commit nào trong 60 ngày. Khi đó vào tab Actions bật lại.
 
 ## Kết nối Yandex Cloud (làm một lần)
 
-### 1. Bốn bucket
+### 1. Hai bucket
 
 Trong từng bucket trên <https://console.yandex.cloud>:
 
@@ -52,7 +50,7 @@ Trong từng bucket trên <https://console.yandex.cloud>:
 
 ### 2. Cho phép GitHub tải lên
 
-Mở lần chạy mới nhất trong tab **Actions**, cuối trang có mục **Dán vào Yandex Cloud** với Issuer, Audience và Subject. Sau đó trong **Identity and Access Management** của folder chứa bốn bucket:
+Mở lần chạy mới nhất trong tab **Actions**, cuối trang có mục **Dán vào Yandex Cloud** với Issuer, Audience và Subject. Sau đó trong **Identity and Access Management** của folder chứa hai bucket:
 
 1. **Service accounts**: tạo `github-dang-bai`. Trong **Access bindings** của folder, gán cho nó vai trò `storage.editor`.
 2. **Workload identity federations** > **Create federation**: dán Issuer, Audience. JWKS address là `https://token.actions.githubusercontent.com/.well-known/jwks`.
@@ -90,7 +88,7 @@ npx serve dist/id
 
 ## Giao diện riêng của trang Indonesia
 
-Trang `id` dùng giao diện poster: `poster.mjs` (khung trang), `static/poster.css`, `static/poster.js`. Bật bằng `poster` trong `config.mjs`; `pilihan` là các game trong băng chuyền đầu trang. Ba trang còn lại vẫn dùng giao diện cũ.
+Trang `id` dùng giao diện poster: `poster.mjs` (khung trang), `static/poster.css`, `static/poster.js`. Bật bằng `poster` trong `config.mjs`; `pilihan` là các game trong băng chuyền đầu trang. Trang `tw` vẫn dùng giao diện cũ.
 
 Game Malaysia lấy từ localgames.duabitstudio.com, lưu ở `them/localgames.json` và `them/lg/`. Muốn cập nhật thì chạy `node localgames.mjs`, rồi đẩy lên.
 

@@ -1,15 +1,15 @@
 // Thêm game của mình bằng link: node them.mjs [--simulasi] https://ten-game.pages.dev/ ...
-// Đọc bốn bản id, ja, th, zh-tw của trang game, lấy tên, mô tả, cách chơi, logo và ảnh, rồi ghi vào them/.
+// Đọc hai bản id, zh-tw của trang game, lấy tên, mô tả, cách chơi, logo và ảnh, rồi ghi vào them/.
 // Game đã có ở lapakgim thì bỏ qua. Chạy lại với link cũ thì cập nhật, giữ nguyên ngày thêm.
 import { existsSync } from 'node:fs';
 import { mkdir, readFile, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import sharp from 'sharp';
 
-const langs = { id: '', jp: 'ja/', th: 'th/', tw: 'zh-tw/' };
+const langs = { id: '', tw: 'zh-tw/' };
 const cats = {
-  masak: { id: 'Memasak', jp: '料理', th: 'ทำอาหาร', tw: '料理' },
-  simulasi: { id: 'Simulasi', jp: 'シミュレーション', th: 'จำลอง', tw: '模擬' },
+  masak: { id: 'Memasak', tw: '料理' },
+  simulasi: { id: 'Simulasi', tw: '模擬' },
 };
 const args = process.argv.slice(2);
 const kind = args.includes('--simulasi') ? 'simulasi' : 'masak';
@@ -20,11 +20,11 @@ const src = path.resolve(process.env.NGUON || 'nguon');
 const read = async (f) => JSON.parse(await readFile(f, 'utf8'));
 const known = new Set([...await read(path.join(src, 'data/own.json')), ...(await read(path.join(src, 'data/content.json'))).games].map((g) => g.slug));
 const file = 'them/games.json';
-const data = existsSync(file) ? await read(file) : { id: [], jp: [], th: [], tw: [] };
+const data = existsSync(file) ? await read(file) : { id: [], tw: [] };
 
 // Tên theo nước: them/ten.json (đặt tay) > tên trong trang > tên phụ (alternateName) viết bằng chữ nước đó.
 const fixed = existsSync('them/ten.json') ? await read('them/ten.json') : {};
-const script = { jp: /[ぁ-んァ-ヶ]/, th: /[ก-๙]/, tw: /^[^ぁ-んァ-ヶ]*[一-鿿][^ぁ-んァ-ヶ]*$/ };
+const script = { tw: /^[^ぁ-んァ-ヶ]*[一-鿿][^ぁ-んァ-ヶ]*$/ };
 const localName = (site, slug, graph, name) => {
   if (fixed[slug]?.[site]) return fixed[slug][site];
   if (site === 'id') return name;
