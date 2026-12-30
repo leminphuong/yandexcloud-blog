@@ -46,12 +46,17 @@ async function build(site) {
     const at = games.findIndex((o) => Date.parse(o.addedAt) <= Date.parse(g.addedAt));
     games.splice(at < 0 ? games.length : at, 0, { ...g });
   }
+  for (const [slug, moi] of Object.entries(cfg.ganti ?? {})) {
+    const g = games.findIndex((x) => x.slug === slug);
+    if (g < 0) console.warn(`${site}: ganti không thấy game ${slug}`);
+    else games[g] = { ...games[g], ...moi };
+  }
   const gameUrl = (g) => `/game/${g.slug}/`;
   const P = cfg.poster; // giao diện poster, khai báo ở config.mjs
   if (P?.blog && existsSync(P.blog)) {
     for (const b of JSON.parse(await readFile(P.blog, 'utf8'))) {
       const g = games.find((x) => x.slug === b.game);
-      if (g) ownPosts.push({ ...b, slug: `cara-main-${g.slug}`, image: g.image, links: [{ text: `Halaman ${g.name}`, url: gameUrl(g) }, ...(g.play ? [{ text: `Situs resmi ${g.name}`, url: g.play }] : [])] });
+      if (g) ownPosts.push({ ...b, slug: `cara-main-${g.slug}`, image: g.image, links: [{ text: `Halaman ${g.name}`, url: gameUrl(g) }, ...(g.play ? [{ text: `${/\.chatgpt\.site$/.test(new URL(g.play).host) ? 'Main' : 'Situs resmi'} ${g.name}`, url: g.play }] : [])] });
     }
   }
   const basePosts = [...ownPosts, ...posts.filter((a) => !ownPosts.some((o) => o.slug === a.slug))];

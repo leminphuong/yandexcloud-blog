@@ -1,5 +1,53 @@
 [
  {
+  "game": "slice-that-fish",
+  "title": "Cara Main Iris Ikan Itu!: Trik Tiap Ikan dan Mode Bertahan",
+  "date": "2026-12-30T08:01:10.815Z",
+  "excerpt": "Panduan Iris Ikan Itu! (Slice That Fish): kontrol HP dan PC, trik lima ikan pertama, 20 level, dan cara main sebagai ikan di mode Bertahan.",
+  "body": [
+   "Iris Ikan Itu! kelihatannya cuma soal memotong ikan. Masalahnya, ikannya melawan. Ia melompat dari talenan, mengecoh, lalu mengejek kalau kamu meleset. Versi Inggrisnya bernama Slice That Fish.",
+   "## Kontrol di PC dan HP",
+   "Di komputer, klik atau tekan Spasi untuk mengiris. Geser pandangan dengan WASD atau seret klik kanan, tekan F untuk mencari ikan, dan P untuk jeda.",
+   "Di HP, ketuk untuk mengiris dan seret untuk menggeser. Dengan dua jari, kamu bisa melakukan keduanya sekaligus.",
+   "## Trik lima ikan pertama",
+   "Setiap ikan punya kebiasaan sendiri, dan petunjuknya tertulis di layar Pilih level.",
+   "### Sirip Perak",
+   "Iris saat ekornya menyentuh talenan. Menebas ketika ia masih di udara hanya melukai kayunya.",
+   "### Sirip Merah",
+   "Awas pantulan kedua. Jangan langsung menebas pada pendaratan pertama.",
+   "### Ikan mas",
+   "Ikan ini mengikuti irama pisaumu, jadi coba ubah tempo tebasanmu.",
+   "### Gabus",
+   "Kalau perutnya menghadap ke atas, itu tipuan. Ia cuma pura-pura mati.",
+   "### Pelangi",
+   "Pelangi menguasai keempat trik tadi. Tuntaskan level 1 sampai 5 berurutan untuk mencatat waktu.",
+   "## Level 6 sampai 20",
+   "Level berikutnya terbagi menjadi Tangkapan liar (6 sampai 10), Pesta ikan (11 sampai 15), dan Ahli tipu (16 sampai 20). Di Pesta ikan, beberapa ikan muncul bersamaan. Tiap ikan harus dikalahkan dulu untuk membuka yang berikutnya.",
+   "## Gantian jadi ikannya",
+   "Tekan Main, lalu pilih Ikan. Di mode Bertahan, kamu memilih ikan dan lawan, kemudian mengelak dari pisau koki selama mungkin. Klik atau Spasi untuk mengelak, dan T untuk mengejek supaya stamina pulih. Ikan lain terbuka setelah kamu maju di mode Klasik.",
+   "## Pisau dan lencana",
+   "Rak pisau berisi 18 pisau dan menu Koleksi berisi 38 lencana. Sebagian lencana didapat dari hal konyol, misalnya menghantam talenan 30 kali dalam satu level atau membacok titik yang sama 15 kali berturut-turut. Jadi, meleset pun kadang ada gunanya."
+  ],
+  "faq": [
+   {
+    "q": "Apakah Iris Ikan Itu! gratis?",
+    "a": "Ya. Game ini berjalan langsung di browser HP dan PC tanpa diunduh."
+   },
+   {
+    "q": "Ada berapa level?",
+    "a": "Ada 20 level: Klasik, Tangkapan liar, Pesta ikan, dan Ahli tipu, masing-masing lima level."
+   },
+   {
+    "q": "Bisa main sebagai ikan?",
+    "a": "Bisa. Tekan Main, pilih Ikan, lalu tentukan ikan dan lawanmu di mode Bertahan."
+   },
+   {
+    "q": "Apakah ada bahasa Indonesia?",
+    "a": "Ada. Tombol bahasa di pojok kanan atas berpindah antara Indonesia dan Inggris."
+   }
+  ]
+ },
+ {
   "game": "uphill",
   "title": "Uphill: Simulator Naik Gunung, Panduan 13 Gunung",
   "date": "2026-12-30T06:38:39.540Z",
@@ -2358,7 +2406,7 @@
    "Cerita berakhir kalau nilai pelayanan habis, utang melewati Rp30.000 saat loket tutup, atau kamu menerima suap ketika ada sidak. Mulai keputusan benar ketiga berturut-turut, bonus dasarmu menjadi 1,5 kali.",
    "## 80 hari dari loket ke kursi panas",
    "Hari 1 sampai 15 berlangsung di loket. Setelah itu kamu menjadi Seklur, lalu Lurah, menyelidiki masalah Pasar Melati di Grup Warga, dan menjabat Camat serta Kepala Dinas pada hari 61 sampai 80. Setiap bagian juga bisa dibuka langsung dari menu.",
-   "Di luar cerita ada Loket Tanpa Akhir, 12 kasus Mohon Klarifikasi, Mode Karier, dan Shift Harian. Adu Cepat membuat dua orang menghadapi lima warga dengan dokumen yang sama lewat satu kode.",
+   "Di luar cerita ada Loket Tanpa Akhir, 12 kasus Mohon Klarifikasi, Mode Karier, dan Tugas Harian. Adu Cepat punya empat mode: 5, 10, atau 20 warga, dan Bertahan sampai salah tiga kali. Kode yang sama memberi antrean yang sama, jadi kamu dan teman bisa main beda waktu.",
    "### Tombol pintas di komputer",
    "Spasi untuk memanggil, angka 1 sampai 5 memilih berkas, S membuka SOP, B membandingkan, Z memperbesar, U menyalakan UV, A untuk ACC, dan D untuk menolak.",
    "Kerjakan pemeriksaan dengan urutan yang sama untuk setiap warga, misalnya foto, wilayah RT, stempel, lalu tanda keaslian. Progres tersimpan setelah satu warga selesai dilayani, jadi kamu bisa berhenti di tengah hari kerja."
@@ -2366,11 +2414,11 @@
   "faq": [
    {
     "q": "Loket 2: Kelurahan Sukamaju bisa dimainkan bareng teman?",
-    "a": "Bisa lewat Adu Cepat. Bagikan kode empat karakter, lalu bandingkan skor setelah memeriksa lima warga yang sama."
+    "a": "Bisa lewat Adu Cepat. Bagikan kode empat karakter, lalu bandingkan skor setelah memeriksa antrean yang sama."
    },
    {
-    "q": "Bagaimana cara pindah perangkat?",
-    "a": "Buka Akun di menu utama, masuk dengan Google, dan tunggu sampai tertulis Tersinkron sebelum pindah."
+    "q": "Apakah progres Loket 2 bisa pindah perangkat?",
+    "a": "Di versi yang dibuka dari halaman ini, progres tersimpan di perangkat dan browser yang kamu pakai. Sinkronisasi lewat menu Akun belum tersambung, jadi lanjutkan di perangkat yang sama."
    },
    {
     "q": "Siapa pembuatnya?",

@@ -77,8 +77,13 @@ const posterId = {
   blog: 'them/blog-id.json', // mỗi game một bài: { game, title, excerpt, body, faq, date }
 };
 
+// ganti: đổi link hay thông tin của game có sẵn trong lapakgim, theo slug.
+const gantiId = {
+  'loket-2': { play: 'https://loket-2-indo.balancedtuna20.chatgpt.site/', developer: 'Syech Pranata' },
+};
+
 export default {
-  id: { ...trang('crazygames-id'), analyticsId: 'G-3GTJB17WLG', poster: posterId, seo: seoId },
+  id: { ...trang('crazygames-id'), analyticsId: 'G-3GTJB17WLG', poster: posterId, seo: seoId, ganti: gantiId },
   jp: { ...trang('crazygames-jp'), analyticsId: 'G-ELTHX0JWKM' },
   th: { ...trang('crazygames-th'), analyticsId: 'G-PY0SJ9H2QT' },
   tw: { ...trang('crazygames-tw'), name: '瘋玩小遊戲', tagline: '免費小遊戲線上玩', analyticsId: 'G-JC51L33386', seo: seoTw },

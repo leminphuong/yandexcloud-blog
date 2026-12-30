@@ -1,6 +1,36 @@
 {
  "id": [
   {
+   "slug": "slice-that-fish",
+   "name": "Iris Ikan Itu!",
+   "category": "Aksi",
+   "platforms": [
+    "Mobile",
+    "PC",
+    "Web"
+   ],
+   "play": "https://slice-that-fish.balancedtuna20.chatgpt.site/",
+   "embed": "https://slice-that-fish.balancedtuna20.chatgpt.site/",
+   "excerpt": "Main Iris Ikan Itu! (Slice That Fish), game kejar ikan di atas talenan. Iris ikan yang jago mengelak, atau jadi ikannya. Gratis di browser HP dan PC.",
+   "about": "Ikan di talenan ini belum mau jadi makan malam. Ia melompat, mengecoh, sampai pura-pura mati, dan kamu harus mengirisnya dengan golok dapur pada saat yang tepat.\n\nAda 20 level dalam empat bagian: Klasik, Tangkapan liar, Pesta ikan, dan Ahli tipu. Kamu juga bisa bertukar peran menjadi ikan di mode Bertahan. Di luar itu ada 18 pisau dan 38 lencana untuk dikumpulkan. Tersedia bahasa Indonesia dan Inggris.",
+   "how": [
+    "Tekan Main, lalu pilih Koki untuk mode Klasik atau Ikan untuk mode Bertahan.",
+    "Klik, ketuk, atau tekan Spasi untuk mengiris.",
+    "Tunggu ikan mendarat dulu. Ikan di level 1 paling mudah kena saat ekornya menyentuh talenan.",
+    "Geser pandangan dengan WASD atau seret klik kanan. Di HP, cukup seret layar.",
+    "Ikan hilang dari layar? Tekan F untuk mencarinya. P untuk jeda.",
+    "Sebagai ikan, ketuk untuk mengelak dan tekan T untuk mengejek koki supaya stamina pulih."
+   ],
+   "image": "/anh/slice-that-fish.webp",
+   "og": "/anh/slice-that-fish.jpg",
+   "shots": [
+    "/anh/slice-that-fish-1.webp",
+    "/anh/slice-that-fish-2.webp",
+    "/anh/slice-that-fish-3.webp"
+   ],
+   "addedAt": "2026-12-30T08:01:10.815Z"
+  },
+  {
    "slug": "uphill",
    "name": "Uphill: Simulator Naik Gunung",
    "category": "Simulasi",
