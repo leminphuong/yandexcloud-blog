@@ -1,6 +1,35 @@
 {
  "id": [
   {
+   "slug": "don-fireworks",
+   "name": "DON 3D Fireworks",
+   "category": "Simulasi",
+   "platforms": [
+    "Mobile",
+    "PC",
+    "Web"
+   ],
+   "play": "https://don-fireworks.perky-finch-6868.chatgpt.site/?lang=id",
+   "embed": "https://don-fireworks.perky-finch-6868.chatgpt.site/?lang=id",
+   "excerpt": "Main DON 3D Fireworks gratis di browser. Ketuk, tahan, atau usap langit Jakarta untuk menyalakan kembang api di atas Monas. Tersedia bahasa Indonesia.",
+   "about": "DON 3D Fireworks mengajakmu menyalakan kembang api sendiri di langit malam Jakarta. Pertunjukan dimulai di Monas, dengan ledakan merah putih di antara bendera dan lampu kota.\n\nKetuk untuk satu letusan, tahan untuk ledakan yang lebih besar, atau usap untuk tembakan beruntun. Kadang muncul bentuk hati, kupu-kupu, semangka, sampai gurita.\n\nTidak ada musuh dan tidak ada batas waktu. Saat ingin suasana baru, tekan Lanjut untuk pindah ke lokasi berikutnya, misalnya tepi laut dengan mercusuar.",
+   "how": [
+    "Ketuk Mulai, lalu ketuk langit untuk menyalakan kembang api.",
+    "Tahan lebih lama agar ledakannya lebih besar.",
+    "Usap layar untuk menembak beruntun.",
+    "Pilih Rentetan atau Niagara di bagian bawah untuk jenis lain.",
+    "Tekan Lanjut untuk pindah lokasi, atau Hasil untuk melihat jumlah letusanmu."
+   ],
+   "image": "/anh/don-fireworks.webp",
+   "og": "/anh/don-fireworks.jpg",
+   "shots": [
+    "/anh/don-fireworks-1.webp",
+    "/anh/don-fireworks-2.webp",
+    "/anh/don-fireworks-3.webp"
+   ],
+   "addedAt": "2026-12-31T08:39:54.237Z"
+  },
+  {
    "slug": "off-the-clock",
    "name": "Off the Clock",
    "category": "Aksi",
@@ -366,6 +395,25 @@
   }
  ],
  "tw": [
+  {
+   "slug": "don-fireworks",
+   "name": "DON 3D 煙火",
+   "category": "模擬",
+   "play": "https://don-fireworks.perky-finch-6868.chatgpt.site/?lang=zh",
+   "embed": "https://don-fireworks.perky-finch-6868.chatgpt.site/?lang=zh",
+   "excerpt": "免費 3D 煙火遊戲《DON》：點一下、長按或滑動夜空，就能放出大大小小的煙火，還有瀑布和圖案煙火。打開瀏覽器就能玩，遊戲介面為簡體中文。",
+   "about": "《DON 3D 煙火》讓你自己在夜空放煙火。第一站是雅加達的獨立紀念碑，煙火會倒映在水面上。\n\n點一下放一發，按久一點煙火更大，滑過夜空就會一路連發。有時還會出現愛心、蝴蝶、西瓜和章魚的圖案。\n\n沒有敵人，也沒有時間限制，很適合放鬆。放夠了就換到下一個地方，例如有燈塔的海邊。遊戲介面是簡體中文。",
+   "how": [
+    "按「开始」，再點一下夜空放煙火",
+    "按得越久，煙火越大",
+    "在畫面上滑動，煙火會接連升起",
+    "從下方選「连发」或「瀑布」換種類",
+    "按「下一个」換地方，按「看结果」看放了幾發"
+   ],
+   "image": "/anh/don-fireworks-kotak.webp",
+   "og": "/anh/don-fireworks-tw.jpg",
+   "addedAt": "2026-12-31T08:39:54.237Z"
+  },
   {
    "slug": "off-the-clock",
    "name": "準時下班 Off the Clock",
