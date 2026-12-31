@@ -1,0 +1,3524 @@
+[
+ {
+  "slug": "55-jaga-kedai-boba-sendirian",
+  "name": "55男",
+  "category": "Simulasi",
+  "developer": "Sam Aoteman",
+  "platforms": [
+   "Web"
+  ],
+  "play": "https://www.samaote.com/zh/game/55man/",
+  "excerpt": "55男 menaruhmu di kedai minuman kocok yang antreannya 33 orang, sementara rekan kerjamu santai di depan kulkas. Teks berbahasa Mandarin.",
+  "about": "55男 adalah simulator bertahan hidup di kedai minuman kocok ala Taiwan. Jam tiga siang, suhu 36°C, dan 33 orang sudah mengantre di luar. Kamu sibuk meracik minuman, sedangkan Ah Zhe berdiri di depan kulkas dan malah minta dibuatkan segelas.\n\nSatu shift berjalan sekitar 12 menit. Di layar judul ada catatan akhir cerita dengan sembilan slot yang bisa kamu isi. Teks bawaannya memakai aksara Mandarin tradisional.",
+  "how": [
+   "Buka game di browser, lalu tekan tombol kuning untuk mulai shift.",
+   "Centang kotak kecil di bawah tombol itu kalau ingin melewati animasi pembuka.",
+   "Buka ikon buku atau menu petunjuk di kanan atas untuk melihat cara bermain.",
+   "Racik minuman untuk pelanggan yang mengantre sampai shift selesai.",
+   "Lihat catatan akhir cerita di pojok kanan atas."
+  ],
+  "image": "/anh/55-jaga-kedai-boba-sendirian.webp",
+  "shots": [
+   "/anh/55-jaga-kedai-boba-sendirian-1.webp"
+  ],
+  "addedAt": "2026-12-31T13:41:42.704Z"
+ },
+ {
+  "slug": "after-fall",
+  "name": "AFTERFALL",
+  "category": "Bertahan Hidup",
+  "platforms": [
+   "Web",
+   "PC"
+  ],
+  "play": "https://www.afterfall.my.id/",
+  "excerpt": "AFTERFALL adalah game bertahan hidup pixel art isometrik di browser. Cari perlengkapan, perkuat markas, lalu lawan kaum terinfeksi sendiri atau co-op.",
+  "about": "AFTERFALL membawamu ke dunia yang sudah runtuh, dari kota mati dan rumah sakit sampai kawasan industri dan hutan liar. Kamu memulung perlengkapan, membangun markas, dan memimpin penyintas yang berhasil diselamatkan.\n\nTampilannya pixel art 2D dengan sudut isometrik. Kamu bisa main sendiri lewat profil offline atau masuk ke mode co-op bersama pemain lain. Sebagian besar teks menunya berbahasa Inggris.",
+  "how": [
+   "Pilih Offline Profile untuk main tanpa akun, atau Login kalau ingin memakai akun.",
+   "Gerakkan karakter dengan tombol WASD.",
+   "Serang dengan Spasi atau klik, dan tekan Q untuk menghindar.",
+   "Tekan X untuk mengganti senjata dan E untuk berinteraksi.",
+   "Kumpulkan perlengkapan lalu perkuat markasmu."
+  ],
+  "image": "/anh/after-fall.webp",
+  "shots": [
+   "/anh/after-fall-1.webp"
+  ],
+  "addedAt": "2026-12-31T13:41:41.704Z"
+ },
+ {
+  "slug": "algorimath",
+  "name": "algorimath",
+  "category": "Edukasi",
+  "platforms": [
+   "Web",
+   "Mobile"
+  ],
+  "play": "https://algorimath.com/",
+  "excerpt": "algorimath mengajak anak usia 5 sampai 12 tahun berlatih logika dan matematika lewat puzzle bergaya soal olimpiade. Ada 8 soal contoh di browser.",
+  "about": "algorimath adalah game edukasi untuk anak usia 5 sampai 12 tahun. Isinya puzzle pilihan yang terinspirasi soal olimpiade internasional, ditemani tiga tokoh bernama Algo, Rimath, dan Tanya.\n\nDi browser, anak bisa mencoba delapan soal. Versi lengkapnya berupa aplikasi di Google Play dengan Pulau 1 sampai 10 yang bisa dicoba gratis. Laporan untuk orang tua termasuk dalam paket Plus.",
+  "how": [
+   "Pilih bahasa Indonesia atau Inggris di bagian atas halaman.",
+   "Tekan tombol coba 8 soal untuk langsung bermain di browser.",
+   "Unduh aplikasinya di Google Play kalau ingin menjelajahi Pulau 1 sampai 10.",
+   "Dampingi anak dan minta mereka menjelaskan alasan di balik jawabannya."
+  ],
+  "image": "/anh/algorimath.webp",
+  "shots": [
+   "/anh/algorimath-1.webp"
+  ],
+  "addedAt": "2026-12-31T13:41:40.704Z"
+ },
+ {
+  "slug": "angkringan-hujan",
+  "name": "Angkringan Hujan",
+  "category": "Santai",
+  "platforms": [
+   "Web"
+  ],
+  "play": "https://angkringan-hujan.vercel.app/",
+  "excerpt": "Angkringan Hujan membawa suasana gerobak angkringan malam hari saat gerimis turun, lengkap dengan lampu hangat, balon warna-warni, dan kucing oranye.",
+  "about": "Angkringan Hujan berlatar gerobak angkringan di pinggir jalan pada malam yang basah. Lampu gerobak menyala, dua pelanggan duduk di bangku kayu, dan hujan jatuh di atas trotoar.\n\nGame ini dibuka di browser. Bahkan layar tunggunya ikut bercerita: seekor kucing oranye berjalan di atas bilah pemuatan sambil menunggu air teh dijerang.",
+  "how": [
+   "Buka halaman game di browser.",
+   "Tunggu bilah pemuatan penuh sampai air tehnya siap.",
+   "Ikuti petunjuk yang muncul di layar setelah game terbuka."
+  ],
+  "image": "/anh/angkringan-hujan.webp",
+  "shots": [
+   "/anh/angkringan-hujan-1.webp"
+  ],
+  "addedAt": "2026-12-31T13:41:39.704Z"
+ },
+ {
+  "slug": "angkringan-simulator",
+  "name": "Angkringan Simulator",
+  "category": "Simulasi",
+  "developer": "Dani Bahar",
+  "platforms": [
+   "Mobile"
+  ],
+  "play": "https://angkringansimulator.com/",
+  "excerpt": "Di Angkringan Simulator kamu menjadi Bara, pemilik gerobak di Jogja yang membakar sate, melayani pembeli, dan menjalani cerita sepanjang 12 bab.",
+  "about": "Angkringan Simulator mengikuti kehidupan Bara, pemilik angkringan di Jogja. Sore hari kamu buka lapak, membakar sate, dan mengantar pesanan. Setelah tutup, kamu bebas memilih mau pergi ke mana.\n\nAda tujuh kerja sampingan, duel online, dan kisah cinta Bara dalam 12 bab. Game ini tersedia untuk Android, iPhone, dan iPad.",
+  "how": [
+   "Pilih menu yang akan dijual malam ini.",
+   "Panggang sate di atas bara dan siapkan wedang.",
+   "Antar pesanan sebelum pelanggan kehilangan kesabaran.",
+   "Setelah tutup, periksa Buku Kas dan sisihkan uang untuk memperbaiki lapak.",
+   "Lihat kartu misi untuk mengetahui syarat lanjut ke bab berikutnya."
+  ],
+  "image": "/anh/angkringan-simulator.webp",
+  "shots": [
+   "/anh/angkringan-simulator-1.webp",
+   "/anh/angkringan-simulator-2.webp"
+  ],
+  "addedAt": "2026-12-31T13:41:38.704Z"
+ },
+ {
+  "slug": "antkingdom",
+  "name": "Ant Kingdom",
+  "category": "Strategi",
+  "platforms": [
+   "Web"
+  ],
+  "play": "https://antkingdom.netlify.app/",
+  "excerpt": "Ant Kingdom adalah tower defense isometrik tentang koloni semut. Hadapi laba-laba, burung, sampai bos di browser. Antarmukanya berbahasa Turki.",
+  "about": "Ant Kingdom menggabungkan tower defense isometrik dengan tema koloni semut. Layar judulnya memperlihatkan bonus yang menambah nilai, kecepatan, atau tiga semut sekaligus.\n\nAda juga daftar bahaya yang harus diwaspadai, mulai dari laba-laba sampai bos. Seluruh teks di layar judul memakai bahasa Turki, tetapi menunya sangat sederhana.",
+  "how": [
+   "Tekan tombol hijau bertuliskan Başla untuk mulai.",
+   "Baca keterangan ikon di bawah tombol: ada bonus +1, +3, +5, kecepatan (Hız), dan +3 semut.",
+   "Waspadai musuh yang ditandai Dikkat, misalnya laba-laba, burung, dan bos.",
+   "Gunakan ikon pengeras suara di kanan atas untuk mengatur suara."
+  ],
+  "image": "/anh/antkingdom.webp",
+  "shots": [
+   "/anh/antkingdom-1.webp"
+  ],
+  "addedAt": "2026-12-31T13:41:37.704Z"
+ },
+ {
+  "slug": "ba-ugal",
+  "name": "Ba Ugal",
+  "category": "Balapan",
+  "platforms": [
+   "Web",
+   "Mobile",
+   "PC"
+  ],
+  "play": "https://ba-ugal.pages.dev/",
+  "excerpt": "Ba Ugal mengajakmu naik motor 8,2 km dari Taman Vatulemo ke Tugu Perdamaian. Selip rapat menambah kombo, tabrakan dan lampu merah memotong skor.",
+  "about": "Ba Ugal adalah game motor dengan rute Taman Vatulemo ke Tugu Perdamaian sepanjang 8,2 km. Jalannya disusun memakai data peta OpenStreetMap. Kamu mengisi nama di Surat Izin Ba Ugal, memilih satu dari lima motor, lalu tancap gas.\n\nSkor datang dari aksi berisiko seperti menyalip rapat dan melawan arus. Pembuatnya mengingatkan bahwa kenakalan ini cukup di game saja.",
+  "how": [
+   "Tulis namamu dan pilih motor dengan tombol panah di kiri dan kanan.",
+   "Di komputer, atur gas dan rem dengan panah atas bawah atau W dan S.",
+   "Geser posisi dengan panah kiri kanan atau A dan D. Spasi untuk klakson.",
+   "Di HP motor melaju sendiri. Geser lingkaran kiri untuk pindah posisi dan tahan REM untuk melambat.",
+   "Salip kendaraan serapat mungkin untuk menjaga kombo, lalu capai garis akhir secepatnya."
+  ],
+  "image": "/anh/ba-ugal.webp",
+  "shots": [
+   "/anh/ba-ugal-1.webp",
+   "/anh/ba-ugal-2.webp"
+  ],
+  "addedAt": "2026-12-31T13:41:36.704Z"
+ },
+ {
+  "slug": "bangunngalam",
+  "name": "BangunNgalam",
+  "category": "Simulasi",
+  "platforms": [
+   "Web",
+   "Mobile"
+  ],
+  "play": "https://bangunngalam.pages.dev/",
+  "excerpt": "BangunNgalam adalah kota 3D Malang Raya yang tumbuh dari komentar warganya. Jalan kaki, naik kendaraan, dan mengobrol dengan pemain lain di browser.",
+  "about": "BangunNgalam menyajikan Malang Raya sebagai kota 3D yang dibangun dari komentar warga. Peta dan bangunannya bersumber dari OpenStreetMap dan Google Open Buildings, dengan bentuk rumah yang disederhanakan.\n\nKamu berjalan di kawasan seperti Klojen, melihat pemain lain yang sedang online, dan mengobrol. Teksnya memakai bahasa Jawa khas Malang. Kartu Arek gratis dibuat supaya koin dan rumahmu tersimpan.",
+  "how": [
+   "Tekan Gawe kartu untuk membuat Kartu Arek gratis, atau Lewati untuk melihat-lihat dulu.",
+   "Gerakkan karakter dengan tuas bundar di kiri bawah dan tekan Lari untuk berlari.",
+   "Pakai ikon mobil atau motor di kanan bawah untuk urusan kendaraan.",
+   "Tekan Ngomong untuk mengobrol.",
+   "Geser menu dari bawah untuk membuka Koran, Pesan, Pasar, Klasemen, dan Kartu."
+  ],
+  "image": "/anh/bangunngalam.webp",
+  "shots": [
+   "/anh/bangunngalam-1.webp",
+   "/anh/bangunngalam-2.webp"
+  ],
+  "addedAt": "2026-12-31T13:41:35.704Z"
+ },
+ {
+  "slug": "baraya-arena",
+  "name": "Baraya Arena",
+  "category": "Strategi",
+  "platforms": [
+   "Web",
+   "Mobile",
+   "PC"
+  ],
+  "play": "https://barayaarena.fun/",
+  "excerpt": "Baraya Arena adalah game kartu PvP bertema kesatria Nusantara. Susun enam kartu, manfaatkan elemen, dan rebut tiga lajur di browser atau aplikasi.",
+  "about": "Baraya Arena mempertemukan dua pemain dalam duel kartu kesatria Nusantara. Kamu membawa enam kartu, membaca langkah lawan, lalu merebut tiga lajur dengan memadukan elemen dan kelompok.\n\nGame ini gratis dimainkan dan memberi 1.000 koin di awal. Tersedia di browser, Android, Windows, dan Mac. Situsnya juga menyediakan bagian top-up.",
+  "how": [
+   "Susun enam kartu. Tiga turun lebih dulu dan tiga lainnya menjadi cadangan.",
+   "Perhatikan kartu pembuka lawan yang dibuka satu per satu.",
+   "Taruh kartumu di lajur tempat elemennya lebih unggul.",
+   "Turunkan teman sekelompok supaya Skill bisa keluar, lalu lanjutkan dengan Ultimate."
+  ],
+  "image": "/anh/baraya-arena.webp",
+  "shots": [
+   "/anh/baraya-arena-1.webp"
+  ],
+  "addedAt": "2026-12-31T13:41:34.704Z"
+ },
+ {
+  "slug": "bas-terakhir",
+  "name": "Bas Terakhir",
+  "category": "Horor",
+  "developer": "najmihamdi.my",
+  "platforms": [
+   "Web",
+   "Mobile",
+   "PC"
+  ],
+  "play": "https://basterakhir.my/",
+  "excerpt": "Bas Terakhir adalah simulator bus horor dari Malaysia. Kamu mengemudi malam dari Kuala Lumpur ke Bentong dan jumlah penumpangnya terasa janggal.",
+  "about": "Bas Terakhir menjadikan pekerjaan sopir bus malam sebagai cerita seram. Enam orang naik, tetapi yang turun tujuh. Malam pertama membawamu lewat Karak Lama, dari Kuala Lumpur menuju Bentong.\n\nGame ini gratis di browser, baik di HP maupun komputer. Bahasa yang tersedia adalah Melayu dan Inggris. Pembuatnya menyarankan memakai earphone atau headphone.",
+  "how": [
+   "Pilih Bahasa Melayu atau English di layar pertama.",
+   "Pasang headphone supaya suaranya terdengar jelas.",
+   "Tekan Mula Malam 1 untuk memulai cerita.",
+   "Pilih Pandu Bebas Malam kalau hanya ingin menyetir."
+  ],
+  "image": "/anh/bas-terakhir.webp",
+  "shots": [
+   "/anh/bas-terakhir-1.webp"
+  ],
+  "addedAt": "2026-12-31T13:41:33.704Z"
+ },
+ {
+  "slug": "battle-of-paws",
+  "name": "Battle of Paws",
+  "category": "Kasual",
+  "platforms": [
+   "Web"
+  ],
+  "play": "https://battle-of-paws.netlify.app/",
+  "excerpt": "Battle of Paws mengadu kucing Tama dan anjing Toby dalam duel lempar 3D. Bidik sasaran sambil membaca angin yang terus berubah, langsung di browser.",
+  "about": "Battle of Paws adalah duel lempar antara kucing dan anjing dalam tampilan 3D. Kamu memilih Tama si kucing atau Toby si anjing, lalu membidik lemparan di tengah angin yang berubah-ubah.\n\nLawannya tersebar di Amberbell Town. Ada tiga mode: Quick Play, Adventure, dan Practice. Antarmukanya berbahasa Inggris.",
+  "how": [
+   "Pilih Quick Play, Adventure, atau Practice di menu utama.",
+   "Tentukan jagoanmu: Tama si kucing atau Toby si anjing.",
+   "Perhatikan arah angin sebelum melempar.",
+   "Bidik lawan, lalu sesuaikan lemparan berikutnya dari hasil yang meleset."
+  ],
+  "image": "/anh/battle-of-paws.webp",
+  "shots": [
+   "/anh/battle-of-paws-1.webp",
+   "/anh/battle-of-paws-2.webp"
+  ],
+  "addedAt": "2026-12-31T13:41:32.704Z"
+ },
+ {
+  "slug": "belah-sumpit",
+  "name": "Belah Sumpit",
+  "category": "Kasual",
+  "developer": "大森翔吾",
+  "platforms": [
+   "Web"
+  ],
+  "play": "https://caen.games/id/wariwari-waribashi",
+  "excerpt": "Belah Sumpit menguji ketenangan tanganmu: tarik sumpit sekali pakai sampai terbelah 50:50 dan lewati tujuh pasang tanpa satu pun yang patah.",
+  "about": "Belah Sumpit mengubah kebiasaan sebelum makan menjadi tantangan fisika 3D. Kamu menarik sumpit sekali pakai ke kiri dan kanan supaya terbelah seimbang. Ada tujuh pasang yang harus dilewati berturut-turut.\n\nGame di CAEN Games ini gratis, tanpa daftar, dan tersedia dalam bahasa Indonesia. Catatan waktumu bisa dibandingkan lewat papan peringkat.",
+  "how": [
+   "Mulai dari pasangan pertama yang bernama Minimarket.",
+   "Tahan untuk menarik, lalu geser ke kiri atau kanan untuk mengatur arahnya.",
+   "Jaga retakan supaya tidak keluar ke samping.",
+   "Belah sampai ujung atas untuk lolos ke pasangan berikutnya.",
+   "Ulangi sampai tujuh pasang selesai tanpa patah."
+  ],
+  "image": "/anh/belah-sumpit.webp",
+  "shots": [
+   "/anh/belah-sumpit-1.webp"
+  ],
+  "addedAt": "2026-12-31T13:41:31.704Z"
+ },
+ {
+  "slug": "bengkel-simulator",
+  "name": "Bengkel Simulator",
+  "category": "Simulasi",
+  "platforms": [
+   "Web",
+   "Mobile",
+   "PC"
+  ],
+  "play": "https://bengkelsimulator.vercel.app/",
+  "excerpt": "Bengkel Simulator memulai usahamu dari bengkel motor pinggir jalan. Kelola tempatnya sedikit demi sedikit sampai menjadi pusat servis premium.",
+  "about": "Bengkel Simulator memberimu bengkel motor kecil di pinggir jalan dan satu tujuan: menjadikannya pusat servis premium. Tampilannya isometrik dan cerah, dengan rak perkakas, meja kerja, dan kasir yang terlihat jelas.\n\nVersi yang tercatat adalah 0.9.1. Akun tidak wajib, tetapi berguna kalau kamu ingin melanjutkan progres di HP atau komputer lain.",
+  "how": [
+   "Tekan Main Baru untuk membuka bengkelmu.",
+   "Buat akun lewat Masuk / Daftar kalau ingin melanjutkan progres di perangkat lain.",
+   "Simpan kata sandimu, karena akun ini tidak memakai email.",
+   "Kelola bengkel motor kecilmu dan kembangkan menjadi tempat servis premium."
+  ],
+  "image": "/anh/bengkel-simulator.webp",
+  "shots": [
+   "/anh/bengkel-simulator-1.webp"
+  ],
+  "addedAt": "2026-12-31T13:41:30.704Z"
+ },
+ {
+  "slug": "berburu-hantu",
+  "name": "Berburu Hantu",
+  "category": "Tembak-tembakan",
+  "developer": "@adnanjogja",
+  "platforms": [
+   "Web"
+  ],
+  "play": "https://berburu-hantu.vercel.app/",
+  "excerpt": "Berburu Hantu adalah FPS arcade bertema hantu Nusantara dengan campuran horor, komedi, dan nuansa mistis Jawa. Bisa dibuka langsung di browser.",
+  "about": "Berburu Hantu adalah game arcade tembak-menembak dari sudut pandang orang pertama. Sasarannya hantu Nusantara, dan suasananya memadukan horor, komedi, serta mistis tradisional Jawa.\n\nGrafisnya memakai gaya 2.5D semi-3D. Layar pembukanya memperlihatkan malam dengan bulan besar, pohon lebat, dan lentera di atas tiang bambu.",
+  "how": [
+   "Buka game di browser dan tunggu aset 3D serta suaranya dimuat.",
+   "Tekan ikon di kanan atas kalau ingin layar penuh.",
+   "Jelajahi arena malam dari sudut pandang orang pertama.",
+   "Buru hantu Nusantara yang muncul."
+  ],
+  "image": "/anh/berburu-hantu.webp",
+  "shots": [
+   "/anh/berburu-hantu-1.webp",
+   "/anh/berburu-hantu-2.webp"
+  ],
+  "addedAt": "2026-12-31T13:41:29.704Z"
+ },
+ {
+  "slug": "between-jobs",
+  "name": "Between Jobs",
+  "category": "Simulasi",
+  "developer": "thvndernun",
+  "platforms": [
+   "Web",
+   "PC"
+  ],
+  "play": "https://betweenjobs.netlify.app/",
+  "excerpt": "Between Jobs menggambarkan hidup tanpa pekerjaan di Batu Niah City. Lamar kerja, hadiri wawancara, dan jaga gerai burger demi membayar tagihan.",
+  "about": "Between Jobs adalah simulasi kehidupan dari Malaysia karya thvndernun. Kamu belum punya pekerjaan, uang menipis, dan tagihan tetap datang. Jalan keluarnya adalah berkeliling Batu Niah City mencari peluang.\n\nKamu bisa melamar, ikut wawancara, atau menjalankan gerai burger. Game ini tersedia dalam bahasa Inggris dan Melayu, dan bisa dimainkan sebagai tamu.",
+  "how": [
+   "Pilih bahasa EN atau BM, lalu masuk sebagai tamu atau dengan akun.",
+   "Ambil karakter siap pakai atau ubah nama dan penampilannya.",
+   "Berjalan dengan WASD atau tombol panah, dan tekan E di depan tempat yang ingin dipakai.",
+   "Tekan M untuk peta kota dan V untuk tampilan jalan 3D.",
+   "Lamar pekerjaan, datang ke wawancara, dan sisihkan uang untuk tagihan."
+  ],
+  "image": "/anh/between-jobs.webp",
+  "shots": [
+   "/anh/between-jobs-1.webp",
+   "/anh/between-jobs-2.webp"
+  ],
+  "addedAt": "2026-12-31T13:41:28.704Z"
+ },
+ {
+  "slug": "bimotown",
+  "name": "BIMOTOWN",
+  "category": "Simulasi",
+  "developer": "Melek Bangunan",
+  "platforms": [
+   "Web"
+  ],
+  "play": "https://bimotown.com/",
+  "excerpt": "BIMOTOWN adalah pulau 3D tempat kamu belajar membangun rumah tahap demi tahap, mencari kavling, dan bertemu warga lain di Pusat Kota.",
+  "about": "BIMOTOWN adalah kota fiktif yang dibangun Bimo bersama warga komunitas Melek Bangunan. Kamu menjelajahi pulau 3D, belajar tahapan membangun rumah, dan bertamu ke tempat warga lain.\n\nNama desanya diambil dari bahan bangunan, misalnya Desa Bata, Desa Beton, dan Desa Kayu. Statusnya masih beta, dan beberapa lokasi di peta ditandai segera dibuka.",
+  "how": [
+   "Pilih Jalan-Jalan ke Pusat Kota untuk langsung masuk.",
+   "Buat KTW dan tentukan avatar kalau ingin menjadi warga.",
+   "Buka peta pulau untuk melihat desa dan tempat yang sudah bisa dimainkan.",
+   "Pakai menu Kavling untuk mencari lahan dan menu Acara untuk melihat kegiatan."
+  ],
+  "image": "/anh/bimotown.webp",
+  "shots": [
+   "/anh/bimotown-1.webp"
+  ],
+  "addedAt": "2026-12-31T13:41:27.704Z"
+ },
+ {
+  "slug": "bola-kampung",
+  "name": "Bola Kampung",
+  "category": "Olahraga",
+  "platforms": [
+   "Web"
+  ],
+  "play": "https://bolakampung.vercel.app/",
+  "excerpt": "Bola Kampung menghadirkan pertandingan antar kampung lima lawan lima. Undang teman lewat link atau kode ruang, atau lawan komputer kalau sendirian.",
+  "about": "Bola Kampung membawa sepak bola tarkam ke browser. Dua tim, Hulu dan Hilir, bertanding di lapangan yang dikelilingi penonton dan spanduk warung.\n\nKamu bisa membuat ruang lalu mengirim link ke teman, atau bermain sendiri melawan komputer. Posisi yang kosong diisi pemain komputer, jadi pertandingan tetap jalan walaupun temanmu baru sedikit.",
+  "how": [
+   "Tulis nama yang akan tampil di punggung.",
+   "Pilih Main bareng untuk membuat ruang, atau Main sendiri untuk melawan komputer.",
+   "Kirim link ruang ke teman lewat WhatsApp atau salin kodenya.",
+   "Atur lama main dan lapangan, lalu tekan Aku siap.",
+   "Mulai pertandingan dengan Kick off."
+  ],
+  "image": "/anh/bola-kampung.webp",
+  "shots": [
+   "/anh/bola-kampung-1.webp",
+   "/anh/bola-kampung-2.webp"
+  ],
+  "addedAt": "2026-12-31T13:41:26.704Z"
+ },
+ {
+  "slug": "buset-games",
+  "name": "BUSET GAMES",
+  "category": "Kasual",
+  "developer": "PT Buset Semesta Tawa",
+  "platforms": [
+   "Web",
+   "Mobile",
+   "PC"
+  ],
+  "play": "https://www.busetgames.com/",
+  "excerpt": "BUSET GAMES mengubah TV atau laptop menjadi arena party game dan HP menjadi stiknya. Cukup scan QR, tanpa pasang aplikasi dan tanpa akun.",
+  "about": "BUSET GAMES adalah kumpulan party game Indonesia untuk dimainkan bersama di satu ruangan. TV, laptop, atau tablet menjadi layar utama, sedangkan HP setiap orang berfungsi sebagai stik.\n\nTidak ada yang perlu dipasang dan tidak perlu mendaftar. Minimal dua pemain dibutuhkan untuk mulai.",
+  "how": [
+   "Buka situsnya di TV, laptop, atau tablet sebagai layar utama.",
+   "Scan kode QR di layar dengan HP untuk masuk ke ruangan.",
+   "Tunggu sampai ada minimal dua pemain.",
+   "Gunakan HP sebagai stik dan ikuti permainan di layar utama."
+  ],
+  "image": "/anh/buset-games.webp",
+  "shots": [
+   "/anh/buset-games-1.webp"
+  ],
+  "addedAt": "2026-12-31T13:41:25.704Z"
+ },
+ {
+  "slug": "busy-nurse",
+  "name": "上班不要吃鳳梨",
+  "category": "Simulasi",
+  "developer": "Corrine Xie",
+  "platforms": [
+   "Web"
+  ],
+  "play": "https://busy-nurse.vercel.app/",
+  "excerpt": "上班不要吃鳳梨 adalah simulasi sif perawat di bangsal rumah sakit. Pilih sif pagi, sore, atau malam lalu bereskan daftar tugas. Berbahasa Mandarin.",
+  "about": "Judul 上班不要吃鳳梨 berarti jangan makan nanas saat bekerja. Asalnya dari mitos rumah sakit: nanas dipercaya membuat sif menjadi sangat sibuk. Kamu berperan sebagai perawat di bangsal penyakit dalam dan bedah.\n\nTugasnya memberi obat, mengecek tanda vital, sampai mengantar pasien operasi. Teksnya berbahasa Mandarin tradisional. Data medis di dalamnya hanya untuk permainan.",
+  "how": [
+   "Pilih sif: pagi 08.00, sore 16.00, atau malam 00.00.",
+   "Lihat daftar tugas hari ini di sisi kanan beserta jamnya.",
+   "Kerjakan pemberian obat, tanda vital, dan pasien masuk atau pulang.",
+   "Pantau tenaga, kandung kemih, dan rasa lapar karaktermu.",
+   "Selesaikan catatan dan serah terima sebelum sif berakhir."
+  ],
+  "image": "/anh/busy-nurse.webp",
+  "shots": [
+   "/anh/busy-nurse-1.webp"
+  ],
+  "addedAt": "2026-12-31T13:41:24.704Z"
+ },
+ {
+  "slug": "catur-nusantara",
+  "name": "Catur Nusantara",
+  "category": "Strategi",
+  "platforms": [
+   "Web"
+  ],
+  "play": "https://catur-nusantara.vercel.app/",
+  "excerpt": "Catur Nusantara mempertemukan Majapahit emas dan Sriwijaya perunggu di papan batik. Main online dengan key, lawan AI, atau berdua di satu layar.",
+  "about": "Catur Nusantara mengemas catur dengan tema kerajaan. Majapahit memegang bidak emas, Sriwijaya memegang bidak perunggu, dan papannya bermotif batik. Pemandangan senja dan musik gamelan melengkapi suasananya.\n\nKamu bisa bermain online dengan teman lewat key, berlatih melawan komputer, atau bergantian di satu perangkat.",
+  "how": [
+   "Tulis namamu di kolom yang tersedia.",
+   "Pilih mode: Buat Ruangan, Gabung dengan Key, Lawan Komputer, atau Dua Pemain.",
+   "Kalau membuat ruangan, bagikan key kepada temanmu.",
+   "Tekan tombol di bagian bawah untuk memulai pertandingan."
+  ],
+  "image": "/anh/catur-nusantara.webp",
+  "shots": [
+   "/anh/catur-nusantara-1.webp"
+  ],
+  "addedAt": "2026-12-31T13:41:23.704Z"
+ },
+ {
+  "slug": "cerdiq",
+  "name": "Cerdiq",
+  "category": "Asah Otak",
+  "platforms": [
+   "Web"
+  ],
+  "play": "https://cerdiq.app/",
+  "excerpt": "Cerdiq adalah duel kuis enam ronde melawan teman atau orang acak. Menangkan pertandingan dan naikkan peringkat Elo dari tingkat kelurahan.",
+  "about": "Cerdiq mengadu pengetahuanmu dengan pemain lain dalam kuis enam ronde. Lawannya bisa teman sendiri atau orang yang dipilih secara acak.\n\nSetiap pemain punya peringkat Elo. Targetnya bertahap, mulai dari menjadi yang teratas di kelurahan sampai tingkat dunia. Halaman awalnya hanya berisi pilihan Daftar dan Masuk, jadi siapkan akun lebih dulu.",
+  "how": [
+   "Buat akun lewat Daftar, atau tekan Masuk kalau sudah punya.",
+   "Masuk memakai email dan kata sandi.",
+   "Tantang teman atau hadapi lawan acak.",
+   "Jawab pertanyaan selama enam ronde dan pantau peringkatmu."
+  ],
+  "image": "/anh/cerdiq.webp",
+  "shots": [
+   "/anh/cerdiq-1.webp"
+  ],
+  "addedAt": "2026-12-31T13:41:22.704Z"
+ },
+ {
+  "slug": "chihuahua-simulator",
+  "name": "吉娃娃模擬器",
+  "category": "Aksi",
+  "platforms": [
+   "Web"
+  ],
+  "play": "https://chihuahua-sim.pages.dev/",
+  "excerpt": "吉娃娃模擬器 menjadikanmu chihuahua galak yang menggonggongi orang lewat dan membongkar tempat sampah. Gamenya 3D dan berbahasa Mandarin.",
+  "about": "Di 吉娃娃模擬器 kamu menjadi chihuahua jelek yang hobi membuat onar. Kamu menggonggongi orang di jalan, mengacak tempat sampah, dan menghindari pukulan pejalan kaki yang marah. Pertanyaannya, berapa lama kamu bisa bertahan?\n\nAda mode banyak pemain, tantangan harian, papan peringkat, serta kostum yang didapat lewat gacha dalam game. Teksnya Mandarin tradisional.",
+  "how": [
+   "Tekan tombol merah muda untuk mulai di peta acak.",
+   "Gonggongi orang yang lewat dan acak tempat sampah.",
+   "Menjauh dari pejalan kaki yang mengamuk.",
+   "Kalau jatuh ke air, tekan tombol berenang berulang kali sampai ke tepi lalu naik.",
+   "Buka menu pengaturan dan petunjuk di kiri atas untuk melihat detail kontrol."
+  ],
+  "image": "/anh/chihuahua-simulator.webp",
+  "shots": [
+   "/anh/chihuahua-simulator-1.webp"
+  ],
+  "addedAt": "2026-12-31T13:41:21.704Z"
+ },
+ {
+  "slug": "com-tam-ba-thao",
+  "name": "Cơm Tấm Bà Thảo",
+  "category": "Memasak",
+  "platforms": [
+   "Web",
+   "Mobile"
+  ],
+  "play": "https://comtambathao.pages.dev/",
+  "excerpt": "Cơm Tấm Bà Thảo mengajakmu menjaga warung nasi pinggir jalan di Saigon: panggang iga, tata piring, dan hitung kembalian. Ada bahasa Indonesia.",
+  "about": "Cơm Tấm Bà Thảo adalah game warung nasi khas Saigon. Kamu menjadi Nenek Thảo yang setiap hari belanja ke pasar, memanggang iga, menyusun piring sesuai pesanan, dan mengembalikan uang pelanggan dengan tepat.\n\nCeritanya berjalan lebih dari 300 hari dagang. Game ini gratis di web dan Android, dengan pilihan bahasa Vietnam, Inggris, Indonesia, dan Korea.",
+  "how": [
+   "Siapkan laci uang dan belanja ke pasar sebelum buka.",
+   "Panggang iga, oleskan madu, dan angkat sebelum gosong.",
+   "Isi piring persis seperti pesanan pelanggan.",
+   "Hitung uang kembalian dengan benar.",
+   "Baca buku harian di akhir hari dan tingkatkan warungmu."
+  ],
+  "image": "/anh/com-tam-ba-thao.webp",
+  "shots": [
+   "/anh/com-tam-ba-thao-1.webp"
+  ],
+  "addedAt": "2026-12-31T13:41:20.704Z"
+ },
+ {
+  "slug": "cozy-kost",
+  "name": "Cozy Kost",
+  "category": "Simulasi",
+  "platforms": [
+   "Web",
+   "Mobile"
+  ],
+  "play": "https://cozykost.pages.dev/",
+  "excerpt": "Cozy Kost menjadikanmu pemilik kost: bangun kamar, tagih sewa, urus penghuni dengan tingkah ajaib, dan mampir ke kost milik temanmu.",
+  "about": "Cozy Kost adalah simulasi pemilik kost dengan suasana santai. Kamu membangun kamar, menagih uang sewa, dan mengurus penghuni yang kelakuannya macam-macam. Kost milik teman juga bisa dikunjungi.\n\nGame ini gratis di web dan Android. Ilustrasinya lembut dengan warna krem, menampilkan tokoh dari berbagai pekerjaan.",
+  "how": [
+   "Buka lewat browser atau pakai versi Android.",
+   "Tunggu unduhan awal selesai. Di web ukurannya sekitar 117 MB.",
+   "Bangun kamar untuk calon penghuni.",
+   "Tagih sewa dan urus kebutuhan penghuni.",
+   "Kunjungi kost temanmu."
+  ],
+  "image": "/anh/cozy-kost.webp",
+  "shots": [
+   "/anh/cozy-kost-1.webp"
+  ],
+  "addedAt": "2026-12-31T13:41:19.704Z"
+ },
+ {
+  "slug": "dapur-ngebut",
+  "name": "Dapur Ngebut",
+  "category": "Memasak",
+  "platforms": [
+   "Web",
+   "Mobile",
+   "PC"
+  ],
+  "play": "https://dapurngebut.my.id/",
+  "excerpt": "Dapur Ngebut adalah game masak untuk dua orang di browser HP atau laptop. Satu memotong bahan, satu menjaga wajan, tanpa unduhan dan tanpa akun.",
+  "about": "Dapur Ngebut menaruh dua koki di satu dapur kecil. Kalian berbagi tugas memotong, menumis, dan mengantar pesanan sebelum pembeli bosan. Menunya akrab: telur ceplok, tumis sayur, nasi goreng, sampai Nasgor Spesial.\n\nMainnya online lewat room berkode empat huruf, jadi pasangan atau teman di kota lain bisa ikut. Voice chat sudah tersedia di dalam game.",
+  "how": [
+   "Tekan Main lalu buat room.",
+   "Kirim kode empat huruf kepada temanmu.",
+   "Bagi tugas: satu orang di talenan, satu lagi di kompor.",
+   "Ikuti tiket pesanan di kiri atas dan pakai tombol aksi di kanan bawah.",
+   "Antar masakan ke jendela sebelum pembeli bosan."
+  ],
+  "image": "/anh/dapur-ngebut.webp",
+  "shots": [
+   "/anh/dapur-ngebut-1.webp"
+  ],
+  "addedAt": "2026-12-31T13:41:18.704Z"
+ },
+ {
+  "slug": "deep-purr",
+  "name": "Deep Purr",
+  "category": "Santai",
+  "developer": "Razeen Studios",
+  "platforms": [
+   "Web",
+   "Mobile",
+   "PC"
+  ],
+  "play": "https://deeppurr.app/",
+  "excerpt": "Deep Purr adalah kafe kucing pixel art yang tumbuh sambil kamu bekerja. Hias ruangan dan kumpulkan 18 kucing di browser, Windows, atau Android.",
+  "about": "Deep Purr adalah kafe kucing mungil dari Razeen Studios. Kucing datang berkunjung, dan sebagian memutuskan menetap. Kamu mengelus, memberi camilan, mendandani mereka, serta menata ruangan.\n\nTidak ada batas waktu. Versi browser gratis dan tanpa akun, dengan ruangan sampai 8x8. Di Windows kafenya duduk di tepi desktop, sedangkan di Android melayang di atas aplikasi lain. Halamannya berbahasa Inggris.",
+  "how": [
+   "Mainkan gratis di browser, atau unduh versi Windows dan Android.",
+   "Tata furnitur untuk menghias kafe.",
+   "Klik seekor kucing untuk membuka menu elus, camilan, dan tongkat bulu.",
+   "Tahan atau usap kucing untuk elusan yang lebih lama.",
+   "Tinggalkan sambil bekerja, lalu tengok lagi kapan saja."
+  ],
+  "image": "/anh/deep-purr.webp",
+  "shots": [
+   "/anh/deep-purr-1.webp",
+   "/anh/deep-purr-2.webp"
+  ],
+  "addedAt": "2026-12-31T13:41:17.704Z"
+ },
+ {
+  "slug": "dental-clinic-tycoon",
+  "name": "Dental Clinic Tycoon",
+  "category": "Tycoon",
+  "platforms": [
+   "Web"
+  ],
+  "play": "https://dental-clinic-tycoon.vercel.app/",
+  "excerpt": "Dental Clinic Tycoon memberimu klinik gigi kecil bernama Maple Lane. Beli bangku tunggu, layani pasien pertama, dan buka ruangan yang terkunci.",
+  "about": "Dental Clinic Tycoon dimulai di Maple Lane, klinik gigi mungil dengan satu kursi periksa. Modalmu 40 koin, dan pembelian pertama yang disarankan adalah bangku tunggu seharga 40 koin juga.\n\nTampilannya tegak seperti game HP, dengan pemandangan klinik dari atas. Ada menu Team dan City di bagian bawah. Teksnya berbahasa Inggris.",
+  "how": [
+   "Buka game di browser.",
+   "Beli Waiting bench di bagian bawah layar supaya pasien pertama punya tempat duduk.",
+   "Kumpulkan koin dan perhatikan tanda plus hijau di lantai klinik.",
+   "Buka menu Team dan City untuk melihat pilihan lain."
+  ],
+  "image": "/anh/dental-clinic-tycoon.webp",
+  "shots": [
+   "/anh/dental-clinic-tycoon-1.webp"
+  ],
+  "addedAt": "2026-12-31T13:41:16.704Z"
+ },
+ {
+  "slug": "dorodango",
+  "name": "Dorodango",
+  "category": "Santai",
+  "platforms": [
+   "Web"
+  ],
+  "play": "https://dorodango.vercel.app/",
+  "excerpt": "Dorodango adalah simulator memoles bola tanah ala Jepang. Pilih mangkuk tanah, gosok gumpalan kasar sampai bulat, dan nikmati prosesnya.",
+  "about": "Dorodango mengangkat seni Jepang membuat bola tanah yang halus. Kamu memulai dari gumpalan cokelat yang kasar, lalu menggosoknya sedikit demi sedikit hingga membulat.\n\nMeja kayu, mangkuk berisi tanah, dan ruangan bergaya Jepang membuat suasananya tenang. Ada juga menu Gallery. Antarmukanya berbahasa Inggris dengan teks yang sangat sedikit.",
+  "how": [
+   "Tekan Begin di menu utama.",
+   "Pilih salah satu mangkuk tanah di atas meja.",
+   "Gosok gumpalan tanah untuk membulatkannya.",
+   "Lanjutkan ke tahap berikutnya lewat ikon di atas dan bawah layar."
+  ],
+  "image": "/anh/dorodango.webp",
+  "shots": [
+   "/anh/dorodango-1.webp",
+   "/anh/dorodango-2.webp"
+  ],
+  "addedAt": "2026-12-31T13:41:15.704Z"
+ },
+ {
+  "slug": "downwild",
+  "name": "Downwild",
+  "category": "Balapan",
+  "developer": "iqbalsurya.com",
+  "platforms": [
+   "Web",
+   "PC"
+  ],
+  "play": "https://downwild.pages.dev/",
+  "excerpt": "Downwild adalah game sepeda gunung 3D gratis di browser. Turuni tiga gunung terbuka, kejar waktu, atau buat ruangan untuk meluncur bareng teman.",
+  "about": "Downwild mengajakmu menuruni gunung dengan sepeda downhill. Ada tiga gunung terbuka, dan kamu bebas memilih jalur sendiri, balapan, atau berpacu dengan waktu.\n\nDi garasi, sepeda bisa disetel dan dicat ulang. Tersedia 38 misi, papan peringkat, serta mode bersama teman lewat link ruangan. Game ini gratis dan antarmukanya berbahasa Inggris.",
+  "how": [
+   "Pilih menu dengan panah atas dan bawah, lalu tekan Enter.",
+   "Masuk ke Ride dan tentukan gunung yang ingin dituruni.",
+   "Buka Garage untuk menyetel sepeda atau mengganti cat.",
+   "Cek Missions untuk melihat tantangan berhadiah koin.",
+   "Pilih Ride with friends dan kirim link ruangan kalau ingin main bersama."
+  ],
+  "image": "/anh/downwild.webp",
+  "shots": [
+   "/anh/downwild-1.webp"
+  ],
+  "addedAt": "2026-12-31T13:41:14.704Z"
+ },
+ {
+  "slug": "ear-cleaner",
+  "name": "EAR CLEANER",
+  "category": "Santai",
+  "platforms": [
+   "Web"
+  ],
+  "play": "https://earcleaner.pages.dev/",
+  "excerpt": "EAR CLEANER adalah game ASMR membersihkan telinga lewat kamera endoskopi. Lunakkan kotoran, cabut perlahan, lalu simpan di buku koleksi.",
+  "about": "EAR CLEANER menempatkanmu di klinik telinga. Lewat pandangan endoskopi yang dibuat realistis, kamu melunakkan, mengelupas, dan menarik kotoran telinga pelan-pelan. Semuanya grafis komputer dan fiksi.\n\nHasilnya masuk ke Wax Book yang berisi 34 slot. Bahasa yang tersedia adalah Jepang, Inggris, Korea, dan Mandarin tradisional. Tampilannya cukup detail, jadi pertimbangkan dulu kalau kamu mudah geli.",
+  "how": [
+   "Pakai earphone, lalu tekan Start exam.",
+   "Pilih alat di bagian bawah: Hook, Tweezers, atau Soften.",
+   "Lunakkan kotoran yang menempel sebelum dikelupas.",
+   "Jepit dengan pinset dan tarik keluar perlahan.",
+   "Pantau angka CLEAN dan FORM di kanan atas."
+  ],
+  "image": "/anh/ear-cleaner.webp",
+  "shots": [
+   "/anh/ear-cleaner-1.webp",
+   "/anh/ear-cleaner-2.webp"
+  ],
+  "addedAt": "2026-12-31T13:41:13.704Z"
+ },
+ {
+  "slug": "fakhmi-world",
+  "name": "Fakhmi World",
+  "category": "Petualangan",
+  "platforms": [
+   "Web"
+  ],
+  "play": "https://fakhmi-world.pages.dev/",
+  "excerpt": "Fakhmi World adalah portofolio berbentuk game eksplorasi. Jalani tugas harian Fakhmi sambil mengunjungi sawah, kantor, gym, dan Gunung Prau.",
+  "about": "Fakhmi World adalah situs perkenalan Abdulfakhmi yang dikemas sebagai game. Kamu bermain sebagai Fakhmi, menyelesaikan tugas hariannya, dan berkeliling ke tempat-tempat dalam dunianya.\n\nLokasinya mencakup sawah, kantor, gym, rumah, Gunung Prau, dan danau. Layar pembukanya memperlihatkan planet kecil dengan Fakhmi mengendarai skuter di atasnya.",
+  "how": [
+   "Buka situsnya di browser dan tunggu sampai game selesai dimuat.",
+   "Mainkan Fakhmi dan lihat tugas hariannya.",
+   "Datangi lokasi seperti sawah, kantor, gym, dan danau.",
+   "Pilih Kembali ke portofolio kalau ingin membuka versi situs biasa."
+  ],
+  "image": "/anh/fakhmi-world.webp",
+  "shots": [
+   "/anh/fakhmi-world-1.webp",
+   "/anh/fakhmi-world-2.webp"
+  ],
+  "addedAt": "2026-12-31T13:41:12.704Z"
+ },
+ {
+  "slug": "fasa-farm",
+  "name": "Fasa Farm",
+  "category": "Simulasi",
+  "platforms": [
+   "Web",
+   "PC"
+  ],
+  "play": "https://fasafarm.pages.dev/",
+  "excerpt": "Fasa Farm mengajakmu menghidupkan lagi kebun tua Nenek Kiah: bertani, memancing, memasak, dan turun ke tambang berisi empat puluh lantai.",
+  "about": "Kebun Nenek Kiah sudah lama terbengkalai, dan sekarang giliranmu merawatnya. Di Fasa Farm kamu menanam lalu mengirim hasil panen, memancing di sungai dan laut, memasak, serta memelihara ayam dan kambing.\n\nDi luar urusan kebun, ada tambang tua sedalam empat puluh lantai dan pertarungan bos bergiliran. Latarnya kampung Malaysia, sedangkan antarmukanya berbahasa Inggris.",
+  "how": [
+   "Pilih New farm untuk mulai baru, atau Load a save code untuk melanjutkan.",
+   "Gerakkan karakter dengan WASD atau tombol panah.",
+   "Tekan angka 1 sampai 5 untuk memilih alat, lalu Spasi untuk memakainya.",
+   "Tekan E untuk mengobrol, memanen, dan membuka pintu."
+  ],
+  "image": "/anh/fasa-farm.webp",
+  "shots": [
+   "/anh/fasa-farm-1.webp"
+  ],
+  "addedAt": "2026-12-31T13:41:11.704Z"
+ },
+ {
+  "slug": "feral-pit",
+  "name": "Feral Pit",
+  "category": "Pertarungan",
+  "developer": "Black Wire Interactive",
+  "platforms": [
+   "Web",
+   "Mobile",
+   "PC"
+  ],
+  "play": "https://feral-pit.vercel.app/",
+  "excerpt": "Feral Pit adalah game pertarungan hewan buas di browser. Pilih petarung, kumpulkan damage, lalu lempar lawan keluar dari arena kuno.",
+  "about": "Lima belas hewan buas dan delapan belas arena menunggu di Feral Pit. Kamu bisa langsung bertarung tanpa mendaftar, melawan komputer, teman di layar yang sama, atau pemain online.\n\nPertarungannya memakai combo, serangan spesial, tangkisan, dan item. Meter Feral yang penuh membuka jurus terbesar milik petarungmu. Antarmuka tersedia dalam bahasa Inggris dan beberapa bahasa lain.",
+  "how": [
+   "Tekan Fight untuk langsung masuk ke pertandingan.",
+   "Bergerak dengan stik kiri, tombol panah, atau A dan D, lalu lompat dengan Spasi.",
+   "Serang dengan Attack, dan selipkan Kick atau Special saat lawan terbuka.",
+   "Tahan Guard untuk memblokir serangan.",
+   "Kalau terlempar, lompat lalu pakai Atas + Special untuk kembali ke arena."
+  ],
+  "image": "/anh/feral-pit.webp",
+  "shots": [
+   "/anh/feral-pit-1.webp",
+   "/anh/feral-pit-2.webp"
+  ],
+  "addedAt": "2026-12-31T13:41:10.704Z"
+ },
+ {
+  "slug": "fire-season",
+  "name": "Fire season",
+  "category": "Tembak-tembakan",
+  "platforms": [
+   "Web",
+   "PC"
+  ],
+  "play": "https://fire-season.pages.dev/",
+  "excerpt": "Terbangkan jet tempur di antara pulau kapur dalam Fire season. Tembak para perompak dan lindungi rumah warga sebelum desa habis terbakar.",
+  "about": "Asap sudah membubung dari desa di seberang laut. Dalam Fire season, kamu menerbangkan jet tempur di sela pulau batu kapur untuk menjatuhkan para penyerang sebelum api menghabiskan rumah warga.\n\nPesawatmu membawa senapan, misil, bom, dan air, serta bisa berguling dan memacu kecepatan. Teks antarmukanya berbahasa Inggris dan sangat sedikit.",
+  "how": [
+   "Tekan Play untuk lepas landas.",
+   "Klik kiri untuk senapan dan klik kanan untuk misil.",
+   "Tahan Shift untuk menambah kecepatan.",
+   "Tekan Spasi untuk memakai air dan F untuk menjatuhkan bom.",
+   "Tekan Esc kalau perlu jeda."
+  ],
+  "image": "/anh/fire-season.webp",
+  "shots": [
+   "/anh/fire-season-1.webp",
+   "/anh/fire-season-2.webp"
+  ],
+  "addedAt": "2026-12-31T13:41:09.704Z"
+ },
+ {
+  "slug": "game-nostalgia",
+  "name": "Game Nostalgia",
+  "category": "Kasual",
+  "developer": "Curiosiverse",
+  "platforms": [
+   "Web",
+   "Mobile"
+  ],
+  "play": "https://www.gamenostalgia.id/",
+  "excerpt": "Game Nostalgia mengumpulkan 24 permainan masa kecil Indonesia, dari kelereng dan congklak sampai gimbot, untuk dimainkan di browser.",
+  "about": "Kelereng, congklak, gelang air, ular tangga, sampai gimbot berkumpul dalam satu halaman. Game Nostalgia memuat 24 permainan yang akrab dengan masa kecil di Indonesia.\n\nKamu bisa bermain sendiri atau bergantian dengan teman di satu HP. Beberapa permainan masih terkunci dan dibuka lewat Mesin Gacha memakai bintang. Tersedia bahasa Indonesia dan Inggris.",
+  "how": [
+   "Pilih bahasa, lalu tulis nama panggilanmu atau tekan Lewati Dulu.",
+   "Pilih salah satu kartu permainan yang sudah terbuka.",
+   "Main sendiri atau ajak teman memakai HP yang sama.",
+   "Gunakan bintang di Mesin Gacha untuk membuka permainan yang masih terkunci."
+  ],
+  "image": "/anh/game-nostalgia.webp",
+  "shots": [
+   "/anh/game-nostalgia-1.webp"
+  ],
+  "addedAt": "2026-12-31T13:41:08.704Z"
+ },
+ {
+  "slug": "gamebareng",
+  "name": "GameBareng",
+  "category": "Kasual",
+  "platforms": [
+   "Web",
+   "Mobile",
+   "PC"
+  ],
+  "play": "https://gamebareng.id/",
+  "excerpt": "Buka GameBareng di laptop atau TV, pindai QR dengan HP, lalu mainkan 60 party game bersama 2 sampai 8 orang tanpa akun dan instalasi.",
+  "about": "Satu layar besar, beberapa HP, dan teman yang sudah berkumpul: itu modal bermain GameBareng. Laptop atau TV menampilkan permainan, sementara HP setiap orang menjadi pengendalinya.\n\nAda 60 party game untuk 2 sampai 8 pemain, dari balap liar hingga kuis. Mode Saku cukup memakai HP, sedangkan Motion yang masih beta mengubah HP menjadi raket.",
+  "how": [
+   "Buka GameBareng di laptop atau TV, lalu tekan Create room.",
+   "Minta setiap pemain memindai kode QR dengan HP masing-masing.",
+   "Pilih permainan yang ingin dimainkan bersama.",
+   "Ganti ke permainan lain kapan saja tanpa membuat akun."
+  ],
+  "image": "/anh/gamebareng.webp",
+  "shots": [
+   "/anh/gamebareng-1.webp"
+  ],
+  "addedAt": "2026-12-31T13:41:07.704Z"
+ },
+ {
+  "slug": "gamekita",
+  "name": "GameKita",
+  "category": "Kasual",
+  "platforms": [
+   "Web"
+  ],
+  "play": "https://gamekita.my/",
+  "excerpt": "GameKita adalah portal game browser asal Malaysia dengan 37 judul horor, balap, tycoon, dan party, lengkap dengan room, chat, dan suara.",
+  "about": "GameKita, dulu bernama Pasar Main, berisi 37 game browser yang bisa dimainkan sendiri atau bersama teman. Pilihannya mencakup horor, aksi, balapan, tycoon, puzzle, dan party.\n\nRoom, chat, dan suara membantu kamu bermain dengan orang lain. Menu portalnya berbahasa Inggris, sementara banyak judul memakai bahasa Melayu. Perhatikan label usia karena ada game 16+ dan 18+.",
+  "how": [
+   "Pilih game dari halaman utama atau saring lewat bagian Pick a mood.",
+   "Baca keterangan dan label usianya di halaman game.",
+   "Tekan Play free untuk mulai bermain.",
+   "Gunakan With friends atau Find a room jika ingin main bersama."
+  ],
+  "image": "/anh/gamekita.webp",
+  "shots": [
+   "/anh/gamekita-1.webp",
+   "/anh/gamekita-2.webp"
+  ],
+  "addedAt": "2026-12-31T13:41:06.704Z"
+ },
+ {
+  "slug": "garuda-emas",
+  "name": "Garuda Emas Pro",
+  "category": "Olahraga",
+  "developer": "@maestroasia",
+  "platforms": [
+   "Web",
+   "Mobile",
+   "PC"
+  ],
+  "play": "https://garudaemas.pages.dev/",
+  "excerpt": "Garuda Emas Pro memadukan sepak bola dan gaya anime. Lepaskan jurus super, ikuti Piala Nusantara, atau uji nyali lewat adu penalti.",
+  "about": "Kapten bernomor sepuluh dengan sayap api menyambutmu di layar depan Garuda Emas Pro. Ini game sepak bola bergaya anime yang mengandalkan jurus super.\n\nAda tiga mode: Exhibition untuk satu laga bebas, CUP dengan sistem gugur, dan adu penalti lima tendangan. Suaranya bisa dipilih dalam bahasa Indonesia atau Jepang, dan game berjalan di browser HP maupun laptop.",
+  "how": [
+   "Pilih suara Indonesia atau Jepang di layar depan.",
+   "Buka Cara main dan Skuad untuk mengenal kontrol serta pemainmu.",
+   "Tekan Mulai, lalu pilih Exhibition, CUP, atau Adu penalti.",
+   "Menangkan tiga laga berturut-turut di CUP untuk meraih piala."
+  ],
+  "image": "/anh/garuda-emas.webp",
+  "shots": [
+   "/anh/garuda-emas-1.webp",
+   "/anh/garuda-emas-2.webp"
+  ],
+  "addedAt": "2026-12-31T13:41:05.704Z"
+ },
+ {
+  "slug": "gudang-rusuh",
+  "name": "Gudang Rusuh",
+  "category": "Kasual",
+  "platforms": [
+   "Web",
+   "Mobile",
+   "PC"
+  ],
+  "play": "https://gudangrusuh.online/",
+  "excerpt": "Di Gudang Rusuh kamu mengemas, melabeli, dan mengirim paket bersama kru yang panik. Main sendiri, online, atau lewat TV dengan HP sebagai stik.",
+  "about": "Paket beterbangan, kru berlarian, dan pesanan tetap harus dikirim. Gudang Rusuh adalah party game tentang pekerjaan gudang: kemas, tempel label, lalu kirim. Ada juga tugas mengantar paket naik motor keliling kompleks.\n\nKamu bisa ditemani kru bot, bermain online dengan layar masing-masing, atau memakai TV sebagai layar bersama dan HP sebagai stik. Kapasitasnya sampai delapan orang.",
+  "how": [
+   "Pilih Main Sendiri, Online, atau Main di TV.",
+   "Untuk mode TV, buat room di laptop atau TV sampai kode dan QR muncul.",
+   "Pindai QR dengan HP, isi nama, lalu tekan Masuk & Main.",
+   "Kemas dan labeli paket, kemudian kirim."
+  ],
+  "image": "/anh/gudang-rusuh.webp",
+  "shots": [
+   "/anh/gudang-rusuh-1.webp",
+   "/anh/gudang-rusuh-2.webp"
+  ],
+  "addedAt": "2026-12-31T13:41:04.704Z"
+ },
+ {
+  "slug": "halufood",
+  "name": "HaluFood",
+  "category": "Simulasi",
+  "platforms": [
+   "Web"
+  ],
+  "play": "https://halufood.vercel.app/",
+  "excerpt": "HaluFood meniru aplikasi pesan makanan tanpa pengiriman nyata. Pilih pesanan virtual, pantau kurir, dan kumpulkan koin, XP, serta streak.",
+  "about": "Ingin merasakan serunya menunggu kurir tanpa benar-benar memesan? HaluFood adalah simulator aplikasi pesan makanan. Pesanannya virtual, begitu juga perjalanan kurirnya.\n\nSetelah memesan, kamu mengumpulkan XP, koin, streak, dan hadiah di dalam permainan. Tidak ada makanan yang dikirim ke rumah. Antarmukanya berbahasa Indonesia.",
+  "how": [
+   "Baca pengenalan singkatnya, atau tekan Lewati.",
+   "Buat pesanan makanan virtual.",
+   "Pantau perjalanan kurir sampai pesanan tiba.",
+   "Kumpulkan koin, XP, dan hadiah dari pesananmu."
+  ],
+  "image": "/anh/halufood.webp",
+  "shots": [
+   "/anh/halufood-1.webp"
+  ],
+  "addedAt": "2026-12-31T13:41:03.704Z"
+ },
+ {
+  "slug": "hanzato-konbini",
+  "name": "Hanzato Konbini",
+  "category": "Simulasi",
+  "developer": "@jonathanhanz_mr",
+  "platforms": [
+   "Web"
+  ],
+  "play": "https://hanzatokonbini.pages.dev/",
+  "excerpt": "Jaga kasir minimarket Jepang di Hanzato Konbini: pindai oden dan dorayaki, jaga kesabaran pelanggan, lalu pakai tabungan untuk upgrade toko.",
+  "about": "Pelanggan datang membawa belanjaan, dan kamu berdiri di balik kasir. Hanzato Konbini adalah simulator minimarket Jepang bernuansa piksel ungu dengan harga dalam rupiah.\n\nPindai belanjaan sebelum kesabaran pelanggan turun, simpan pendapatan, lalu tingkatkan toko. Ada dekorasi meja, pencapaian, dan hadiah masuk harian. Bahasa bisa diganti antara Indonesia dan Inggris.",
+  "how": [
+   "Pilih bahasa ID atau EN, lalu isi nama pemain.",
+   "Tekan Start Day 1 untuk membuka toko.",
+   "Ketuk setiap barang untuk memindainya, atau gunakan mode seret.",
+   "Perhatikan bar kesabaran pelanggan.",
+   "Pakai tabungan untuk meningkatkan toko."
+  ],
+  "image": "/anh/hanzato-konbini.webp",
+  "shots": [
+   "/anh/hanzato-konbini-1.webp",
+   "/anh/hanzato-konbini-2.webp"
+  ],
+  "addedAt": "2026-12-31T13:41:02.704Z"
+ },
+ {
+  "slug": "hearthhold",
+  "name": "Hearthhold",
+  "category": "Strategi",
+  "platforms": [
+   "Web"
+  ],
+  "play": "https://hearthhold.pages.dev/",
+  "excerpt": "Bangun wilayah, latih pasukan, dan serbu seberang jembatan di Hearthhold, game strategi abad pertengahan dengan musuh bernama Ashen Warden.",
+  "about": "Hearthhold dimulai dari sebuah wilayah kecil dan sekantong koin. Kamu mendirikan ladang, barak, dan tembok, lalu mengirim pasukan menyeberangi jembatan untuk menjatuhkan Ashen Warden.\n\nMahkota dari kemenangan dipakai untuk membuka relik dan melatih pahlawan. Tokonya menyatakan kekuatan tidak dijual dan tidak memakai loot box. Antarmukanya berbahasa Inggris.",
+  "how": [
+   "Tekan Play Campaign untuk memulai.",
+   "Pakai koin untuk membangun ladang, barak, atau tembok.",
+   "Kumpulkan pasukan dan serang lewat jembatan.",
+   "Belanjakan mahkota kemenangan untuk relik di Warband dan latihan di Heroes."
+  ],
+  "image": "/anh/hearthhold.webp",
+  "shots": [
+   "/anh/hearthhold-1.webp"
+  ],
+  "addedAt": "2026-12-31T13:41:01.704Z"
+ },
+ {
+  "slug": "hidup-malaysia",
+  "name": "HIDUP MALAYSIA",
+  "category": "Simulasi",
+  "platforms": [
+   "Web"
+  ],
+  "play": "https://hidupmalaysia.com/",
+  "excerpt": "HIDUP MALAYSIA adalah simulator hidup berbasis pilihan: kuliah, cari kerja, bayar cicilan mobil, dan pulang kampung dengan gaji terbatas.",
+  "about": "Gaji masuk, gaji keluar. HIDUP MALAYSIA mengajakmu menjalani hidup di Malaysia lewat pilihan sehari-hari, mulai dari kuliah, melamar kerja, kencan, sampai cicilan Myvi dan kemacetan.\n\nKamu bisa mulai sebagai mahasiswa, lulusan baru, pekerja, profesional, atau pengusaha. Tersedia bahasa Inggris dan Melayu. Gaji serta harga di dalamnya merupakan perkiraan fiktif.",
+  "how": [
+   "Masuk dengan Google atau pilih Continue as guest.",
+   "Tekan Start a new life, lalu atur penampilan dan nama karakter.",
+   "Pilih mode Realistic atau Chaotic.",
+   "Tentukan tahap hidup sebagai titik awal.",
+   "Ambil pilihan sambil menjaga uang, energi, dan suasana hati."
+  ],
+  "image": "/anh/hidup-malaysia.webp",
+  "shots": [
+   "/anh/hidup-malaysia-1.webp",
+   "/anh/hidup-malaysia-2.webp"
+  ],
+  "addedAt": "2026-12-31T13:41:00.704Z"
+ },
+ {
+  "slug": "hollow-board-games",
+  "name": "Hollow Board Games",
+  "category": "Asah Otak",
+  "developer": "Farid and Noah",
+  "platforms": [
+   "Web"
+  ],
+  "play": "https://hollowboardgames.netlify.app/",
+  "excerpt": "Enam permainan papan dalam satu tikar: Hollow Board Games berisi catur, dam haji, congkak, ular tangga, kartu memori, dan Kampung Tycoon.",
+  "about": "Enam kotak permainan tersusun di atas tikar anyaman, dikelilingi krayon, balok, dan mainan. Begitulah layar utama Hollow Board Games karya Farid dan Noah.\n\nKamu bisa memilih Memory Match, Snakes & Ladders, Chess, Dam Haji, Kampung Tycoon, atau Congkak. Antarmukanya memakai bahasa Inggris, dan suara serta musik dapat diatur terpisah.",
+  "how": [
+   "Ketuk layar kalau ingin menyalakan musik.",
+   "Pilih salah satu dari enam kotak di atas tikar.",
+   "Tekan Play untuk mulai.",
+   "Buka ikon roda gigi untuk mengatur bahasa, suara, dan musik."
+  ],
+  "image": "/anh/hollow-board-games.webp",
+  "shots": [
+   "/anh/hollow-board-games-1.webp"
+  ],
+  "addedAt": "2026-12-31T13:40:59.704Z"
+ },
+ {
+  "slug": "hompa",
+  "name": "hompa!",
+  "category": "Kasual",
+  "platforms": [
+   "Web",
+   "Mobile",
+   "PC"
+  ],
+  "play": "https://hompa.id/",
+  "excerpt": "Ajak teman main hompa! dengan satu layar dan HP masing-masing. Pindai QR lalu coba Smash Party, Chop Chop!, atau Turbo Treats bersama.",
+  "about": "hompa! mengubah laptop atau TV menjadi arena bersama. Temanmu memindai QR, lalu setiap orang ikut bermain dengan HP sendiri.\n\nPermainannya antara lain Smash Party, Chop Chop!, Turbo Treats, dan acara tantangan. Akun tidak diwajibkan karena ada pilihan bermain sebagai tamu. Antarmuka yang tampil memakai bahasa Inggris.",
+  "how": [
+   "Buka hompa! di laptop atau TV, lalu tekan Play.",
+   "Pilih Play as guest atau masuk dengan akun.",
+   "Minta teman memindai QR atau memasukkan kode room.",
+   "Pilih permainan dan gunakan HP masing-masing untuk ikut."
+  ],
+  "image": "/anh/hompa.webp",
+  "shots": [
+   "/anh/hompa-1.webp"
+  ],
+  "addedAt": "2026-12-31T13:40:58.704Z"
+ },
+ {
+  "slug": "hou-games",
+  "name": "Hou Games",
+  "category": "Kasual",
+  "platforms": [
+   "Web",
+   "Mobile",
+   "PC"
+  ],
+  "play": "https://hougames.web.id/",
+  "excerpt": "Hou Games menyajikan 18 game 3D gratis tentang keseharian RT 05: menepis pertanyaan kapan nikah, berebut kursi kereta, sampai ronda malam.",
+  "about": "Kerabat bertanya kapan nikah? Tangkis saja dengan toples kue. Hou Games berisi 18 game 3D pendek yang mengambil kelucuan hidup di kampung Indonesia, dari nyamuk jam tiga pagi sampai emak-emak naik matic.\n\nSemuanya gratis dan bisa dimainkan di HP atau laptop. Masuk dengan Google hanya untuk menyimpan skor. Situsnya punya pilihan bahasa Indonesia dan Inggris.",
+  "how": [
+   "Tekan Play now untuk game yang sedang ditampilkan.",
+   "Gulir ke bawah untuk melihat koleksi lainnya.",
+   "Arahkan kursor ke kaset untuk mengintip game, lalu klik untuk bermain.",
+   "Masuk dengan Google kalau ingin menyimpan skor."
+  ],
+  "image": "/anh/hou-games.webp",
+  "shots": [
+   "/anh/hou-games-1.webp"
+  ],
+  "addedAt": "2026-12-31T13:40:57.704Z"
+ },
+ {
+  "slug": "idn-bus-manager",
+  "name": "IDN BUS MANAGER",
+  "category": "Tycoon",
+  "platforms": [
+   "Web",
+   "Mobile",
+   "PC"
+  ],
+  "play": "https://idnbusmanager.com/",
+  "excerpt": "Rintis perusahaan otobus di IDN BUS MANAGER: atur armada, rute antarkota, tiket online, dan stok BBM dalam satu dunia multiplayer.",
+  "about": "IDN BUS MANAGER menempatkanmu sebagai juragan PO bus. Mulai dari satu kendaraan, kamu mengatur rute antarkota, menjual tiket online, dan mengembangkan armada kelas ekonomi sampai eksekutif.\n\nPemain lain hidup di dunia yang sama. Ada penyeberangan Merak-Bakauheni, studio livery, garasi 3D, dan pesanan wisata antarpulau. Game ini gratis di browser HP maupun desktop.",
+  "how": [
+   "Tekan Main Sekarang di situs resminya.",
+   "Kelola bus pertamamu dan pilih rute antarkota.",
+   "Jual tiket online, lalu pantau penumpang di tiap kota.",
+   "Jaga pasokan Solar dan Dexlite di garasi.",
+   "Kembangkan armada dan rancang livery sendiri."
+  ],
+  "image": "/anh/idn-bus-manager.webp",
+  "shots": [
+   "/anh/idn-bus-manager-1.webp"
+  ],
+  "addedAt": "2026-12-31T13:40:56.704Z"
+ },
+ {
+  "slug": "indonesia-democrazy",
+  "name": "Indonesia Democrazy",
+  "category": "Simulasi",
+  "platforms": [
+   "Web"
+  ],
+  "play": "https://indonesia-democrazy.pages.dev/",
+  "excerpt": "Duduki kursi presiden di Indonesia Democrazy, simulasi politik dengan 280 juta rakyat, 34 provinsi, dan papan peringkat warisan pemimpin.",
+  "about": "Satu kursi panas, 280 juta rakyat, dan 34 provinsi. Indonesia Democrazy menempatkanmu sebagai presiden dalam simulasi politik berlatar Nusantara.\n\nMasa jabatanmu dinilai lewat skor warisan yang masuk ke papan peringkat presiden terbaik. Game meminta kamu masuk dengan Google, Facebook, atau email terlebih dahulu. Antarmukanya berbahasa Indonesia.",
+  "how": [
+   "Lewati animasi pembuka bila perlu.",
+   "Masuk dengan Google, Facebook, atau email.",
+   "Pilih Daftar pakai email jika belum punya akun.",
+   "Mulai masa jabatanmu dan kejar skor warisan yang tinggi."
+  ],
+  "image": "/anh/indonesia-democrazy.webp",
+  "shots": [
+   "/anh/indonesia-democrazy-1.webp"
+  ],
+  "addedAt": "2026-12-31T13:40:55.704Z"
+ },
+ {
+  "slug": "jadi-bartender",
+  "name": "Jadi Bartender",
+  "category": "Memasak",
+  "developer": "大森翔吾",
+  "platforms": [
+   "Web",
+   "Mobile",
+   "PC"
+  ],
+  "play": "https://caen.games/id/narikiri-bartender",
+  "excerpt": "Racik minuman 3D di Jadi Bartender: pilih gelas, tuang bahan, aduk atau kocok, lalu lihat apakah hasilmu cocok dengan 73 resep asli.",
+  "about": "Rak botol berwarna, lima jenis gelas, dan meja bar kosong menunggu racikanmu. Jadi Bartender adalah game 3D tentang meracik koktail lalu menebak apakah hasilnya mendekati salah satu dari 73 resep asli.\n\nSetelah disajikan, minumanmu mendapat nama, skor sampai 100, gelar, dan grafik rasa. Game ini gratis tanpa daftar. Temanya minuman beralkohol, jadi lebih cocok untuk pemain dewasa.",
+  "how": [
+   "Pilih satu dari lima gelas.",
+   "Pilih bahan, lalu tekan dan tahan layar untuk menuang.",
+   "Geser ke bawah sambil menahan agar tuangan lebih deras.",
+   "Aduk dengan gerakan melingkar atau pilih Kocok.",
+   "Tekan Sajikan untuk melihat nama minuman dan skornya."
+  ],
+  "image": "/anh/jadi-bartender.webp",
+  "shots": [
+   "/anh/jadi-bartender-1.webp"
+  ],
+  "addedAt": "2026-12-31T13:40:54.704Z"
+ },
+ {
+  "slug": "jajan-pop",
+  "name": "Jajan Pop",
+  "category": "Asah Otak",
+  "platforms": [
+   "Web"
+  ],
+  "play": "https://jajan-pop.vercel.app/",
+  "excerpt": "Jajan Pop adalah puzzle jajanan pasar dengan 100 level dari Jakarta sampai Medan, tantangan harian, alat bantu, dan ranking online.",
+  "about": "Kue berlapis, es, dan jajanan bulat dengan wajah tersenyum memenuhi papan Jajan Pop. Tugasmu mengumpulkan jajanan yang diminta sebelum jatah langkah habis.\n\nPerjalanannya terdiri dari 100 level, mulai dari Jakarta sampai Medan. Ada tantangan harian dan ranking online. Saat buntu, kamu bisa memakai Sutil, Tusuk, Kocok, atau meminta hint.",
+  "how": [
+   "Lihat jajanan dan jumlah yang diminta di bagian atas.",
+   "Mainkan papan sambil menghemat sisa langkah.",
+   "Pakai Sutil, Tusuk, atau Kocok ketika papan sulit.",
+   "Tekan Hint bila butuh petunjuk.",
+   "Buka Menu untuk peta level dan tantangan harian."
+  ],
+  "image": "/anh/jajan-pop.webp",
+  "shots": [
+   "/anh/jajan-pop-1.webp",
+   "/anh/jajan-pop-2.webp"
+  ],
+  "addedAt": "2026-12-31T13:40:53.704Z"
+ },
+ {
+  "slug": "jangan-balas",
+  "name": "JANGAN BALAS!",
+  "category": "Horor",
+  "developer": "Syech Pranata",
+  "platforms": [
+   "Web"
+  ],
+  "play": "https://janganbalas.pages.dev/",
+  "excerpt": "Pesan Dita masuk pukul 22.47. Balas dengan ketikan yang tepat di JANGAN BALAS!, game mengetik horor yang tidak memaafkan salah huruf.",
+  "about": "Pukul 22.47, seseorang bernama Dita bertanya apakah kamu masih bangun. JANGAN BALAS! membawa cerita mencekam ke dalam tampilan chat, dan setiap jawaban harus kamu ketik sendiri.\n\nPeringatannya singkat: satu huruf salah, dia tahu. Ada latihan pembuka tempat kamu bebas membuat kesalahan. Game karya Syech Pranata ini berbahasa Indonesia.",
+  "how": [
+   "Tekan Ketuk untuk Masuk.",
+   "Ikuti latihan dengan mengetik balasan yang ditunjukkan.",
+   "Cocokkan setiap huruf. Pesan terkirim otomatis kalau sudah tepat.",
+   "Lanjutkan cerita dan hindari salah ketik setelah latihan selesai."
+  ],
+  "image": "/anh/jangan-balas.webp",
+  "shots": [
+   "/anh/jangan-balas-1.webp",
+   "/anh/jangan-balas-2.webp"
+  ],
+  "addedAt": "2026-12-31T13:40:52.704Z"
+ },
+ {
+  "slug": "jangan-typo",
+  "name": "JANGAN TYPO!",
+  "category": "Kasual",
+  "developer": "@ahmddzul",
+  "platforms": [
+   "Web"
+  ],
+  "play": "https://jangantypo.pages.dev/",
+  "excerpt": "Balas Bapak, gebetan, dan dosen killer tanpa salah huruf di JANGAN TYPO!, game mengetik bergaya chat dengan 20 cerita yang makin runyam.",
+  "about": "Bapak bertanya siapa yang bersamamu, dan jawabanmu harus benar sampai huruf terakhir. JANGAN TYPO! menyulap obrolan sehari-hari menjadi tantangan mengetik.\n\nAda 20 cerita, mulai dari PDKT sampai hantu kos. Teks jawaban sudah tampil abu-abu. Kalau salah, huruf berubah merah dan tombol kirim terkunci sampai kamu menghapusnya.",
+  "how": [
+   "Baca pesan yang masuk dan jawaban abu-abu di bawahnya.",
+   "Ketik persis sampai seluruh teks menjadi hitam.",
+   "Hapus huruf merah jika ada yang salah.",
+   "Kirim balasan secepatnya sebelum keadaan makin runyam."
+  ],
+  "image": "/anh/jangan-typo.webp",
+  "shots": [
+   "/anh/jangan-typo-1.webp",
+   "/anh/jangan-typo-2.webp"
+  ],
+  "addedAt": "2026-12-31T13:40:51.704Z"
+ },
+ {
+  "slug": "jepara-og",
+  "name": "Jepara OG",
+  "category": "Petualangan",
+  "platforms": [
+   "Web"
+  ],
+  "play": "https://jeparaog.pages.dev/",
+  "excerpt": "Jepara OG membawa kota Jepara di Jawa Tengah ke dalam game dunia terbuka yang dibuka lewat browser, dengan sentuhan motif ukiran khasnya.",
+  "about": "Jepara OG adalah game dunia terbuka berlatar kota Jepara, Jawa Tengah. Identitas kotanya langsung terasa dari layar pemuatan: ornamen ukir, bilah progres berbentuk ukiran, dan tulisan \"Mengukir landmark\".\n\nGame ini dibuka lewat browser dan memakai bahasa Indonesia. Dari menu utama kamu bisa langsung main, membaca daftar kontrol, atau mengubah pengaturan. Setelah masuk, kamu menggerakkan tokoh berjalan kaki menyusuri jalanan kota.",
+  "how": [
+   "Buka Jepara OG di browser.",
+   "Tunggu sampai kota dan landmark selesai dimuat.",
+   "Buka menu Kontrol untuk melihat daftar tombol.",
+   "Jelajahi kota Jepara versi game."
+  ],
+  "image": "/anh/jepara-og.webp",
+  "shots": [
+   "/anh/jepara-og-1.webp",
+   "/anh/jepara-og-2.webp"
+  ],
+  "addedAt": "2026-12-31T13:40:50.704Z"
+ },
+ {
+  "slug": "juragan-empang",
+  "name": "Juragan Empang: Galatama 3D",
+  "category": "Simulasi",
+  "platforms": [
+   "Web"
+  ],
+  "play": "https://juraganempang.my.id/",
+  "excerpt": "Juragan Empang: Galatama 3D menghadirkan lomba mancing kolam di browser. Pancing ikan mas dan lele, upgrade joran, lengkapi koleksi ikan.",
+  "about": "Lomba mancing galatama hadir dalam bentuk 3D di Juragan Empang. Kamu melempar umpan, menunggu sambaran, lalu menarik ikan mas atau lele untuk memenangkan lomba.\n\nJoran bisa ditingkatkan, dan setiap jenis ikan bisa dikoleksi. Game ini gratis dan langsung dimainkan di browser tanpa perlu ke empang.",
+  "how": [
+   "Buka game di browser dan tunggu pemuatan selesai.",
+   "Lempar umpan ke kolam.",
+   "Lakukan strike ketika ikan menyambar.",
+   "Menangkan lomba, lalu tingkatkan joranmu.",
+   "Kejar jenis ikan yang belum ada di koleksi."
+  ],
+  "image": "/anh/juragan-empang.webp",
+  "shots": [
+   "/anh/juragan-empang-1.webp"
+  ],
+  "addedAt": "2026-12-31T13:40:49.704Z"
+ },
+ {
+  "slug": "juragan-kost",
+  "name": "Juragan Kost",
+  "category": "Tycoon",
+  "developer": "tenzou.dev",
+  "platforms": [
+   "Web"
+  ],
+  "play": "https://juragan-kost.pages.dev/",
+  "excerpt": "Mulai dari satu kamar di Juragan Kost, lalu tagih sewa, renovasi, pasang WiFi dan AC, sampai kosmu tumbuh menjadi gedung empat lantai.",
+  "about": "Setiap juragan kos pernah punya kamar pertama. Juragan Kost memulai ceritamu dari satu kamar dan mengajakmu mengembangkannya menjadi gedung empat lantai.\n\nKamu menagih sewa, merenovasi kamar, dan menambah fasilitas seperti WiFi, AC, dan parkir. Ritmenya santai. Game buatan tenzou.dev ini gratis dan tidak perlu diinstal.",
+  "how": [
+   "Ketuk layar awal untuk mulai.",
+   "Kelola kamar pertama dan tagih uang sewanya.",
+   "Pakai pemasukan untuk merenovasi kamar.",
+   "Tambah WiFi, AC, parkir, dan fasilitas lain sambil memperluas gedung."
+  ],
+  "image": "/anh/juragan-kost.webp",
+  "shots": [
+   "/anh/juragan-kost-1.webp"
+  ],
+  "addedAt": "2026-12-31T13:40:48.704Z"
+ },
+ {
+  "slug": "juragan-nusantara",
+  "name": "Juragan Nusantara",
+  "category": "Simulasi",
+  "developer": "TETA GAMES STUDIO",
+  "platforms": [
+   "Web"
+  ],
+  "play": "https://juragannusantara.com/",
+  "excerpt": "Juragan Nusantara adalah dunia virtual 3D tempat kamu merintis usaha dari nol, bertemu warga, dan singgah di pasar malam sampai warung puncak.",
+  "about": "Atap genteng, jalan kota, dan pegunungan berkabut menjadi panggung Juragan Nusantara. Kamu datang sebagai rakyat biasa, lalu berusaha menjadi penguasa bisnis di dunia virtual 3D ini.\n\nWarganya beragam, dari barista, kasir, dan pedagang pasar sampai pemandu paralayang. Kamu bisa langsung bermain sebagai tamu atau membuat akun. Pembuatnya TETA GAMES STUDIO.",
+  "how": [
+   "Pilih Langsung main, Buat akun, atau Masuk.",
+   "Isi tahun lahir. Nama panggilan boleh dikosongkan.",
+   "Baca syarat layanan, lalu setujui jika kamu berkenan.",
+   "Tekan Mulai hidup baru dan temui warga di kota."
+  ],
+  "image": "/anh/juragan-nusantara.webp",
+  "shots": [
+   "/anh/juragan-nusantara-1.webp"
+  ],
+  "addedAt": "2026-12-31T13:40:47.704Z"
+ },
+ {
+  "slug": "juragan-padel",
+  "name": "Juragan Padel",
+  "category": "Tycoon",
+  "developer": "Trekkr",
+  "platforms": [
+   "Web",
+   "Mobile"
+  ],
+  "play": "https://juragan.trekkr.online/",
+  "excerpt": "Kelola bisnis lapangan di Juragan Padel: bangun court, buka academy, gelar turnamen, hadapi dramanya, dan perluas cabang ke empat kota.",
+  "about": "\"Emang lo pikir gampang ngurusnya?\" Juragan Padel menyambutmu dengan tantangan itu. Kamu membangun lapangan, lalu meramaikannya lewat academy, liga, dan turnamen sambil membereskan berbagai drama.\n\nKalau usahamu berkembang, cabang bisa dibuka di empat kota. Game dari Trekkr ini gratis di browser HP dan ditujukan untuk usia 18 tahun ke atas atau dengan izin orang tua.",
+  "how": [
+   "Tekan Siapa takut! untuk memulai.",
+   "Masuk dengan Google atau email jika ingin progres tersimpan.",
+   "Bangun court untuk usahamu.",
+   "Adakan academy, liga, dan turnamen agar lapangan ramai.",
+   "Selesaikan drama yang muncul dan buka cabang baru."
+  ],
+  "image": "/anh/juragan-padel.webp",
+  "shots": [
+   "/anh/juragan-padel-1.webp",
+   "/anh/juragan-padel-2.webp"
+  ],
+  "addedAt": "2026-12-31T13:40:46.704Z"
+ },
+ {
+  "slug": "kafe-oyen",
+  "name": "Kafe Oyen",
+  "category": "Santai",
+  "developer": "MeoByte Studio",
+  "platforms": [
+   "Web"
+  ],
+  "play": "https://kafeoyen.pages.dev/",
+  "excerpt": "Kafe Oyen adalah game cozy bergaya piksel dari MeoByte Studio. Rintis usaha dari lapak gorengan sampai berubah menjadi kafe kucing.",
+  "about": "Seekor kucing oranye memegang cangkir bergambar jejak kaki, diapit gorengan dan es teh. Kafe Oyen langsung menunjukkan dua hal yang dijualnya: makanan sederhana dan kucing.\n\nCeritanya bergerak dari lapak gorengan menuju kafe kucing. Game cozy bergaya piksel ini dibuat oleh MeoByte Studio. Saat pertama dimainkan, ada unduhan data sekitar 78 MB di browser.",
+  "how": [
+   "Tekan Main di layar depan.",
+   "Tunggu unduhan awal 78 MB sampai selesai.",
+   "Mulai usahamu dari lapak gorengan.",
+   "Kembangkan perlahan menjadi kafe kucing."
+  ],
+  "image": "/anh/kafe-oyen.webp",
+  "shots": [
+   "/anh/kafe-oyen-1.webp"
+  ],
+  "addedAt": "2026-12-31T13:40:45.704Z"
+ },
+ {
+  "slug": "kampung-kita",
+  "name": "Kampung Kita",
+  "category": "Santai",
+  "platforms": [
+   "Web"
+  ],
+  "play": "https://kampung-kita.vercel.app/",
+  "excerpt": "Pulang dan bangun lagi kampung halaman di Kampung Kita, game santai berbahasa Melayu tentang bertani, memancing, dan menata desa.",
+  "about": "Rumah panggung, sungai kecil, dan kerbau yang merumput menyambut kepulanganmu. Di Kampung Kita, kamu membangun kembali sebuah kampung Melayu sambil berjalan, bertani, dan memancing.\n\nAda 26 misi, tetapi permainannya tidak menyuruhmu bergegas. Waktu, uang, kayu, hasil panen, dan kebahagiaan warga tampil di layar. Bahasa yang dipakai adalah bahasa Melayu.",
+  "how": [
+   "Tekan Balik kampung untuk mulai.",
+   "Selesaikan misi pertama dengan menebang tiga pohon.",
+   "Buka tombol Bina untuk mendirikan bangunan.",
+   "Bertani dan memancing untuk menambah persediaan.",
+   "Pantau jumlah warga dan tingkat kebahagiaannya."
+  ],
+  "image": "/anh/kampung-kita.webp",
+  "shots": [
+   "/anh/kampung-kita-1.webp"
+  ],
+  "addedAt": "2026-12-31T13:40:44.704Z"
+ },
+ {
+  "slug": "kampung-komen",
+  "name": "Kampung Komen",
+  "category": "Santai",
+  "platforms": [
+   "Web",
+   "PC"
+  ],
+  "play": "https://app.kampungkomen.id/",
+  "excerpt": "Kampung Komen adalah desa virtual yang tumbuh dari komentar netizen. Jelajahi petanya, sapa warga lain, lalu mampir ke sungai atau warung.",
+  "about": "Bagaimana kalau kolom komentar berubah menjadi desa? Kampung Komen menjawabnya dengan peta hidup berisi rumah, jalan, kebun, dan warga yang bergerak secara langsung.\n\nKamu bisa berkeliling sebagai tamu, mengobrol, atau mencari tempat seperti kebun, sungai, dan pos ronda. Mengikuti akun Kampung Komen membuatmu menjadi warga. Sebagian fitur membutuhkan akun Google.",
+  "how": [
+   "Buka peta dan geser untuk melihat sekeliling desa.",
+   "Berjalan dengan WASD atau tombol panah, dan tahan Shift untuk lari.",
+   "Tekan Enter untuk mengobrol.",
+   "Buka ikon HP untuk menu, chat, dan statistik.",
+   "Masuk dengan Google bila ingin menyimpan data karaktermu."
+  ],
+  "image": "/anh/kampung-komen.webp",
+  "shots": [
+   "/anh/kampung-komen-1.webp",
+   "/anh/kampung-komen-2.webp"
+  ],
+  "addedAt": "2026-12-31T13:40:43.704Z"
+ },
+ {
+  "slug": "kanto-cart",
+  "name": "Kanto Cart",
+  "category": "Memasak",
+  "platforms": [
+   "Web"
+  ],
+  "play": "https://www.kanto-cart.online/",
+  "excerpt": "Warisi gerobak bakso ikan milik Lola di Kanto Cart. Goreng, celup saus, sajikan, lalu rekrut pembantu agar sudut jalanmu makin ramai.",
+  "about": "Lola, sebutan nenek dalam bahasa Filipina, mewariskan gerobak bakso ikannya kepadamu. Di Kanto Cart, kamu menggoreng, mencelupkan ke saus, lalu menyajikannya kepada pembeli.\n\nGerobak bisa diberi nama sendiri, dan pembantu dapat direkrut saat usaha berkembang. Ada mode santai untuk anak kecil serta mode normal yang masuk papan peringkat. Game masih beta dan berbahasa Inggris.",
+  "how": [
+   "Tekan Start, lalu isi namamu dan nama gerobak.",
+   "Pilih mode Relaxed atau Normal.",
+   "Goreng bakso ikan dan angkat pada waktu yang tepat.",
+   "Celupkan ke saus, lalu sajikan kepada pembeli.",
+   "Rekrut pembantu ketika usahamu berkembang."
+  ],
+  "image": "/anh/kanto-cart.webp",
+  "shots": [
+   "/anh/kanto-cart-1.webp",
+   "/anh/kanto-cart-2.webp"
+  ],
+  "addedAt": "2026-12-31T13:40:42.704Z"
+ },
+ {
+  "slug": "katakata",
+  "name": "KataKata",
+  "category": "Asah Otak",
+  "platforms": [
+   "Web",
+   "PC"
+  ],
+  "play": "https://katakata.fun/",
+  "excerpt": "KataKata memberimu satu kata besar tiap hari. Susun kata baru dari huruf-hurufnya, kumpulkan poin, dan lihat posisimu di papan skor.",
+  "about": "KataKata adalah puzzle kata harian berbahasa Indonesia. Kamu mendapat satu kata, misalnya PESTA, lalu mencari kata lain yang bisa dibentuk dari huruf-huruf itu. Setiap jawaban yang benar menambah poin.\n\nSelain puzzle harian ada Adu Nalar yang berisi 10 soal, papan skor, dan duel melawan teman. Kamu bisa bermain sebagai tamu, tetapi progresnya hanya tersimpan di browser yang dipakai.",
+  "how": [
+   "Buka tab Harian lalu tekan Mulai Teka-Teki.",
+   "Rangkai huruf yang tersedia menjadi kata berisi minimal tiga huruf, lalu tekan Kirim.",
+   "Jangan mengulang kata yang sudah ditemukan.",
+   "Pakai Buka Kata, Buka Huruf, atau Buka Catatan kalau buntu.",
+   "Capai target kata untuk menuntaskan puzzle dan menjaga rentetan harian."
+  ],
+  "image": "/anh/katakata.webp",
+  "shots": [
+   "/anh/katakata-1.webp",
+   "/anh/katakata-2.webp"
+  ],
+  "addedAt": "2026-12-31T13:40:41.704Z"
+ },
+ {
+  "slug": "kedai-printing",
+  "name": "Kedai Printing",
+  "category": "Simulasi",
+  "developer": "Thvndernun",
+  "platforms": [
+   "Web"
+  ],
+  "play": "https://kedai-printing.vercel.app/",
+  "excerpt": "Kelola toko cetak kecil di Kedai Printing: terima pesanan, cetak nota, jilid, laminating, atur stok, lalu hitung tagihan pelanggan di kasir.",
+  "about": "Kedai Printing mengajakmu menjadi pemilik toko cetak. Pekerjaannya mencakup mengambil pesanan, mencetak, menjilid, melaminasi, menjaga stok, dan menghitung uang di kasir.\n\nPerjalanannya terbagi dalam lima tahap dengan 65 level, mulai dari toko kecil sampai kerajaan percetakan. Game buatan Thvndernun ini memakai bahasa Melayu dan mata uang ringgit, gratis, dan berjalan langsung di browser.",
+  "how": [
+   "Tekan Mula, lalu Mula Berniaga untuk membuka toko.",
+   "Baca Sasaran & Panduan agar tahu target level tersebut.",
+   "Siapkan pesanan, misalnya mencetak nota A4.",
+   "Hitung tagihan dan uang kembalian di kasir.",
+   "Kumpulkan untung dan jaga rating supaya bisa naik tahap."
+  ],
+  "image": "/anh/kedai-printing.webp",
+  "shots": [
+   "/anh/kedai-printing-1.webp",
+   "/anh/kedai-printing-2.webp"
+  ],
+  "addedAt": "2026-12-31T13:40:40.704Z"
+ },
+ {
+  "slug": "kelana-ilmu",
+  "name": "Kelana Ilmu",
+  "category": "Edukasi",
+  "platforms": [
+   "Web",
+   "PC"
+  ],
+  "play": "https://kelana-ilmu.vercel.app/",
+  "excerpt": "Menyelam dengan kapal selam di Kelana Ilmu, pindai 108 penghuni laut, cari 36 bangkai bersejarah, dan lengkapi jurnal Nenek Sagara.",
+  "about": "Kelana Ilmu adalah game penjelajahan laut 3D berbahasa Indonesia. Kamu memilih kapal selam, turun ke terumbu karang, lalu memindai makhluk yang ditemui untuk mengisi jurnal Nenek Sagara.\n\nAda 108 penghuni laut dan 36 bangkai bersejarah yang bisa dicatat. Ceritanya dibagi dalam bab, dan bab pertama dimulai dengan seekor ikan badut yang tersesat.",
+  "how": [
+   "Tekan Pilih kapal kalau ingin mengganti kapal selam, lalu Mulai menyelam.",
+   "Baca tugas di kiri atas dan ikuti panah penunjuk arah.",
+   "Dekati makhluk laut, lalu tekan Pindai atau tombol E.",
+   "Awasi bar oksigen di kiri bawah selama berada di dalam air.",
+   "Buka Jurnal untuk melihat catatanmu."
+  ],
+  "image": "/anh/kelana-ilmu.webp",
+  "shots": [
+   "/anh/kelana-ilmu-1.webp",
+   "/anh/kelana-ilmu-2.webp"
+  ],
+  "addedAt": "2026-12-31T13:40:39.704Z"
+ },
+ {
+  "slug": "kelas-pepilo",
+  "name": "Kelas Pepilo",
+  "category": "Edukasi",
+  "developer": "Pepilo Cake",
+  "platforms": [
+   "Web",
+   "Mobile"
+  ],
+  "play": "https://kelas-pepilo.vercel.app/",
+  "excerpt": "Kelas Pepilo berisi kuis pelajaran SD dan SMP: 10 soal campuran dalam 5 menit, pembahasan jawaban, stempel, dan tryout TKA untuk kelas 6.",
+  "about": "Kelas Pepilo adalah kuis pelajaran dari toko kue Pepilo Cake. Pilih jenjang SD atau SMP, tentukan kelas, lalu kerjakan 10 soal campuran dengan jawaban pilihan ganda.\n\nSesi dianggap selesai kalau kamu benar minimal enam soal sebelum lima menit habis. Stempel yang terkumpul dapat ditukar dengan potongan harga kue. Untuk kelas 6 SD, ada juga tab tryout TKA.",
+  "how": [
+   "Pilih SD atau SMP, lalu kelasmu.",
+   "Ketuk jawaban A sampai D pada setiap soal.",
+   "Gunakan Petunjuk paling banyak tiga kali dalam satu sesi.",
+   "Ketuk Kenapa? sesudah menjawab untuk mendengar penjelasan.",
+   "Jawab benar minimal enam soal sebelum waktu habis."
+  ],
+  "image": "/anh/kelas-pepilo.webp",
+  "shots": [
+   "/anh/kelas-pepilo-1.webp"
+  ],
+  "addedAt": "2026-12-31T13:40:38.704Z"
+ },
+ {
+  "slug": "ketua-rt",
+  "name": "Ketua RT",
+  "category": "Simulasi",
+  "developer": "Main Mulu",
+  "platforms": [
+   "Web",
+   "Mobile"
+  ],
+  "play": "https://ketua-rt.pages.dev/",
+  "excerpt": "Kamu absen rapat dan malah terpilih. Di Ketua RT, urus laporan warga, tagih iuran, dan bertahan sampai warga memutuskan menurunkanmu.",
+  "about": "Ketua RT adalah game simulasi buatan Main Mulu tentang jabatan yang tidak kamu minta. Warga menggelar rapat, kamu tidak datang, dan namamu yang terpilih.\n\nSehari-hari kamu menangani laporan aneh dari warga dan menagih iuran. Pada hari ke-5 ada rapat penilaian. Kamu lanjut menjabat kalau lima rumah masih tersenyum, dan tantangannya makin berat seiring waktu.",
+  "how": [
+   "Pilih main sebagai tamu atau masuk dengan Google.",
+   "Tentukan mau dipanggil Pak RT atau Bu RT.",
+   "Tangani laporan warga dan tagih iuran.",
+   "Jaga agar lima rumah tetap tersenyum saat rapat hari ke-5.",
+   "Bertahanlah menjabat selama mungkin."
+  ],
+  "image": "/anh/ketua-rt.webp",
+  "shots": [
+   "/anh/ketua-rt-1.webp"
+  ],
+  "addedAt": "2026-12-31T13:40:37.704Z"
+ },
+ {
+  "slug": "kiosk-chef-wan",
+  "name": "Kiosk Chef Wan",
+  "category": "Memasak",
+  "platforms": [
+   "Web"
+  ],
+  "play": "https://kiosk-chef-wan.netlify.app/",
+  "excerpt": "Masak hidangan Malaysia dan layani pelanggan di Kiosk Chef Wan, dengan mode cerita 100 hari, kelas memasak, turnamen, dan papan juara.",
+  "about": "Kiosk Chef Wan adalah game memasak bertema masakan Malaysia. Kamu mulai sebagai Tukang Masak level 1, membuka kedai, dan melayani pelanggan dalam mode cerita sepanjang 100 hari.\n\nMode lain terbuka bertahap. Ada turnamen, kios milik sendiri, komunitas untuk tantangan bersama teman, serta Cooking Class yang mengajarkan resep sungguhan. Teksnya campuran bahasa Melayu dan Inggris.",
+  "how": [
+   "Tekan tombol apa saja di layar judul.",
+   "Pilih Buka Kedai untuk memulai cerita 100 hari.",
+   "Masak pesanan dan layani pelanggan.",
+   "Capai level 5 sebagai Tukang Masak untuk membuka Tournament.",
+   "Selesaikan hari ke-10 untuk membuka Kiosk Sendiri."
+  ],
+  "image": "/anh/kiosk-chef-wan.webp",
+  "shots": [
+   "/anh/kiosk-chef-wan-1.webp",
+   "/anh/kiosk-chef-wan-2.webp"
+  ],
+  "addedAt": "2026-12-31T13:40:36.704Z"
+ },
+ {
+  "slug": "klinik-haiwan-kampung",
+  "name": "Klinik Haiwan Kampung",
+  "category": "Simulasi",
+  "platforms": [
+   "Web"
+  ],
+  "play": "https://klinikhaiwankampung.netlify.app/",
+  "excerpt": "Jadi dokter hewan desa di Klinik Haiwan Kampung. Pilih tingkat kesulitan, tentukan lama satu hari kerja, lalu mulai bertugas di klinik.",
+  "about": "Klinik Haiwan Kampung menempatkanmu sebagai dokter hewan di sebuah klinik desa. Slogannya kira-kira berarti setiap hewan punya cerita, dan kamulah dokternya.\n\nSebelum bertugas, kamu mengisi nama dokter, memilih satu dari empat tingkat kesulitan, dan mengatur durasi satu hari. Ada juga menu hewan, klinik, misi, dan lencana. Tampilannya berbahasa Melayu.",
+  "how": [
+   "Isi Nama Doktor di layar awal.",
+   "Pilih tahap Santai, Biasa, Pakar, atau Tahap Jonah.",
+   "Tentukan durasi satu hari, dari 1 sampai 3 menit.",
+   "Baca Arahan kalau baru pertama kali bermain.",
+   "Tekan Mula Bertugas."
+  ],
+  "image": "/anh/klinik-haiwan-kampung.webp",
+  "shots": [
+   "/anh/klinik-haiwan-kampung-1.webp"
+  ],
+  "addedAt": "2026-12-31T13:40:35.704Z"
+ },
+ {
+  "slug": "kopitiam-tycoon",
+  "name": "Kopitiam Tycoon",
+  "category": "Tycoon",
+  "platforms": [
+   "Web"
+  ],
+  "play": "https://kopitiam-tycoon.vercel.app/",
+  "excerpt": "Bangun warung kecil khas Malaysia di Kopitiam Tycoon. Pilih menu dan lokasi, hitung sewa harian, lalu jadikan warungmu favorit warga.",
+  "about": "Kopitiam Tycoon dimulai dari satu warung makan kecil di Malaysia. Kamu memberi nama, memilih jenis masakan, lalu menentukan lokasi yang masing-masing punya kelebihan dan kekurangan.\n\nPilihan menunya beragam, dari kopi dan roti bakar sampai dapur tanpa daging. Kawasan permainan digambar dengan gaya isometrik penuh warna. Antarmukanya berbahasa Inggris.",
+  "how": [
+   "Tekan Start your stall dan beri nama warungmu.",
+   "Pilih satu dari lima jenis masakan.",
+   "Bandingkan sewa, keramaian, dan sifat pelanggan di empat lokasi.",
+   "Tekan Open my stall untuk mulai berjualan."
+  ],
+  "image": "/anh/kopitiam-tycoon.webp",
+  "shots": [
+   "/anh/kopitiam-tycoon-1.webp",
+   "/anh/kopitiam-tycoon-2.webp"
+  ],
+  "addedAt": "2026-12-31T13:40:34.704Z"
+ },
+ {
+  "slug": "korupsi",
+  "name": "Korupsi",
+  "category": "Platformer",
+  "developer": "nyetok.id",
+  "platforms": [
+   "Web",
+   "PC"
+  ],
+  "play": "https://korupsi.web.id/",
+  "excerpt": "Panjat kantor kelurahan di Korupsi, platformer pixel satir. Ambil amplop, hindari auditor, dan ingat: makin banyak uang, makin berat lompatan.",
+  "about": "Korupsi adalah platformer pixel bernada satir buatan nyetok.id. Tim audit sudah sampai di lobi kantor, dan satu-satunya jalan keluar ada di atas. Kamu memanjat Kelurahan, lalu Kecamatan.\n\nAmplop berisi uang bisa diambil di sepanjang jalan, tetapi setiap amplop memendekkan lompatan. Tersentuh auditor atau stempel berarti OTT, dan kamu kembali ke mesin absen terakhir.",
+  "how": [
+   "Gerakkan tokoh dengan panah kiri dan kanan.",
+   "Tekan Spasi untuk melompat ke pijakan berikutnya.",
+   "Tekan Shift untuk ngeles menembus auditor atau celah lebar.",
+   "Ambil amplop seperlunya karena bebannya memendekkan lompatan.",
+   "Tekan Esc untuk jeda."
+  ],
+  "image": "/anh/korupsi.webp",
+  "shots": [
+   "/anh/korupsi-1.webp",
+   "/anh/korupsi-2.webp"
+  ],
+  "addedAt": "2026-12-31T13:40:33.704Z"
+ },
+ {
+  "slug": "krek",
+  "name": "Krek.fun",
+  "category": "Kasual",
+  "platforms": [
+   "Web",
+   "Mobile"
+  ],
+  "play": "https://krek.fun/",
+  "excerpt": "Krek.fun mengumpulkan 14 game kumpul bareng teman, dari Undercover, Werewolf, sampai Word Bomb. Main dari HP masing-masing tanpa instal.",
+  "about": "Krek.fun adalah kumpulan game pesta untuk dimainkan bersama teman. Setiap orang membuka situsnya di HP sendiri, lalu masuk ke ruangan yang sama tanpa memasang aplikasi.\n\nIsinya 14 game dengan tema kata, deduksi, strategi, memori, refleks, dan lainnya. Sebagian bisa dimainkan berdua. Word Bomb, Word Morph, Undercover, dan Werewolf menampung sampai 12 orang.",
+  "how": [
+   "Satu orang menekan Buat Ruangan.",
+   "Teman lain memilih Gabung dari HP masing-masing.",
+   "Saring game berdasarkan jenis, misalnya Kata atau Deduksi.",
+   "Cek jumlah pemain yang didukung, lalu buka Cara main bila perlu."
+  ],
+  "image": "/anh/krek.webp",
+  "shots": [
+   "/anh/krek-1.webp"
+  ],
+  "addedAt": "2026-12-31T13:40:32.704Z"
+ },
+ {
+  "slug": "krl-simulator-indonesia",
+  "name": "KRL Simulator Indonesia",
+  "category": "Simulasi",
+  "developer": "Malz",
+  "platforms": [
+   "Web"
+  ],
+  "play": "https://krl-simulator-indonesia.vercel.app/",
+  "excerpt": "Duduk di kabin masinis KRL Simulator Indonesia. Buka pintu, naikkan penumpang, atur tuas tenaga dan rem, lalu kejar jadwal dari Bogor.",
+  "about": "KRL Simulator Indonesia menampilkan perjalanan kereta dari sudut pandang masinis. Rute yang terlihat di layar awal adalah Bogor ke Jakarta Kota, lengkap dengan kabin, rel, dan sinyal.\n\nKamu membuka pintu, menunggu penumpang, menutup pintu, lalu berangkat sesuai jadwal. Game ini dibuat dengan bantuan Claude dan dikembangkan oleh Malz.",
+  "how": [
+   "Pilih rute lalu tekan Mulai Sekarang.",
+   "Buka pintu kereta dan biarkan penumpang naik.",
+   "Tutup pintu sebelum berangkat.",
+   "Atur tuas P untuk tenaga dan B untuk rem.",
+   "Pantau batas kecepatan, jarak, dan jadwal tiba."
+  ],
+  "image": "/anh/krl-simulator-indonesia.webp",
+  "shots": [
+   "/anh/krl-simulator-indonesia-1.webp",
+   "/anh/krl-simulator-indonesia-2.webp"
+  ],
+  "addedAt": "2026-12-31T13:40:31.704Z"
+ },
+ {
+  "slug": "krl-war",
+  "name": "KRL War",
+  "category": "Aksi",
+  "developer": "HDnotion",
+  "platforms": [
+   "Web"
+  ],
+  "play": "https://krlwar.pages.dev/",
+  "excerpt": "Berangkat kerja jadi perjuangan di KRL War: nyelip di peron, rebut kursi, sambung ojek ke SCBD, dan absen sebelum pukul 08.00.",
+  "about": "KRL War adalah game parodi 3D tentang komuter jam sibuk. Dari rumah di Bogor, kamu berpindah lewat Manggarai dan Sudirman menuju kantor di SCBD.\n\nMode Adventure membuatmu menabung dari minggu ke minggu, sedangkan Race cukup sekali jalan. Pembuatnya, @hdnotion, menegaskan game ini tidak terafiliasi dengan operator transportasi mana pun.",
+  "how": [
+   "Pilih mode Adventure atau Race.",
+   "Pilih penumpang sesuai nilai Ngebut, Tarikan, Lincah, dan Tahan senggol.",
+   "Atur grafis ke Max, Medium, atau Speed.",
+   "Tekan GAS!, lalu lewati peron dan rebut kursi.",
+   "Sampai dan absen di kantor sebelum pukul 08.00."
+  ],
+  "image": "/anh/krl-war.webp",
+  "shots": [
+   "/anh/krl-war-1.webp",
+   "/anh/krl-war-2.webp"
+  ],
+  "addedAt": "2026-12-31T13:40:30.704Z"
+ },
+ {
+  "slug": "kukurai",
+  "name": "Kukurai",
+  "category": "Petualangan",
+  "platforms": [
+   "Web",
+   "Mobile",
+   "PC"
+  ],
+  "play": "https://kukurai.my.id/",
+  "excerpt": "Di Kukurai kamu menjadi burung gemuk yang tidak bisa terbang. Panjat Menara Jam Dongeng, hindari jebakan, dan main bareng 4 sampai 16 orang.",
+  "about": "Kukurai adalah game petualangan dan pesta 3D di browser. Kamu bermain sebagai burung bulat yang cuma bisa mengepak pendek dan melompat cepat, lalu memanjat Menara Jam Dongeng.\n\nDi luar menara ada kabut hitam bernama hais. Tujuanmu menghidupkan lagi jam besar dan menyalakan lonceng di setiap lantai. Tersedia permainan bersama 4 sampai 16 orang dan pesta mini-game.",
+  "how": [
+   "Tekan Main Sekarang dari browser HP atau PC.",
+   "Amati gerak roda gigi, bandul, dan pintu sebelum melangkah.",
+   "Gunakan lompatan dan kepakan pendek untuk melewati jebakan.",
+   "Nyalakan lonceng di setiap lantai menara."
+  ],
+  "image": "/anh/kukurai.webp",
+  "shots": [
+   "/anh/kukurai-1.webp"
+  ],
+  "addedAt": "2026-12-31T13:40:29.704Z"
+ },
+ {
+  "slug": "last-seen-02-17",
+  "name": "Last Seen, 2:17 AM",
+  "category": "Petualangan",
+  "platforms": [
+   "Web"
+  ],
+  "play": "https://last-seen.pages.dev/",
+  "excerpt": "Last Seen, 2:17 AM adalah cerita interaktif dari Singapura tentang dua sahabat, dibaca lewat jendela chat yang bergerak dari 2006 ke 2028.",
+  "about": "Last Seen, 2:17 AM adalah cerita pendek interaktif tentang dua anak laki-laki di Singapura dan pesan yang mereka simpan. Kamu menjadi Kai, 19 tahun, sedang wajib militer dan belum tidur.\n\nCeritanya berjalan lewat jendela obrolan bergaya komputer lama. Kamu memilih balasan untuk Darren Tan. Teksnya berbahasa Inggris dengan logat Singapura, jadi siapkan kemampuan membaca yang cukup.",
+  "how": [
+   "Tekan Begin, atau baca catatan pembuka lebih dulu.",
+   "Baca pesan yang masuk dari Darren.",
+   "Pilih salah satu dari balasan yang tersedia.",
+   "Gunakan Skip typing kalau ingin teks muncul lebih cepat.",
+   "Tekan Save & exit untuk menyimpan dan berhenti."
+  ],
+  "image": "/anh/last-seen-02-17.webp",
+  "shots": [
+   "/anh/last-seen-02-17-1.webp",
+   "/anh/last-seen-02-17-2.webp"
+  ],
+  "addedAt": "2026-12-31T13:40:28.704Z"
+ },
+ {
+  "slug": "laundry-simulator",
+  "name": "Laundry Tycoon",
+  "category": "Tycoon",
+  "platforms": [
+   "Web"
+  ],
+  "play": "https://laundry-simulator.netlify.app/",
+  "excerpt": "Laundry Tycoon mengajakmu membangun usaha cuci pakaian, mengurus pelanggan, mengoleksi baju langka, dan merekrut tim. Perlu akun untuk main.",
+  "about": "Laundry Tycoon adalah game mengelola usaha laundry kecil sampai berkembang. Kamu melayani pelanggan, mencari pakaian langka, dan membentuk tim karyawan yang tetap bekerja saat kamu pergi.\n\nHalaman depannya menyebut 20 mesin dan tujuh tingkat kelangkaan. Kamu harus masuk atau membuat akun dengan email dan kata sandi sebelum bisa bermain.",
+  "how": [
+   "Pilih Buat akun, lalu isi email dan kata sandi minimal 8 karakter.",
+   "Masuk ke game untuk membuka laundry milikmu.",
+   "Kelola pelanggan dan jalankan mesin.",
+   "Kumpulkan pakaian langka dan kembangkan tim karyawan."
+  ],
+  "image": "/anh/laundry-simulator.webp",
+  "shots": [
+   "/anh/laundry-simulator-1.webp"
+  ],
+  "addedAt": "2026-12-31T13:40:27.704Z"
+ },
+ {
+  "slug": "left-on-read",
+  "name": "Left on Read",
+  "category": "Petualangan",
+  "platforms": [
+   "Web"
+  ],
+  "play": "https://leftonread.online/",
+  "excerpt": "Everly Rae hilang pukul 00.09. Di Left on Read, kamu memulihkan ponselnya, membuka isinya, dan mencari tahu siapa sosok berinisial M.",
+  "about": "Left on Read adalah game misteri yang berlangsung di dalam sebuah ponsel. Everly Rae menghilang pukul 00.09, dan ponselnya yang mati menjadi petunjuk utama. Bab pertamanya berjudul Gone.\n\nGame berbahasa Inggris ini dibuat oleh pengembang tunggal. Isinya memuat kehilangan orang, ancaman, penghinaan, dan ketegangan psikologis, jadi kurang cocok untuk anak-anak.",
+  "how": [
+   "Ketuk layar judul untuk memulai.",
+   "Pilih Begin the case, atau masuk dengan Google agar progres tersimpan di akun.",
+   "Baca peringatan isi dan aturan penyimpanan.",
+   "Pulihkan ponsel Everly dan telusuri isinya untuk mencari M."
+  ],
+  "image": "/anh/left-on-read.webp",
+  "shots": [
+   "/anh/left-on-read-1.webp",
+   "/anh/left-on-read-2.webp"
+  ],
+  "addedAt": "2026-12-31T13:40:26.704Z"
+ },
+ {
+  "slug": "lembah-bintang",
+  "name": "Lembah Bintang",
+  "category": "Bertahan Hidup",
+  "developer": "Kracked Studio",
+  "platforms": [
+   "Web"
+  ],
+  "play": "https://lembahbintang.app/",
+  "excerpt": "Mulai dari sebidang tanah di kampung Malaysia. Lembah Bintang menggabungkan bertani, membangun, dan bertahan malam sampai jadi sebuah kota.",
+  "about": "Lembah Bintang adalah game buatan Kracked Studio dengan latar kampung Malaysia. Kamu mengumpulkan bahan, bertani, membangun, dan bertahan melewati malam. Dari sebidang tanah, tempat itu berkembang menjadi kota.\n\nTampilannya bergaya pixel dengan rumah kayu dan pohon kelapa. Versi yang terlihat masih alpha, berisi delapan bab, dan memakai bahasa Inggris Malaysia.",
+  "how": [
+   "Tekan Play, atau masuk dengan Google.",
+   "Buka How to play untuk membaca petunjuk.",
+   "Kumpulkan bahan dan mulai bertani di lahanmu.",
+   "Bangun tempat tinggal dan bersiaplah menghadapi malam."
+  ],
+  "image": "/anh/lembah-bintang.webp",
+  "shots": [
+   "/anh/lembah-bintang-1.webp"
+  ],
+  "addedAt": "2026-12-31T13:40:25.704Z"
+ },
+ {
+  "slug": "lompat-atap",
+  "name": "Lompat Atap",
+  "category": "Kasual",
+  "platforms": [
+   "Web",
+   "Mobile",
+   "PC"
+  ],
+  "play": "https://lompat-atap.pages.dev/",
+  "excerpt": "Satu tombol, banyak atap. Di Lompat Atap kamu berlari otomatis, melompati jurang, mengambil bintang, dan menghindari AC serta antena.",
+  "about": "Lompat Atap adalah game refleks dengan satu tombol. Tokohmu berlari sendiri di atas gedung kota, sementara kamu menentukan kapan harus melompat. Kecepatannya terus naik seiring jarak.\n\nBintang memberi tambahan 25 poin, dan melompat tepat di ujung atap menghasilkan combo. Musiknya berupa lagu hipdut dan lagu galau berbahasa Inggris yang diputar lewat YouTube secara acak.",
+  "how": [
+   "Tap layar, klik, atau tekan Spasi untuk melompat.",
+   "Tahan lebih lama agar lompatan lebih tinggi.",
+   "Tap sekali lagi di udara untuk double jump.",
+   "Ambil bintang dan lompat di ujung atap untuk combo.",
+   "Jauhi AC dan antena, karena satu tabrakan mengakhiri ronde."
+  ],
+  "image": "/anh/lompat-atap.webp",
+  "shots": [
+   "/anh/lompat-atap-1.webp",
+   "/anh/lompat-atap-2.webp"
+  ],
+  "addedAt": "2026-12-31T13:40:24.704Z"
+ },
+ {
+  "slug": "lori-sawit",
+  "name": "Lori Sawit",
+  "category": "Simulasi",
+  "platforms": [
+   "Web"
+  ],
+  "play": "https://lorisawit.my/",
+  "excerpt": "Panen, muat, dan antar buah sawit dengan truk di Lori Sawit, game kebun 3D gratis asal Malaysia dengan mode Story dan Explore.",
+  "about": "Lori Sawit adalah game 3D gratis tentang kebun kelapa sawit. Kamu memanen buah, memuatnya ke truk, mengantarnya ke pabrik, dan mengembangkan kebun. Dalam bahasa Melayu, lori berarti truk.\n\nMode Story dimulai dengan satu truk, sedangkan Explore langsung membuka semuanya. Kebun dan perusahaan di dalam game bersifat fiktif, dan pekerjaannya disederhanakan.",
+  "how": [
+   "Pilih Story untuk mulai dengan satu truk, atau Explore untuk mencoba semuanya.",
+   "Panen buah sawit di kebun.",
+   "Muat hasil panen ke atas truk.",
+   "Antar ke pabrik tanpa menumpahkan muatan.",
+   "Kembangkan kebunmu."
+  ],
+  "image": "/anh/lori-sawit.webp",
+  "shots": [
+   "/anh/lori-sawit-1.webp"
+  ],
+  "addedAt": "2026-12-31T13:40:23.704Z"
+ },
+ {
+  "slug": "mahjong-bareng",
+  "name": "Mahjong Bareng",
+  "category": "Strategi",
+  "platforms": [
+   "Web"
+  ],
+  "play": "https://mahjongbareng.com/",
+  "excerpt": "Main mahjong berempat atau solitaire sendirian di Mahjong Bareng. Ada meja privat, chat suara, dan bot, tanpa taruhan uang sama sekali.",
+  "about": "Mahjong Bareng menyediakan dua permainan ubin di browser. Mahjong klasik dimainkan berempat dengan menyusun kelompok dan pasangan, sedangkan Mahjong Solitaire meminta kamu mencocokkan 72 pasang ubin sendirian.\n\nTamu bisa membuat meja tanpa login, dan kursi kosong diisi bot. Tidak ada deposit, pembelian chip, atau hadiah uang. Bahasa yang tersedia adalah Indonesia, Inggris, dan Mandarin.",
+  "how": [
+   "Isi nama, pilih meja Publik atau Privat, lalu tekan Buat meja.",
+   "Bagikan tautan atau kode kepada teman.",
+   "Susun kelompok dan pasangan dari ubin di tanganmu.",
+   "Pilih Solitaire kalau ingin mencocokkan pasangan sendirian."
+  ],
+  "image": "/anh/mahjong-bareng.webp",
+  "shots": [
+   "/anh/mahjong-bareng-1.webp"
+  ],
+  "addedAt": "2026-12-31T13:40:22.704Z"
+ },
+ {
+  "slug": "mamak-aneh",
+  "name": "MAMAK ANEH!",
+  "category": "Memasak",
+  "platforms": [
+   "Web",
+   "Mobile",
+   "PC"
+  ],
+  "play": "https://mamakaneh.com/",
+  "excerpt": "Layani warung mamak Malaysia di MAMAK ANEH!: tarik teh, lempar roti canai, goreng mi, dan antar pesanan sebelum pelanggan kesal.",
+  "about": "MAMAK ANEH! menjadikanmu Aneh, sebutan untuk pelayan warung mamak di Malaysia. Kamu menerima pesanan, menarik teh, membuat roti canai, menggoreng mi, dan memanggang murtabak sebelum pelanggan kehabisan sabar.\n\nPermainannya berlangsung 365 hari dengan menu dan pelanggan yang makin sulit. Bahasa awalnya Mandarin, tetapi kamu bisa memilih Inggris, Melayu, atau Tamil.",
+  "how": [
+   "Pilih bahasa, misalnya Melayu, lalu tekan tombol mulai.",
+   "Lihat makanan atau minuman yang dipesan pelanggan.",
+   "Siapkan pesanan sesuai langkahnya, lalu antarkan.",
+   "Dapatkan minimal satu bintang untuk membuka hari berikutnya.",
+   "Gunakan uang hasil jualan untuk meningkatkan warung."
+  ],
+  "image": "/anh/mamak-aneh.webp",
+  "shots": [
+   "/anh/mamak-aneh-1.webp"
+  ],
+  "addedAt": "2026-12-31T13:40:21.704Z"
+ },
+ {
+  "slug": "manager-madness",
+  "name": "Manager Madness",
+  "category": "Olahraga",
+  "platforms": [
+   "Web",
+   "Mobile",
+   "PC"
+  ],
+  "play": "https://managermadness.pages.dev/",
+  "excerpt": "Racik taktik, beli pemain, dan pimpin pertandingan 2.5D di Manager Madness, simulasi manajer bola gratis dengan 16 liga dan kehidupan pribadi.",
+  "about": "Manager Madness adalah simulasi manajer sepak bola yang gratis di HP dan laptop. Kamu memilih klub dari 16 liga, menyusun taktik, membeli pemain, dan memimpin laga dengan tampilan 2.5D.\n\nUrusannya melebar ke bisnis klub, akademi, dan kehidupan pribadi sang manajer. Bahasa Indonesia dan Inggris tersedia. Progres bisa dipindahkan memakai Kode Save tanpa email.",
+  "how": [
+   "Pilih bahasa, lalu tekan Karier Baru.",
+   "Pilih klub dari salah satu dari 16 liga.",
+   "Susun taktik dan beli pemain yang dibutuhkan.",
+   "Pimpin pertandingan sambil mengurus bisnis dan akademi.",
+   "Buat Kode Save di menu Simpan / Muat."
+  ],
+  "image": "/anh/manager-madness.webp",
+  "shots": [
+   "/anh/manager-madness-1.webp"
+  ],
+  "addedAt": "2026-12-31T13:40:20.704Z"
+ },
+ {
+  "slug": "mancing-sosial",
+  "name": "Mancing Sosial",
+  "category": "Santai",
+  "platforms": [
+   "Web",
+   "Mobile",
+   "PC"
+  ],
+  "play": "https://mancingsosial.id/",
+  "excerpt": "Mancing Sosial adalah game mancing 3D online yang santai. Kumpulkan ikan, ngobrol di dermaga, dan mancing bareng teman dari HP atau PC.",
+  "about": "Mancing Sosial mengajakmu memancing bersama pemain lain di dunia 3D kecil. Kamu mengumpulkan ikan, termasuk yang langka, sambil mengobrol di dermaga.\n\nGamenya gratis dan berjalan di browser HP maupun PC tanpa unduhan. Kamu bisa memakai akun Google atau akun tamu. Pembuatnya melarang script, cheat, dan autoclicker, dengan sanksi blokir permanen.",
+  "how": [
+   "Buka game di browser dan tunggu dunianya selesai dimuat.",
+   "Baca Cara main dan Daftar ikan di layar pembuka.",
+   "Memancing dan kumpulkan berbagai ikan.",
+   "Mengobrol dengan pemain lain di dermaga."
+  ],
+  "image": "/anh/mancing-sosial.webp",
+  "shots": [
+   "/anh/mancing-sosial-1.webp"
+  ],
+  "addedAt": "2026-12-31T13:40:19.704Z"
+ },
+ {
+  "slug": "mancingverse",
+  "name": "MancingVerse",
+  "category": "Santai",
+  "platforms": [
+   "Web",
+   "Mobile",
+   "PC"
+  ],
+  "play": "https://mancingverse.web.id/",
+  "excerpt": "Tarik-ulur ikan di MancingVerse, game mancing pixel art multiplayer dengan empat lokasi, cuaca berubah, dan turnamen setiap 20 menit.",
+  "about": "MancingVerse adalah game mancing pixel art yang dimainkan online bersama pemain lain. Kamu berjalan di Dermaga Desa, Sungai Hutan, Laut Lepas, dan Teluk Karang, lalu berduel dengan ikan yang menyambar kail.\n\nAda siang dan malam, hujan, kabut, serta badai. Game ini masih open beta, gratis, dan membutuhkan akun. Kamu bisa mendaftar dengan username atau masuk lewat Google.",
+  "how": [
+   "Daftar dengan username dan password, atau masuk dengan Google.",
+   "Pilih lokasi dan berjalan ke tepi air.",
+   "Arahkan lemparan ke air. Bidikannya bebas 360 derajat.",
+   "Tarik kail saat tanda seru muncul.",
+   "Jaga jarum di Zona Manis dan lawan arah lari ikan."
+  ],
+  "image": "/anh/mancingverse.webp",
+  "shots": [
+   "/anh/mancingverse-1.webp",
+   "/anh/mancingverse-2.webp"
+  ],
+  "addedAt": "2026-12-31T13:40:18.704Z"
+ },
+ {
+  "slug": "meijo-yakou",
+  "name": "Meijo Yakou",
+  "category": "Tembak-tembakan",
+  "platforms": [
+   "Web"
+  ],
+  "play": "https://meijo-yakou.pages.dev/",
+  "excerpt": "Meijo Yakou adalah game tembak bullet hell bertema 200 kastel Jepang. Pilih satu dari delapan tokoh dan lawan penguasa kastel tiga tahap.",
+  "about": "Meijo Yakou, atau 名城夜行, adalah game tembak bergaya bullet hell yang berkeliling ke 200 kastel Jepang. Kamu memilih satu dari delapan tokoh, lalu menghadapi penguasa kastel dalam pertarungan tiga tahap.\n\nLagu Otoha Shirasumi mengiringi perjalanan. Antarmukanya bisa berbahasa Inggris, sementara judul lagu dan sebagian teks memakai bahasa Jepang.",
+  "how": [
+   "Tekan Choose castle dan pilih arena.",
+   "Pilih satu dari delapan tokoh.",
+   "Hindari pola peluru sambil melawan penguasa kastel.",
+   "Buka Shop untuk melihat relik, senjata, dan zirah.",
+   "Cek Journey untuk koleksi stempel dan galeri."
+  ],
+  "image": "/anh/meijo-yakou.webp",
+  "shots": [
+   "/anh/meijo-yakou-1.webp",
+   "/anh/meijo-yakou-2.webp"
+  ],
+  "addedAt": "2026-12-31T13:40:17.704Z"
+ },
+ {
+  "slug": "mengo",
+  "name": "Mengo",
+  "category": "Kasual",
+  "developer": "Mengo",
+  "platforms": [
+   "Web",
+   "Mobile"
+  ],
+  "play": "https://mengo.id/",
+  "excerpt": "Mengo berisi game nongkrong gratis di browser HP: Perang Bantal, Fotoin!, Sambung Kata, dan Werewolf. Bisa satu HP atau room lewat QR.",
+  "about": "Mengo adalah kumpulan game tongkrongan berbahasa Indonesia yang dibuka langsung di browser HP. Tidak ada iklan dan kamu tidak perlu membuat akun.\n\nSatu HP bisa dioper bergantian, atau setiap orang masuk ke room lewat QR maupun kode empat huruf. Pilihannya mencakup adu refleks, sambung kata, berburu foto, sampai Werewolf. Statusnya masih beta.",
+  "how": [
+   "Saring game menurut jumlah orang yang ikut.",
+   "Tekan Buat Room, atau pilih game yang bisa memakai satu HP.",
+   "Minta teman memindai QR atau memasukkan kode empat huruf.",
+   "Isi nama panggilan, pilih avatar, lalu tekan Gabung Room."
+  ],
+  "image": "/anh/mengo.webp",
+  "shots": [
+   "/anh/mengo-1.webp",
+   "/anh/mengo-2.webp"
+  ],
+  "addedAt": "2026-12-31T13:40:16.704Z"
+ },
+ {
+  "slug": "misi-perkalian",
+  "name": "Misi Perkalian",
+  "category": "Edukasi",
+  "platforms": [
+   "Web"
+  ],
+  "play": "https://misi-perkalian.netlify.app/",
+  "excerpt": "Misi Perkalian mengajak anak berlatih perkalian lewat petualangan di Kerajaan Angka yang Hilang, lengkap dengan lima dunia, misi, dan boss.",
+  "about": "Misi Perkalian adalah game latihan perkalian untuk anak. Hafalan angka dibungkus cerita Kerajaan Angka yang Hilang, dengan lima dunia untuk dijelajahi.\n\nDi sepanjang jalan ada misi, boss, dan hadiah. Game ini gratis dan tidak memasang iklan, jadi anak bisa fokus ke soal dan petualangannya.",
+  "how": [
+   "Tulis nama pemain di kolom yang tersedia.",
+   "Pilih karakter perempuan atau laki-laki.",
+   "Tekan tombol Mulai petualangan!",
+   "Kerjakan misi perkalian di tiap dunia, hadapi boss, dan kumpulkan hadiah."
+  ],
+  "image": "/anh/misi-perkalian.webp",
+  "shots": [
+   "/anh/misi-perkalian-1.webp"
+  ],
+  "addedAt": "2026-12-31T13:40:15.704Z"
+ },
+ {
+  "slug": "muncak-lawas",
+  "name": "#MuncakLawas",
+  "category": "Horor",
+  "developer": "Dewe Production",
+  "platforms": [
+   "Web",
+   "Mobile"
+  ],
+  "play": "https://muncaklawas.vercel.app/",
+  "excerpt": "Di #MuncakLawas, tiga mahasiswa menyiarkan langsung pendakian malam ke Gunung Lawas, tepat pada malam Jumat Legi. Horor gratis di browser.",
+  "about": "#MuncakLawas adalah game horor karya Dewe Production. Kamu mengikuti tiga mahasiswa yang melakukan live streaming saat mendaki Gunung Lawas di malam Jumat Legi.\n\nGunung itu dijuluki yang paling angker se-Jawa. Suara punya peran besar, jadi headphone sangat dianjurkan sebelum kamu mulai berjalan.",
+  "how": [
+   "Pasang headphone, karena suara penting di game ini.",
+   "Ketuk layar untuk mulai.",
+   "Ketuk layar dua kali kalau ingin mode layar penuh.",
+   "Ikuti pendakian ketiga mahasiswa dan perhatikan suara di sekitarmu."
+  ],
+  "image": "/anh/muncak-lawas.webp",
+  "shots": [
+   "/anh/muncak-lawas-1.webp"
+  ],
+  "addedAt": "2026-12-31T13:40:14.704Z"
+ },
+ {
+  "slug": "my-little-pets",
+  "name": "My Little Pets",
+  "category": "Simulasi",
+  "platforms": [
+   "Web",
+   "Mobile"
+  ],
+  "play": "https://my-little-pets.vercel.app/",
+  "excerpt": "My Little Pets adalah game hewan peliharaan berbahasa Spanyol. Peliharaanmu tersimpan di cloud, jadi bisa dibuka lagi dari ponsel lain.",
+  "about": "My Little Pets adalah game peliharaan virtual dengan gambar kucing dan kelinci bergaya imut. Seluruh tampilannya memakai bahasa Spanyol.\n\nKamu perlu membuat akun dengan email dan kata sandi. Akun itu menyimpan peliharaanmu di cloud, supaya kamu bisa bermain dari ponsel mana pun dan berteman dengan pemain sungguhan.",
+  "how": [
+   "Pilih Crear cuenta untuk membuat akun, atau Entrar kalau sudah punya.",
+   "Isi email dan kata sandi minimal 6 karakter.",
+   "Tekan Crear mi cuenta untuk mendaftar.",
+   "Masuk dengan akun yang sama saat berganti perangkat."
+  ],
+  "image": "/anh/my-little-pets.webp",
+  "shots": [
+   "/anh/my-little-pets-1.webp"
+  ],
+  "addedAt": "2026-12-31T13:40:13.704Z"
+ },
+ {
+  "slug": "negeri-warganet",
+  "name": "Negeri Warganet",
+  "category": "Simulasi",
+  "platforms": [
+   "Web",
+   "Mobile"
+  ],
+  "play": "https://negeriwarganet.com/",
+  "excerpt": "Negeri Warganet adalah negara virtual isometrik di browser HP. Bikin KTW, pilih pekerjaan, naik angkot atau KRL, lalu bangun rumahmu sendiri.",
+  "about": "Negeri Warganet membawa kehidupan kota ke layar HP dalam tampilan isometrik. Jam di dalam game mengikuti WIB, dan warga lain adalah pemain yang ikut tinggal di sana.\n\nKamu bisa mengambil salah satu dari 11 pekerjaan, menyewakan properti, berkeliling dengan angkot dan KRL, serta membangun rumah. Pendaftarannya tidak meminta nama asli, email, atau nomor HP.",
+  "how": [
+   "Tekan Jadi warga untuk membuat KTW, atau Lihat-lihat dulu untuk mengintip kotanya.",
+   "Simpan kode pemulihan supaya bisa masuk lagi.",
+   "Ambil pekerjaan di kota untuk mengumpulkan Koin.",
+   "Naik angkot atau KRL untuk berpindah tempat.",
+   "Pakai Koin untuk urusan properti dan rumahmu."
+  ],
+  "image": "/anh/negeri-warganet.webp",
+  "shots": [
+   "/anh/negeri-warganet-1.webp"
+  ],
+  "addedAt": "2026-12-31T13:40:12.704Z"
+ },
+ {
+  "slug": "night-lift",
+  "name": "Night Lift",
+  "category": "Horor",
+  "platforms": [
+   "Web",
+   "PC"
+  ],
+  "play": "https://night-lift.pages.dev/",
+  "excerpt": "Jadi operator lift di Night Lift dan bawa staf malam turun ke lobi. Amati siapa yang datang, lalu tutup pintu kalau ia ternyata bukan manusia.",
+  "about": "Night Lift menempatkanmu di lift nomor 2 Halvard Tower selama lima malam. Pintu terbuka sendiri di setiap lantai, dan seseorang berjalan mendekat dari ujung lorong.\n\nTugasmu menilai apakah ia manusia. Mikrofon bisa dinyalakan supaya makhluk tertentu memburu lewat suaramu. Seluruh teks game berbahasa Inggris.",
+  "how": [
+   "Nyalakan mikrofon kalau mau, atau langsung tekan START NIGHT 1.",
+   "Baca aturan dari pengelola gedung, lalu mulai turun.",
+   "Perhatikan cara jalan, bayangan, pantulan, dan tinggi orang yang datang.",
+   "Tekan Spasi atau klik layar untuk menutup pintu.",
+   "Bawa turun minimal 4 orang ke lobi pada malam pertama."
+  ],
+  "image": "/anh/night-lift.webp",
+  "shots": [
+   "/anh/night-lift-1.webp",
+   "/anh/night-lift-2.webp"
+  ],
+  "addedAt": "2026-12-31T13:40:11.704Z"
+ },
+ {
+  "slug": "nori-desk",
+  "name": "NoriDesk",
+  "category": "Memasak",
+  "platforms": [
+   "Web"
+  ],
+  "play": "https://nori-desk.vercel.app/",
+  "excerpt": "Buka kedai sushi kecil di NoriDesk. Catat pesanan, tata hidangan di piring, dan jaga setiap tamu tetap senang dalam suasana izakaya yang hangat.",
+  "about": "NoriDesk adalah game mengelola meja sushi mungil bernuansa izakaya. Kamu menerima pesanan, menata hidangan, dan menjaga supaya tamu tetap senang.\n\nSuasananya tenang dan hangat, dengan kayu gelap, tirai kain, dan cahaya lampu yang redup. Game gratis di browser ini memakai bahasa Inggris.",
+  "how": [
+   "Tekan TAP TO OPEN THE SHOP untuk membuka kedai.",
+   "Terima pesanan dari tamu.",
+   "Tata hidangan yang diminta di piring.",
+   "Layani semua tamu supaya mereka pulang dengan senang."
+  ],
+  "image": "/anh/nori-desk.webp",
+  "shots": [
+   "/anh/nori-desk-1.webp"
+  ],
+  "addedAt": "2026-12-31T13:40:10.704Z"
+ },
+ {
+  "slug": "nowhere-train",
+  "name": "Nowhere Train",
+  "category": "Horor",
+  "developer": "Sloppy Gamez",
+  "platforms": [
+   "Web",
+   "Mobile"
+  ],
+  "play": "https://nowheretrain.pages.dev/",
+  "excerpt": "Nowhere Train menjadikanmu petugas kereta yang hanya boleh membukakan pintu untuk manusia. Baca aturannya, amati tamunya, lalu putuskan.",
+  "about": "Nowhere Train, atau 行き先のない列車, adalah game horor buatan Sloppy Gamez. Kamu menjaga pintu kereta tanpa tujuan dan harus memastikan hanya manusia yang naik.\n\nTeksnya tersedia dalam bahasa Jepang dan Inggris. Game ini memuat kilatan cahaya mendadak dan lampu berkedip, serta punya pengaturan untuk jumpscare.",
+  "how": [
+   "Pilih bahasa lewat tombol JP/EN.",
+   "Atur jumpscare di pojok kanan atas sesuai keberanianmu.",
+   "Pelajari delapan aturan petugas di layar awal.",
+   "Ketuk atau klik untuk mulai.",
+   "Buka pintu hanya kalau kamu yakin yang menunggu adalah manusia."
+  ],
+  "image": "/anh/nowhere-train.webp",
+  "shots": [
+   "/anh/nowhere-train-1.webp"
+  ],
+  "addedAt": "2026-12-31T13:40:09.704Z"
+ },
+ {
+  "slug": "numerouno-62",
+  "name": "NumeroUno +62",
+  "category": "Kasual",
+  "developer": "Ilham Ramadhan",
+  "platforms": [
+   "Web",
+   "Mobile",
+   "PC"
+  ],
+  "play": "https://numerouno62.my.id/",
+  "excerpt": "NumeroUno +62 adalah game kartu untuk 2 sampai 10 pemain. Balas kartu tambah, hindari 25 kartu di tangan, dan jangan lupa teriak AMPUN!",
+  "about": "NumeroUno +62 mengubah permainan mencocokkan kartu menjadi adu balas yang kejam. Lawan bot tanpa mendaftar, atau ajak teman memakai kode room.\n\nMejanya bersuasana lokal, dari warung kopi sampai pos ronda. Ada lima mode, termasuk No Mercy yang mengeluarkan pemain dengan 25 kartu. Akun bersifat pilihan dan memberi hadiah pemula.",
+  "how": [
+   "Tekan Main Sekarang untuk melawan bot, atau masukkan kode room dari teman.",
+   "Buang kartu yang warna, angka, atau bentuknya sama dengan kartu teratas.",
+   "Balas kartu tambah dengan kartu tambah yang lebih besar.",
+   "Tekan AMPUN! saat sisa dua kartu di giliranmu, lalu mainkan satu.",
+   "Habiskan kartu lebih dulu dan jangan sampai memegang 25 kartu."
+  ],
+  "image": "/anh/numerouno-62.webp",
+  "shots": [
+   "/anh/numerouno-62-1.webp",
+   "/anh/numerouno-62-2.webp"
+  ],
+  "addedAt": "2026-12-31T13:40:08.704Z"
+ },
+ {
+  "slug": "order-boss",
+  "name": "Order, Boss!",
+  "category": "Tycoon",
+  "platforms": [
+   "Web"
+  ],
+  "play": "https://order-boss.app/",
+  "excerpt": "Bangun kedai mamak Malaysia di Order, Boss! Rekrut staf, masak roti canai dan teh tarik, jaga stok, lalu kunjungi restoran milik pemain lain.",
+  "about": "Order, Boss! adalah game gratis tentang membangun dan menjalankan restoran mamak khas Malaysia. Kamu mengurus staf, dapur, stok, serta kebersihan meja.\n\nPenjualan memberi uang tunai dan XP. Layar masuknya memakai akun Google untuk menyimpan kemajuan. Bahasa Indonesia tersedia bersama Inggris, Melayu, Tamil, dan Mandarin, walau buku panduan lengkapnya masih berbahasa Inggris.",
+  "how": [
+   "Pilih bahasa, lalu masuk dengan akun Google.",
+   "Layani pelanggan sampai mereka membayar di kasir.",
+   "Bersihkan meja kotor supaya reputasi tidak turun.",
+   "Rekrut staf dan jaga persediaan bahan.",
+   "Selesaikan misi untuk mendapat uang dan XP tambahan."
+  ],
+  "image": "/anh/order-boss.webp",
+  "shots": [
+   "/anh/order-boss-1.webp",
+   "/anh/order-boss-2.webp"
+  ],
+  "addedAt": "2026-12-31T13:40:07.704Z"
+ },
+ {
+  "slug": "padconsole",
+  "name": "PadConsole",
+  "category": "Kasual",
+  "platforms": [
+   "Web",
+   "Mobile"
+  ],
+  "play": "https://padconsole.com/",
+  "excerpt": "PadConsole mengubah layar besar menjadi konsol dan HP menjadi stik. Pindai QR, ketik nama, lalu pilih game untuk dimainkan bersama teman.",
+  "about": "PadConsole adalah kumpulan game kumpul-kumpul yang dimainkan di satu layar. Setiap orang memakai HP masing-masing sebagai pengendali, tanpa aplikasi, kabel, atau gamepad.\n\nMaksimal 12 orang bisa bergabung. Pilihannya beragam, dari balapan, hoki es, kuis, sampai menggambar. Antarmukanya berbahasa Inggris, dan situsnya juga mencantumkan menu Premium.",
+  "how": [
+   "Buka PadConsole di layar besar.",
+   "Pindai kode QR dengan kamera HP, atau ketik kode empat huruf di situsnya.",
+   "Tulis namamu dan tunggu kursi serta warnamu muncul.",
+   "Pilih game dari HP dengan tombol panah, lalu tekan PLAY."
+  ],
+  "image": "/anh/padconsole.webp",
+  "shots": [
+   "/anh/padconsole-1.webp"
+  ],
+  "addedAt": "2026-12-31T13:40:06.704Z"
+ },
+ {
+  "slug": "padel-dulu",
+  "name": "Padel Dulu",
+  "category": "Olahraga",
+  "developer": "Pato Padel Club - TSR Corp.",
+  "platforms": [
+   "Web",
+   "Mobile",
+   "PC"
+  ],
+  "play": "https://padeldulu.netlify.app/",
+  "excerpt": "Padel Dulu mengajakmu bertanding di Jakarta, Bandung, Jogja, dan Surabaya. Pilih satu dari tujuh pemain, dan yang kalah bayar lapangan.",
+  "about": "Padel Dulu adalah game padel bergaya kartun dari Pato Padel Club dan TSR Corp. Ada tujuh pemain yang bisa dipilih: Raka, Sari, Om Beni, Dita, Tapiah, CakElo, dan Triey.\n\nPertandingan berlangsung di empat kota Indonesia. Kamu bisa langsung main, berlatih dulu, atau mengajak teman, gratis di laptop maupun HP.",
+  "how": [
+   "Buka Latihan dulu kalau belum terbiasa.",
+   "Tekan Main sekarang untuk bertanding.",
+   "Pilih pemain favoritmu.",
+   "Mainkan pertandingan di Jakarta, Bandung, Jogja, atau Surabaya.",
+   "Pakai tombol Ajak temen untuk mengundang orang lain."
+  ],
+  "image": "/anh/padel-dulu.webp",
+  "shots": [
+   "/anh/padel-dulu-1.webp"
+  ],
+  "addedAt": "2026-12-31T13:40:05.704Z"
+ },
+ {
+  "slug": "pkl-simulator",
+  "name": "PKL Simulator",
+  "category": "Simulasi",
+  "platforms": [
+   "Web"
+  ],
+  "play": "https://pklsimulator.id/",
+  "excerpt": "Mulai dari Rp500.000 di PKL Simulator, lalu dorong gerobakmu ke tempat ramai. Kumpulkan Rp25 juta dalam 30 hari sebagai pedagang kaki lima.",
+  "about": "PKL Simulator menggambarkan hari-hari pedagang kaki lima. Kamu belanja di pasar, memasak di rumah lewat mini game, lalu mendorong gerobak ke lokasi yang sedang ramai.\n\nModal awalmu Rp500.000 dan targetnya Rp25.000.000 dalam 30 hari. Waktu, cuaca, harga jual, dan sisa stok ikut menentukan untung ruginya.",
+  "how": [
+   "Pilih jenis usaha dan pasang bagian wajib gerobak: bodi, wadah, dan etalase.",
+   "Belanja bahan sebelum pasar tutup jam 10:00.",
+   "Masak di rumah lewat mini game untuk menambah stok.",
+   "Dorong gerobak ke tempat ramai dan buka lapak.",
+   "Atur harga dengan wajar supaya pembeli tidak pergi."
+  ],
+  "image": "/anh/pkl-simulator.webp",
+  "shots": [
+   "/anh/pkl-simulator-1.webp"
+  ],
+  "addedAt": "2026-12-31T13:40:04.704Z"
+ },
+ {
+  "slug": "plankstruction",
+  "name": "Plankstruction",
+  "category": "Aksi",
+  "platforms": [
+   "Web"
+  ],
+  "play": "https://plankstruction.com/",
+  "excerpt": "Bidik, tembak, dan robohkan menara papan plastik di Plankstruction. Ada mode Destroy, Sandbox, sampai Duel bergantian melawan teman.",
+  "about": "Plankstruction adalah game merobohkan bangunan dari papan plastik di atas meja. Di mode Destroy, tembakanmu terbatas dan robot di dalam bangunan harus dijatuhkan.\n\nSandbox membebaskanmu memilih bangunan dan senjata tanpa skor. Ada juga Duel serta Hide & Wreck untuk melawan teman. Mode Build dan Defend masih bertanda segera hadir. Bahasa Indonesia tersedia.",
+  "how": [
+   "Pilih bahasa di bagian bawah menu.",
+   "Buka Destroy untuk level dengan jumlah tembakan terbatas.",
+   "Bidik, tembak, lalu lihat bagian mana yang runtuh.",
+   "Coba Sandbox kalau ingin bebas tanpa skor.",
+   "Ajak teman di mode Duel atau Hide & Wreck."
+  ],
+  "image": "/anh/plankstruction.webp",
+  "shots": [
+   "/anh/plankstruction-1.webp",
+   "/anh/plankstruction-2.webp"
+  ],
+  "addedAt": "2026-12-31T13:40:03.704Z"
+ },
+ {
+  "slug": "playseed",
+  "name": "Playseed",
+  "category": "Edukasi",
+  "platforms": [
+   "Web"
+  ],
+  "play": "https://playseed.vercel.app/",
+  "excerpt": "Playseed berisi 52 mini-game edukatif untuk anak 2 sampai 10 tahun, dari warna, huruf, dan angka sampai logika. Tanpa daftar dan tanpa iklan.",
+  "about": "Playseed adalah kumpulan mini-game belajar untuk anak usia 2 sampai 10 tahun. Isinya 52 permainan yang bisa disaring menurut jenis atau usia.\n\nTemanya mencakup warna, bentuk, ingatan, huruf, angka, dan logika. Tersedia dalam bahasa Indonesia dan Inggris, tanpa pendaftaran maupun iklan. Kemajuan anak hanya disimpan di perangkat yang dipakai.",
+  "how": [
+   "Pilih bahasa ID atau EN di bagian atas.",
+   "Saring game menurut jenis atau kelompok usia.",
+   "Tekan Main! pada permainan yang dipilih.",
+   "Gunakan tombol Kejutan! kalau bingung memilih.",
+   "Lihat Album stiker untuk mengecek koleksi."
+  ],
+  "image": "/anh/playseed.webp",
+  "shots": [
+   "/anh/playseed-1.webp"
+  ],
+  "addedAt": "2026-12-31T13:40:02.704Z"
+ },
+ {
+  "slug": "pourlatte",
+  "name": "PourLatte",
+  "category": "Santai",
+  "developer": "Vonimatic",
+  "platforms": [
+   "Web",
+   "Mobile",
+   "PC"
+  ],
+  "play": "https://pourlatte.com/",
+  "excerpt": "Latih tuangan hati, tulip, dan rosetta di PourLatte, simulator latte art gratis dengan susu dan crema yang bergerak mengikuti tanganmu.",
+  "about": "PourLatte adalah simulator latte art buatan Vonimatic. Kamu menuang susu ke cangkir memakai jari, pena, atau mouse, lalu cairannya bereaksi langsung dengan crema.\n\nAda contoh tuangan rosetta dan panduan untuk pemula. Game ini gratis di browser, tersedia juga untuk Android dan iPhone, dan antarmukanya berbahasa Inggris.",
+  "how": [
+   "Pilih Watch one first untuk melihat contoh rosetta dituang.",
+   "Pilih Guide me untuk menuang sambil dipandu, atau Skip kalau sudah paham.",
+   "Tuang susu dengan jari, pena, atau mouse.",
+   "Ulangi sampai pola hati, tulip, atau rosetta terbentuk rapi."
+  ],
+  "image": "/anh/pourlatte.webp",
+  "shots": [
+   "/anh/pourlatte-1.webp"
+  ],
+  "addedAt": "2026-12-31T13:40:01.704Z"
+ },
+ {
+  "slug": "quack-heroes",
+  "name": "Quack Heroes",
+  "category": "RPG",
+  "platforms": [
+   "Mobile"
+  ],
+  "play": "https://quackheroes.pages.dev/",
+  "excerpt": "Bebek galak bersenjata pisau bertarung otomatis di Quack Heroes. RPG idle Android ini punya 14 rekan, lima dunia, dan dungeon berisi hadiah.",
+  "about": "Quack Heroes adalah RPG idle untuk Android dengan pahlawan seekor bebek yang membawa pisau. Ia bertarung sendiri melawan gelombang monster dan boss, bahkan emas tetap terkumpul saat game ditutup.\n\nKamu mengatur perlengkapan, merekrut 14 rekan, dan memasuki dungeon. Pemain perlu masuk sekali sebelum bisa bertarung offline. Game diunduh dari Google Play.",
+  "how": [
+   "Pasang game dari Google Play di HP Android.",
+   "Masuk sekali supaya simpanan dicadangkan ke cloud.",
+   "Biarkan bebek bertarung otomatis dari satu stage ke stage berikutnya.",
+   "Gabungkan dan tingkatkan senjata serta zirah.",
+   "Pakai kunci harian untuk masuk dungeon selama 60 detik."
+  ],
+  "image": "/anh/quack-heroes.webp",
+  "shots": [
+   "/anh/quack-heroes-1.webp"
+  ],
+  "addedAt": "2026-12-31T13:40:00.704Z"
+ },
+ {
+  "slug": "raja-kuliner",
+  "name": "Raja Kuliner: Duel Kawasan",
+  "category": "Tycoon",
+  "platforms": [
+   "Web",
+   "Mobile",
+   "PC"
+  ],
+  "play": "https://www.rajakuliner.my.id/",
+  "excerpt": "Bangun usaha makanan dari Rp350.000 di Raja Kuliner: Duel Kawasan. Racik resep nusantara, atur Buku Kas, dan rebut peringkat satu kawasan.",
+  "about": "Raja Kuliner: Duel Kawasan adalah simulasi bisnis kuliner dengan modal awal Rp350.000. Kamu berbelanja di Pasar Subuh, meracik lebih dari 220 resep, merekrut karyawan, dan memantau HPP.\n\nTujuh kawasan menunggu, dari Kawasan 1 sampai Pusat Kota Elite. Mode tamu membuka semua fitur kecuali klasemen, sedangkan akun Google menyimpan progres di cloud.",
+  "how": [
+   "Masuk dengan Google atau pilih Main Sebagai Tamu.",
+   "Pilih karakter juragan, lalu isi nama juragan dan usaha.",
+   "Tentukan gaya stand awal, misalnya gerobak atau pikulan.",
+   "Belanja alat dan bahan di pasar, kemudian racik resep.",
+   "Kalahkan pesaing untuk naik peringkat di kawasanmu."
+  ],
+  "image": "/anh/raja-kuliner.webp",
+  "shots": [
+   "/anh/raja-kuliner-1.webp",
+   "/anh/raja-kuliner-2.webp"
+  ],
+  "addedAt": "2026-12-31T13:39:59.704Z"
+ },
+ {
+  "slug": "rem-blong",
+  "name": "Rem Blong",
+  "category": "Balapan",
+  "platforms": [
+   "Web",
+   "Mobile",
+   "PC"
+  ],
+  "play": "https://rem-blong.pages.dev/",
+  "excerpt": "Meluncur turun gunung dengan sepeda di Rem Blong. Lewati gang bertangga, hutan Cikole, dan jalan raya demi waktu terbaik di papan skor.",
+  "about": "Rem Blong adalah balap sepeda menurun dengan tiga jalur: Gang, Cikole, dan Jalan Raya. Pilih sepeda BMX, Gunung, atau Gravel, kemudian tentukan pengendaranya.\n\nLewat mepet, melayang jauh, dan melakukan trik akan mengisi nyali. Jatuh membuatnya habis. Catatan waktumu bisa dibandingkan dengan pemain lain di papan skor.",
+  "how": [
+   "Pilih jalur, sepeda, dan pengendara, lalu tekan Gas!",
+   "Kayuh dengan W, rem dengan S, dan belok dengan A atau D.",
+   "Tahan lalu lepas Spasi untuk melompat.",
+   "Tekan 1, 2, atau 3 untuk trik di udara, dan F untuk memakai tenaga nyali.",
+   "Di HP, geser jempol kiri untuk belok karena sepeda mengayuh otomatis."
+  ],
+  "image": "/anh/rem-blong.webp",
+  "shots": [
+   "/anh/rem-blong-1.webp",
+   "/anh/rem-blong-2.webp"
+  ],
+  "addedAt": "2026-12-31T13:39:58.704Z"
+ },
+ {
+  "slug": "rental-tycoon-simulator",
+  "name": "Rental Tycoon Simulator",
+  "category": "Tycoon",
+  "platforms": [
+   "Web"
+  ],
+  "play": "https://rental-tycoon-simulator.pages.dev/",
+  "excerpt": "Buka rental PS lesehan di Rental Tycoon Simulator. Mulai dari dua konsol dan modal 75 ribu, lalu berkembang menjadi juragan sekampung.",
+  "about": "Rental Tycoon Simulator menghidupkan lagi usaha rental PS di kampung. Kamu memulai dengan dua PS, tikar lesehan, dan modal 75 ribu.\n\nTujuannya tumbuh menjadi juragan rental yang dikenal sekampung. Game ini gratis dan berjalan di browser tanpa unduhan. Adegan pembukanya memuat kilatan warna terang, tetapi bagian itu bisa dilewati.",
+  "how": [
+   "Tekan Lewati kilatan kalau tidak nyaman dengan cahaya terang.",
+   "Pilih NEW GAME untuk mulai dengan modal 75 ribu.",
+   "Kelola rental yang berawal dari dua PS dan tikar.",
+   "Gunakan LOAD GAME untuk melanjutkan permainan yang tersimpan."
+  ],
+  "image": "/anh/rental-tycoon-simulator.webp",
+  "shots": [
+   "/anh/rental-tycoon-simulator-1.webp",
+   "/anh/rental-tycoon-simulator-2.webp"
+  ],
+  "addedAt": "2026-12-31T13:39:57.704Z"
+ },
+ {
+  "slug": "ring-satu",
+  "name": "Ring Satu: Sopir Pejabat",
+  "category": "Simulasi",
+  "developer": "Tovarisch Dawe (Muhammad Daffa ZW)",
+  "platforms": [
+   "Web",
+   "Mobile"
+  ],
+  "play": "https://ring-satu.vercel.app/",
+  "excerpt": "Antar pejabat menembus macet Jakarta di Ring Satu: Sopir Pejabat. Nyalakan sirene, kejar jadwal, dan nyetir mulus supaya dapat tip.",
+  "about": "Ring Satu: Sopir Pejabat adalah game mengemudi 3D di browser karya Muhammad Daffa ZW, alias Tovarisch Dawe. Kamu membawa mobil dinas melewati Jakarta, jalan tol, hingga Puncak.\n\nPenumpangnya punya agenda dan komentar sendiri. Gaji dipakai untuk membeli mobil atau strobo, dan ada 15 pangkat dalam jenjang karier.",
+  "how": [
+   "Isi nama driver supaya skor dan uang jalan tersimpan.",
+   "Pilih tujuan, penumpang, mobil, dan suasana.",
+   "Tekan Berangkat dan kejar waktunya.",
+   "Hindari tabrakan karena menyetir mulus memberi tip.",
+   "Belanjakan gaji untuk mobil atau strobo baru."
+  ],
+  "image": "/anh/ring-satu.webp",
+  "shots": [
+   "/anh/ring-satu-1.webp"
+  ],
+  "addedAt": "2026-12-31T13:39:56.704Z"
+ },
+ {
+  "slug": "rise-of-nusantara",
+  "name": "Rise of Nusantara",
+  "category": "Petualangan",
+  "platforms": [
+   "Web"
+  ],
+  "play": "https://rise-of-nusantara.vercel.app/",
+  "excerpt": "Jelajahi pulau tropis dalam Rise of Nusantara, petualangan 3D di browser dengan desa berbatu, rumah beratap gonjong, dan pohon rindang.",
+  "about": "Rise of Nusantara adalah game petualangan 3D berlatar pulau tropis. Kamu dapat memainkannya langsung di browser.\n\nLayar pembukanya memperlihatkan tokoh berikat kepala dengan kain bermotif, berdiri di jalan batu sebuah desa. Di sekitarnya ada rumah beratap gonjong, umbul-umbul, pagar kayu, dan ayam yang berkeliaran.",
+  "how": [
+   "Buka game di browser dan tunggu desanya tampil.",
+   "Tekan tombol Klik untuk mulai.",
+   "Masuk ke pulau dan mulai petualanganmu."
+  ],
+  "image": "/anh/rise-of-nusantara.webp",
+  "shots": [
+   "/anh/rise-of-nusantara-1.webp"
+  ],
+  "addedAt": "2026-12-31T13:39:55.704Z"
+ },
+ {
+  "slug": "road-of-banners",
+  "name": "Road of Banners",
+  "category": "RPG",
+  "platforms": [
+   "Web",
+   "Mobile",
+   "PC"
+  ],
+  "play": "https://roadofbanners.com/",
+  "excerpt": "Kawal karavan dagang atau sergap milik orang lain di Road of Banners, MMORPG piksel dengan satu dunia bersama dan pengepungan 100 lawan 100.",
+  "about": "Road of Banners adalah MMORPG dunia terbuka gratis di browser. Semua pemain berada di satu kanal, sehingga pedagang, pemburu, dan perampok bisa saling bertemu.\n\nKamu dapat mengantar karavan, menyerang pesaing, atau mengikuti pengepungan 100 lawan 100. Game ini masih dalam tahap uji main. Halaman yang kami lihat berbahasa Vietnam dan punya menu pemilih bahasa.",
+  "how": [
+   "Buka game di browser PC atau ponsel.",
+   "Pilih pekerjaan: pedagang, pemburu, atau perampok.",
+   "Jalankan karavan, lindungi, atau sergap di perjalanan.",
+   "Ikuti acara dunia seperti melawan Redfang.",
+   "Ganti senjata kalau ingin mengubah peranmu."
+  ],
+  "image": "/anh/road-of-banners.webp",
+  "shots": [
+   "/anh/road-of-banners-1.webp"
+  ],
+  "addedAt": "2026-12-31T13:39:54.704Z"
+ },
+ {
+  "slug": "ruinsong",
+  "name": "Ruinsong",
+  "category": "RPG",
+  "platforms": [
+   "Web",
+   "Mobile",
+   "PC"
+  ],
+  "play": "https://ruinsong.com/",
+  "excerpt": "Ruinsong adalah MMORPG aksi piksel yang sedang beta terbuka. Pilih satu dari enam kelas, kalahkan penjaga raksasa, dan alirkan lagi sungai.",
+  "about": "Ruinsong adalah MMORPG aksi bergaya piksel. Kamu terdampar di pantai Threnody tanpa nama dan ingatan, di negeri yang sungainya kering karena penjaga raksasa menguasai reruntuhan.\n\nAda enam kelas dengan senjata dan jurus berbeda. Beta terbukanya gratis di browser, untuk desktop, ponsel, maupun kontroler. Antarmukanya berbahasa Inggris.",
+  "how": [
+   "Tekan Play the free open beta di browser.",
+   "Buat pahlawan dan pilih satu dari enam kelas.",
+   "Amati tanda serangan bos di tanah, lalu berguling pada saat yang tepat.",
+   "Kalahkan penjaga wilayah dan buka pintu air di reruntuhannya."
+  ],
+  "image": "/anh/ruinsong.webp",
+  "shots": [
+   "/anh/ruinsong-1.webp",
+   "/anh/ruinsong-2.webp"
+  ],
+  "addedAt": "2026-12-31T13:39:53.704Z"
+ },
+ {
+  "slug": "salam-ada-cod",
+  "name": "Salam Ada COD!",
+  "category": "Simulasi",
+  "platforms": [
+   "Web",
+   "Mobile",
+   "PC"
+  ],
+  "play": "https://salam-ada-cod.pages.dev/",
+  "excerpt": "Jadi kurir di Salam Ada COD!, game 3D berbahasa Melayu. Pilih motor, mobil, atau lori, antar parsel, dan tagih uang dari pelanggan aneh.",
+  "about": "Salam Ada COD! adalah game kurir 3D gratis dari Malaysia dengan bahasa Melayu. Kamu bekerja untuk 3092 Express di Seri Sulang, mengantar parsel dan menagih pembayaran COD.\n\nMusim 2 menyediakan motor, mobil, dan lori sebagai pilihan awal. Kendaraan lain terbuka seiring naiknya level. Game bisa dimainkan di HP maupun PC.",
+  "how": [
+   "Isi pendaftaran kurir baru; hanya panggilanmu yang wajib dijawab.",
+   "Pilih motor, kereta (mobil), atau lori.",
+   "Tekan SCAN & MULA KERJA.",
+   "Antar parsel dan tagih uang COD dari pelanggan.",
+   "Kumpulkan XP untuk membuka kendaraan berikutnya."
+  ],
+  "image": "/anh/salam-ada-cod.webp",
+  "shots": [
+   "/anh/salam-ada-cod-1.webp",
+   "/anh/salam-ada-cod-2.webp"
+  ],
+  "addedAt": "2026-12-31T13:39:52.704Z"
+ },
+ {
+  "slug": "salin-kata",
+  "name": "Salin Kata",
+  "category": "Asah Otak",
+  "platforms": [
+   "Web"
+  ],
+  "play": "https://salinkata.vercel.app/",
+  "excerpt": "Seberapa cepat kamu mengetik 10 kata acak? Uji di Salin Kata, tantangan mengetik bahasa Indonesia dengan catatan waktu sampai persepuluh detik.",
+  "about": "Salin Kata adalah tantangan mengetik yang sangat ringkas. Kamu mendapat 10 kata acak bahasa Indonesia, lalu menyalinnya ke kotak ketik secepat mungkin.\n\nWaktu baru berjalan saat huruf pertama diketik. Rekor ditampilkan di halaman awal, jadi selalu ada angka yang bisa kamu kejar.",
+  "how": [
+   "Tekan Mulai untuk menampilkan 10 kata.",
+   "Baca dulu semua kata sebelum mengetik.",
+   "Salin kata-kata itu ke kotak yang tersedia.",
+   "Tekan Kirim secepatnya setelah selesai."
+  ],
+  "image": "/anh/salin-kata.webp",
+  "shots": [
+   "/anh/salin-kata-1.webp",
+   "/anh/salin-kata-2.webp"
+  ],
+  "addedAt": "2026-12-31T13:39:51.704Z"
+ },
+ {
+  "slug": "salip-ngalam",
+  "name": "Salip Ngalam",
+  "category": "Balapan",
+  "platforms": [
+   "Web",
+   "Mobile",
+   "PC"
+  ],
+  "play": "https://salipngalam.pages.dev/",
+  "excerpt": "Salip angkot, truk, dan ojol di jalan asli Malang lewat Salip Ngalam. Semakin mepet kamu menyalip, semakin besar poin yang didapat.",
+  "about": "Salip Ngalam adalah game balap motor dengan jalanan Malang, salah satunya Jalan Ijen di Klojen. Rutenya memakai data jalan dari OpenStreetMap.\n\nKamu menyalip kendaraan lain sedekat mungkin demi poin. Tersedia mode mabar, toko, hadiah harian, dan klasemen. Masuk dengan Google diperlukan kalau ingin skor tercatat dan tetap ada saat berganti HP.",
+  "how": [
+   "Pilih tempat balapan dan motor, lalu tekan Budal!",
+   "Belok dengan tombol panah kiri dan kanan.",
+   "Pakai panah bawah untuk mengerem dan Spasi untuk turbo.",
+   "Salip kendaraan semepet mungkin untuk poin besar.",
+   "Tekan C untuk mengganti kamera dan H untuk klakson."
+  ],
+  "image": "/anh/salip-ngalam.webp",
+  "shots": [
+   "/anh/salip-ngalam-1.webp"
+  ],
+  "addedAt": "2026-12-31T13:39:50.704Z"
+ },
+ {
+  "slug": "satu-match-lagi",
+  "name": "Satu Match Lagi",
+  "category": "Kasual",
+  "developer": "Team Positive",
+  "platforms": [
+   "Web",
+   "Mobile",
+   "PC"
+  ],
+  "play": "https://satu-match-lagi.pages.dev/",
+  "excerpt": "Main diam-diam di Satu Match Lagi, lawan robot noob, dan jangan sampai Mama tahu. Game santai Team Positive ini cocok untuk mengisi waktu tunggu.",
+  "about": "Satu Match Lagi adalah game ringan dari Team Positive tentang anak yang nekat main game di tempat tidur. Kamu menahan tombol untuk bermain sambil mengawasi keadaan kamar.\n\nLawannya robot noob, tetapi ancaman sebenarnya adalah Mama. Game ini gratis di HP dan laptop, serta punya pilihan mabar.",
+  "how": [
+   "Tekan MAIN, atau Mabar untuk bermain bersama.",
+   "Tahan klik mouse atau Spasi supaya karakter mulai main.",
+   "Perhatikan pintu kamar agar tidak ketahuan Mama.",
+   "Kalahkan robot dan kejar target skor di bagian atas layar."
+  ],
+  "image": "/anh/satu-match-lagi.webp",
+  "shots": [
+   "/anh/satu-match-lagi-1.webp",
+   "/anh/satu-match-lagi-2.webp"
+  ],
+  "addedAt": "2026-12-31T13:39:49.704Z"
+ },
+ {
+  "slug": "satu-orderan-lagi",
+  "name": "Satu Orderan Lagi",
+  "category": "Simulasi",
+  "platforms": [
+   "Web",
+   "Mobile"
+  ],
+  "play": "https://satuorderanlagi.pages.dev/",
+  "excerpt": "Asep atau Titin yang narik hari ini? Satu Orderan Lagi menceritakan keseharian kurir motor dan kisah kecil di balik setiap paket yang diantar.",
+  "about": "Satu Orderan Lagi adalah game kurir motor Indonesia yang menaruh cerita di setiap paket. Kamu memilih Asep atau Titin, menerima orderan, lalu berangkat mengantarnya.\n\nGambarnya bergaya komik dengan latar gang permukiman. Game ini gratis, langsung berjalan di HP tanpa unduhan, dan menyediakan kode simpanan untuk pemain lama.",
+  "how": [
+   "Pilih Asep atau Titin sebagai kurir.",
+   "Tonton cerita pembuka, atau tekan Lewati.",
+   "Tekan GAS, NARIK! untuk mulai bekerja.",
+   "Ambil orderan yang masuk dan antar paketnya.",
+   "Ganti karakter kapan saja lewat Profil."
+  ],
+  "image": "/anh/satu-orderan-lagi.webp",
+  "shots": [
+   "/anh/satu-orderan-lagi-1.webp",
+   "/anh/satu-orderan-lagi-2.webp"
+  ],
+  "addedAt": "2026-12-31T13:39:48.704Z"
+ },
+ {
+  "slug": "second-account-simulator",
+  "name": "Second Account Simulator",
+  "category": "Petualangan",
+  "platforms": [
+   "Web",
+   "Mobile"
+  ],
+  "play": "https://second-account-simulator.pages.dev/",
+  "excerpt": "Second Account Simulator adalah game cerita misteri medsos. Akunmu memposting hal yang tidak pernah kamu tulis, lalu viral. Siapa pelakunya?",
+  "about": "Kamu berperan sebagai anak kantoran 23 tahun yang baru pindah ke Jakarta. Suatu Senin pagi, akun media sosialmu tiba-tiba ramai karena postingan yang bukan buatanmu.\n\nSemua adegan berlangsung di layar HP tokoh utama. Kamu membaca utas, membalas chat keluarga dan kantor, lalu menyusun petunjuk tentang siapa yang memakai akunmu.",
+  "how": [
+   "Ketuk notifikasi di layar awal untuk membuka cerita.",
+   "Buka TRIDS untuk membaca utas, mencari akun, dan menulis postingan atau komentar.",
+   "Pakai WASAP untuk mengobrol dengan teman, keluarga, dan orang kantor.",
+   "Ketuk garis di bawah layar untuk kembali ke layar utama dan pindah aplikasi.",
+   "Pantau Kepercayaan, Jejak, Pengikut, dan Hubungan di halaman Profil."
+  ],
+  "image": "/anh/second-account-simulator.webp",
+  "shots": [
+   "/anh/second-account-simulator-1.webp",
+   "/anh/second-account-simulator-2.webp"
+  ],
+  "addedAt": "2026-12-31T13:39:47.704Z"
+ },
+ {
+  "slug": "semangkuk-mie-ayam",
+  "name": "Semangkuk Mie Ayam",
+  "category": "Asah Otak",
+  "platforms": [
+   "Web"
+  ],
+  "play": "https://semangkuk-mie-ayam.pages.dev/",
+  "excerpt": "Semangkuk Mie Ayam mengubah puzzle 2048 jadi urusan meracik mie. Geser papan, satukan mangkuk yang sama, dan kejar semangkuk komplit.",
+  "about": "Kalau kamu pernah main 2048, aturan game ini langsung terasa akrab. Bedanya, ubin angka diganti mangkuk mie ayam di atas papan kayu 4x4.\n\nDua mangkuk yang sama bisa digabung menjadi racikan berikutnya. Sasaranmu adalah semangkuk mie ayam komplit, dan hasilnya tercatat di menu tersendiri.",
+  "how": [
+   "Tekan Mulai racikan baru di halaman depan.",
+   "Geser papan untuk memindahkan mangkuk.",
+   "Gabungkan dua mangkuk yang sama.",
+   "Ulangi sampai mendapat mangkuk komplit, lalu cek Koleksi."
+  ],
+  "image": "/anh/semangkuk-mie-ayam.webp",
+  "shots": [
+   "/anh/semangkuk-mie-ayam-1.webp",
+   "/anh/semangkuk-mie-ayam-2.webp"
+  ],
+  "addedAt": "2026-12-31T13:39:46.704Z"
+ },
+ {
+  "slug": "shadow-supper",
+  "name": "Shadow Supper",
+  "category": "Asah Otak",
+  "developer": "Kokuma Games",
+  "platforms": [
+   "Web",
+   "Mobile",
+   "PC"
+  ],
+  "play": "https://kokumagames.pages.dev/shadow-supper/",
+  "excerpt": "Di Shadow Supper, resep nenek hanya tersisa siluet. Tebak bahannya satu per satu dan kenali kembali 43 masakan dari sembilan tempat makan.",
+  "about": "Buku resep nenek sudah penuh noda minyak dan tulisannya tak terbaca. Yang tersisa hanya bentuk hitam tiap hidangan. Setiap bahan yang kamu tebak dengan benar membuka sebagian gambarnya.\n\nGame buatan Kokuma Games ini gratis di browser HP dan komputer. Bahasanya Mandarin tradisional atau Inggris, belum ada bahasa Indonesia.",
+  "how": [
+   "Amati siluet masakan dan baca petunjuk dari nenek.",
+   "Pilih bahan dari lemari yang menurutmu ada di hidangan itu.",
+   "Perhatikan letak bagian yang terbuka karena posisinya ikut memberi petunjuk.",
+   "Minta bantuan kalau buntu, dengan biaya yang berbeda-beda.",
+   "Kumpulkan resep dan uang untuk pindah ke tempat makan berikutnya."
+  ],
+  "image": "/anh/shadow-supper.webp",
+  "shots": [
+   "/anh/shadow-supper-1.webp"
+  ],
+  "addedAt": "2026-12-31T13:39:45.704Z"
+ },
+ {
+  "slug": "sif-malam",
+  "name": "Sif Malam",
+  "category": "Horor",
+  "platforms": [
+   "Web"
+  ],
+  "play": "https://sifmalam.id/",
+  "excerpt": "Sif Malam membawamu ke Titik #04 menjelang tengah malam. Demonya gratis di browser lewat itch.io, dengan pilihan bahasa Indonesia dan Inggris.",
+  "about": "Pukul 23.57, sebuah bangunan sepi berdiri di bawah lampu jalan yang redup. Begitulah Sif Malam membuka halamannya, lengkap dengan angka detak jantung di sudut layar.\n\nSaat ini yang tersedia adalah demo gratis di itch.io. Versi Google Play, App Store, dan Steam baru diumumkan akan datang.",
+  "how": [
+   "Pilih bahasa ID atau EN di pojok kanan atas halaman resmi.",
+   "Tekan tombol demo untuk menuju itch.io.",
+   "Jalankan demonya langsung di browser."
+  ],
+  "image": "/anh/sif-malam.webp",
+  "shots": [
+   "/anh/sif-malam-1.webp"
+  ],
+  "addedAt": "2026-12-31T13:39:44.704Z"
+ },
+ {
+  "slug": "simulasi-warga-62",
+  "name": "Warga +62 Simulator",
+  "category": "Simulasi",
+  "platforms": [
+   "Web"
+  ],
+  "play": "https://simulasiwarga62.vercel.app/",
+  "excerpt": "Lahir, sekolah, lalu mencari jalan hidup sendiri. Warga +62 Simulator mengajakmu menjalani nasib acak warga Indonesia sejak masih balita.",
+  "about": "Hidupmu dimulai dari formulir akta kelahiran. Isi nama, jenis kelamin, agama, dan kondisi keluarga, atau serahkan semuanya pada tombol acak.\n\nSesudah itu, kamu menjalani usia demi usia sambil mengurus sekolah, aset, relasi, dan aktivitas. Game ini menyatakan ceritanya fiksi, jadi kemiripan dengan kenyataan hanya kebetulan.",
+  "how": [
+   "Tekan tombol mulai, lalu isi formulir akta kelahiran atau pilih acak.",
+   "Lahirkan karaktermu dan lihat kota serta kondisi awalnya.",
+   "Tekan tombol Age untuk menambah usia.",
+   "Buka Sekolah, Aset, Relasi, dan Aktivitas untuk mengatur hidup.",
+   "Jaga lima parameter utama di bagian bawah layar."
+  ],
+  "image": "/anh/simulasi-warga-62.webp",
+  "shots": [
+   "/anh/simulasi-warga-62-1.webp",
+   "/anh/simulasi-warga-62-2.webp"
+  ],
+  "addedAt": "2026-12-31T13:39:43.704Z"
+ },
+ {
+  "slug": "simulator-kota",
+  "name": "Simulator Kota",
+  "category": "Simulasi",
+  "platforms": [
+   "Web"
+  ],
+  "play": "https://simulator-kota.web.id/",
+  "excerpt": "Jadi wali kota di Simulator Kota: bangun dari rumah panggung ke gedung tinggi, berdagang, dan mampir ke kota pemain lain. Perlu akun Google.",
+  "about": "Kotamu tumbuh dari rumah panggung sederhana sampai deretan pencakar langit. Selain membangun, kamu bisa berdagang dan melihat kota milik wali kota lain.\n\nGame ini mewajibkan masuk dengan akun Google. Kota dan progresnya disimpan di server, bukan hanya di perangkatmu.",
+  "how": [
+   "Tekan tombol masuk atau daftar dengan Google.",
+   "Mulai membangun kota dari rumah panggung.",
+   "Berdagang untuk mendukung kotamu.",
+   "Kunjungi kota milik pemain lain."
+  ],
+  "image": "/anh/simulator-kota.webp",
+  "shots": [
+   "/anh/simulator-kota-1.webp"
+  ],
+  "addedAt": "2026-12-31T13:39:42.704Z"
+ },
+ {
+  "slug": "skybound-spire",
+  "name": "Skybound Spire",
+  "category": "RPG",
+  "platforms": [
+   "Web"
+  ],
+  "play": "https://skybound-spire.pages.dev/",
+  "excerpt": "Panggil pahlawan, susun tim, lalu panjat menara di atas awan. Skybound Spire adalah RPG browser gratis yang bisa dicoba sebagai tamu.",
+  "about": "Sebuah menara putih menjulang di antara pulau terapung dan kapal udara. Tugasmu di Skybound Spire adalah mengumpulkan pahlawan dan membawa tim naik ke puncaknya.\n\nKamu boleh membuat akun atau langsung masuk sebagai tamu. Tampilan menu awalnya sudah berbahasa Indonesia.",
+  "how": [
+   "Pilih Main sebagai tamu, atau buat akun dengan nama pengguna dan kata sandi.",
+   "Panggil pahlawan untuk mengisi timmu.",
+   "Susun kelompok yang akan dibawa bertarung.",
+   "Naiki menara tahap demi tahap."
+  ],
+  "image": "/anh/skybound-spire.webp",
+  "shots": [
+   "/anh/skybound-spire-1.webp"
+  ],
+  "addedAt": "2026-12-31T13:39:41.704Z"
+ },
+ {
+  "slug": "sliplap",
+  "name": "Sliplap",
+  "category": "Tembak-tembakan",
+  "platforms": [
+   "Web",
+   "Mobile",
+   "PC"
+  ],
+  "play": "https://sliplap.com/",
+  "excerpt": "Kendalikan robot perang raksasa di Sliplap. Ada pertempuran 6v6 dan mode Survival, dengan bangunan yang bisa hancur bata demi bata.",
+  "about": "Sliplap menempatkanmu di kokpit robot perang yang dimainkan langsung dari browser. Kamu bisa ikut pertempuran enam lawan enam atau bertahan bersama dari serbuan mesin.\n\nGame ini gratis, tidak perlu diunduh, dan tersedia untuk PC maupun ponsel. Tampilannya berbahasa Inggris.",
+  "how": [
+   "Tekan PLAY atau tombol Enter.",
+   "Jalan dengan W, A, S, D, lalu bidik dan tembak dengan mouse.",
+   "Tembak mesin yang datang bergelombang.",
+   "Pilih satu dari tiga power-up setelah tiap gelombang dengan tombol 1, 2, atau 3.",
+   "Kalahkan raksasa di setiap gelombang kelima."
+  ],
+  "image": "/anh/sliplap.webp",
+  "shots": [
+   "/anh/sliplap-1.webp"
+  ],
+  "addedAt": "2026-12-31T13:39:40.704Z"
+ },
+ {
+  "slug": "strada-passo-sera",
+  "name": "STRADA: Passo Sera",
+  "category": "Balapan",
+  "platforms": [
+   "Web",
+   "PC"
+  ],
+  "play": "https://strada-passo-sera.pages.dev/",
+  "excerpt": "STRADA: Passo Sera adalah balapan mobil di jalan pegunungan tepi danau saat senja. Kendalikan mobil dengan keyboard langsung dari browser.",
+  "about": "Matahari hampir tenggelam di Lago di Sera, dan beberapa mobil sport sudah melaju di jalan sempit tepi tebing. Itulah suasana yang ditampilkan STRADA: Passo Sera.\n\nGame balap ini berjalan di browser dan dikendalikan dengan keyboard. Teks antarmukanya berbahasa Inggris.",
+  "how": [
+   "Tunggu pemandangan selesai dimuat.",
+   "Tekan W untuk melaju dan S untuk mengerem.",
+   "Belok dengan A dan D.",
+   "Tekan C untuk mengganti kamera atau Esc untuk membuka menu."
+  ],
+  "image": "/anh/strada-passo-sera.webp",
+  "shots": [
+   "/anh/strada-passo-sera-1.webp"
+  ],
+  "addedAt": "2026-12-31T13:39:39.704Z"
+ },
+ {
+  "slug": "taipei-main-station",
+  "name": "台北車站",
+  "category": "Petualangan",
+  "platforms": [
+   "Web"
+  ],
+  "play": "https://taipei-main-station.pages.dev/",
+  "excerpt": "台北車站 mengajakmu menyusuri peron MRT Taipei Main Station dari sudut pandang orang pertama, sampai kereta terakhir pergi dan lampu senter menyala.",
+  "about": "Kamu berada di lantai B3 Taipei Main Station, tepatnya di peron 3 dan 4 jalur Bannan. Game ini mengajakmu berjalan dan menunggu kereta dari sudut pandang orang pertama.\n\nSetelah kereta terakhir berangkat, suasananya berubah. Peron menjadi sunyi dan kamu mengandalkan senter HP. Teksnya berbahasa Mandarin tradisional.",
+  "how": [
+   "Tunggu layar pembuka selesai dimuat.",
+   "Jelajahi peron dan tunggu kereta datang.",
+   "Tentukan pilihan saat muncul opsi 讓座 (memberi kursi) atau 不讓 (tidak memberi).",
+   "Nyalakan senter HP setelah kereta terakhir pergi."
+  ],
+  "image": "/anh/taipei-main-station.webp",
+  "shots": [
+   "/anh/taipei-main-station-1.webp"
+  ],
+  "addedAt": "2026-12-31T13:39:38.704Z"
+ },
+ {
+  "slug": "tekalahh",
+  "name": "Tekalahh",
+  "category": "Asah Otak",
+  "platforms": [
+   "Web"
+  ],
+  "play": "https://tekalahh.com/",
+  "excerpt": "Tekalahh memberi 7 soal tentang Malaysia setiap hari. Di mode Naik, jawaban yang jarang terpikir orang justru bernilai paling tinggi.",
+  "about": "Jawaban benar saja belum cukup di Tekalahh. Nilaimu bergantung pada berapa banyak orang yang memikirkan jawaban yang sama.\n\nTrivia harian ini gratis, tanpa akun, dan berbahasa Melayu. Topiknya seputar Malaysia, jadi cocok kalau kamu ingin menguji wawasan tentang negara tetangga.",
+  "how": [
+   "Pilih mode Naik atau Turun.",
+   "Baca soal, lalu ketik satu jawaban dalam 25 detik.",
+   "Di Naik, cari jawaban yang jarang. Di Turun, cari jawaban yang paling umum.",
+   "Selesaikan 7 soal hari itu.",
+   "Buka arsip untuk memainkan soal dari hari sebelumnya."
+  ],
+  "image": "/anh/tekalahh.webp",
+  "shots": [
+   "/anh/tekalahh-1.webp",
+   "/anh/tekalahh-2.webp"
+  ],
+  "addedAt": "2026-12-31T13:39:37.704Z"
+ },
+ {
+  "slug": "the-little-oddity-arcade",
+  "name": "The Little Oddity Arcade",
+  "category": "Santai",
+  "platforms": [
+   "Web"
+  ],
+  "play": "https://thelittleoddityarcade.netlify.app/",
+  "excerpt": "The Little Oddity Arcade berisi lima game kecil dalam satu kota unik: toko bunga, kafe, studio busana, kebun, dan rumah puzzle.",
+  "about": "Matahari berwajah, kafe berbentuk cangkir, dan toko beratap kelopak bunga mengisi kota kecil ini. Setiap bangunan membuka satu game yang berbeda, jadi kamu tinggal memilih mau mampir ke mana dulu.\n\nSemuanya gratis, tanpa iklan, dan tanpa pendaftaran. Antarmukanya berbahasa Inggris.",
+  "how": [
+   "Lihat peta kota di halaman depan.",
+   "Klik bangunan bertanda Open untuk masuk ke gamenya.",
+   "Buka Badges untuk melihat lencana.",
+   "Atur pilihanmu lewat Settings."
+  ],
+  "image": "/anh/the-little-oddity-arcade.webp",
+  "shots": [
+   "/anh/the-little-oddity-arcade-1.webp"
+  ],
+  "addedAt": "2026-12-31T13:39:36.704Z"
+ },
+ {
+  "slug": "triviaku",
+  "name": "TriviaKu",
+  "category": "Asah Otak",
+  "platforms": [
+   "Web"
+  ],
+  "play": "https://triviaku.web.id/",
+  "excerpt": "Kuis TriviaKu meminta kamu bertaruh poin sebelum soal dibuka. Main solo, duel 1 lawan 1, atau buat room bareng teman dalam 50+ kategori.",
+  "about": "TriviaKu punya aturan yang membuat kuis biasa jadi lebih tegang. Kamu melihat petunjuk dulu, memilih nilai 1 sampai 10, baru pertanyaannya muncul.\n\nTersedia lebih dari 50 kategori berbahasa Indonesia, mulai dari kuliner Nusantara sampai sepak bola. Kamu bisa main sendiri, berduel, atau membuat room.",
+  "how": [
+   "Pilih mode, misalnya Tantangan Harian, Main Solo, atau Duel 1vs1.",
+   "Baca petunjuk misteri untuk soal berikutnya.",
+   "Kunci nilai 1 sampai 10 sesuai keyakinanmu.",
+   "Jawab soal setelah pertanyaannya terbuka.",
+   "Pakai bantuan huruf awal pada saat yang tepat karena hanya ada satu."
+  ],
+  "image": "/anh/triviaku.webp",
+  "shots": [
+   "/anh/triviaku-1.webp",
+   "/anh/triviaku-2.webp"
+  ],
+  "addedAt": "2026-12-31T13:39:35.704Z"
+ },
+ {
+  "slug": "tukang-sate",
+  "name": "Tukang Sate",
+  "category": "Simulasi",
+  "platforms": [
+   "Web"
+  ],
+  "play": "https://tukang-sate.vercel.app/",
+  "excerpt": "Warisan Abah berupa gerobak sate, dan pelanggan terakhirmu ternyata pocong. Tukang Sate versi beta bisa dimainkan gratis di browser.",
+  "about": "Tukang Sate bercerita tentang penjual sate yang membuka gerobak warisan Abah pada tengah malam. Pembelinya bukan hanya manusia, karena pocong pun ikut antre.\n\nVersi beta ini mencakup lima malam pertama. Gambarnya bergaya pixel art, dan menu yang tampil memakai bahasa Inggris.",
+  "how": [
+   "Tekan Open the stall untuk membuka lapak.",
+   "Layani pembeli sate sepanjang malam.",
+   "Lanjutkan sampai lima malam versi beta selesai.",
+   "Kirim masukan lewat tombol Send feedback."
+  ],
+  "image": "/anh/tukang-sate.webp",
+  "shots": [
+   "/anh/tukang-sate-1.webp"
+  ],
+  "addedAt": "2026-12-31T13:39:34.704Z"
+ },
+ {
+  "slug": "turun-dari-taipei-101",
+  "name": "小朋友下 101",
+  "category": "Platformer",
+  "developer": "termcave",
+  "platforms": [
+   "Web",
+   "Mobile",
+   "PC"
+  ],
+  "play": "https://101.termcavetw.com/",
+  "excerpt": "Lompat turun dari lantai 101 sampai pujasera B1 di 小朋友下 101. Gedungnya berganti setiap hari dan tiap bagian punya jebakan khas Taiwan.",
+  "about": "Game buatan termcave ini berlangsung di gedung khayalan yang terinspirasi dari Taipei 101. Kamu turun dari puncak, melompati pijakan, dan berusaha sampai ke pujasera lantai B1.\n\nSusunan pijakan dibuat dari tanggal hari itu, sehingga semua pemain mendapat gedung yang sama. Bahasanya Mandarin tradisional atau Inggris.",
+  "how": [
+   "Pilih tingkat mudah, normal, atau sulit.",
+   "Tahan tombol kiri atau kanan di layar, atau pakai tombol panah di komputer.",
+   "Mendarat di pijakan biasa yang baru untuk memulihkan tenaga.",
+   "Hindari duri, petasan, dan jangan sampai keluar dari layar.",
+   "Capai lantai B1, lalu lanjut ke bawah tanah kalau masih kuat."
+  ],
+  "image": "/anh/turun-dari-taipei-101.webp",
+  "shots": [
+   "/anh/turun-dari-taipei-101-1.webp",
+   "/anh/turun-dari-taipei-101-2.webp"
+  ],
+  "addedAt": "2026-12-31T13:39:33.704Z"
+ },
+ {
+  "slug": "uphillnaikgunung",
+  "name": "UphillNaikGunung",
+  "category": "Simulasi",
+  "platforms": [
+   "Web",
+   "Mobile",
+   "PC"
+  ],
+  "play": "https://uphillnaikgunung.com/",
+  "excerpt": "Atur stamina, suhu tubuh, dan isi ransel di UphillNaikGunung, simulator mendaki pixel art dengan gunung seperti Prau, Semeru, dan Rinjani.",
+  "about": "Mendaki di UphillNaikGunung bukan cuma soal menekan tombol maju. Kamu mengatur langkah, minum, tempat istirahat, dan waktu mendirikan tenda sebelum tubuh kedinginan.\n\nSatu pendakian berlangsung sekitar 2 sampai 5 menit. Game ini gratis di browser HP atau PC, dan akun hanya diperlukan untuk menyamakan data antar perangkat.",
+  "how": [
+   "Tekan Mulai Mendaki, tanpa perlu masuk akun.",
+   "Pilih kecepatan Santai, Normal, atau Ngebut.",
+   "Jaga keseimbangan saat angin kencang datang.",
+   "Mampir ke Warung Pos dan atur kapan harus minum.",
+   "Dirikan tenda serta api unggun sebelum hipotermia."
+  ],
+  "image": "/anh/uphillnaikgunung.webp",
+  "shots": [
+   "/anh/uphillnaikgunung-1.webp"
+  ],
+  "addedAt": "2026-12-31T13:39:32.704Z"
+ },
+ {
+  "slug": "wander-tales",
+  "name": "Wander Tales",
+  "category": "RPG",
+  "platforms": [
+   "Web"
+  ],
+  "play": "https://www.wandertales.my.id/",
+  "excerpt": "Jelajahi kota guild 3D bergaya voxel, hadapi bos dungeon, dan rawat pet di Wander Tales. Mode tamu tersedia selama 10 menit.",
+  "about": "Wander Tales adalah RPG fantasi dengan dunia 3D bergaya voxel. Kamu bergabung dengan guild, menjelajahi kotanya, melawan bos di dungeon, membuat senjata, dan memelihara pet.\n\nUntuk bermain penuh, kamu perlu nama pengguna dan PIN yang dikirim lewat DM Instagram. Kalau belum punya, ada mode tamu 10 menit.",
+  "how": [
+   "Pilih Guest untuk mencoba selama 10 menit.",
+   "Untuk mendaftar, kirim DM berisi DAFTAR ke Instagram @wandertales.guild.",
+   "Tunggu balasan berupa PIN 4 digit.",
+   "Masukkan username Instagram dan PIN, lalu tekan Masuk ke Guild."
+  ],
+  "image": "/anh/wander-tales.webp",
+  "shots": [
+   "/anh/wander-tales-1.webp"
+  ],
+  "addedAt": "2026-12-31T13:39:31.704Z"
+ },
+ {
+  "slug": "warga-62",
+  "name": "Warga +62",
+  "category": "Asah Otak",
+  "platforms": [
+   "Web",
+   "Mobile"
+  ],
+  "play": "https://warga62.vercel.app/",
+  "excerpt": "Bantu Joko berjalan menuju Indonesia Emas 2045 di Warga +62. Jawab soal sehari-hari dengan jawaban langka dan hindari petugas pajak.",
+  "about": "Joko ingin sampai ke Indonesia Emas 2045, dan langkahnya bergantung pada jawabanmu. Makin jarang orang memikirkan jawaban itu, makin jauh Joko berjalan.\n\nDi tengah jalan ada petugas pajak, Pak RT, kurir COD, sampai petugas sensus. Game ini gratis dan bisa langsung dibuka di HP.",
+  "how": [
+   "Tekan Main dan baca pertanyaannya.",
+   "Jawab dengan sesuatu yang jarang dipikirkan orang.",
+   "Jaga isi dompet supaya Joko tidak bangkrut.",
+   "Pilih satu kardus saat kurir COD datang.",
+   "Putuskan berhenti atau lanjut mulai soal ke-10."
+  ],
+  "image": "/anh/warga-62.webp",
+  "shots": [
+   "/anh/warga-62-1.webp",
+   "/anh/warga-62-2.webp"
+  ],
+  "addedAt": "2026-12-31T13:39:30.704Z"
+ },
+ {
+  "slug": "warga-62-simulator",
+  "name": "Pulang ke Cendana",
+  "category": "Simulasi",
+  "platforms": [
+   "Web",
+   "Mobile"
+  ],
+  "play": "https://warga-62-simulator.vercel.app/",
+  "excerpt": "Di Pulang ke Cendana, Bima kembali ke kampung setelah kena PHK. Hidupkan warung kakek, berkebun, dan narik ojol di simulator 3D ini.",
+  "about": "Bima, 24 tahun, pulang dengan sisa pesangon Rp1.500.000 dan sebuah warung tua peninggalan kakeknya. Kamu membantunya menata hidup lagi di Kampung Cendana.\n\nHarimu dibagi antara kebun, warung, ojol, dan hubungan dengan warga. Ada pula Pak Hendro dan pengembang yang mengancam ketenangan kampung.",
+  "how": [
+   "Gerakkan Bima dengan joystick di layar.",
+   "Temui Pak RW Darman di depan warung untuk wajib lapor.",
+   "Dekati warga, lalu tekan Bicara.",
+   "Tanam di lahan belakang dan setor hasil panen ke rak warung.",
+   "Narik ojol bersama Bang Ojan untuk menambah penghasilan."
+  ],
+  "image": "/anh/warga-62-simulator.webp",
+  "shots": [
+   "/anh/warga-62-simulator-1.webp",
+   "/anh/warga-62-simulator-2.webp"
+  ],
+  "addedAt": "2026-12-31T13:39:29.704Z"
+ },
+ {
+  "slug": "wargacraft",
+  "name": "WargaCraft",
+  "category": "Petualangan",
+  "platforms": [
+   "Web"
+  ],
+  "play": "https://wargacraft.web.id/",
+  "excerpt": "WargaCraft: Urban Legends memadukan suasana kota Indonesia dengan tema legenda urban. Awas, mobil akan mengklakson kalau kamu menghalangi jalan.",
+  "about": "Logo WargaCraft menampilkan Monas yang diapit sepasang ondel-ondel, jadi nuansa Jakartanya terasa sejak layar pertama. Subjudulnya, Urban Legends, mengisyaratkan tema legenda kota.\n\nGame ini dibuka lewat browser dan masih terus dikembangkan. Versi yang kami lihat adalah v0.48.0.",
+  "how": [
+   "Buka game di browser dan tunggu kotanya selesai dibangun.",
+   "Baca petunjuk singkat yang muncul saat memuat.",
+   "Jangan berdiri di tengah jalan saat mobil lewat."
+  ],
+  "image": "/anh/wargacraft.webp",
+  "shots": [
+   "/anh/wargacraft-1.webp"
+  ],
+  "addedAt": "2026-12-31T13:39:28.704Z"
+ },
+ {
+  "slug": "warkop-cc",
+  "name": "Warkop.cc",
+  "category": "Asah Otak",
+  "platforms": [
+   "Web"
+  ],
+  "play": "https://warkop.cc/",
+  "excerpt": "Lima soal, 25 detik per soal, dan satu abang warkop. Warkop.cc adalah kuis harian yang menghargai jawaban langka, gratis tanpa daftar.",
+  "about": "Bayangkan duduk di warkop malam hari sambil ditanya hal sepele oleh abangnya. Di Warkop.cc, jawaban pasaran tetap diterima, tetapi jawaban yang jarang terpikir memberi poin lebih besar.\n\nSatu set berisi lima soal dan selesai dalam sekitar dua menit. Hasilnya dicetak seperti struk untuk dibandingkan di grup.",
+  "how": [
+   "Tekan Main Sekarang, tidak perlu mendaftar.",
+   "Baca topiknya dan ketik jawaban dalam 25 detik.",
+   "Coba lagi kalau tebakanmu salah, karena tidak ada hukuman.",
+   "Selesaikan lima soal, lalu cetak struk hasilmu."
+  ],
+  "image": "/anh/warkop-cc.webp",
+  "shots": [
+   "/anh/warkop-cc-1.webp",
+   "/anh/warkop-cc-2.webp"
+  ],
+  "addedAt": "2026-12-31T13:39:27.704Z"
+ },
+ {
+  "slug": "warnet-perintis",
+  "name": "Warnet Perintis",
+  "category": "Tycoon",
+  "platforms": [
+   "Web",
+   "Mobile"
+  ],
+  "play": "https://warnet-perintis.pages.dev/",
+  "excerpt": "Mulai dari warnet kecil di ujung gang dengan modal Rp5 juta. Di Warnet Perintis, targetmu adalah mengubahnya menjadi Gaming House.",
+  "about": "Masih ingat warnet di dekat rumah? Warnet Perintis menjadikanmu juragannya, dari bangunan sederhana di ujung gang sampai Gaming House.\n\nKamu mengurus uang, tarif, reputasi, dan suasana hati sambil memperluas tempat. Game ini gratis di browser HP, dengan toko diamond dan set dekorasi khusus yang dijual dengan harga rupiah.",
+  "how": [
+   "Isi nama juragan dan pilih gender. Nama warnet boleh menyusul.",
+   "Tekan Buka warnet untuk memulai hari pertama.",
+   "Gunakan menu Bangun untuk mengembangkan tempat.",
+   "Atur harga lewat menu Tarif dan cek target di Misi.",
+   "Percepat waktu dengan tombol 2x atau 3x."
+  ],
+  "image": "/anh/warnet-perintis.webp",
+  "shots": [
+   "/anh/warnet-perintis-1.webp"
+  ],
+  "addedAt": "2026-12-31T13:39:26.704Z"
+ },
+ {
+  "slug": "warung-bu-kost",
+  "name": "Warung Bu Kost",
+  "category": "Simulasi",
+  "platforms": [
+   "Web"
+  ],
+  "play": "https://warungbukost.pages.dev/",
+  "excerpt": "Jual nasi goreng sambil menagih anak kost yang menunggak. Warung Bu Kost adalah game 3D bergaya kampung Indonesia, gratis di browser.",
+  "about": "Pekerjaanmu di Warung Bu Kost ada dua. Wajan harus tetap mengepul, dan penghuni kost yang telat bayar harus diurus.\n\nKamu boleh menjadi Ibu Kost yang galak atau Bapak Kost yang pandai menasihati. Suasananya khas warung pinggir jalan, lengkap dengan bangku plastik biru dan spanduk 'Micin Bisa Nego'.",
+  "how": [
+   "Pilih New Game untuk membuka warung dari nol.",
+   "Tentukan peranmu, Ibu Kost atau Bapak Kost.",
+   "Jaga warung nasi goreng dan layani pembeli.",
+   "Urus anak kost yang menunggak bayaran.",
+   "Pakai Continue untuk kembali ke simpananmu."
+  ],
+  "image": "/anh/warung-bu-kost.webp",
+  "shots": [
+   "/anh/warung-bu-kost-1.webp",
+   "/anh/warung-bu-kost-2.webp"
+  ],
+  "addedAt": "2026-12-31T13:39:25.704Z"
+ },
+ {
+  "slug": "warung-laris-manis",
+  "name": "Warung Laris Manis",
+  "category": "Asah Otak",
+  "platforms": [
+   "Web",
+   "Mobile"
+  ],
+  "play": "https://warunglarismanis.com/",
+  "excerpt": "Rapikan jajanan ke dalam kantong dan hidupkan lagi toko nenek. Warung Laris Manis adalah puzzle sortir santai tanpa batas nyawa.",
+  "about": "Setelah kehilangan pekerjaan di kota, kamu pulang dan membuka kembali warung nenek yang tutup setahun. Tugas harianmu adalah menyortir barang sampai empat yang sama berkumpul dalam satu kantong.\n\nTidak ada game over dan pelanggan tidak pernah pergi. Warung Laris Manis gratis di browser dan Android, dengan bahasa Indonesia atau Inggris.",
+  "how": [
+   "Ketuk satu kantong untuk mengangkat isinya.",
+   "Ketuk kantong lain untuk meletakkannya.",
+   "Kumpulkan empat barang yang sama dalam satu kantong.",
+   "Layani tetangga yang datang dan kumpulkan penghasilan.",
+   "Pakai undo gratis kalau salah langkah."
+  ],
+  "image": "/anh/warung-laris-manis.webp",
+  "shots": [
+   "/anh/warung-laris-manis-1.webp"
+  ],
+  "addedAt": "2026-12-31T13:39:24.704Z"
+ },
+ {
+  "slug": "warung-mama-rush",
+  "name": "Warung Mama Rush",
+  "category": "Memasak",
+  "platforms": [
+   "Web"
+  ],
+  "play": "https://warung-mama-rush.netlify.app/",
+  "excerpt": "Delapan meja, lima nyawa, dan 10 level yang makin sulit. Atur dapur sampai kasir di Warung Mama Rush, game warung berbahasa Melayu.",
+  "about": "Jam menunjukkan pukul lima sore dan warung sebentar lagi penuh. Di Warung Mama Rush, kamu mengatur pesanan roti canai, minuman, nasi lemak, dan masakan western.\n\nAda 10 level dengan kesulitan yang terus naik. Bahasanya Melayu dan uangnya memakai ringgit, tetapi istilahnya cukup mudah diikuti pemain Indonesia.",
+  "how": [
+   "Tekan Mula syif untuk memulai giliran kerja.",
+   "Perhatikan antrean dan delapan meja yang tersedia.",
+   "Urus pesanan di bagian roti canai, minuman, nasi lemak, dan western.",
+   "Pantau dapur, pelayan, kasir, dan cuci piring.",
+   "Naik level sampai tingkat ke-10."
+  ],
+  "image": "/anh/warung-mama-rush.webp",
+  "shots": [
+   "/anh/warung-mama-rush-1.webp"
+  ],
+  "addedAt": "2026-12-31T13:39:23.704Z"
+ },
+ {
+  "slug": "wildlands",
+  "name": "Wildlands",
+  "category": "Bertahan Hidup",
+  "developer": "BamBam & Stunkcuf, High Vibes Gaming",
+  "platforms": [
+   "Web",
+   "PC"
+  ],
+  "play": "https://wildlands.pages.dev/",
+  "excerpt": "Bertahan hidup di Wildlands dengan berburu, memancing, bertani, dan membangun permukiman. Game 2D gratis ini punya 9 bioma dan 4 keahlian awal.",
+  "about": "Kamu terbangun di tanah asing bernama The Greenfields, saat hujan musim semi turun. Dari tangan kosong, kamu mencari bahan, membuat alat, dan perlahan membangun tempat tinggal.\n\nDunia Wildlands dibuat secara prosedural, dengan siang, malam, dan musim yang berganti. Teksnya berbahasa Inggris dan statusnya masih prototipe.",
+  "how": [
+   "Bergerak dengan W, A, S, D.",
+   "Tekan F untuk memungut bahan di sekitar.",
+   "Tekan E untuk berinteraksi.",
+   "Pilih benda di slot 1 sampai 5.",
+   "Buat alat, berburu, memancing, atau bertani untuk bertahan."
+  ],
+  "image": "/anh/wildlands.webp",
+  "shots": [
+   "/anh/wildlands-1.webp"
+  ],
+  "addedAt": "2026-12-31T13:39:22.704Z"
+ },
+ {
+  "slug": "zhennai-bikin-boba",
+  "name": "Bubble Tea",
+  "category": "Memasak",
+  "platforms": [
+   "Web"
+  ],
+  "play": "https://zhennai.pages.dev/",
+  "excerpt": "Bubble Tea mengajakmu membuat teh susu boba ala kedai Taiwan. Rebus mutiara, tuang dengan hati-hati, karena setiap langkah bisa gagal.",
+  "about": "Segelas boba terlihat sederhana sampai kamu harus merebus mutiaranya sendiri. Bubble Tea mengikuti cara kerja kedai minuman Taiwan, dan kesalahan bisa terjadi di setiap tahap.\n\nPilihan bahasanya Mandarin, Jepang, dan Inggris. Halaman depannya memuat sponsor dan tombol dukungan untuk pembuatnya.",
+  "how": [
+   "Pilih bahasa, lalu tekan Start Cooking Pearls.",
+   "Tunggu air di panci mendidih.",
+   "Pilih kantong mutiara besar atau kecil.",
+   "Miringkan kantong untuk menuangkannya ke panci.",
+   "Tekan Next untuk ke tahap berikutnya."
+  ],
+  "image": "/anh/zhennai-bikin-boba.webp",
+  "shots": [
+   "/anh/zhennai-bikin-boba-1.webp",
+   "/anh/zhennai-bikin-boba-2.webp"
+  ],
+  "addedAt": "2026-12-31T13:39:21.704Z"
+ },
+ {
+  "slug": "pamidangan",
+  "name": "Pamidangan",
+  "category": "Pertarungan",
+  "developer": "faridlaksmana",
+  "platforms": [
+   "Web",
+   "Mobile",
+   "PC"
+  ],
+  "play": "https://pamidangan.pages.dev/",
+  "excerpt": "Pamidangan adalah game adu domba Garut 3D di browser. Hadapi komputer sendirian atau ajak teman bertanding, dari HP maupun komputer.",
+  "about": "Dua domba Garut bertanduk besar saling berhadapan di arena yang dikelilingi penonton. Pamidangan membawa tradisi dari Jawa Barat itu ke bentuk 3D.\n\nGame ini dibuat oleh faridlaksmana dan bisa dimainkan sendiri atau melawan teman. Versi yang kami buka adalah versi 0.3, jadi isinya masih bisa berubah.",
+  "how": [
+   "Buka gamenya di browser HP atau komputer",
+   "Tekan tombol \"Tekan untuk mulai\"",
+   "Pilih main sendiri atau melawan teman",
+   "Atur suara dan layar penuh lewat tombol di kanan atas"
+  ],
+  "image": "/anh/pamidangan.webp",
+  "shots": [
+   "/anh/pamidangan-1.webp"
+  ],
+  "addedAt": "2026-12-31T13:39:20.704Z"
+ },
+ {
+  "slug": "parkir-gaib",
+  "name": "Juragan Parkir Gaib",
+  "category": "Simulasi",
+  "platforms": [
+   "Web"
+  ],
+  "play": "https://parkir-gaib.pages.dev/",
+  "excerpt": "Juragan Parkir Gaib mengajakmu jadi tukang parkir di depan toserba pada malam hari. Main sebagai tamu atau simpan progres dengan akun Google.",
+  "about": "Lampu warna-warni, toserba yang buka 24 jam, dan sosok berambut panjang yang mengintip dari samping toko. Itulah suasana awal Juragan Parkir Gaib.\n\nKamu bisa langsung bermain sebagai tamu. Kalau ingin melanjutkan di perangkat lain, masuklah dengan akun Google.",
+  "how": [
+   "Tekan MAIN di layar depan",
+   "Pilih Main sebagai tamu atau masuk dengan akun Google",
+   "Cek posisi pemain di menu Peringkat",
+   "Tamu bisa masuk dengan akun Google kapan saja lewat menu Setting"
+  ],
+  "image": "/anh/parkir-gaib.webp",
+  "shots": [
+   "/anh/parkir-gaib-1.webp",
+   "/anh/parkir-gaib-2.webp"
+  ],
+  "addedAt": "2026-12-31T13:39:19.704Z"
+ },
+ {
+  "slug": "pasar-malam-simulator",
+  "name": "Pasar Malam Simulator",
+  "category": "Tycoon",
+  "platforms": [
+   "Web",
+   "Mobile"
+  ],
+  "play": "https://pasar-malam-simulator.pages.dev/",
+  "excerpt": "Bangun pasar malam dari satu stan di Pasar Malam Simulator. Atur persiapan, baca ramalan pengunjung, lalu kejar omzet untuk pindah kota.",
+  "about": "Pasar Malam Simulator dimulai dengan uang Rp5 juta dan sebidang lapangan di Sidomulyo. Dari satu stan, kamu membangunnya pelan-pelan sampai menjadi taman hiburan.\n\nSebelum pasar dibuka, ada ramalan jumlah pengunjung dan koran harian yang bisa dibaca. Target besarnya adalah omzet Rp100 juta dalam semalam untuk pindah kota.",
+  "how": [
+   "Isi nama kamu dan nama pasar",
+   "Pilih mulai dengan Google atau main sebagai tamu",
+   "Tambah bangunan lewat menu Bangun",
+   "Cek menu Persiapan dan koran hari itu",
+   "Tekan Buka untuk menerima pengunjung"
+  ],
+  "image": "/anh/pasar-malam-simulator.webp",
+  "shots": [
+   "/anh/pasar-malam-simulator-1.webp"
+  ],
+  "addedAt": "2026-12-31T13:39:18.704Z"
+ },
+ {
+  "slug": "sound-horeg-simulator",
+  "name": "Sound Horeg Simulator",
+  "category": "Simulasi",
+  "platforms": [
+   "Web"
+  ],
+  "play": "https://sound-horeg-simulator.vercel.app/",
+  "excerpt": "Rakit speaker dan keliling kampung di Sound Horeg Simulator. Mulai dari motor roda tiga, kumpulkan saweran, tapi jaga kaca rumah warga.",
+  "about": "Modal awalmu Rp2 juta, garasi, dan kendaraan roda tiga dengan empat subwoofer. Dari situ kamu menerima pekerjaan karnaval dan menambah daya suara.\n\nWarga memberi saweran dan sponsor membayar. Masalahnya, dentuman yang berlebihan bisa memecahkan kaca rumah orang.",
+  "how": [
+   "Tekan MULAI MAIN",
+   "Susun speaker di garasi",
+   "Berangkat karnaval keliling kampung",
+   "Kumpulkan saweran dan bayaran sponsor",
+   "Naikkan kendaraan ke pikap lalu truk"
+  ],
+  "image": "/anh/sound-horeg-simulator.webp",
+  "shots": [
+   "/anh/sound-horeg-simulator-1.webp"
+  ],
+  "addedAt": "2026-12-31T13:39:17.704Z"
+ },
+ {
+  "slug": "td-nusantara",
+  "name": "TD Nusantara",
+  "category": "Strategi",
+  "platforms": [
+   "Web"
+  ],
+  "play": "https://td-nusantara.pages.dev/",
+  "excerpt": "TD Nusantara adalah tower defense 3D berbahasa Melayu. Pimpin para pahlawan hikayat Nusantara menahan serangan hantu dari alam gaib.",
+  "about": "Garuda, prajurit berkeris, dan tokoh hikayat berdiri di satu sisi. Di sisi lain ada hantu dan raksasa yang ingin merebut kerajaan.\n\nTD Nusantara memakai aturan tower defense dalam tampilan 3D. Antarmukanya berbahasa Melayu dan tersedia pilihan bahasa Inggris.",
+  "how": [
+   "Tekan Pertahankan kerajaan untuk mulai",
+   "Buka Ilmu wira untuk mengembangkan pahlawan",
+   "Baca Kitab dan cek Pencapaian",
+   "Ganti bahasa lewat tombol English di kanan atas"
+  ],
+  "image": "/anh/td-nusantara.webp",
+  "shots": [
+   "/anh/td-nusantara-1.webp"
+  ],
+  "addedAt": "2026-12-31T13:39:16.704Z"
+ }
+]

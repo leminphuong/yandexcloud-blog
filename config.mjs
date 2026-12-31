@@ -70,11 +70,11 @@ const seoTw = {
 };
 
 // Giao diện poster của trang Indonesia. populer: slug xếp theo số người vào (nhiều nhất trước), 5 game đầu lên băng chuyền; kanan: game có ảnh chia sẻ đặt logo bên trái.
-// tambahan: danh sách game Malaysia, cập nhật bằng node localgames.mjs.
+// tambahan: web-id.json là game mở ở trang của tác giả, nhập tay; localgames.json là game Malaysia, cập nhật bằng node localgames.mjs.
 const posterId = {
   populer: 'them/populer-id.json',
   kanan: ['tumbuk-mochi-simulator-3d', 'ramuan-ajaib-simulator', 'lobster-simulator-3d'],
-  tambahan: 'them/localgames.json',
+  tambahan: ['them/web-id.json', 'them/localgames.json'],
   blog: 'them/blog-id.json', // mỗi game một bài: { game, title, excerpt, body, faq, date }
 };
 

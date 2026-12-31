@@ -42,7 +42,7 @@ async function build(site) {
   const ownPosts = site === 'id' ? await read('own-articles.json') : [];
   const games = [...own, ...synced.filter((g) => !own.some((o) => o.slug === g.slug))];
   // Game thêm bằng them.mjs: chèn theo ngày; lapakgim có cùng game thì dùng bản của lapakgim.
-  for (const g of [...extra[site], ...(cfg.poster?.tambahan ? JSON.parse(await readFile(cfg.poster.tambahan, 'utf8')) : [])].filter((x) => !games.some((o) => o.slug === x.slug))) {
+  for (const g of [...extra[site], ...(await Promise.all((cfg.poster?.tambahan ?? []).map(async (f) => JSON.parse(await readFile(f, 'utf8'))))).flat()].filter((x) => !games.some((o) => o.slug === x.slug))) {
     const at = games.findIndex((o) => Date.parse(o.addedAt) <= Date.parse(g.addedAt));
     games.splice(at < 0 ? games.length : at, 0, { ...g });
   }
