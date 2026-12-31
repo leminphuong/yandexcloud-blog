@@ -7906,5 +7906,49 @@
     "a": "Tekan Q untuk menurunkan kualitas grafis, lalu tutup tab lain yang berat."
    }
   ]
+ },
+ {
+  "game": "off-the-clock",
+  "title": "Cara Main Off the Clock: Nyaris Tabrak, Telepon Bos, Persimpangan",
+  "date": "2026-12-31T08:17:52.504Z",
+  "excerpt": "Panduan Off the Clock dalam bahasa Indonesia: jarak aman untuk menambah kecepatan, waktu telepon bos, pilihan lajur, dan cara melewati persimpangan.",
+  "body": [
+   "Di Off the Clock kamu pulang kerja dengan kursi kantor yang meluncur di jalan menurun. Skornya adalah jarak tempuh, dan satu tabrakan langsung mengakhiri permainan.",
+   "## Kontrol",
+   "Geser layar ke kiri atau kanan di HP. Di komputer, pakai tombol panah atau A dan D. Tombol Spasi dipakai untuk mulai dan menutup telepon.",
+   "## Pilih lajur yang tepat",
+   "Dua lajur di kanan searah denganmu, jadi mobil di sana mendekat lebih pelan. Pemula sebaiknya mulai dari sini.",
+   "Dua lajur di kiri berlawanan arah. Waktu untuk menghindar jauh lebih pendek. Tepi jalan juga tidak aman karena penuh mobil parkir.",
+   "## Menambah kecepatan dengan nyaris menabrak",
+   "Lewat dalam jarak 95 cm dari kendaraan tanpa menyentuhnya, lalu tulisan Close muncul dan kecepatanmu naik.",
+   "Ulangi dalam 2,6 detik untuk menambah kombo. Makin tinggi kombonya, makin besar dorongannya. Mobil searah lebih mudah dipakai untuk latihan.",
+   "## Saat bos menelepon",
+   "Telepon pertama datang di sekitar 130 sampai 190 meter. Berikutnya muncul setiap 230 sampai 350 meter.",
+   "Kamu punya 3,4 detik untuk mengetuk Hang up atau menekan Spasi. Kecepatan langsung bertambah. Kalau terlewat, permainan tetap berjalan tanpa bonus itu.",
+   "Di HP, tunggu sampai jalan di depan kosong sebelum mengetuk tombolnya.",
+   "## Melewati persimpangan",
+   "Bus, truk, dan taksi melintas dari samping di setiap persimpangan. Perhatikan sejak masih di turunan, lalu arahkan kursi ke belakang kendaraan yang lewat. Jangan mencoba mendahului bagian depannya.",
+   "## Membaca Time card",
+   "Setelah menabrak, kartu absen menampilkan jarak, jarak nyaris paling dekat, jumlah nyaris, dan kecepatan tertinggi. Rekor terbaik disimpan di browser, jadi akan hilang kalau data browser dihapus.",
+   "Kursi emas hanya mengubah tampilan. Kecepatannya sama dengan kursi biasa."
+  ],
+  "faq": [
+   {
+    "q": "Apakah Off the Clock gratis?",
+    "a": "Ya. Game ini berjalan langsung di browser HP dan komputer tanpa diunduh."
+   },
+   {
+    "q": "Apakah ada bahasa Indonesia?",
+    "a": "Belum ada. Teks di dalam game berbahasa Inggris, tetapi kamu cukup mengenal tombol Hang up untuk menutup telepon bos."
+   },
+   {
+    "q": "Apa yang terjadi kalau telepon bos tidak ditutup?",
+    "a": "Tidak ada hukuman. Kamu hanya kehilangan tambahan kecepatan."
+   },
+   {
+    "q": "Bagaimana cara mendapat jarak lebih jauh?",
+    "a": "Tetap di dua lajur kanan, kumpulkan nyaris tabrak dari mobil searah, dan lewat di belakang kendaraan saat di persimpangan."
+   }
+  ]
  }
 ]

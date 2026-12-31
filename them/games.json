@@ -1,6 +1,35 @@
 {
  "id": [
   {
+   "slug": "off-the-clock",
+   "name": "Off the Clock",
+   "category": "Aksi",
+   "platforms": [
+    "Mobile",
+    "PC",
+    "Web"
+   ],
+   "play": "https://off-the-clock.perky-finch-6868.chatgpt.site/?lang=en",
+   "embed": "https://off-the-clock.perky-finch-6868.chatgpt.site/?lang=en",
+   "excerpt": "Main Off the Clock gratis di browser. Meluncur pulang naik kursi kantor, selip di antara mobil, dan tutup telepon bos untuk menambah kecepatan.",
+   "about": "Jam enam tepat, waktunya pulang. Di Off the Clock kamu meluncur turun ke jalan raya dengan kursi kantor beroda, dan tujuannya hanya satu: sejauh mungkin sebelum menabrak.\n\nLewat sangat dekat dengan mobil justru menambah kecepatan. Beberapa kali nyaris berturut-turut membuat dorongannya makin besar. Di tengah jalan bos akan menelepon, dan menutup teleponnya juga membuatmu melesat.\n\nTeks di dalam game berbahasa Inggris, tetapi kontrolnya sederhana. Panduan lengkap berbahasa Indonesia ada di blog kami.",
+   "how": [
+    "Tekan Spasi atau ketuk layar untuk mulai.",
+    "Geser layar ke kiri atau kanan untuk berbelok. Di PC, pakai tombol panah.",
+    "Lewat sedekat mungkin dengan mobil tanpa menyentuhnya untuk menambah kecepatan.",
+    "Saat bos menelepon, ketuk Hang up atau tekan Spasi.",
+    "Lihat kiri dan kanan di persimpangan, karena bus dan truk melintas dari samping."
+   ],
+   "image": "/anh/off-the-clock.webp",
+   "og": "/anh/off-the-clock.jpg",
+   "shots": [
+    "/anh/off-the-clock-1.webp",
+    "/anh/off-the-clock-2.webp",
+    "/anh/off-the-clock-3.webp"
+   ],
+   "addedAt": "2026-12-31T08:17:52.504Z"
+  },
+  {
    "slug": "bird-to-dragon-2048",
    "name": "Bird to Dragon 2048 3D",
    "category": "Aksi",
@@ -337,6 +366,25 @@
   }
  ],
  "tw": [
+  {
+   "slug": "off-the-clock",
+   "name": "準時下班 Off the Clock",
+   "category": "動作",
+   "play": "https://off-the-clock.perky-finch-6868.chatgpt.site/?lang=zh-TW",
+   "embed": "https://off-the-clock.perky-finch-6868.chatgpt.site/?lang=zh-TW",
+   "excerpt": "免費 3D 閃車遊戲《準時下班》：六點一到，坐著辦公椅衝下坡，貼著車身擦過加速，再掛掉老闆的電話。打開瀏覽器就能玩，支援繁體中文。",
+   "about": "六點整，下班。《準時下班》讓你坐著有輪子的辦公椅衝上大馬路，一路往下滑，看能在撞車之前滑多遠。\n\n離車子越近越有好處：貼著車身擦過去會加速，連續擦身加得更多。途中老闆會打電話來，按下「掛斷」也能衝一段。\n\n撞車後會拿到一張出勤卡，上面有滑行距離、最近擦身、擦身次數和最高時速。",
+   "how": [
+    "按空白鍵或點一下畫面開始",
+    "左右拖曳畫面來閃車，電腦可以用方向鍵",
+    "貼近車身但不要碰到，就能加速",
+    "老闆來電時點「掛斷」或按空白鍵",
+    "過路口時注意左右，公車和卡車會橫向開過來"
+   ],
+   "image": "/anh/off-the-clock-kotak.webp",
+   "og": "/anh/off-the-clock-tw.jpg",
+   "addedAt": "2026-12-31T08:17:52.504Z"
+  },
   {
    "slug": "bird-to-dragon-2048",
    "name": "Bird to Dragon 2048 3D",
