@@ -1,0 +1,192 @@
+{
+ "id": "guides-pemula-kota",
+ "title": "Cara Main Game Membangun Kota dari Jalan Pertama",
+ "slug": "panduan-pemula-game-membangun-kota",
+ "language": "id",
+ "category": "guides",
+ "article_type": "guide",
+ "seo_title": "Cara Main Game Membangun Kota: Panduan untuk Pemula",
+ "seo_description": "Panduan cara main game membangun kota: tujuan, kontrol, urutan membangun, contoh dari tujuh judul browser, kesalahan pemula, serta cara progres disimpan.",
+ "focus_keyword": "cara main game membangun kota",
+ "secondary_keywords": [
+  "game city builder browser",
+  "game wali kota",
+  "game tata kota",
+  "game bangun desa"
+ ],
+ "excerpt": "Mulai dari kampung kecil tanpa bingung: susun jalan, penuhi kebutuhan, dan kelola pemasukan lewat contoh langkah nyata dari game browser.",
+ "featured_image": "",
+ "featured_image_alt": "Kolase sampul LokalCity:Simulasi Tata Kota, MYCitySim, ImanCity, Sumi No Machi",
+ "content": "Memahami cara main game membangun kota sebenarnya lebih mudah daripada yang terlihat. Kamu diberi lahan kecil, lalu menambahkan jalan, bangunan, dan sumber pemasukan sampai tempat itu tumbuh. Yang membuat pemula bingung biasanya urutan: apa yang harus ada lebih dulu.\n\nPanduan ini menjelaskan pola umumnya, lalu memberi langkah nyata dari enam pembangun kota, ditambah satu game santai berlatar kota kecil.\n\n## Tujuan dan lingkaran permainan\n\nHampir semua game jenis ini berputar pada lingkaran yang sama. Bangun sesuatu, tunggu atau kumpulkan hasilnya, pakai hasil itu untuk membangun lebih banyak. Tujuan besarnya kota yang makin ramai, meskipun sebagian judul menambahkan misi, perdagangan, atau persaingan.\n\n## Kontrol yang umum ditemui\n\nDi komputer, klik untuk memilih jenis bangunan lalu klik lagi di peta. Di ponsel, ketuk dan seret, sering dengan dua jari untuk menggeser atau memperbesar pandangan. Beberapa judul punya tombol Build atau menu di tepi layar. Baca panduan awal bila tersedia, karena tiap game memakai tombol yang berbeda.\n\n## Urutan membangun yang aman\n\n1. Pelajari menu dan lihat berapa modal awalmu.\n2. Buat jalan pokok yang sederhana, jangan berliku.\n3. Tempatkan rumah atau unit pertama di tepi jalan.\n4. Tambahkan sumber pemasukan sebelum memperbanyak hiasan.\n5. Kumpulkan hasil secara teratur.\n6. Baru perluas wilayah setelah pemasukan stabil.\n\nIni saran umum. Beberapa game memberi urutan sendiri lewat tutorial, dan itu yang sebaiknya diikuti.\n\n## Contoh langkah dari tiap game\n\n### Untuk belajar tata letak\n\n::game lokalcity-simulasi-tata-kota\nBangun jaringan jalan lebih dulu, lalu bangunan dan dekorasi, baru hubungkan wilayah dengan kereta, LRT, dan bandara. Ada juga jalan satu arah, jembatan, terowongan, serta kebun dan sawah yang panennya bisa dijual. Tampilannya isometrik 3D. Kamu memulai dari desa kecil menuju kota megah.\nSorotan: pemasukan dari panen; transportasi berlapis; karya Rudal129\n::\n\n::game mycitysim\nMulai dari kampung Malaysia tahun 1980. Perhatikan kebutuhan warga sebelum memperluas lahan, dan tambahkan jalan, rumah, serta usaha secara bertahap. Tersedia bahasa Indonesia. Masih versi awal, jadi isinya bisa bertambah. Layar depannya meminta kamu masuk dengan akun Google.\nSorotan: suasana lokal; menuju metropolis; berjalan di browser\n::\n\n### Untuk yang suka tuntunan\n\n::game imancity\nDaftar akun, beri nama kota, lalu ikuti panduan delapan langkah. Satu jari membangun, dua jari mengatur pandangan. Akan ada misi dan keadaan darurat. Bernuansa Islami dengan masjid dan waktu salat. Tombol BM menyediakan bahasa Melayu.\nSorotan: kota tersimpan di server; rumah sakit dan pasar; akun gratis wajib\n::\n\n::game sumi-no-machi\nTekan Build, dirikan rumah dekat jalan, ketuk gelembung koin di atap, lalu jalankan bengkel dan jual lewat toko. Hiasan menambah pendapatan rumah. Tampilan kotanya seperti lukisan tinta. Kebanyakan bangunan harus menempel ke jalan, kecuali gubuk kecil.\nSorotan: dari gubuk ke kastel; bangunan saling menopang; buatan LunaeQuinx\n::\n\n### Untuk yang suka berinteraksi dengan pemain lain\n\n::game simulator-kota\nMasuk dengan Google, mulai dari rumah panggung, lalu berdagang untuk mendukung kota. Kamu juga bisa berkunjung ke kota milik pemain lain. Progres disimpan di server. Akun game dibuat otomatis memakai Gmail kalau kamu belum pernah main.\nSorotan: menuju pencakar langit; perdagangan; kunjungan antarkota\n::\n\n::game hearthhold-crown-citadel\nLebih ke strategi: pilih satu dari empat suku, kembangkan ladang menjadi kota, rekrut pahlawan, lalu gabung aliansi untuk berebut Crown Citadel. Bisa mencicipi demo Tower of Trials tanpa login. Dunianya terus berjalan.\nSorotan: demo lima lantai; aliansi; emas hanya dari bermain\n::\n\n### Untuk yang ingin santai tanpa membangun\n\n::game mossbell\nBukan pembangun kota, tetapi berlatar kota kecil yang enak dikenali. Buat karakter, antar paket, dan mengobrol dengan warga. Toko buka pukul 7 pagi sampai 9 malam. Antaran menghasilkan Mosscoin untuk toko dan peningkatan.\nSorotan: WASD atau joystick; Mosscoin; tanpa dikejar waktu\n::\n\n## Fitur tambahan yang bisa kamu temui\n\nMYCitySim punya menu Peringkat untuk melihat posisi pemain, serta tiga konten tambahan bernama Trade & Guild, Tourism and Crime, dan Politikal Disaster.\n\nImanCity memberi 3.000 Coins dan 20 pekerja saat pendaftaran. Karena kemajuan tersimpan di server, kota yang sama bisa dibuka dari HP lain.\n\nHearthHold menjual hiasan, season pass, dan kesempatan ulang di Tower of Trials. Emasnya tidak dijual, jadi hanya bisa diperoleh dengan bermain.\n\n::tabel\n\n## Kesalahan yang sering dilakukan pemula\n\n- Menghabiskan modal untuk hiasan sebelum ada pemasukan.\n- Membangun jauh dari jalan, lalu bingung kenapa tidak berfungsi.\n- Memperluas lahan saat kebutuhan warga belum terpenuhi.\n- Lupa mengambil hasil produksi sehingga bangunan menganggur.\n- Menutup browser tanpa tahu apakah progres tersimpan.\n\n## Soal menyimpan progres\n\nPerhatikan cara tiap game menyimpan. Simulator Kota dan ImanCity menyimpan di server, sehingga akun menjadi kunci untuk kembali. Untuk judul lain, cari keterangan di dalam game dan jangan menghapus data browser bila progres disimpan di perangkat.\n\nJudul sejenis ada di [Game Simulasi](/category/game-simulasi/) dan [Game Strategi](/category/game-strategi/).",
+ "table_of_contents": [
+  {
+   "id": "tujuan-dan-lingkaran-permainan",
+   "text": "Tujuan dan lingkaran permainan",
+   "level": 2
+  },
+  {
+   "id": "kontrol-yang-umum-ditemui",
+   "text": "Kontrol yang umum ditemui",
+   "level": 2
+  },
+  {
+   "id": "urutan-membangun-yang-aman",
+   "text": "Urutan membangun yang aman",
+   "level": 2
+  },
+  {
+   "id": "contoh-langkah-dari-tiap-game",
+   "text": "Contoh langkah dari tiap game",
+   "level": 2
+  },
+  {
+   "id": "untuk-belajar-tata-letak",
+   "text": "Untuk belajar tata letak",
+   "level": 3
+  },
+  {
+   "id": "untuk-yang-suka-tuntunan",
+   "text": "Untuk yang suka tuntunan",
+   "level": 3
+  },
+  {
+   "id": "untuk-yang-suka-berinteraksi-dengan-pemain-lain",
+   "text": "Untuk yang suka berinteraksi dengan pemain lain",
+   "level": 3
+  },
+  {
+   "id": "untuk-yang-ingin-santai-tanpa-membangun",
+   "text": "Untuk yang ingin santai tanpa membangun",
+   "level": 3
+  },
+  {
+   "id": "fitur-tambahan-yang-bisa-kamu-temui",
+   "text": "Fitur tambahan yang bisa kamu temui",
+   "level": 2
+  },
+  {
+   "id": "kesalahan-yang-sering-dilakukan-pemula",
+   "text": "Kesalahan yang sering dilakukan pemula",
+   "level": 2
+  },
+  {
+   "id": "soal-menyimpan-progres",
+   "text": "Soal menyimpan progres",
+   "level": 2
+  }
+ ],
+ "game_ids": [
+  "lokalcity-simulasi-tata-kota",
+  "mycitysim",
+  "imancity",
+  "sumi-no-machi",
+  "simulator-kota",
+  "hearthhold-crown-citadel",
+  "mossbell"
+ ],
+ "related_articles": [],
+ "related_games": [],
+ "tags": [
+  "panduan",
+  "kota",
+  "simulasi",
+  "pemula"
+ ],
+ "faq": [
+  {
+   "question": "Apa yang harus dibangun paling awal?",
+   "answer": "Secara umum, jalan pokok, lalu rumah atau unit pertama, kemudian sumber pemasukan. Bila game punya tutorial, ikuti urutan yang diberikan."
+  },
+  {
+   "question": "Game mana yang punya bahasa Indonesia?",
+   "answer": "MYCitySim menyediakan tampilan bahasa Indonesia selain Inggris. ImanCity punya bahasa Melayu lewat tombol BM."
+  },
+  {
+   "question": "Apakah perlu akun untuk bermain?",
+   "answer": "Simulator Kota mewajibkan login Google, ImanCity mewajibkan akun gratis, sedangkan HearthHold menyediakan demo tanpa login untuk dicoba dulu."
+  },
+  {
+   "question": "Bagaimana cara mendapat koin di Sumi No Machi?",
+   "answer": "Rumah menghasilkan koin secara berkala, jadi ketuk gelembung koin di atas atap. Toko mengubah barang dari bengkel menjadi koin dalam jumlah lebih besar."
+  }
+ ],
+ "sources": [
+  {
+   "title": "Halaman resmi LokalCity:Simulasi Tata Kota",
+   "url": "https://www.lokalcity.my.id/",
+   "type": "official",
+   "verified_at": "2027-01-01"
+  },
+  {
+   "title": "Halaman resmi MYCitySim",
+   "url": "https://mycitysim.app/",
+   "type": "official",
+   "verified_at": "2026-12-23"
+  },
+  {
+   "title": "Unggahan Threads tentang MYCitySim",
+   "url": "https://www.threads.com/@mycitysim.app/post/DhR1Hg8o5sG",
+   "type": "threads",
+   "verified_at": null,
+   "collected_at": "2027-01-01"
+  },
+  {
+   "title": "Halaman resmi ImanCity",
+   "url": "https://iman.alifdc.com.de/",
+   "type": "official",
+   "verified_at": "2026-11-12"
+  },
+  {
+   "title": "Halaman resmi Sumi No Machi",
+   "url": "https://sumi-no-machi.vercel.app/",
+   "type": "official",
+   "verified_at": "2026-12-27"
+  },
+  {
+   "title": "Halaman resmi Simulator Kota",
+   "url": "https://simulator-kota.web.id/",
+   "type": "official",
+   "verified_at": "2026-12-31"
+  },
+  {
+   "title": "Unggahan Threads tentang Simulator Kota",
+   "url": "https://www.threads.com/@arifarman29/post/DgVILAIiT34",
+   "type": "threads",
+   "verified_at": null,
+   "collected_at": "2027-01-01"
+  },
+  {
+   "title": "Halaman resmi HearthHold: Crown Citadel",
+   "url": "https://playhearthhold.com/",
+   "type": "official",
+   "verified_at": "2027-01-01"
+  },
+  {
+   "title": "Unggahan Threads tentang HearthHold: Crown Citadel",
+   "url": "https://www.threads.com/@harisptrtm/post/DgNLH0KlGzs",
+   "type": "threads",
+   "verified_at": null,
+   "collected_at": "2027-01-01"
+  },
+  {
+   "title": "Halaman resmi MossBell",
+   "url": "https://duabitstudio.com/play/mossbell/",
+   "type": "official",
+   "verified_at": "2026-10-07"
+  }
+ ],
+ "author": "redaksi",
+ "reading_time": 4,
+ "word_count": 804,
+ "canonical_url": "",
+ "replaces": "",
+ "missing_info": [],
+ "fakta_tambahan": "",
+ "status": "Published",
+ "featured": false,
+ "trending": false,
+ "views": null,
+ "published_at": "2027-01-01T13:28:11.137Z",
+ "updated_at": "2027-01-01T13:30:36.388Z",
+ "created_at": "2027-01-01T10:31:52.941Z"
+}

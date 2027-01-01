@@ -1,0 +1,182 @@
+{
+ "id": "genres-racik",
+ "title": "Game Meracik Ramuan: Dari Kuali Ajaib sampai Loket Apotek",
+ "slug": "ragam-game-racik-jamu-dan-ramuan",
+ "language": "id",
+ "category": "genres",
+ "article_type": "genre",
+ "seo_title": "Game Meracik Ramuan: Jamu, Apotek, Alkimia, dan Kedai",
+ "seo_description": "Kenali ragam game meracik ramuan: toko alkemis, lapak jamu, simulasi apoteker, dan kedai minuman. Lengkap dengan cara memilih sesuai selera bermainmu.",
+ "focus_keyword": "game meracik ramuan",
+ "secondary_keywords": [
+  "game jamu",
+  "simulator apoteker",
+  "game alkimia",
+  "game meracik minuman",
+  "game apotek"
+ ],
+ "excerpt": "Menakar, menumbuk, merebus, lalu menyajikan. Tema racikan punya banyak wajah, dan masing-masing menuntut ketelitian yang berbeda dari pemainnya.",
+ "featured_image": "",
+ "featured_image_alt": "Kolase sampul Ramuan Ajaib Simulator, Alchemy Simulator 3D, Racik Jamu Simulator 3D, Jamu Simulator 3D",
+ "content": "Dalam game meracik ramuan, kesenangannya ada pada urutan: memilih bahan, menakar, memproses, lalu menyerahkan hasilnya kepada seseorang yang menunggu. Ramuannya bisa berupa jamu di kendi, obat di loket, cairan ajaib di kuali, atau minuman kocok di kedai yang antreannya panjang. Kelihatannya mirip, tetapi yang diuji tidak sama.\n\nTulisan ini menjelaskan cabang-cabang temanya, mekanik yang sering muncul, dan game yang mewakili tiap cabang. Tujuannya membantu kamu memilih, bukan menentukan mana yang paling bagus.\n\n## Tiga cabang utama\n\nCabang pertama adalah kedai ajaib. Di sini bahan-bahannya fantastis, pelanggannya punya keluhan aneh, dan aturannya dibuat oleh dunia game. Cabang kedua adalah jamu dan minuman tradisional, dengan rempah yang kamu kenal dan proses seperti menyangrai serta menumbuk. Cabang ketiga adalah apotek dan layanan kesehatan, yang mengutamakan pemeriksaan teliti. Di luar itu ada kedai minuman modern yang mengutamakan kecepatan.\n\nMekanik yang paling sering terlihat: menahan tombol untuk menuang lalu melepas saat takaran pas, menumbuk dengan irama, mengaduk ke arah yang benar, menjaga api, serta membaca pesanan sebelum mulai. Di apotek, ada tambahan memeriksa dokumen dan tanggal.\n\n## Kedai ajaib: eksperimen di kuali\n\n::game ramuan-ajaib-simulator\nEyang Sekar menghilang, menyisakan kedai di bawah pohon beringin, sebuah kuali, buku resep, dan kucing berkacamata yang bisa bicara. Kamu menuang cairan, menjatuhkan bahan, menggiling kristal, mengatur api, mengaduk, lalu menggambar mantra. Cocok untuk yang suka banyak jenis gerakan dalam satu pesanan dan suasana dongeng lokal.\nSorotan: Gambar mantra; Giling bahan keras; Kucing yang bicara\n::\n\n::game alchemy-simulator-3d\nMenara Bintang diwariskan dari alkemis Orion, ditemani kodok cerewet bernama Kodi. Pelanggannya datang dengan masalah unik, misalnya tidak bisa tidur atau takut gelap. Kamu menumbuk di lumpang, menuang, memberi sedikit minyak naga, dan mengaduk. Ada cerita sepuluh bab dan 18 pelanggan tetap yang bisa kamu layani.\nSorotan: Pelanggan dengan keluhan aneh; Kodok Kodi; Nuansa menara\n::\n\nKeduanya bercerita soal pewarisan toko. Bedanya ada pada suasana: satu berbau kampung dan pohon beringin, satu lagi berbau menara sihir.\n\n## Jamu: rempah, lumpang, dan kepekatan\n\n::game racik-jamu-simulator-3d\nToko Mbok Sekar di Gang Cendana: sangrai rempah di wajan tanah, tumbuk rimpang di lumpang batu, rebus di kendi, saring ke gelas. Rempah bergerak dengan fisika sehingga irisan yang rapi dan irama tumbukan terasa berpengaruh. Kepekatan menjadi titik yang paling sering menggagalkan pesanan.\nSorotan: Kendi dan saringan; Irisan berirama; Perhatikan kepekatan\n::\n\n::game jamu-simulator-3d\nLapak jamu gendong Mbah Sri di Kampung Melati, kaki Gunung Merapi. Prosesnya menyangrai beras dan rempah, menumbuk di cobek batu, merebus pelan, memeras dengan kain, lalu meracik di teko. Di sela pesanan, kamu bisa berkebun atau menawar harga di pasar.\nSorotan: Peras dengan kain; Lapak gendong; Latar desa\n::\n\n::game tukang-jamu-simulator-3d\nBakul Eyang berjalan menyusuri Gang Melati. Saat gelembung tepat di garis kuning, ketuk seruan Jamuuu untuk memanggil pembeli, lalu isi kuali, nyalakan api, dan kerjakan bahan lain selagi menunggu. Pilih ini kalau kamu suka menjajakan sambil memasak.\nSorotan: Panggilan berirama; Gerobak keliling; Kerja paralel\n::\n\n## Apotek: teliti sebelum menyerahkan\n\n::game apoteker-ai-simulator\nTugas di apotek Indonesia: menyusun pesanan ke distributor, mengecek faktur dan kedaluwarsa, menyimpan insulin di kulkas, memeriksa resep, sampai mencatat efek samping. Perlu akun, dan ada pembelian dalam game untuk mempercepat. Cocok bagi yang penasaran pekerjaan apoteker di balik loket.\nSorotan: Alur apotek lengkap; Cek tanggal kedaluwarsa; Perlu akun\n::\n\n::game farmasi-jona\nSatu sif di apotek rumah sakit Malaysia, pukul 08.00 sampai 17.00. Kamu memeriksa alergi, dosis, obat ganda, dan tanda tangan dokter, lalu memberi penjelasan ke pasien. Bahasanya Melayu, bisa Inggris. Kamu juga bisa bertugas di gudang obat.\nSorotan: Periksa resep; Dahulukan yang cepat kedaluwarsa; Dua bahasa\n::\n\n::game pill-panic\nKamu penanggung jawab apotek dengan staf yang pelan. Gelembung di atas mereka diketuk untuk mempercepat atau membereskan kesalahan, dan gelembung merah didahulukan. Ada level bertingkat serta shift harian yang sama untuk semua pemain. Lebih mirip manajemen cepat daripada simulasi teliti.\nSorotan: Ketuk gelembung; Shift harian; Tempo cepat\n::\n\n## Minuman kocok di kedai yang ramai\n\n::game 55-jaga-kedai-boba-sendirian\nJam tiga siang, suhu 36°C, 33 orang mengantre, dan rekanmu Ah Zhe malah minta dibuatkan segelas. Satu shift sekitar 12 menit. Cocok untuk yang ingin tekanan antrean dengan humor. Dibuat Sam Aoteman dan dimainkan di situsnya sendiri.\nSorotan: Antrean panjang; Rekan yang santai; Satu shift singkat\n::\n\n::tabel\n\n## Mekanik yang membedakan tiap cabang\n\nDi Ramuan Ajaib Simulator, bahan yang seharusnya digiling lalu masuk utuh hanya dihitung setengah, begitu juga sebaliknya. Di Alchemy Simulator, warna cairan berubah empat fase dan kuali harus diangkat tepat pada fase yang diminta.\n\nDi simulator jamu, panas dan tekanan perlu dijaga. Pada Racik Jamu Simulator 3D, tekan Saring sedikit sebelum garis sampai ke tengah daerah pesanan, karena sisa panas masih menarik sari. Pada Jamu Simulator 3D, tekanan peras yang terlalu kuat membuat kain jebol.\n\nApotek meminta pemeriksaan. Farmasi Jona bisa menyelipkan resep dengan pasien alergi, dosis terlalu tinggi, dua obat sejenis, atau tanpa tanda tangan dokter. Di Pill Panic, obat yang keliru memotong 50 poin. Ingat, semua ini permainan. Jangan jadikan dosis atau aturan di dalamnya sebagai panduan kesehatan.\n\nRagam lain bisa dicari di [Game Memasak](/category/game-memasak/), [Game Simulasi](/category/game-simulasi/), dan [Game Edukasi](/category/game-edukasi/).",
+ "table_of_contents": [
+  {
+   "id": "tiga-cabang-utama",
+   "text": "Tiga cabang utama",
+   "level": 2
+  },
+  {
+   "id": "kedai-ajaib-eksperimen-di-kuali",
+   "text": "Kedai ajaib: eksperimen di kuali",
+   "level": 2
+  },
+  {
+   "id": "jamu-rempah-lumpang-dan-kepekatan",
+   "text": "Jamu: rempah, lumpang, dan kepekatan",
+   "level": 2
+  },
+  {
+   "id": "apotek-teliti-sebelum-menyerahkan",
+   "text": "Apotek: teliti sebelum menyerahkan",
+   "level": 2
+  },
+  {
+   "id": "minuman-kocok-di-kedai-yang-ramai",
+   "text": "Minuman kocok di kedai yang ramai",
+   "level": 2
+  },
+  {
+   "id": "mekanik-yang-membedakan-tiap-cabang",
+   "text": "Mekanik yang membedakan tiap cabang",
+   "level": 2
+  }
+ ],
+ "game_ids": [
+  "ramuan-ajaib-simulator",
+  "alchemy-simulator-3d",
+  "racik-jamu-simulator-3d",
+  "jamu-simulator-3d",
+  "tukang-jamu-simulator-3d",
+  "apoteker-ai-simulator",
+  "farmasi-jona",
+  "pill-panic",
+  "55-jaga-kedai-boba-sendirian"
+ ],
+ "related_articles": [],
+ "related_games": [],
+ "tags": [
+  "meracik",
+  "jamu",
+  "apotek",
+  "simulasi"
+ ],
+ "faq": [
+  {
+   "question": "Kapan resep Ramuan Senyum terbuka?",
+   "answer": "Sejak awal. Isinya embun pagi 120 ml, 2 kelopak mawar, dan 1 beri malam, dimasak dengan api kecil."
+  },
+  {
+   "question": "Apakah game apotek bisa dipakai belajar farmasi?",
+   "answer": "Bisa memberi gambaran alur kerja, tetapi tetap permainan. Untuk pengetahuan kesehatan, gunakan sumber resmi dan tanyakan pada tenaga kesehatan."
+  },
+  {
+   "question": "Mana yang perlu membuat akun?",
+   "answer": "Apoteker AI Simulator meminta pembuatan akun atau masuk dengan Google, dan punya pembelian dalam game yang bersifat opsional."
+  },
+  {
+   "question": "Ada berapa akhir cerita di game kedai minuman karya Sam Aoteman?",
+   "answer": "Catatan di layar judulnya menampilkan 0/9, jadi ada sembilan akhir cerita yang bisa dicatat."
+  }
+ ],
+ "sources": [
+  {
+   "title": "Halaman resmi Ramuan Ajaib Simulator",
+   "url": "https://ramuan-ajaib-simulator.pages.dev/play/",
+   "type": "official",
+   "verified_at": "2026-12-26"
+  },
+  {
+   "title": "Halaman resmi Alchemy Simulator 3D",
+   "url": "https://alchemy-simulator-3d.pages.dev/play/",
+   "type": "official",
+   "verified_at": "2026-12-25"
+  },
+  {
+   "title": "Halaman resmi Racik Jamu Simulator 3D",
+   "url": "https://racik-jamu-simulator-3d.pages.dev/play/",
+   "type": "official",
+   "verified_at": "2026-12-26"
+  },
+  {
+   "title": "Halaman resmi Jamu Simulator 3D",
+   "url": "https://jamu-simulator-3d.pages.dev/play/",
+   "type": "official",
+   "verified_at": "2026-12-26"
+  },
+  {
+   "title": "Halaman resmi Tukang Jamu Simulator 3D",
+   "url": "https://tukang-jamu-simulator-3d.pages.dev/",
+   "type": "official",
+   "verified_at": "2026-12-26"
+  },
+  {
+   "title": "Halaman resmi Apoteker AI Simulator",
+   "url": "https://apotekerai-simulator.netlify.app/",
+   "type": "official",
+   "verified_at": "2027-01-01"
+  },
+  {
+   "title": "Halaman resmi Farmasi Jona",
+   "url": "https://farmasijona.testariefakmal.workers.dev/",
+   "type": "official",
+   "verified_at": "2026-10-19"
+  },
+  {
+   "title": "Unggahan Threads tentang Farmasi Jona",
+   "url": "https://www.threads.com/@niez211z/post/DeEm2P5k-6i",
+   "type": "threads",
+   "verified_at": null,
+   "collected_at": "2027-01-01"
+  },
+  {
+   "title": "Halaman resmi Pill Panic",
+   "url": "https://pill-panic.thehattas.workers.dev/",
+   "type": "official",
+   "verified_at": "2027-01-01"
+  },
+  {
+   "title": "Unggahan Threads tentang Pill Panic",
+   "url": "https://www.threads.com/@nraieshmyraa/post/Deg6t_cE6nq",
+   "type": "threads",
+   "verified_at": null,
+   "collected_at": "2027-01-01"
+  },
+  {
+   "title": "Halaman resmi 55男",
+   "url": "https://www.samaote.com/zh/game/55man/",
+   "type": "official",
+   "verified_at": "2026-12-31"
+  },
+  {
+   "title": "Unggahan Threads tentang 55男",
+   "url": "https://www.threads.com/@volleyping920/post/DhEhRtVEsCD",
+   "type": "threads",
+   "verified_at": null,
+   "collected_at": "2027-01-01"
+  }
+ ],
+ "author": "redaksi",
+ "reading_time": 4,
+ "word_count": 880,
+ "canonical_url": "",
+ "replaces": "",
+ "missing_info": [],
+ "fakta_tambahan": "",
+ "status": "Published",
+ "featured": false,
+ "trending": false,
+ "views": null,
+ "published_at": "2027-01-01T13:26:06.137Z",
+ "updated_at": "2027-01-01T13:30:31.541Z",
+ "created_at": "2027-01-01T10:31:52.715Z"
+}

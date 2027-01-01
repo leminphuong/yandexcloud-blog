@@ -1,0 +1,179 @@
+{
+ "id": "genres-warung",
+ "title": "Game Warung dan Warteg: Ragamnya dan Cara Memilih",
+ "slug": "game-warung-warteg-ragam-dan-pilihan",
+ "language": "id",
+ "category": "genres",
+ "article_type": "genre",
+ "seo_title": "Mengenal Game Warung dan Warteg Serta Pilihan Gayanya",
+ "seo_description": "Game warung dan warteg tidak satu macam: ada tycoon nasi lemak, layani meja, angkringan bercerita, suasana hujan, sampai dam di kedai. Cari yang pas.",
+ "focus_keyword": "game warung dan warteg",
+ "secondary_keywords": [
+  "game simulasi warung",
+  "game tycoon warung makan",
+  "game angkringan",
+  "game layani pembeli"
+ ],
+ "excerpt": "Panduan mengenal tema warung dalam game, dari mengatur modal sampai sekadar menikmati suasana, beserta contoh tiap cabang dan cara menentukan pilihan.",
+ "featured_image": "",
+ "featured_image_alt": "Kolase sampul WARUNG TYCOON, Warung Tycoon 3D, Warung Wars, Warung Kalut",
+ "content": "Istilah game warung dan warteg mencakup banyak hal yang rasanya berbeda. Ada yang menyuruhmu menghitung modal sampai rupiah atau ringgit terakhir, ada yang hanya meminta meja tidak keliru, dan ada pula yang mengajakmu duduk menikmati hujan.\n\nYang menyatukan semuanya adalah latar: kedai kecil yang dekat dengan keseharian di Indonesia dan Malaysia. Tidak semua judul di bawah memakai kata warteg, tetapi suasananya serumpun, yaitu tempat makan sederhana dengan pelanggan yang datang dan pergi.\n\n## Mekanisme yang sering muncul\n\nBanyak game bertema ini dibangun dari beberapa unsur yang sama. Mengenalinya membantumu menebak apakah sebuah judul akan cocok.\n\n- Pesanan: pembeli menyebut atau menunjukkan apa yang diinginkan, lalu kamu menyusunnya.\n- Antrean dan kesabaran: terlambat berarti pelanggan pergi atau kecewa.\n- Stok: bahan habis dan harus dibeli lagi dari modal yang sama.\n- Harga: terlalu mahal pembeli kabur, terlalu murah untung tipis.\n- Pertumbuhan: meja, pekerja, menu, atau cabang bertambah seiring waktu.\n\nPerbedaan antar game terletak pada unsur mana yang diutamakan. Itulah dasar pembagian cabang di bawah.\n\n## Cabang pengelola usaha\n\nDi cabang ini uang adalah pusat perhatian. Keputusan sebelum buka sama pentingnya dengan kecepatan saat melayani.\n\n::game warung-tycoon\nMulai dari RM100 dan dapur rumah dengan impian punya cabang. Pesanannya dirakit sendiri, mulai mengambil wadah sampai menyusun bahan, dan resepnya bisa dilatih dulu. Sisakan modal untuk sewa tapak harian. Game ini berbahasa Melayu.\nSorotan: Pasar Bahan; tantangan antarwarung; buatan Akhmal Azmi\n::\n\n::game warung-tycoon-3d\nDari pembuat yang sama, kali ini dalam tiga dimensi. Kamu mengetuk meja untuk mengambil pesanan, mengantar hidangan, mencuci piring, dan belanja bahan. Versinya masih v0.9.7. Usahanya dimulai di kampung dengan RM100, dan layar melintang paling nyaman.\nSorotan: 3D; mulai dari kampung; layar melintang\n::\n\n::game warung-wars\nPersaingan menjadi bumbu utama. Kamu berjualan nasi lemak berhadapan dengan gerai Kak Ton dan Ah Seng sambil menghindari petugas DBKL. Satu hari permainan mewakili satu bulan usaha, sehingga keputusan resep dan harga terasa berat. Cuaca dan musim ikut mengubah selera pelanggan.\nSorotan: pixel art; cuaca mengubah selera; rekrut pekerja\n::\n\n## Cabang melayani dengan gesit\n\nDi sini tekanannya datang dari antrean. Perhatianmu tersita untuk siapa duduk di mana.\n\n::game warung-kalut\nBergaya Dinner Dash dengan satu aturan pengenal: warna baju pembeli menunjukkan meja yang cocok. Tantangannya muncul saat beberapa tamu datang bersamaan. Kamu menempatkan mereka di meja, mencatat pesanan, lalu melayani tamu berikutnya sebelum antrean menumpuk.\nSorotan: catat pesanan; cocokkan warna; antrean\n::\n\n::game warung-mama-rush\nPesanannya meliputi roti canai, minuman, nasi lemak, dan masakan western, dengan delapan meja serta lima nyawa. Ada 10 level yang makin berat. Berbahasa Melayu dan memakai ringgit, tetapi istilahnya gampang diikuti.\nSorotan: dapur sampai kasir; giliran kerja; delapan meja\n::\n\n::game warung-bu-kost\nCampuran antara berjualan nasi goreng dan menagih penghuni kost yang menunggak. Kamu memilih peran Ibu Kost atau Bapak Kost. Ibu Kost mengandalkan ancaman, sedangkan Bapak Kost pandai menasihati. Tombol Continue membawamu kembali ke simpanan sebelumnya.\nSorotan: suasana kampung; tampilan 3D; gratis di browser\n::\n\n## Cabang cerita dan suasana\n\n::game angkringan-simulator\nMenemani Bara, pemilik angkringan di Jogja, membakar sate sore hari lalu memilih tujuan setelah tutup. Ceritanya sepanjang 12 bab, ditambah kerja sampingan dan duel daring. Dibuat untuk Android, iPhone, dan iPad.\nSorotan: Buku Kas; kisah cinta; tujuh kerja sampingan\n::\n\n::game angkringan-hujan\nGerobak, lampu hangat, dua pelanggan di bangku kayu, dan hujan di atas trotoar menjadi latarnya. Layar tunggunya sudah menampilkan kucing oranye yang berjalan di atas bilah pemuatan. Game ini dibuka langsung di browser.\nSorotan: malam basah; kucing oranye; buatan Alfhunt Studio\n::\n\n## Cabang yang sekadar memakai latar warung\n\n::game dam-haji-warung\nBukan soal jualan sama sekali. Ini permainan dam ala kedai kopi Malaysia, dengan papan 8x8 atau 12x12 melawan komputer atau kawan. Kamu memilih lawan, ukuran papan, warna, serta tingkat komputer, lalu buah pertama digerakkan oleh Merah.\nSorotan: aturan Santai; teks Melayu; duel dua orang\n::\n\n::tabel\n\n## Lebih dekat dengan beberapa warung\n\nWarung Life Simulator mengikuti Pak Misran di Cianjur yang mencari biaya kuliah Agus. Stok dipesan lewat ponsel di dalam game, lalu barang diseret ke kantong plastik saat pembeli datang.\n\nWarung Malam punya premis tentang WNI yang jago memasak tetapi lamarannya tidak kunjung diterima, sehingga ia berjualan mi. Nadanya santai dan gaul.\n\nDi Angkringan Simulator, Buku Kas diperiksa setelah tutup, dan kartu misi menunjukkan syarat untuk lanjut ke bab berikutnya.\n\n## Menentukan pilihan menurut selera\n\nTanyakan dulu apa yang kamu nikmati. Kalau senang angka dan rencana, ambil cabang pengelola, mulai dari WARUNG TYCOON atau Warung Wars. Kalau senang gerak cepat, Warung Kalut dulu, lalu naik ke Warung Mama Rush setelah terbiasa.\n\nSoal bahasa, banyak judul tycoon di sini memakai Melayu dan ringgit. Sebagian besar kata mirip Indonesia, namun nama menu seperti roti canai atau istilah tapak mungkin perlu ditebak dari konteks.\n\nPeriksa label usia sebelum memberikan perangkat. Perkiraan usia di halaman game di sini berkisar dari semua umur sampai 10+, dan itu hanya patokan situs ini, bukan penilaian resmi dari lembaga mana pun.\n\nTelusuri judul lain di [Game Tycoon](/category/game-tycoon/) bila kamu tertarik pada sisi bisnis, atau [Game Memasak](/category/game-memasak/) bila lebih suka berurusan dengan wajan.",
+ "table_of_contents": [
+  {
+   "id": "mekanisme-yang-sering-muncul",
+   "text": "Mekanisme yang sering muncul",
+   "level": 2
+  },
+  {
+   "id": "cabang-pengelola-usaha",
+   "text": "Cabang pengelola usaha",
+   "level": 2
+  },
+  {
+   "id": "cabang-melayani-dengan-gesit",
+   "text": "Cabang melayani dengan gesit",
+   "level": 2
+  },
+  {
+   "id": "cabang-cerita-dan-suasana",
+   "text": "Cabang cerita dan suasana",
+   "level": 2
+  },
+  {
+   "id": "cabang-yang-sekadar-memakai-latar-warung",
+   "text": "Cabang yang sekadar memakai latar warung",
+   "level": 2
+  },
+  {
+   "id": "lebih-dekat-dengan-beberapa-warung",
+   "text": "Lebih dekat dengan beberapa warung",
+   "level": 2
+  },
+  {
+   "id": "menentukan-pilihan-menurut-selera",
+   "text": "Menentukan pilihan menurut selera",
+   "level": 2
+  }
+ ],
+ "game_ids": [
+  "warung-tycoon",
+  "warung-tycoon-3d",
+  "warung-wars",
+  "warung-kalut",
+  "warung-mama-rush",
+  "warung-bu-kost",
+  "angkringan-simulator",
+  "angkringan-hujan",
+  "dam-haji-warung"
+ ],
+ "related_articles": [],
+ "related_games": [],
+ "tags": [
+  "warung",
+  "memasak",
+  "tycoon",
+  "simulasi"
+ ],
+ "faq": [
+  {
+   "question": "Apa beda game warung dengan game memasak biasa?",
+   "answer": "Umumnya game warung juga memperhatikan uang, stok, dan pelanggan, sedangkan game memasak lebih fokus pada proses mengolah hidangan. Banyak judul memadukan keduanya."
+  },
+  {
+   "question": "Game warung mana yang aturannya sederhana?",
+   "answer": "Warung Kalut, karena aturan utamanya mencocokkan warna baju pembeli dengan meja, mencatat pesanan, lalu melayani tamu berikutnya."
+  },
+  {
+   "question": "Adakah yang khusus untuk ponsel?",
+   "answer": "Angkringan Simulator dibuat untuk Android, iPhone, dan iPad. Judul lain di daftar ini bisa dibuka lewat web."
+  },
+  {
+   "question": "Apakah Dam Haji Warung berisi jualan?",
+   "answer": "Tidak. Itu permainan dam, klasik di kedai kopi Malaysia, yang meminjam warung sebagai suasana dan bisa dimainkan melawan komputer atau kawan."
+  }
+ ],
+ "sources": [
+  {
+   "title": "Halaman resmi WARUNG TYCOON",
+   "url": "https://warung-tycoon.pages.dev/",
+   "type": "official",
+   "verified_at": "2026-10-23"
+  },
+  {
+   "title": "Halaman resmi Warung Tycoon 3D",
+   "url": "https://warung-tycoon-3d.pages.dev/",
+   "type": "official",
+   "verified_at": "2026-12-27"
+  },
+  {
+   "title": "Halaman resmi Warung Wars",
+   "url": "https://warungwars.gilagames.com/",
+   "type": "official",
+   "verified_at": "2026-11-24"
+  },
+  {
+   "title": "Halaman resmi Warung Kalut",
+   "url": "https://warungkalut.reinocreative.com/",
+   "type": "official",
+   "verified_at": "2027-01-01"
+  },
+  {
+   "title": "Halaman resmi Warung Mama Rush",
+   "url": "https://warung-mama-rush.netlify.app/",
+   "type": "official",
+   "verified_at": "2026-12-31"
+  },
+  {
+   "title": "Unggahan Threads tentang Warung Mama Rush",
+   "url": "https://www.threads.com/@tauke_roticanai70/post/DeTYvNkn9yI",
+   "type": "threads",
+   "verified_at": null,
+   "collected_at": "2027-01-01"
+  },
+  {
+   "title": "Halaman resmi Warung Bu Kost",
+   "url": "https://warungbukost.pages.dev/",
+   "type": "official",
+   "verified_at": "2026-12-31"
+  },
+  {
+   "title": "Unggahan Threads tentang Warung Bu Kost",
+   "url": "https://www.threads.com/@om_ajiell/post/DhkZDjUCa6i",
+   "type": "threads",
+   "verified_at": null,
+   "collected_at": "2027-01-01"
+  },
+  {
+   "title": "Halaman resmi Angkringan Simulator",
+   "url": "https://angkringansimulator.com/",
+   "type": "official",
+   "verified_at": "2026-12-31"
+  },
+  {
+   "title": "Halaman resmi Angkringan Hujan",
+   "url": "https://angkringan-hujan.vercel.app/",
+   "type": "official",
+   "verified_at": "2026-12-31"
+  },
+  {
+   "title": "Halaman resmi Dam Haji Warung",
+   "url": "https://azrizdanial-sketch.github.io/Dam_Haji/",
+   "type": "official",
+   "verified_at": "2026-12-20"
+  }
+ ],
+ "author": "redaksi",
+ "reading_time": 4,
+ "word_count": 877,
+ "canonical_url": "",
+ "replaces": "",
+ "missing_info": [],
+ "fakta_tambahan": "",
+ "status": "Published",
+ "featured": false,
+ "trending": false,
+ "views": null,
+ "published_at": "2027-01-01T13:29:47.137Z",
+ "updated_at": "2027-01-01T13:30:31.385Z",
+ "created_at": "2027-01-01T10:31:52.708Z"
+}

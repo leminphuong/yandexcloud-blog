@@ -1,0 +1,141 @@
+{
+ "id": "news-belum-rilis",
+ "title": "Game Lokal yang Sudah Diumumkan tetapi Belum Rilis",
+ "slug": "game-lokal-diumumkan-belum-rilis",
+ "language": "id",
+ "category": "news",
+ "article_type": "news",
+ "seo_title": "Game Lokal Belum Rilis: Dari Masinis KRL sampai Warmindo",
+ "seo_description": "Daftar game lokal belum rilis yang sudah masuk katalog per 1 Januari 2027: masinis KRL, konbini bersalju, dapur sekolah, RPG, warmindo, dan lainnya.",
+ "focus_keyword": "game lokal belum rilis",
+ "secondary_keywords": [
+  "game Indonesia segera hadir",
+  "simulator KRL",
+  "game warmindo",
+  "beta tertutup game",
+  "game dalam pengembangan"
+ ],
+ "excerpt": "Tujuh game yang sudah diumumkan tetapi belum bisa dimainkan umum, lengkap dengan tanggal masuk katalog dan cara mengikuti kabarnya.",
+ "featured_image": "",
+ "featured_image_alt": "Kolase sampul Urban Rail Sim Indonesia, Free Lunch Manager, Warmindo Life, Yukimori Konbini",
+ "content": "Berikut game lokal belum rilis yang tercatat di situs ini. Semuanya ditambahkan ke katalog pada 1 Januari 2027 dan belum bisa dimainkan secara umum. Tanggal itu adalah tanggal masuk katalog, bukan jadwal rilis.\n\nRencana pengembang bisa berubah sebelum game benar-benar keluar, jadi perlakukan daftar fitur sebagai gambaran sementara.\n\n## Simulasi, dapur, dan warung\n\n::game urban-rail-sim-indonesia\nPangrango Studio menyiapkan simulator masinis KRL dan MRT untuk Android serta iPhone. Pembuatnya mencari penguji beta tertutup, diumumkan di Threads sekitar 24 Desember 2026.\nSorotan: masinis KRL; beta tertutup; belum rilis\n::\n\n::game free-lunch-manager\nDari Keunlabs Studio: mengelola dapur makan siang sekolah dan mengirim ompreng sebelum pukul 12.00. Situsnya sudah membuka uji coba Racik Menu dengan jatah Rp 10.000 per porsi.\nSorotan: dapur sekolah; Racik Menu; daftar kabar\n::\n\n::game warmindo-life\nWarung mi milik Bapak dengan menu yang terbuka bertahap. Kamu bisa mendaftar jadi tester atau minta dikabari. Diunggah di Threads sekitar 25 Desember 2026.\nSorotan: suasana warmindo; daftar tester; santai\n::\n\n::game yukimori-konbini\nMenjaga konbini di kota bersalju: menyalakan papan nama, mengisi rak, melayani pembeli, dan mengepel. Dirancang untuk HP posisi mendatar, dengan cuplikan di situs resminya.\nSorotan: konbini bersalju; untuk HP; daftar kabar\n::\n\n## Petualangan, RPG, dan agensi\n\n::game cloud-realm\nRPG dengan unsur teka-teki di tujuh wilayah, dengan quest yang lahir dari masalah warga. Jalan masuk saat ini hanya lewat permintaan undangan beta di situs resminya, jadi belum terbuka untuk umum.\nSorotan: tujuh wilayah; undangan beta; RPG\n::\n\n::game manjat-sosial\nPembuat Mancing Sosial merencanakan pendakian 3D Gunung Fuji sampai 3.776 mdpl, dengan bekal, tenaga, serta obrolan mic atau chat antarpendaki di browser.\nSorotan: Gunung Fuji; obrolan pendaki; masih dikerjakan\n::\n\n::game agency-life-simulator\nJejakarya mengangkat orang yang keluar kerja lalu membangun agensi kreatif, mengurus klien, logo, dan tim. Perangkat dan waktu terbitnya belum dipastikan.\nSorotan: agensi kreatif; klien dan tim; belum pasti\n::\n\n## Cara mengikuti kabarnya\n\nBuka halaman info tiap game dari kartu di atas, lalu gunakan jalur resmi yang disebut pembuatnya. Hati-hati dengan tautan unduhan tidak resmi yang mengatasnamakan game yang belum terbit. Sementara menunggu, lihat [game simulasi](/category/game-simulasi/), [game santai](/category/game-santai/), atau halaman [main langsung di browser](/category/main-langsung/) untuk yang sudah bisa dimainkan.",
+ "table_of_contents": [
+  {
+   "id": "simulasi-dapur-dan-warung",
+   "text": "Simulasi, dapur, dan warung",
+   "level": 2
+  },
+  {
+   "id": "petualangan-rpg-dan-agensi",
+   "text": "Petualangan, RPG, dan agensi",
+   "level": 2
+  },
+  {
+   "id": "cara-mengikuti-kabarnya",
+   "text": "Cara mengikuti kabarnya",
+   "level": 2
+  }
+ ],
+ "game_ids": [
+  "urban-rail-sim-indonesia",
+  "free-lunch-manager",
+  "warmindo-life",
+  "yukimori-konbini",
+  "cloud-realm",
+  "manjat-sosial",
+  "agency-life-simulator"
+ ],
+ "related_articles": [],
+ "related_games": [],
+ "tags": [
+  "berita",
+  "belum rilis",
+  "game lokal"
+ ],
+ "faq": [
+  {
+   "question": "Apakah game di daftar ini sudah bisa dimainkan?",
+   "answer": "Belum. Semuanya belum rilis untuk umum, walau sebagian menyediakan beta tertutup, undangan, atau fitur uji coba kecil."
+  },
+  {
+   "question": "Apa arti tanggal 1 Januari 2027?",
+   "answer": "Itu tanggal game ditambahkan ke katalog situs, bukan tanggal rilis gamenya."
+  },
+  {
+   "question": "Bagaimana cara ikut mencoba lebih awal?",
+   "answer": "Ikuti jalur yang disebut pembuatnya, misalnya mendaftar sebagai tester, meminta undangan beta, atau menunggu ajakan penguji tertutup."
+  }
+ ],
+ "sources": [
+  {
+   "title": "Halaman resmi Urban Rail Sim Indonesia",
+   "url": "https://www.threads.com/@pangrangostudio15/post/DhUePzykp1E",
+   "type": "official",
+   "verified_at": "2027-01-01"
+  },
+  {
+   "title": "Halaman resmi Free Lunch Manager",
+   "url": "https://keunlabs.studio/game/free-lunch-manager",
+   "type": "official",
+   "verified_at": "2027-01-01"
+  },
+  {
+   "title": "Halaman resmi Warmindo Life",
+   "url": "https://warmindo-life.web.app",
+   "type": "official",
+   "verified_at": "2027-01-01"
+  },
+  {
+   "title": "Unggahan Threads tentang Warmindo Life",
+   "url": "https://www.threads.com/@jasonthenov/post/DhXqA6gGCbq",
+   "type": "threads",
+   "verified_at": null,
+   "collected_at": "2027-01-01"
+  },
+  {
+   "title": "Halaman resmi Yukimori Konbini",
+   "url": "https://yukimori.store/",
+   "type": "official",
+   "verified_at": "2027-01-01"
+  },
+  {
+   "title": "Halaman resmi Cloud Realm",
+   "url": "https://cloudrealm.debuglife.id",
+   "type": "official",
+   "verified_at": "2027-01-01"
+  },
+  {
+   "title": "Unggahan Threads tentang Cloud Realm",
+   "url": "https://www.threads.com/@ian.f.reza/post/DhXjN9MDDlN",
+   "type": "threads",
+   "verified_at": null,
+   "collected_at": "2027-01-01"
+  },
+  {
+   "title": "Halaman resmi Manjat Sosial",
+   "url": "https://manjatsosial.id/?dari=kamus",
+   "type": "official",
+   "verified_at": "2027-01-01"
+  },
+  {
+   "title": "Halaman resmi Agency Life Simulator",
+   "url": "https://agencylifesimulator.com/",
+   "type": "official",
+   "verified_at": "2027-01-01"
+  }
+ ],
+ "author": "redaksi",
+ "reading_time": 2,
+ "word_count": 387,
+ "canonical_url": "",
+ "replaces": "",
+ "missing_info": [],
+ "fakta_tambahan": "",
+ "status": "Published",
+ "featured": false,
+ "trending": false,
+ "views": null,
+ "published_at": "2027-01-01T13:25:51.137Z",
+ "updated_at": "2027-01-01T13:30:38.247Z",
+ "created_at": "2027-01-01T10:31:53.054Z"
+}

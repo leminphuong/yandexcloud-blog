@@ -1,0 +1,154 @@
+{
+ "id": "guides-pemula-racik",
+ "title": "Cara Main Game Meracik Ramuan dari Nol",
+ "slug": "panduan-pemula-game-meracik-ramuan",
+ "language": "id",
+ "category": "guides",
+ "article_type": "guide",
+ "seo_title": "Cara Main Game Meracik Ramuan: Panduan untuk Pemula",
+ "seo_description": "Panduan cara main game meracik ramuan: tujuan, cara mulai, kontrol, urutan menuang sampai menyajikan, kesalahan pemula, dan contoh jamu hingga apotek.",
+ "focus_keyword": "cara main game meracik ramuan",
+ "secondary_keywords": [
+  "game meracik jamu",
+  "game alkimia",
+  "simulator apotek",
+  "game ramuan ajaib",
+  "tips takaran di game"
+ ],
+ "excerpt": "Takaran, api, adukan, dan waktu. Panduan ini menjelaskan urutan dasar meracik di game, dari kuali ajaib sampai lapak jamu dan apotek.",
+ "featured_image": "",
+ "featured_image_alt": "Kolase sampul Jamu Simulator 3D, Racik Jamu Simulator 3D, Tukang Jamu Simulator 3D, Ramuan Ajaib Simulator",
+ "content": "Cara main game meracik ramuan bisa diringkas dalam satu kalimat: baca permintaan, siapkan bahan, proses dengan takaran dan panas yang pas, lalu serahkan. Yang membedakan satu judul dengan judul lain adalah seberapa teliti game itu menilai tiap tahapnya.\n\nPanduan ini berlaku untuk tiga keluarga: lapak jamu, kuali sihir, dan apotek. Angka dan aturan di dalam game bukan petunjuk kesehatan di dunia nyata.\n\n## Tujuan dasar\n\nSetiap pelanggan punya permintaan. Nilaimu datang dari seberapa dekat hasil dengan permintaan itu, bukan dari seberapa cepat saja. Di game jamu, rasa dan kepekatan dinilai. Di kuali ajaib, waktu angkat dan urutan mantra berpengaruh. Di apotek, ketelitian membaca resep yang dihitung, sebab obat salah bukan hal kecil.\n\n## Cara memulai\n\n1. Buka halaman game dan baca cerita pembuka supaya tahu siapa pelangganmu.\n2. Kenali meja kerja: tempat bahan, alat tumbuk, sumber api, dan wadah saji.\n3. Ambil pesanan pertama dan ulangi dalam hati isinya.\n4. Kerjakan pelan, satu tahap selesai baru lanjut.\n5. Lihat penilaian dan catat bagian mana yang mengurangi nilai.\n\n## Kontrol yang biasa dipakai\n\nGame meracik di browser banyak memakai ketuk, tahan, dan geser. Ketuk untuk memanggil pembeli atau memasukkan bahan. Tahan untuk menuang, lalu lepas saat garisnya pas. Geser atau putar jari di atas kuali untuk mengaduk. Garis atau zona berwarna menandai sasaran suhu dan takaran.\n\n## Urutan langkah umum\n\nBahan keras ditumbuk atau digiling dulu. Bahan kering disangrai sebentar. Cairan dituang, api dijaga, dan adukan dilakukan saat busa naik. Setelah warna atau kepekatan mencapai sasaran, angkat, saring bila perlu, lalu tambahkan pelengkap sebelum disajikan. Bacalah urutan khusus tiap game karena sebagian meminta irisan lebih dulu.\n\n## Contoh dari tiap game\n\n::game jamu-simulator-3d\nDi Kampung Melati, urutannya sangrai, tumbuk, rebus, saring, racik, sajikan. Mbah Sri memberi sepuluh porsi awal tiap bahan, setelahnya belanja atau panen kebun. Jangan memeras terlalu keras agar kain tidak jebol. Lima batang rasa membantu menilai racikan. Suhu sangrai dijaga di 118 sampai 176 derajat, sedangkan rebusan di 82 sampai 97 derajat.\nSorotan: 20 resep; Kebun sendiri; Cerita bab demi bab\n::\n\n::game racik-jamu-simulator-3d\nYang ini menonjolkan kepekatan dari 0 sampai 100. Tekan Saring sesaat sebelum sasaran karena panas sisa masih menaikkannya. Iris dengan irama rata agar cepat halus. Dua pembeli bisa memesan jamu yang sama, tetapi satu ingin encer dan satu ingin pekat.\nSorotan: 24 racikan; Panas sisa; Tarik sampai berbusa\n::\n\n::game tukang-jamu-simulator-3d\nPenjual keliling di Gang Melati: panggil pembeli saat gelembung tepat di garis kuning, isi kuali, sangrai, iris, tumbuk, dan tuang lewat saringan. Sambil menunggu air panas, kerjakan hal lain. Daun mengapung, kencur tenggelam, dan pembeli datang dengan keluhan yang berbeda-beda.\nSorotan: 26 resep; Tumbuk berirama; Gerobak keliling\n::\n\n::game ramuan-ajaib-simulator\nKedai Eyang Sekar dengan kucing berkacamata. Tahan cairan, seret bahan, geser api ke garis putih, putar untuk mengaduk, lalu gambar rune. Kalau meleset, pelanggan cegukan bintang, jadi kegagalan pun menghibur. Ada 26 resep dan 3 resep rahasia. Bahan yang seharusnya digiling tetapi masuk utuh hanya dihitung setengah.\nSorotan: Gambar mantra; Efek kocak; Resep rahasia\n::\n\n::game alchemy-simulator-3d\nMenara Bintang bersama kodok Kodi. Tumbuk bahan keras sampai bubuk, tuang cairan, beri sedikit minyak naga, lalu angkat pada fase warna yang diminta dari empat fase. Pelanggan datang dengan masalah aneh, misalnya tidak bisa tidur atau takut gelap.\nSorotan: Empat fase warna; Segel rune; Minta bayaran lebih\n::\n\n::game apoteker-ai-simulator\nCabang apotek: susun pesanan ke distributor, cek faktur, batch, dan kedaluwarsa, simpan insulin di kulkas, skrining resep, lalu konseling. Gratis setelah membuat akun, dengan pembelian opsional. Ada juga pengaturan shift dan waktu. Ada pula penataan FIFO dan FEFO serta label High Alert dan LASA.\nSorotan: Alur apotek; FIFO dan FEFO; Butuh akun\n::\n\n::game farmasi-jona\nSatu sif apotek rumah sakit: cek alergi, dosis, obat ganda, dan tanda tangan dokter, dahulukan obat yang lebih cepat kedaluwarsa, pastikan identitas, baru serahkan. Berbahasa Melayu dengan tombol EN. Urutan pemeriksaan ini dijalankan sebelum obat diserahkan ke pasien.\nSorotan: Pemeriksaan resep; Semua umur; Dua bahasa\n::\n\n::tabel\n\nBandingkan juga cara tiap game menilai. Di simulator jamu, pembeli memberi penilaian dari rasa dan kepekatan. Di Ramuan Ajaib, bahan, api, kematangan, takaran, dan adukan sama-sama menyumbang poin. Di Farmasi dan Apoteker AI, yang diutamakan adalah urutan pemeriksaan sebelum obat keluar.\n\n## Kesalahan pemula\n\nMenuang sampai melewati garis karena lupa melepas tahanan. Membiarkan kuali sampai meluap atau gosong sambil mengerjakan hal lain terlalu lama. Melewatkan pengirisan atau tumbukan sehingga sari tidak keluar. Memasukkan bahan di luar pesanan. Di apotek, menyerahkan sebelum memeriksa identitas. Obatnya sama: baca pesanan dua kali dan awasi garis sasaran.\n\nUntuk judul lain, lihat [Game Memasak](/category/game-memasak/), [Game Simulasi](/category/game-simulasi/), dan [Game Edukasi](/category/game-edukasi/).",
+ "table_of_contents": [
+  {
+   "id": "tujuan-dasar",
+   "text": "Tujuan dasar",
+   "level": 2
+  },
+  {
+   "id": "cara-memulai",
+   "text": "Cara memulai",
+   "level": 2
+  },
+  {
+   "id": "kontrol-yang-biasa-dipakai",
+   "text": "Kontrol yang biasa dipakai",
+   "level": 2
+  },
+  {
+   "id": "urutan-langkah-umum",
+   "text": "Urutan langkah umum",
+   "level": 2
+  },
+  {
+   "id": "contoh-dari-tiap-game",
+   "text": "Contoh dari tiap game",
+   "level": 2
+  },
+  {
+   "id": "kesalahan-pemula",
+   "text": "Kesalahan pemula",
+   "level": 2
+  }
+ ],
+ "game_ids": [
+  "jamu-simulator-3d",
+  "racik-jamu-simulator-3d",
+  "tukang-jamu-simulator-3d",
+  "ramuan-ajaib-simulator",
+  "alchemy-simulator-3d",
+  "apoteker-ai-simulator",
+  "farmasi-jona"
+ ],
+ "related_articles": [],
+ "related_games": [],
+ "tags": [
+  "panduan",
+  "meracik",
+  "jamu",
+  "pemula"
+ ],
+ "faq": [
+  {
+   "question": "Apakah resep jamu di game boleh ditiru di rumah?",
+   "answer": "Jangan dijadikan acuan kesehatan. Resep dan takaran dibuat untuk permainan. Tanyakan manfaat dan keamanan kepada tenaga kesehatan."
+  },
+  {
+   "question": "Bagaimana mengatasi api yang terlalu besar?",
+   "answer": "Kecilkan begitu busa naik atau suhu keluar dari zona, lalu aduk. Perhatikan garis di layar, bukan hanya gambar."
+  },
+  {
+   "question": "Kapan sebaiknya menekan Saring di Racik Jamu Simulator 3D?",
+   "answer": "Sesaat sebelum garis kepekatan sampai ke daerah pesanan, karena panas yang tersisa masih menaikkannya sedikit."
+  },
+  {
+   "question": "Apakah semua game ini gratis?",
+   "answer": "Simulator jamu dan Ramuan Ajaib gratis. Apoteker AI Simulator gratis setelah membuat akun, dengan pembelian opsional untuk mempercepat."
+  }
+ ],
+ "sources": [
+  {
+   "title": "Halaman resmi Jamu Simulator 3D",
+   "url": "https://jamu-simulator-3d.pages.dev/play/",
+   "type": "official",
+   "verified_at": "2026-12-26"
+  },
+  {
+   "title": "Halaman resmi Racik Jamu Simulator 3D",
+   "url": "https://racik-jamu-simulator-3d.pages.dev/play/",
+   "type": "official",
+   "verified_at": "2026-12-26"
+  },
+  {
+   "title": "Halaman resmi Tukang Jamu Simulator 3D",
+   "url": "https://tukang-jamu-simulator-3d.pages.dev/",
+   "type": "official",
+   "verified_at": "2026-12-26"
+  },
+  {
+   "title": "Halaman resmi Ramuan Ajaib Simulator",
+   "url": "https://ramuan-ajaib-simulator.pages.dev/play/",
+   "type": "official",
+   "verified_at": "2026-12-26"
+  },
+  {
+   "title": "Halaman resmi Alchemy Simulator 3D",
+   "url": "https://alchemy-simulator-3d.pages.dev/play/",
+   "type": "official",
+   "verified_at": "2026-12-25"
+  },
+  {
+   "title": "Halaman resmi Apoteker AI Simulator",
+   "url": "https://apotekerai-simulator.netlify.app/",
+   "type": "official",
+   "verified_at": "2027-01-01"
+  },
+  {
+   "title": "Halaman resmi Farmasi Jona",
+   "url": "https://farmasijona.testariefakmal.workers.dev/",
+   "type": "official",
+   "verified_at": "2026-10-19"
+  },
+  {
+   "title": "Unggahan Threads tentang Farmasi Jona",
+   "url": "https://www.threads.com/@niez211z/post/DeEm2P5k-6i",
+   "type": "threads",
+   "verified_at": null,
+   "collected_at": "2027-01-01"
+  }
+ ],
+ "author": "redaksi",
+ "reading_time": 4,
+ "word_count": 807,
+ "canonical_url": "",
+ "replaces": "",
+ "missing_info": [],
+ "fakta_tambahan": "",
+ "status": "Published",
+ "featured": false,
+ "trending": false,
+ "views": null,
+ "published_at": "2027-01-01T13:23:11.137Z",
+ "updated_at": "2027-01-01T13:30:36.558Z",
+ "created_at": "2027-01-01T10:31:52.956Z"
+}

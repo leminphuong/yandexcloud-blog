@@ -95,6 +95,7 @@ if (wall) {
     }
     const busy = genre.value || p || words.length;
     if (sisa && busy) penuh().then(() => { if (!sisa) { redraw(); if (document.activeElement === input) suggest(); } });
+    tulisPilih();
     wall.classList.toggle('short', !open && !busy);
     more.hidden = open || !!busy;
     plat.forEach((b) => b.setAttribute('aria-pressed', b.dataset.p === p));
@@ -102,10 +103,37 @@ if (wall) {
     none.hidden = n > 0 || !!sisa;
     none.textContent = p === 'simpan' && !keep.length ? 'Belum ada game yang disimpan. Ketuk ikon hati di sampul game.' : 'Tidak ada game yang cocok. Coba kata lain atau pilih Semua.';
   };
+  // Điện thoại: thay hộp chọn của hệ điều hành bằng tấm chọn trượt từ dưới lên. Không có JS thì <select> vẫn dùng được.
+  const label = (o) => o.textContent.match(/^(.*?)(?: \((\d+)\))?$/);
+  const pilih = [genre, order].map((sel) => {
+    const box = sel.parentElement, b = document.createElement('button');
+    b.type = 'button'; b.setAttribute('aria-haspopup', 'dialog'); sel.after(b);
+    b.addEventListener('click', () => {
+      const d = document.createElement('dialog'), h = document.createElement('header'), h2 = document.createElement('h2'), x = document.createElement('button'), ul = document.createElement('ul');
+      const ikon = (n) => { const t = document.createElement('template'); t.innerHTML = `<svg aria-hidden="true"><use href="#i-${n}"/></svg>`; return t.content; };
+      d.className = 'lembar'; h2.id = 'judul-lembar'; h2.textContent = box.dataset.judul; d.setAttribute('aria-labelledby', h2.id);
+      x.className = 'circle'; x.type = 'button'; x.setAttribute('aria-label', 'Tutup'); x.append(ikon('x')); h.append(h2, x);
+      if (sel.length > 6) ul.className = 'dua';
+      for (const o of sel.options) {
+        const li = document.createElement('li'), y = document.createElement('button'), s = document.createElement('span'), [, nama, n] = label(o), on = o.selected;
+        y.type = 'button'; y.setAttribute('aria-pressed', on); s.textContent = nama; y.append(s);
+        if (on) y.append(ikon('check')); else if (n) { const m = document.createElement('small'); m.textContent = n; y.append(m); }
+        y.addEventListener('click', () => { sel.value = o.value; d.close(); sel.dispatchEvent(new Event('change')); });
+        li.append(y); ul.append(li);
+      }
+      d.append(h, ul);
+      x.addEventListener('click', () => d.close());
+      d.addEventListener('click', (ev) => { if (ev.target === d) d.close(); });
+      d.addEventListener('close', () => { d.remove(); b.focus({ preventScroll: true }); });
+      document.body.append(d); d.showModal(); $('[aria-pressed=true]', d)?.focus();
+    });
+    return () => { const o = sel.options[sel.selectedIndex]; b.textContent = label(o)[1]; b.setAttribute('aria-label', `${box.dataset.judul}: ${b.textContent}`); [b, sel].forEach((y) => y.classList.toggle('aktif', !!sel.value)); };
+  });
+  const tulisPilih = () => pilih.forEach((f) => f());
   const sort = () => { wall.append(...(order.value === 'baru' ? [...base].sort((a, b) => b.dataset.at - a.dataset.at) : order.value === 'az' ? [...base].sort((a, b) => a.dataset.name.localeCompare(b.dataset.name)) : base)); };
   plat.forEach((b) => b.addEventListener('click', () => { p = b.dataset.p; redraw(); }));
   genre.addEventListener('change', () => redraw());
-  order.addEventListener('change', async () => { await penuh(); sort(); });
+  order.addEventListener('change', async () => { tulisPilih(); await penuh(); sort(); });
   more.addEventListener('click', async () => { more.disabled = true; await penuh(); more.disabled = false; const next = cards.find((li) => !li.offsetParent); open = true; redraw(); $('a', next)?.focus({ preventScroll: true }); });
   all('[data-q]').forEach((a) => a.addEventListener('click', (ev) => { ev.preventDefault(); p = genre.value = ''; input.value = a.dataset.q; redraw(); jump(); }));
   all('a[href^="/?p="]').forEach((a) => a.addEventListener('click', (ev) => { ev.preventDefault(); genre.value = input.value = ''; p = new URL(a.href).searchParams.get('p'); redraw(); jump(); }));

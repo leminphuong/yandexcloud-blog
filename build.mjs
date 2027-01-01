@@ -6,8 +6,10 @@ import { copyFile, mkdir, readFile, rm, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import { pathToFileURL } from 'node:url';
 import sharp from 'sharp';
+import { luuAnh } from './luu-anh.mjs';
 import sites, { chu } from './config.mjs';
 import posterView from './poster.mjs';
+import * as blogWeb from './blog/web.mjs';
 
 const src = path.resolve(process.env.NGUON || 'nguon');
 if (!existsSync(path.join(src, 'locales.mjs'))) throw new Error(`Không thấy mã nguồn lapakgim ở ${src}. Xem README.md, mục "Chạy thử trên máy".`);
@@ -74,6 +76,9 @@ async function build(site) {
   const articles = [...basePosts, ...(extraPosts[site] ?? []).filter((a) => !basePosts.some((o) => o.slug === a.slug))]
     .map((a) => ({ ...a, image: a.image || games.find((g) => g.image && a.links?.some((l) => l.url === g.play || l.url === gameUrl(g)))?.image }))
     .sort((a, b) => (Date.parse(b.date) || 0) - (Date.parse(a.date) || 0));
+  // Blog /blog/: null khi chưa bật trong blog/settings.json.
+  const blog = cfg.poster && await blogWeb.siapkan({ games });
+  if (blog) for (const a of articles) { const p = blog.ganti.get(a.slug); if (p) Object.assign(a, { title: p.title, excerpt: p.excerpt }); }
   for (const x of [...games, ...articles]) if (!/^[a-z0-9-]+$/.test(x.slug)) throw new Error(`${site}: slug sai "${x.slug}"`);
 
   const out = path.resolve('dist', site);
@@ -102,10 +107,12 @@ async function build(site) {
     const key = `${image}|${w}|${h}`;
     if (!jobs.has(key)) {
       jobs.set(key, (async () => {
-        const { width, height } = P && w > h ? await sharp(file).metadata() : {};
-        const buf = width < height * 1.25 // poster dọc hay vuông vào khung ngang: giữ nguyên ảnh, hai bên là chính ảnh làm mờ
+        const buf = await luuAnh(file, `pic ${w} ${h} ${!!P}`, async () => {
+          const { width, height } = P && w > h ? await sharp(file).metadata() : {};
+          return width < height * 1.25 // poster dọc hay vuông vào khung ngang: giữ nguyên ảnh, hai bên là chính ảnh làm mờ
           ? await sharp(await sharp(await sharp(file).resize(w >> 3, h >> 3, { fit: 'cover' }).blur(2.5).modulate({ brightness: 0.6 }).png().toBuffer()).resize(w, h, { fit: 'fill' }).png({ compressionLevel: 0 }).toBuffer()).composite([{ input: await sharp(file).resize(w, h, { fit: 'inside' }).png({ compressionLevel: 0 }).toBuffer() }]).webp({ quality: 76 }).toBuffer()
           : await sharp(file).resize(w, h, { fit: 'cover', withoutEnlargement: true }).webp({ quality: 76 }).toBuffer();
+        });
         const name = `/i/${path.parse(file).name}-${w}-${createHash('sha256').update(buf).digest('hex').slice(0, 8)}.webp`;
         await writeFile(path.join(out, name), buf);
         return name;
@@ -143,7 +150,7 @@ async function build(site) {
         const soft = await sharp(front).ensureAlpha().composite([{ input: fade, blend: 'dest-in' }]).png({ compressionLevel: 0 }).toBuffer();
         return sharp(blurred).composite([{ input: soft, left: l, top: u }]).webp({ quality: 78 }).toBuffer();
       };
-      const buf = r > 0.6 && r < 0.92 ? await img.resize(W, H, { fit: 'cover' }).webp({ quality: 76 }).toBuffer() : await poster();
+      const buf = await luuAnh(file, 'bia', async () => r > 0.6 && r < 0.92 ? img.resize(W, H, { fit: 'cover' }).webp({ quality: 76 }).toBuffer() : poster());
       g.k = await put(buf, `${g.slug}-k`);
       const shots = (g.shots ?? []).map(local).filter(Boolean);
       if (shots.length) {
@@ -171,7 +178,7 @@ async function build(site) {
     const own = (g) => g.og || [`${g.slug}-${site}`, g.slug].some((n) => existsSync(path.join(src, 'static/og', `${n}.jpg`)));
     const need = new Set([...games.filter((g) => !own(g)).map((g) => g.l || g.m), ...articles.map((a) => a.m)].filter((x) => x && !/^https:/.test(x)));
     await mkdir(path.join(out, 'og'), { recursive: true });
-    await Promise.all([...need].map((x) => sharp(path.join(out, x)).resize(1200, 630, { fit: 'cover' }).jpeg({ quality: 80 }).toFile(path.join(out, 'og', `${path.parse(x).name}.jpg`)).then(() => shared.add(x))));
+    await Promise.all([...need].map((x) => luuAnh(`#${x}`, 'og', () => sharp(path.join(out, x)).resize(1200, 630, { fit: 'cover' }).jpeg({ quality: 80 }).toBuffer()).then((b) => writeFile(path.join(out, 'og', `${path.parse(x).name}.jpg`), b)).then(() => shared.add(x))));
   }
   const share = async (p, image, og) => {
     if (!image && !og) og = S?.og;
@@ -181,7 +188,7 @@ async function build(site) {
     if (S && !jpg && image && !/^https:/.test(image)) { // mạng xã hội cần jpg 1200x630, không phải webp
       const name = P ? `/og/${path.parse(image).name}.jpg` : `/og/${p.split('/').filter(Boolean).join('-')}.jpg`;
       await mkdir(path.join(out, 'og'), { recursive: true });
-      if (!P || !shared.has(image)) await sharp(path.join(out, image)).resize(1200, 630, { fit: 'cover' }).jpeg({ quality: 80, mozjpeg: true }).toFile(path.join(out, name));
+      if (!P || !shared.has(image)) await writeFile(path.join(out, name), await luuAnh(`#${image}`, 'og nhỏ', () => sharp(path.join(out, image)).resize(1200, 630, { fit: 'cover' }).jpeg({ quality: 80, mozjpeg: true }).toBuffer()));
       return `<meta property="og:image" content="${cfg.siteUrl}${name}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">`;
     }
     if (jpg) {
@@ -219,37 +226,40 @@ async function build(site) {
   const analytics = cfg.analyticsId ? `<script async src="https://www.googletagmanager.com/gtag/js?id=${cfg.analyticsId}"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','${cfg.analyticsId}');</script>` : '';
   // Công cụ tìm kiếm cắt tiêu đề quá khoảng 60 ký tự: bài dài thì bỏ tên trang ở cuối.
   const short = (x) => (P && x.length > 60 ? x.replace(` | ${cfg.name}`, '') : x);
-  const page = async ({ path: p, title, desc, nav, body, image, game, og, ld, date }) => {
+  const page = async ({ path: p, title, desc, nav, body, image, game, og, ld, date, kepala = '', noindex, canonical }) => {
     const cur = (h) => (nav === h ? ' aria-current="page"' : '');
     const tab = (h, i, n, x = '') => `<a href="${h}"${cur(h)}${x}><svg viewBox="0 0 24 24" aria-hidden="true">${icon[i]}</svg>${n}</a>`;
     const more = S && p !== '/404' ? `
-<meta name="robots" content="max-image-preview:large"><meta property="og:locale" content="${S.locale}"><meta property="og:image:alt" content="${e(title)}">${date ? `<meta property="article:published_time" content="${e(date)}">` : ''}${ld ? `
+<meta name="robots" content="${noindex ? 'noindex,follow' : 'max-image-preview:large'}"><meta property="og:locale" content="${S.locale}"><meta property="og:image:alt" content="${e(title)}">${date ? `<meta property="article:published_time" content="${e(date)}">` : ''}${ld ? `
 <script type="application/ld+json">${JSON.stringify({ '@context': 'https://schema.org', '@graph': ld }).replace(/</g, '\\u003c')}</script>` : ''}` : '';
     return `<!doctype html>
 <html lang="${L.lang}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">${analytics}
-<title>${e(short(title))}</title><meta name="description" content="${e(desc)}">${p === '/404' ? '<meta name="robots" content="noindex">' : `<link rel="canonical" href="${e(cfg.siteUrl + p)}">`}<meta name="theme-color" content="#15131c">
+<title>${e(short(title))}</title><meta name="description" content="${e(desc)}">${p === '/404' ? '<meta name="robots" content="noindex">' : `<link rel="canonical" href="${e(canonical || cfg.siteUrl + p)}">`}<meta name="theme-color" content="#15131c">
 <meta property="og:title" content="${e(title)}"><meta property="og:description" content="${e(desc)}"><meta property="og:type" content="${S && date ? 'article' : 'website'}"><meta property="og:site_name" content="${e(cfg.name)}"><meta property="og:url" content="${cfg.siteUrl}${p}">${await share(p, image, og)}${more}
-<link rel="icon" href="/icon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/icon-180.png"><link rel="manifest" href="/app.webmanifest"><link rel="preload" href="/font.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="${hash['style.css']}"></head>
+<link rel="icon" href="/icon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/icon-180.png"><link rel="manifest" href="/app.webmanifest"><link rel="preload" href="/font.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="${hash['style.css']}">${kepala}</head>
 <body${game ? ` data-game="${game}"` : ''}><a class="skip" href="#isi">${L.skip}</a>
 ${view ? view.header(cur) : `<header><div class="wrap bar"><a class="brand" href="/"><img src="/icon.svg" width="36" height="36" alt=""><span>${e(cfg.name)}<small>${e(cfg.tagline)}</small></span></a>
 <form action="/" role="search"><input type="search" name="q" placeholder="${L.search}…" aria-label="${L.search}" autocomplete="off" enterkeyhint="search"></form>
 <nav class="top" aria-label="${L.nav}"><a href="/"${cur('/')}>${L.home}</a><a href="/#game"${cur('/#game')}>${L.games}</a><a href="${L.article}"${cur(L.article)}>${L.articles}</a></nav></div></header>`}
 <main id="isi">${body}</main>
-<footer><div class="wrap"><div class="cols"><div><h2>${e(cfg.name)}</h2><p>${t(L.footer)}</p></div>
+${view ? view.footer(day(updatedAt)) : `<footer><div class="wrap"><div class="cols"><div><h2><img src="/icon.svg" width="42" height="42" alt="">${e(cfg.name)}</h2><p>${t(L.footer)}</p></div>
 <div><h2>${L.games}</h2><ul>${S ? hubLinks(hubs) : (P ? [...cats].sort((a, b) => inCat(b).length - inCat(a).length).slice(0, 6) : cats).map((c) => `<li><a href="${catUrl(c)}">${e(c)}</a></li>`).join('')}</ul></div>
-<div><h2>${L.info}</h2><ul><li><a href="${L.article}">${L.allArticles}</a></li><li><a href="${L.about}">${L.aboutNav}</a></li><li><a href="/sitemap.xml">${L.sitemap}</a></li></ul></div></div>
-<p class="copy">${t(L.copy, { date: day(updatedAt) })}</p></div></footer>
+<div><h2>${L.info}</h2><ul><li><a href="${L.article}">${L.allArticles}</a></li>${blog ? '<li><a href="/blog/">Blog</a></li>' : ''}<li><a href="${L.about}">${L.aboutNav}</a></li><li><a href="/sitemap.xml">${L.sitemap}</a></li></ul></div></div>
+<p class="copy">${t(L.copy, { date: day(updatedAt) })}</p></div></footer>`}
 ${view ? view.tabs(cur) : `<nav class="tabs" aria-label="${L.nav}">${tab('/', 'home', L.home)}${tab('/#game', 'games', L.games)}${tab('/?q=', 'find', L.searchTab ?? L.search, ' id="find"')}${tab(L.article, 'read', L.articles)}</nav>`}
 <script src="${hash['app.js']}" defer></script></body></html>`;
   };
-  const view = P && posterView({ e, L, t, cfg, conf: P, games, articles, gameUrl, catUrl, catCount: Object.fromEntries(cats.map((c) => [c, inCat(c).length])), post, hue, S, hubs, hubLinks });
+  const view = P && posterView({ e, L, t, cfg, conf: P, games, articles, gameUrl, catUrl, catCount: Object.fromEntries(cats.map((c) => [c, inCat(c).length])), post, hue, S, hubs, hubLinks, blog: !!blog });
   const urls = [];
   const write = async (p) => {
     const dir = path.join(out, p.path);
     await mkdir(dir, { recursive: true });
     await writeFile(path.join(dir, 'index.html'), await page(p));
-    urls.push({ u: p.path, mod: p.mod, image: p.image });
+    if (!p.noindex) urls.push({ u: p.path, mod: p.mod, image: p.image, peta: p.peta });
   };
+
+  const blogAlat = blog && await blogWeb.bangun(blog, { write, cfg, L, crumb, trail, org, abs, cover, day, hubs, catUrl, gameUrl, view, out });
+  const blogDi = (g) => { const l = blog?.tentang(g) ?? []; return l.length ? `<section class="wrap"><div class="head"><h2>${e(g.name)} di Blog</h2><a href="/blog/">Semua artikel</a></div>${blogAlat.ulPos(l)}</section>` : ''; };
 
   if (view) {
     const sisa = view.sisa();
@@ -259,7 +269,7 @@ ${view ? view.tabs(cur) : `<nav class="tabs" aria-label="${L.nav}">${tab('/', 'h
   await write({
     path: '/', nav: '/', title: S ? `${S.homeTitle} | ${cfg.name}` : `${cfg.name} | ${cfg.tagline}`, desc: t(L.homeDesc, { n: games.length }), mod: newest([...games.map((g) => ({ d: g.addedAt })), ...articles.map((a) => ({ d: a.date }))], 'd'),
     ld: S && [{ '@type': 'WebSite', '@id': `${cfg.siteUrl}/#site`, name: cfg.name, alternateName: cfg.tagline, url: `${cfg.siteUrl}/`, inLanguage: L.lang, publisher: { '@id': org['@id'] } }, org, list(P ? games.slice(0, 50) : games, gameUrl, 'name')],
-    body: view ? view.home() : `<section class="wrap first"><h1>${L.hero}</h1><ul class="row feat" aria-label="${L.fresh2}">${games.slice(0, 5).map(feat).join('')}</ul></section>
+    body: view ? view.home() + (blog ? `<section class="wrap"><div class="head"><h2>Dari Blog</h2><a href="/blog/">Semua artikel</a></div>${blogAlat.ulPos(blog.posts.slice(0, 4))}</section>` : '') : `<section class="wrap first"><h1>${L.hero}</h1><ul class="row feat" aria-label="${L.fresh2}">${games.slice(0, 5).map(feat).join('')}</ul></section>
 <section class="wrap" id="recent" hidden><div class="head"><h2>${L.recent}</h2></div><ul class="row"></ul></section>
 <section class="wrap" id="game"><div class="head"><h2>${L.allGames}</h2><span id="count" data-t="${L.count}" aria-live="polite">${t(L.count, { n: games.length })}</span></div>
 <div class="row chips" role="group" aria-label="${L.category}"><button aria-pressed="true" data-f="">${L.all}</button>${cats.map((c) => `<button aria-pressed="false" data-f="${e(c)}">${e(c)}</button>`).join('')}</div>
@@ -312,7 +322,7 @@ ${view ? view.tabs(cur) : `<nav class="tabs" aria-label="${L.nav}">${tab('/', 'h
       path: gameUrl(g), nav: '/#game', game: g.slug, title: `${S ? t(g.name.length > 20 ? S.longTitle : g.embed ? S.freeTitle : S.gameTitle, { name: g.name, kw: S.cats[g.category]?.h1 ?? `${g.category}${S.kw}` }) : g.name} | ${cfg.name}`, mod: iso(g.addedAt),
       ld: S && [{ '@type': 'VideoGame', name: g.name, url: abs(gameUrl(g)), description: g.excerpt, image: g.m ? abs(g.m) : undefined, genre: g.category, gamePlatform: P ? view.platforms(g).map((p) => ({ Web: 'Web browser', Mobile: 'Mobile device' })[p] ?? p) : 'Web browser', applicationCategory: 'GameApplication', operatingSystem: 'Any', sameAs: g.play, author: g.developer ? { '@type': 'Organization', name: g.developer } : undefined, offers: g.embed ? { '@type': 'Offer', price: '0', priceCurrency: S.currency, availability: 'https://schema.org/InStock' } : undefined }, trail([g.category, catUrl(g.category)], [g.name, gameUrl(g)])],
       desc: g.excerpt || t(L.gameDesc, { name: g.name, cat: g.category.toLowerCase() }), image: P && !/^https:/.test(g.m) ? g.l || g.m : g.m, og: g.og,
-      body: view ? view.game(g, { crumb: crumb([g.category, catUrl(g.category)], [g.name]), stage: stage(g), guide: articles.find(about), reads: [...articles.filter(about), ...near(g, articles.filter((a) => !about(a)))].slice(0, 4).map(post).join('') }) : `<div class="wrap layout"><div>${crumb([g.category, catUrl(g.category)], [g.name])}
+      body: view ? view.game(g, { crumb: crumb([g.category, catUrl(g.category)], [g.name]), stage: stage(g), guide: articles.find(about), reads: [...articles.filter(about), ...near(g, articles.filter((a) => !about(a)))].slice(0, 4).map(post).join('') }) + blogDi(g) : `<div class="wrap layout"><div>${crumb([g.category, catUrl(g.category)], [g.name])}
 ${stage(g)}
 <div class="info"><h1>${e(g.name)}</h1>${g.excerpt ? `<p>${e(g.excerpt)}</p>` : ''}${g.embed ? `<p>${visit(g)}</p>` : ''}${g.about ? g.about.split('\n\n').map((p) => `<p>${e(p)}</p>`).join('') : ''}${g.how ? `<h2>${L.how}</h2><ol>${g.how.map((s) => `<li>${e(s)}</li>`).join('')}</ol>` : ''}${g.developer ? `<h2>${L.maker}</h2><p>${t(L.madeBy, { dev: e(g.developer) })}</p>` : ''}${hubs.some((x) => x.games.includes(g)) ? `<h2>${S.moreTitle}</h2><ul class="links">${hubLinks(hubs.filter((x) => x.games.includes(g)))}</ul>` : ''}</div>
 <h2>${L.readAlso}</h2><ul class="posts">${[...articles.filter(about), ...articles.filter((a) => !about(a))].slice(0, 2).map(post).join('')}</ul></div>
@@ -343,6 +353,7 @@ ${stage(g)}
     });
   }
   for (const a of articles) {
+    if (blog?.ganti.has(a.slug)) continue; // đã được bài Blog nâng cấp ngay tại địa chỉ này
     const g = gameOf(a);
     const links = (a.links ?? []).filter((l) => safe(l.url));
     await write({
@@ -354,9 +365,15 @@ ${stage(g)}
   }
 
   await writeFile(path.join(out, '404.html'), await page({ path: '/404', title: `${L.lost} | ${cfg.name}`, desc: '', body: `<section class="wrap prose"><h1>${L.lost}</h1><p>${L.lostText} <a href="/">${L.seeGames}</a></p></section>` }));
-  await writeFile(path.join(out, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"${S ? ' xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"' : ''}>${urls.map(({ u, mod, image }) => `<url><loc>${cfg.siteUrl}${u}</loc>${S && mod ? `<lastmod>${e(mod)}</lastmod>` : ''}${S && image ? `<image:image><image:loc>${e(abs(image))}</image:loc></image:image>` : ''}</url>`).join('')}</urlset>\n`);
+  const urlset = (l) => `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"${S ? ' xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"' : ''}>${l.map(({ u, mod, image }) => `<url><loc>${cfg.siteUrl}${u}</loc>${S && mod ? `<lastmod>${e(mod)}</lastmod>` : ''}${S && image ? `<image:image><image:loc>${e(abs(image))}</image:loc></image:image>` : ''}</url>`).join('')}</urlset>\n`;
+  const petaBlog = urls.filter((x) => x.peta === 'blog');
+  if (petaBlog.length) { // có Blog thì sitemap.xml là mục lục, trỏ tới hai sitemap con
+    const con = { 'sitemap-utama.xml': urls.filter((x) => !x.peta), 'sitemap-blog.xml': petaBlog };
+    for (const [f, l] of Object.entries(con)) await writeFile(path.join(out, f), urlset(l));
+    await writeFile(path.join(out, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${Object.entries(con).map(([f, l]) => `<sitemap><loc>${cfg.siteUrl}/${f}</loc><lastmod>${e(newest(l, 'mod') ?? new Date().toISOString())}</lastmod></sitemap>`).join('')}</sitemapindex>\n`);
+  } else await writeFile(path.join(out, 'sitemap.xml'), urlset(urls));
   await writeFile(path.join(out, 'robots.txt'), `User-agent: *\nAllow: /\nSitemap: ${cfg.siteUrl}/sitemap.xml\n`);
-  console.log(`${Math.round(performance.now() / 1000)}s ${site}: ${games.length} game, ${articles.length} bài, ${urls.length} trang, ${jobs.size} ảnh`);
+  console.log(`${Math.round(performance.now() / 1000)}s ${site}: ${games.length} game, ${articles.length} bài,${blog ? ` ${blog.posts.length} bài Blog,` : ''} ${urls.length} trang, ${jobs.size} ảnh`);
 }
 
 const pick = process.argv.slice(2);

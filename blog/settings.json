@@ -1,0 +1,25 @@
+{
+  "skema": 1,
+  "publik": true,
+  "bahasa": "id",
+  "bahasa_didukung": ["id", "ms", "en"],
+  "penulis": "redaksi",
+  "per_halaman": 24,
+  "catatan": "Artikel ini disusun dari data katalog kami dan halaman resmi tiap game, lalu diperiksa secara otomatis. Kami belum memainkan semua game di dalamnya. Usia pemain adalah perkiraan.",
+  "ai": { "model": "claude-opus-5-6", "effort": "medium", "paralel": 3, "coba_ulang": 3, "maks_token": 32000, "batas_biaya_usd": 20 },
+  "tugas": {
+    "harian_game_baru": true,
+    "harian_topik_baru": true,
+    "harian_url_rusak": true,
+    "harian_sumber": false,
+    "mingguan_rangkuman": true,
+    "mingguan_trending": true,
+    "mingguan_terkait": true,
+    "mingguan_usulan": true,
+    "bulanan_best": true,
+    "bulanan_usang": true,
+    "bulanan_duplikat": true,
+    "tulis_dengan_ai": false
+  },
+  "sumber_dipantau": []
+}

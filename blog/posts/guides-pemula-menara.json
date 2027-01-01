@@ -1,0 +1,141 @@
+{
+ "id": "guides-pemula-menara",
+ "title": "Panduan Pemula Game Pertahanan Menara: Bertahan Tiap Gelombang",
+ "slug": "panduan-pemula-pertahanan-menara",
+ "language": "id",
+ "category": "guides",
+ "article_type": "guide",
+ "seo_title": "Cara Main Game Pertahanan Menara untuk Pemula Baru",
+ "seo_description": "Cara main game pertahanan menara: tujuan, langkah awal, kontrol, urutan bermain, dan kesalahan pemula, dengan contoh dari empat game di browser.",
+ "focus_keyword": "cara main game pertahanan menara",
+ "secondary_keywords": [
+  "tower defense pemula",
+  "tips tower defense",
+  "game strategi gelombang",
+  "game labirin hantu"
+ ],
+ "excerpt": "Pelajari dasar menahan gelombang musuh: susun jalur, atur pertahanan, dan hindari kesalahan umum, lewat contoh nyata dari beberapa game.",
+ "featured_image": "",
+ "featured_image_alt": "Kolase sampul Pagar Kampung, TD Nusantara, Ant Kingdom, Zombie Malaya",
+ "content": "Cara main game pertahanan menara berangkat dari gagasan yang sama: musuh datang bergelombang menuju sesuatu yang kamu jaga, dan kamu menyiapkan pertahanan agar mereka tidak sampai. Yang membedakan tiap judul adalah cara membangunnya.\n\nPanduan ini ditujukan bagi yang baru mengenal genre tersebut. Contohnya diambil dari halaman beberapa game, bukan dari sesi bermain kami.\n\n## Tujuan dan istilah dasar\nTujuanmu adalah menahan semua gelombang. Gelombang berarti rombongan musuh yang datang dalam satu giliran. Jalur adalah lintasan yang mereka lalui. Menara atau penangkal adalah apa pun yang menyerang atau menghambat.\n\n## Urutan langkah yang bisa dicoba\n1. Baca layar judul dan menu bantuan. Cari tahu kondisi menang dan kalah.\n2. Lihat jalur musuh, titik masuk, dan titik yang harus dijaga.\n3. Pasang pertahanan pertama di tempat yang bisa menjangkau bagian jalur terpanjang, biasanya di tikungan.\n4. Sisakan sedikit sumber daya untuk menambal kelemahan.\n5. Setelah tiap gelombang, periksa di mana musuh paling jauh menembus, lalu perkuat titik itu.\n\nUrutan ini saran umum, jadi sesuaikan dengan aturan tiap game.\n\n## Contoh dari game: Pagar Kampung\n\n::game pagar-kampung\nTower defense berbentuk labirin buatan Boatism. Tiap giliran kamu menaruh lima bahan, menyimpan satu, dan sisanya menjadi batu yang membentuk lintasan. Rencanakan agar hantu harus berputar, dan gabungkan bahan menjadi penangkal yang lebih kuat. Targetnya 50 gelombang melawan toyol, pocong, dan langsuir. Bahan yang ditaruh antara lain kunyit, garam, dan benang, dan tampilannya bisa dipilih 3D atau 2D. Bahan yang kamu simpan sebaiknya punya rencana, misalnya untuk gabungan yang sedang diincar.\nSorotan: labirin buatan sendiri; 3D atau 2D; bahan seperti kunyit dan garam\n::\n\nUntuk pemula, pandang batu bukan sebagai sampah, tetapi sebagai dinding. Karena hanya satu dari lima yang bertahan sebagai bahan, setiap penempatan punya dua peran sekaligus: apa yang ingin disimpan, dan bentuk jalur yang tercipta dari sisanya. Bahasa gamenya Melayu, dan perkiraan usianya 13 tahun ke atas.\n\n## Contoh dari game: TD Nusantara\n\n::game td-nusantara\nGaruda, prajurit berkeris, dan tokoh hikayat menahan hantu serta raksasa yang ingin merebut kerajaan. Tekan Pertahankan kerajaan untuk mulai, buka Ilmu wira untuk mengembangkan pahlawan, dan baca Kitab. Antarmukanya berbahasa Melayu, dengan tombol English di kanan atas.\nSorotan: 3D; pengembangan pahlawan; dua bahasa\n::\n\nBeberapa istilah perlu dikenali sebelum mulai. \"Ilmu wira\" berarti ilmu para pahlawan, \"Papan juara\" adalah papan peringkat, dan \"Maklum balas\" dipakai untuk mengirim masukan. Ada juga halaman Pencapaian yang bisa kamu cek. Layar depannya mirip pertunjukan wayang: siluet para tokoh berbaris di depan gunungan, pembela kerajaan di sisi kiri dan makhluk alam gaib di sisi kanan.\n\n## Contoh dari game: Ant Kingdom\n\n::game antkingdom\nTower defense isometrik bertema koloni semut. Teksnya bahasa Turki: Başla berarti mulai, Hız berarti kecepatan. Perhatikan ikon bonus +1, +3, +5, dan +3 semut, serta musuh bertanda Dikkat seperti laba-laba, burung, dan bos.\nSorotan: koloni semut; bonus di layar; tombol suara di kanan atas\n::\n\nLayar judulnya bisa dipakai sebagai kamus kecil sebelum mulai. Karınca berarti semut, dan Dikkat berarti awas. Daftar bahaya di sana berisi laba-laba, kepik, kumbang, burung, semut lain, dan bos. Keterangan +3 Karınca menandakan tambahan tiga semut. Tampilan awalnya sederhana, berlatar cokelat tanah dengan seekor semut ungu dan satu tombol hijau.\n\n## Kerabat dekat: bertahan dari gelombang dengan senjata\n\n::game zombie-malaya\nIni bukan tower defense, melainkan tembak-tembakan retro, tetapi sama-sama meminta kamu bertahan per gelombang. Tiap level punya tiga gelombang sebelum senjata baru terbuka, di lokasi seperti Petaling Street dan George Town. Pakai mouse dan keyboard. Perkiraan usia 13 tahun ke atas. Perjalanannya berujung di puncak Menara Petronas, dengan bekal awal hanya sepucuk pistol. Bahasanya Inggris.\nSorotan: lima level; senjata bertahap; PC dan browser\n::\n\n## Kontrol menurut tiap game\nDi Zombie Malaya kamu membidik dengan mouse dan bergerak lewat keyboard. Ant Kingdom dimulai dengan tombol hijau Başla, dan suaranya diatur lewat ikon pengeras suara. TD Nusantara dimulai dari tombol Pertahankan kerajaan. Di Pagar Kampung, urusan utamanya adalah memilih letak lima bahan pada setiap giliran. Keempatnya dibuka lewat browser, dan Zombie Malaya ditujukan untuk komputer karena memakai keyboard serta mouse.\n\n::tabel\n\n## Kesalahan yang sering dilakukan pemula\n- Menghabiskan semua sumber daya di gelombang pertama.\n- Memasang pertahanan menumpuk di satu titik sementara jalur lain kosong.\n- Di Pagar Kampung, menutup jalur dengan bentuk pendek karena hanya memikirkan bahan yang terlihat paling berguna.\n- Mengganti banyak hal sekaligus setiap kali kalah tanpa tahu penyebabnya.\n\nSetelah kalah, sebutkan satu penyebab, ubah satu hal, dan ulangi. Pilihan lain bisa dicari di [kategori game strategi](/category/game-strategi/), sedangkan yang bisa langsung dibuka ada di [main langsung di browser](/category/main-langsung/).",
+ "table_of_contents": [
+  {
+   "id": "tujuan-dan-istilah-dasar",
+   "text": "Tujuan dan istilah dasar",
+   "level": 2
+  },
+  {
+   "id": "urutan-langkah-yang-bisa-dicoba",
+   "text": "Urutan langkah yang bisa dicoba",
+   "level": 2
+  },
+  {
+   "id": "contoh-dari-game-pagar-kampung",
+   "text": "Contoh dari game: Pagar Kampung",
+   "level": 2
+  },
+  {
+   "id": "contoh-dari-game-td-nusantara",
+   "text": "Contoh dari game: TD Nusantara",
+   "level": 2
+  },
+  {
+   "id": "contoh-dari-game-ant-kingdom",
+   "text": "Contoh dari game: Ant Kingdom",
+   "level": 2
+  },
+  {
+   "id": "kerabat-dekat-bertahan-dari-gelombang-dengan-senjata",
+   "text": "Kerabat dekat: bertahan dari gelombang dengan senjata",
+   "level": 2
+  },
+  {
+   "id": "kontrol-menurut-tiap-game",
+   "text": "Kontrol menurut tiap game",
+   "level": 2
+  },
+  {
+   "id": "kesalahan-yang-sering-dilakukan-pemula",
+   "text": "Kesalahan yang sering dilakukan pemula",
+   "level": 2
+  }
+ ],
+ "game_ids": [
+  "pagar-kampung",
+  "td-nusantara",
+  "antkingdom",
+  "zombie-malaya"
+ ],
+ "related_articles": [],
+ "related_games": [],
+ "tags": [
+  "panduan",
+  "tower defense",
+  "strategi"
+ ],
+ "faq": [
+  {
+   "question": "Apa yang harus dipasang pertama kali?",
+   "answer": "Pilih tempat yang menjangkau bagian jalur terpanjang, sering kali di tikungan. Sisakan sedikit sumber daya untuk menambal titik yang bocor."
+  },
+  {
+   "question": "Apakah jumlah menara paling menentukan?",
+   "answer": "Tidak selalu. Letak dan panjang jalur sering lebih berpengaruh, karena menentukan berapa lama musuh berada dalam jangkauan."
+  },
+  {
+   "question": "Game mana yang memberi kendali atas bentuk jalur?",
+   "answer": "Pagar Kampung. Bahan yang tidak disimpan berubah menjadi batu yang membentuk lintasan hantu."
+  },
+  {
+   "question": "Apakah Ant Kingdom berbahasa Indonesia?",
+   "answer": "Tidak. Layar judulnya berbahasa Turki. Tombol Başla dipakai untuk memulai permainan."
+  }
+ ],
+ "sources": [
+  {
+   "title": "Halaman resmi Pagar Kampung",
+   "url": "https://boatismgames.github.io/pagar-kampung/",
+   "type": "official",
+   "verified_at": "2027-01-01"
+  },
+  {
+   "title": "Halaman resmi TD Nusantara",
+   "url": "https://td-nusantara.pages.dev/",
+   "type": "official",
+   "verified_at": "2026-12-31"
+  },
+  {
+   "title": "Unggahan Threads tentang TD Nusantara",
+   "url": "https://www.threads.com/@minfiy/post/DhWs2WxiKdm",
+   "type": "threads",
+   "verified_at": null,
+   "collected_at": "2027-01-01"
+  },
+  {
+   "title": "Halaman resmi Ant Kingdom",
+   "url": "https://antkingdom.netlify.app/",
+   "type": "official",
+   "verified_at": "2026-12-31"
+  },
+  {
+   "title": "Halaman resmi Zombie Malaya",
+   "url": "https://gameplus40.itch.io/zombie-malaya",
+   "type": "official",
+   "verified_at": "2027-01-01"
+  }
+ ],
+ "author": "redaksi",
+ "reading_time": 4,
+ "word_count": 788,
+ "canonical_url": "",
+ "replaces": "",
+ "missing_info": [],
+ "fakta_tambahan": "",
+ "status": "Published",
+ "featured": false,
+ "trending": false,
+ "views": null,
+ "published_at": "2027-01-01T13:20:58.137Z",
+ "updated_at": "2027-01-01T13:30:35.844Z",
+ "created_at": "2027-01-01T10:31:52.904Z"
+}

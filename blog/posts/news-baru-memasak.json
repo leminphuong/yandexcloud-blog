@@ -1,0 +1,147 @@
+{
+ "id": "news-baru-memasak",
+ "title": "Game Memasak Baru di Katalog: Dari Churros sampai Dimsum",
+ "slug": "game-memasak-baru-di-katalog",
+ "language": "id",
+ "category": "news",
+ "article_type": "news",
+ "seo_title": "Game Memasak Baru Masuk Katalog pada 1 Januari 2027",
+ "seo_description": "Daftar game memasak yang ditambahkan ke situs pada 1 Januari 2027, dari churros, nasi lemak, boba, sampai dimsum keliling Sumenep, beserta catatannya.",
+ "focus_keyword": "game memasak baru",
+ "secondary_keywords": [
+  "game masak januari 2027",
+  "game jualan makanan",
+  "game dimsum",
+  "game boba"
+ ],
+ "excerpt": "Sejumlah game memasak masuk katalog pada 1 Januari 2027. Ini ringkasannya, dari gerobak dimsum sampai warung kerang pixel.",
+ "featured_image": "",
+ "featured_image_alt": "Kolase sampul Kedai Dimsum Misoguri (Simulator), Mamak Simulator, Little Sizzle (Ốc Đêm), Kak Yah Nasi Lemak",
+ "content": "Ada game memasak baru di katalog situs. Judul-judul berikut ditambahkan pada 1 Januari 2027. Tanggal itu adalah tanggal masuk ke situs, bukan tanggal rilis gamenya.\n\nSebagian juga punya jejak unggahan Threads dari akhir 2026, dengan tanggal yang merupakan perkiraan.\n\n## Dari gerobak dan warung\n\n::game kedai-dimsum-misoguri-simulator\nDari Misoguri: berjualan dimsum dengan gerobak keliling di Sumenep versi 3D. Pilih tempat mangkal, kukus atau bakar, lalu pakai untung untuk membesarkan lapak.\nSorotan: Gerobak keliling; Papan skor\n::\n\n::game mamak-simulator\nSuasana restoran mamak Malaysia, mencatat pesanan lalu menyajikan roti canai dan teh tarik. Wajib punya akun PasarAI, dan pembuatnya belum diketahui.\nSorotan: Perlu akun PasarAI; Layani pelanggan\n::\n\n::game little-sizzle\nDisebut juga Ốc Đêm, warung kerang Vietnam bergaya pixel art. Bahasa Indonesia tersedia, muatan awal sekitar 46 MB sehingga WiFi lebih nyaman.\nSorotan: Kerja sendirian; Bahasa Indonesia\n::\n\n::game kak-yah-nasi-lemak\nJualan nasi lemak dari pukul 8.00 sampai 18.00, dan pelanggan puas membawa pelanggan lain. Teksnya bahasa Inggris, dimainkan di itch.io.\nSorotan: Mouse atau sentuh; Pemula merintis\n::\n\n## Dari minuman sampai camilan\n\n::game bubble-tea-stand\nBuatan rinchengg, berjualan boba di Taiwan dengan bahasa Mandarin. Unggahan @rinchengg sekitar 27 November 2026 mencatat 641 likes. Ada tutorial di hari pertama.\nSorotan: Ada tutorial; Upgrade alat\n::\n\n::game churros-crafter\nStudio Ziver mengajak membentuk churros mirip contoh dengan tombol bergambar. Unggahan Threads dari @studio_ziver muncul sekitar 22 Desember 2026. Urutan kerja ditampilkan lewat ikon.\nSorotan: Tanpa perlu membaca; Usia 7+\n::\n\n::game mi-instan-tengah-malam\nDi minimarket larut malam: 24 jenis mi, 12 resep tersembunyi, 30 akhir cerita. Berbahasa Mandarin dan disebut dalam unggahan @mrtikamn sekitar 16 Desember 2026 yang berisi 12 game.\nSorotan: Merek rekaan; Air, api, waktu\n::\n\n## Lainnya\n\nCooking Dash! Nusantara dari heryandp juga masuk, dengan gangguan Tikus Pencuri yang bisa dikejar atau ditakuti dengan Dash. Ada pula Kkochi Pocha, lapak sate ala Korea dari aroido yang bisa dimainkan sampai 8 orang. Semua bisa dilihat di [Game Memasak](/category/game-memasak/) dan sebagian di [main langsung di browser](/category/main-langsung/).",
+ "table_of_contents": [
+  {
+   "id": "dari-gerobak-dan-warung",
+   "text": "Dari gerobak dan warung",
+   "level": 2
+  },
+  {
+   "id": "dari-minuman-sampai-camilan",
+   "text": "Dari minuman sampai camilan",
+   "level": 2
+  },
+  {
+   "id": "lainnya",
+   "text": "Lainnya",
+   "level": 2
+  }
+ ],
+ "game_ids": [
+  "kedai-dimsum-misoguri-simulator",
+  "mamak-simulator",
+  "little-sizzle",
+  "kak-yah-nasi-lemak",
+  "bubble-tea-stand",
+  "churros-crafter",
+  "mi-instan-tengah-malam"
+ ],
+ "related_articles": [],
+ "related_games": [],
+ "tags": [
+  "berita",
+  "memasak",
+  "katalog"
+ ],
+ "faq": [
+  {
+   "question": "Apakah 1 Januari 2027 tanggal rilis game-game ini?",
+   "answer": "Bukan. Itu tanggal game ditambahkan ke katalog situs, sedangkan tanggal rilisnya tidak dibahas."
+  },
+  {
+   "question": "Mana yang mendukung bahasa Indonesia?",
+   "answer": "Little Sizzle menyediakan pilihan bahasa Indonesia, dan Kkochi Pocha juga tersedia dalam bahasa Indonesia."
+  },
+  {
+   "question": "Game mana yang butuh akun?",
+   "answer": "Mamak Simulator mensyaratkan akun PasarAI untuk bisa dimainkan."
+  }
+ ],
+ "sources": [
+  {
+   "title": "Halaman resmi Kedai Dimsum Misoguri (Simulator)",
+   "url": "https://kedai.misoguri.workers.dev/",
+   "type": "official",
+   "verified_at": "2027-01-01"
+  },
+  {
+   "title": "Halaman resmi Mamak Simulator",
+   "url": "https://mamaksim.netlify.app/",
+   "type": "official",
+   "verified_at": "2027-01-01"
+  },
+  {
+   "title": "Halaman resmi Little Sizzle (Ốc Đêm)",
+   "url": "https://ocdem.dreek.site/",
+   "type": "official",
+   "verified_at": "2027-01-01"
+  },
+  {
+   "title": "Halaman resmi Kak Yah Nasi Lemak",
+   "url": "https://ueki-shurei2006.itch.io/kak-yah-nasi-lemak",
+   "type": "official",
+   "verified_at": "2027-01-01"
+  },
+  {
+   "title": "Halaman resmi Bubble Tea Stand",
+   "url": "https://bubble-tea-stand.atoms.world/",
+   "type": "official",
+   "verified_at": "2027-01-01"
+  },
+  {
+   "title": "Unggahan Threads tentang Bubble Tea Stand",
+   "url": "https://www.threads.com/@rinchengg/post/DgOf0uHGQyU",
+   "type": "threads",
+   "verified_at": null,
+   "collected_at": "2027-01-01"
+  },
+  {
+   "title": "Halaman resmi Churros Crafter",
+   "url": "https://studioziver.com/embed/day-054/",
+   "type": "official",
+   "verified_at": "2027-01-01"
+  },
+  {
+   "title": "Unggahan Threads tentang Churros Crafter",
+   "url": "https://www.threads.com/@studio_ziver/post/DhQrg-aBdJM",
+   "type": "threads",
+   "verified_at": null,
+   "collected_at": "2027-01-01"
+  },
+  {
+   "title": "Halaman resmi Mi Instan Tengah Malam",
+   "url": "https://aibuddy-kkq3gw8u.manus.space/",
+   "type": "official",
+   "verified_at": "2027-01-01"
+  },
+  {
+   "title": "Unggahan Threads tentang Mi Instan Tengah Malam",
+   "url": "https://www.threads.com/@mrtikamn/post/Dg_8ajAIAHx",
+   "type": "threads",
+   "verified_at": null,
+   "collected_at": "2027-01-01"
+  }
+ ],
+ "author": "redaksi",
+ "reading_time": 2,
+ "word_count": 345,
+ "canonical_url": "",
+ "replaces": "",
+ "missing_info": [],
+ "fakta_tambahan": "",
+ "status": "Published",
+ "featured": false,
+ "trending": false,
+ "views": null,
+ "published_at": "2027-01-01T13:28:53.137Z",
+ "updated_at": "2027-01-01T13:30:38.330Z",
+ "created_at": "2027-01-01T10:31:53.056Z"
+}

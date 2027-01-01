@@ -1,0 +1,192 @@
+{
+ "id": "genres-bengkel",
+ "title": "Game Bengkel, Parkir, dan SPBU: Ragam serta Cara Memilih",
+ "slug": "panduan-game-bengkel-parkir-spbu",
+ "language": "id",
+ "category": "genres",
+ "article_type": "genre",
+ "seo_title": "Panduan Game Bengkel, Parkir, dan SPBU Beserta Jenisnya",
+ "seo_description": "Mengenal game bengkel, parkir, dan SPBU: servis motor, aba-aba sopir, juru parkir gaib, pom bensin, sampai perjalanan jalan tol, serta cara memilihnya.",
+ "focus_keyword": "game bengkel, parkir, dan SPBU",
+ "secondary_keywords": [
+  "game bengkel motor",
+  "game tukang parkir",
+  "game pom bensin",
+  "simulasi jalan tol"
+ ],
+ "excerpt": "Satu tema tentang kendaraan di pinggir jalan, banyak cara bermain. Ini cabang-cabangnya, mekanik yang sering muncul, dan contoh game tiap cabang.",
+ "featured_image": "",
+ "featured_image_alt": "Kolase sampul Bengkel Simulator, Bengkel Kustom, Simulator Bengkel Kasmaran, Mekanik Kampung",
+ "content": "Game bengkel, parkir, dan SPBU sama-sama berdiri di tepi jalan raya, tetapi pekerjaannya sangat berbeda. Di satu game kamu membongkar motor, di game lain kamu meniup peluit, di game lain lagi menghitung kembalian di pom bensin.\n\nArtikel ini memetakan cabang-cabangnya lalu memberi contoh dari tiap cabang. Tujuannya membantu kamu memilih menurut selera, bukan memeringkat mana yang paling hebat.\n\n## Apa yang biasanya dikerjakan\n\nAda beberapa mekanik yang berulang. Pertama, urutan layanan: pelanggan datang, menyebut kebutuhan, kamu mengerjakan, lalu dibayar. Kedua, ketepatan waktu: melepas tombol di momen yang pas atau meneriakkan aba-aba sebelum terlambat. Ketiga, pengembangan usaha: uang dari pekerjaan dipakai membeli onderdil, memperluas tempat, atau merekrut orang. Keempat, berkendara: mengendalikan kendaraan sambil memperhatikan bahan bakar dan kondisi.\n\nSatu game sering memadukan dua atau tiga hal itu. Karena itu, lebih berguna bertanya \"apa yang ingin kulakukan lima menit ke depan\" daripada sekadar mencari kata bengkel.\n\n## Cabang bengkel motor\n\nPelanggan, perkakas, dan kesabaran membaca permintaan menjadi inti cabang ini.\n\n::game bengkel-simulator\nBengkel motor kecil di pinggir jalan yang kamu kembangkan menjadi pusat servis premium, dari Solverstudio.id. Tampilan isometriknya cerah, rak perkakas dan kasir terlihat jelas. Akun tidak wajib, hanya untuk melanjutkan di perangkat lain, dan tanpa email, jadi catat kata sandinya. Versi yang tercatat 0.9.1.\nSorotan: Tampilan isometrik; Menuju servis premium; Akun opsional\n::\n\n::game bengkel-kustom\nDi sini bengkel jadi studio modifikasi dari Voba Studio. Pelanggan meminta gaya tertentu, misalnya cafe racer atau thailook, lalu kamu memilih part, cat, dan stiker. Makin tepat, makin tinggi bayarannya. Ada drag 201 meter dan foto motor, gratis tanpa iklan. Untuk penyuka desain motor.\nSorotan: Pilih part dan cat; Drag 201 meter; Tantangan harian\n::\n\n::game simulator-bengkel-kasmaran\nBengkel dengan cerita. Raka, perantau yang pulang, menghidupkan lagi bengkel warisan Bapak sambil menjalani mini game servis, belanja onderdil, mengenal warga, dan membuka peluang asmara. Pilih ini kalau kamu lebih tertarik pada orang daripada sekadar angka penghasilan.\nSorotan: Cerita anak rantau; Mini game servis; Warga kampung\n::\n\n::game mekanik-kampung\nBengkel mobil beratap seng dengan modal RM150 di dalam game. Kamu memperbaiki mobil, membangun reputasi, dan mencoba balapan. Akun wajib, HP diputar mendatar, dan istilahnya bahasa Melayu. Dari JS-Tech Studio, cocok untuk yang suka merintis usaha bertahap.\nSorotan: Reputasi bengkel; Ada balapan; Akun diperlukan\n::\n\n## Cabang juru parkir\n\nBagian ini menukar perkakas dengan peluit. Humornya akrab, mekaniknya soal momen.\n\n::game kang-parkir\nKamu bukan pengemudi, melainkan pemberi aba-aba Terus, Kiri, Kanan, dan Stop ke sopir yang lambat bereaksi. Sepuluh lokasi parkir, tantangan harian, dan papan skor. Karena sopirnya telat bereaksi, ucapkan Stop sedikit lebih awal. Tanpa daftar.\nSorotan: Empat tombol aba-aba; Sopir yang telat; Sepuluh lokasi\n::\n\n::game ghost-parking-tukang-parkir-gaib\nTukang parkir yang baru kelihatan ketika kamu mau pergi, sekarang perannya milikmu. Sentuh kendaraan yang keluar, tahan, lepaskan ketika lingkarannya merah. Satu ronde kira-kira satu menit, target setoran naik tiap level. Bisa dimainkan di HP atau laptop tanpa daftar.\nSorotan: Tahan lalu lepas; Ronde sekitar satu menit; Bisa di HP dan laptop\n::\n\n::game parkir-gaib\nSuasana malam di depan Toserba Bu Nur, dengan sosok berambut panjang mengintip. Bisa main sebagai tamu atau masuk Google untuk melanjutkan di perangkat lain, dan ada menu Peringkat. Pas untuk yang suka sedikit nuansa gaib tanpa meninggalkan tema parkir.\nSorotan: Nuansa malam; Menu Peringkat; Mode tamu\n::\n\n## Cabang pom bensin dan jalan\n\n::game spbu-simulator\nSatu pompa di jalur Pantura, semua kamu kerjakan sendiri: cek nozzle, isi BBM persis, hitung kembalian, bongkar truk tangki. Lalu tambah toko, toilet, mushola, ATM, dan staf. Unggahan @didihansya sekitar 19 November 2026 mencatat 463 likes. Ada pembelian opsional.\nSorotan: Cek pelat untuk subsidi; Satu akun di browser dan Android; Rekrut staf\n::\n\n::game highway-my\nMenyetir di jalan tol Malaysia: isi bahan bakar, istirahat di R&R, dan tantang pengemudi lain. Masih uji publik, bahasanya Melayu dengan sebagian menu Inggris. Kontrol sentuh, keyboard, atau gamepad. Untuk yang lebih senang di jalan daripada di bengkel.\nSorotan: Lebuh raya Malaysia; Sendiri atau ramai; Mampir di R&R\n::\n\n::game lintas\nPerjalanan darat tanpa akhir melintasi Indonesia dengan mobil tua, mencari bensin dan suku cadang sambil merawat kendaraan. Bisa sendirian atau sampai empat orang dengan obrolan suara. Gratis dimainkan di browser HP maupun PC.\nSorotan: Sampai empat pemain; Voice chat; Rawat mobil\n::\n\n::tabel\n\n## Beda rasa antar cabang saat dimainkan\n\nBengkel memberi kepuasan dari sesuatu yang selesai. Motor masuk dalam keadaan bermasalah atau polos, keluar sesuai permintaan. Progresnya terlihat di tempat kerjamu, sehingga cocok untuk orang yang senang melihat usaha tumbuh. Pilih Bengkel Kustom bila desain yang membuatmu betah, dan Kasmaran bila cerita.\n\nParkir memberi kepuasan dari momen yang tepat. Bila kamu cepat bosan dengan satu gerakan, mungkin kamu akan lebih betah di Kang Parkir yang punya beberapa tombol dan lokasi berbeda.\n\nSPBU meminta ketelitian administratif. Kamu memeriksa nozzle agar jenis bahan bakar tidak tertukar, mencocokkan pelat untuk subsidi, dan menghitung uang. Orang yang menikmati daftar periksa biasanya merasa nyaman di sini.\n\nCabang jalan dan perjalanan berpusat pada menyetir, bukan melayani antrean. Bedanya, di Lintas kamu tetap harus mengurus bensin dan suku cadang, sedangkan HIGHWAY MY punya unsur menantang pengemudi lain.\n\n## Catatan untuk pemain di HP\n\nMekanik Kampung meminta HP diputar mendatar. HIGHWAY MY punya kendali sentuh, dan Bengkel Kustom bisa dimainkan di HP.\n\n## Akun dan progres\n\nSebelum memilih, cek juga soal akun. Mekanik Kampung meminta akun, sementara banyak judul lain bisa dipakai tanpa daftar. Kalau progres penting, cek apakah tersimpan hanya di browser. Di Juragan Parkir Gaib misalnya, progres tamu tidak bisa dibuka di perangkat lain.\nJudul lain dengan tema dekat bisa dicari di [Game Simulasi](/category/game-simulasi/), [Game Tycoon](/category/game-tycoon/), dan [Game Santai](/category/game-santai/).",
+ "table_of_contents": [
+  {
+   "id": "apa-yang-biasanya-dikerjakan",
+   "text": "Apa yang biasanya dikerjakan",
+   "level": 2
+  },
+  {
+   "id": "cabang-bengkel-motor",
+   "text": "Cabang bengkel motor",
+   "level": 2
+  },
+  {
+   "id": "cabang-juru-parkir",
+   "text": "Cabang juru parkir",
+   "level": 2
+  },
+  {
+   "id": "cabang-pom-bensin-dan-jalan",
+   "text": "Cabang pom bensin dan jalan",
+   "level": 2
+  },
+  {
+   "id": "beda-rasa-antar-cabang-saat-dimainkan",
+   "text": "Beda rasa antar cabang saat dimainkan",
+   "level": 2
+  },
+  {
+   "id": "catatan-untuk-pemain-di-hp",
+   "text": "Catatan untuk pemain di HP",
+   "level": 2
+  },
+  {
+   "id": "akun-dan-progres",
+   "text": "Akun dan progres",
+   "level": 2
+  }
+ ],
+ "game_ids": [
+  "bengkel-simulator",
+  "bengkel-kustom",
+  "simulator-bengkel-kasmaran",
+  "mekanik-kampung",
+  "kang-parkir",
+  "ghost-parking-tukang-parkir-gaib",
+  "parkir-gaib",
+  "spbu-simulator",
+  "highway-my",
+  "lintas"
+ ],
+ "related_articles": [],
+ "related_games": [],
+ "tags": [
+  "simulasi",
+  "otomotif",
+  "kasual"
+ ],
+ "faq": [
+  {
+   "question": "Apa bedanya game bengkel dengan game modifikasi?",
+   "answer": "Game bengkel berfokus pada melayani dan mengembangkan usaha. Bengkel Kustom lebih menekankan memilih part, cat, dan stiker sesuai gaya yang diminta."
+  },
+  {
+   "question": "Berapa lama satu ronde Ghost Parking?",
+   "answer": "Satu ronde Ghost Parking: Tukang Parkir Gaib kira-kira satu menit, dengan target setoran yang meningkat tiap level."
+  },
+  {
+   "question": "Bisakah bermain bersama teman?",
+   "answer": "Lintas mendukung sampai empat orang dengan obrolan suara, dan HIGHWAY MY bisa dimainkan beramai-ramai."
+  },
+  {
+   "question": "Apakah semua game ini berbahasa Indonesia?",
+   "answer": "Tidak. Mekanik Kampung dan HIGHWAY MY memakai bahasa Melayu, sehingga sebagian istilah bisa terasa berbeda."
+  }
+ ],
+ "sources": [
+  {
+   "title": "Halaman resmi Bengkel Simulator",
+   "url": "https://bengkelsimulator.vercel.app/",
+   "type": "official",
+   "verified_at": "2026-12-31"
+  },
+  {
+   "title": "Halaman resmi Bengkel Kustom",
+   "url": "https://vobastudio.itch.io/bengkel-kustom",
+   "type": "official",
+   "verified_at": "2027-01-01"
+  },
+  {
+   "title": "Halaman resmi Simulator Bengkel Kasmaran",
+   "url": "https://vobastudio.itch.io/simulator-bengkel-kasmaran",
+   "type": "official",
+   "verified_at": "2027-01-01"
+  },
+  {
+   "title": "Halaman resmi Mekanik Kampung",
+   "url": "https://mekanik-kampung.web.app/",
+   "type": "official",
+   "verified_at": "2027-01-01"
+  },
+  {
+   "title": "Halaman resmi Kang Parkir",
+   "url": "https://markir.pages.dev",
+   "type": "official",
+   "verified_at": "2027-01-01"
+  },
+  {
+   "title": "Unggahan Threads tentang Kang Parkir",
+   "url": "https://www.threads.com/@abay.edukasi/post/DhZh1Wbj0lS",
+   "type": "threads",
+   "verified_at": null,
+   "collected_at": "2027-01-01"
+  },
+  {
+   "title": "Halaman resmi Ghost Parking: Tukang Parkir Gaib",
+   "url": "https://tukangparkirgaib.pages.dev/",
+   "type": "official",
+   "verified_at": "2027-01-01"
+  },
+  {
+   "title": "Unggahan Threads tentang Ghost Parking: Tukang Parkir Gaib",
+   "url": "https://www.threads.com/@vironfl/post/DhkhVotk3iF",
+   "type": "threads",
+   "verified_at": null,
+   "collected_at": "2027-01-01"
+  },
+  {
+   "title": "Halaman resmi Juragan Parkir Gaib",
+   "url": "https://parkir-gaib.pages.dev/",
+   "type": "official",
+   "verified_at": "2026-12-31"
+  },
+  {
+   "title": "Halaman resmi SPBU Simulator: Mulai dari Nol",
+   "url": "https://app.spbusimulator.online/",
+   "type": "official",
+   "verified_at": "2026-12-01"
+  },
+  {
+   "title": "Unggahan Threads tentang SPBU Simulator: Mulai dari Nol",
+   "url": "https://www.threads.com/@didihansya/post/Df7tcY8kddb",
+   "type": "threads",
+   "verified_at": null,
+   "collected_at": "2027-01-01"
+  },
+  {
+   "title": "Halaman resmi HIGHWAY MY",
+   "url": "https://kucingselenge.com/highwaymy/",
+   "type": "official",
+   "verified_at": "2027-01-01"
+  },
+  {
+   "title": "Halaman resmi Lintas",
+   "url": "https://lintas.alnyz.space/",
+   "type": "official",
+   "verified_at": "2027-01-01"
+  }
+ ],
+ "author": "redaksi",
+ "reading_time": 5,
+ "word_count": 957,
+ "canonical_url": "",
+ "replaces": "",
+ "missing_info": [],
+ "fakta_tambahan": "",
+ "status": "Published",
+ "featured": false,
+ "trending": false,
+ "views": null,
+ "published_at": "2027-01-01T13:22:52.137Z",
+ "updated_at": "2027-01-01T13:30:31.746Z",
+ "created_at": "2027-01-01T10:31:52.720Z"
+}

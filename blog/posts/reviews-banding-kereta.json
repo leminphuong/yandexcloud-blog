@@ -1,0 +1,138 @@
+{
+ "id": "reviews-banding-kereta",
+ "title": "Perbandingan Game Kereta Api: Masinis, Penumpang, Dapur",
+ "slug": "perbandingan-game-kereta-api-indonesia",
+ "language": "id",
+ "category": "reviews",
+ "article_type": "overview",
+ "seo_title": "Perbandingan Game Kereta Api: KRL, War KRL, dan Chef Kereta",
+ "seo_description": "Perbandingan game kereta api berdasarkan halaman resmi dan data kami: jadi masinis, berebut kursi komuter, mengejar absen, sampai memasak di gerbong.",
+ "focus_keyword": "perbandingan game kereta api",
+ "secondary_keywords": [
+  "game KRL",
+  "simulator masinis",
+  "game komuter",
+  "game masak di kereta",
+  "game kereta Indonesia"
+ ],
+ "excerpt": "Empat game kereta dengan peran yang sangat berbeda. Bandingkan latar, tujuan, cara main, platform, dan perkiraan usia sebelum memilih.",
+ "featured_image": "",
+ "featured_image_alt": "Kolase sampul KRL Simulator Indonesia, War KRL, KRL War, Chef Kereta Indonesia",
+ "content": "Perbandingan game kereta api ini disusun dari halaman resmi tiap game dan data di situs kami, bukan dari hasil bermain. Kami tidak memberi nilai, dan yang dibandingkan adalah latar, tujuan, cara main, platform, serta perkiraan usia.\n\nKeempat judul sama-sama berurusan dengan rel, tetapi perannya berbeda jauh. Satu menaruhmu di kabin masinis, dua di tengah desakan penumpang, dan satu di dapur yang ikut berjalan.\n\n## Sekilas perbedaan peran\n\nKalau disederhanakan: KRL Simulator Indonesia soal mengoperasikan kereta, War KRL soal mendapat tempat duduk, KRL War soal sampai kantor tepat waktu, dan Chef Kereta Indonesia soal melayani makan penumpang.\n\n## Di kursi masinis\n\n::game krl-simulator-indonesia\nLatarnya perjalanan Bogor ke Jakarta Kota dari sudut masinis, lengkap dengan kabin, rel, dan sinyal. Tujuannya menjalankan jadwal: buka pintu, tunggu penumpang, tutup, lalu berangkat. Tuas P mengatur tenaga dan tuas B mengatur rem, sambil memantau batas kecepatan dan jarak. Dibuka di browser, perkiraan usia 10+, dikembangkan Malz dengan bantuan Claude.\nSorotan: tuas rem dan tenaga; jadwal; rute Bogor\n::\n\nGame ini bertumpu pada prosedur. Urutan yang salah, misalnya berangkat sebelum pintu tertutup, adalah hal pertama yang perlu dihindari. Layar juga memberi peringatan kalau pintu belum dibuka.\n\n## Di tengah penumpang\n\nDua judul berikut mirip namanya, jadi perhatikan baik-baik.\n\n::game war-krl\nKamu penumpang yang berebut kursi saat jam berangkat. Rutenya Bekasi atau Bogor ke Manggarai, serta Rangkasbitung ke Tanah Abang, dengan kepadatan berbeda. Spasi untuk mendorong, panah kiri kanan menjaga keseimbangan, angka 1 sampai 5 memilih kursi, dan turun sebelum pintu menutup. Tersedia di web dan PC dengan tiga nyawa, perkiraan usia 10+.\nSorotan: rebut kursi; tiga rute; kontrol keyboard\n::\n\n::game krl-war\nParodi 3D: dari rumah di Bogor lewat Manggarai dan Sudirman ke kantor di SCBD. Mode Adventure menabung dari minggu ke minggu, Race cukup sekali jalan. Terlambat absen setelah pukul 08.00 memotong Rp 50.000. Pembuatnya, @hdnotion, menegaskan tidak terafiliasi dengan operator transportasi. Perkiraan usia 10+, dan grafis bisa diatur.\nSorotan: mode cerita dan balapan; target tabungan; pilihan grafis\n::\n\nPerbedaan keduanya: War KRL berfokus pada satu perjalanan dan kursi di dalam gerbong, sedangkan KRL War mencakup perjalanan sampai kantor serta urusan uang. Kalau kamu mencari tujuan jangka panjang, mode Adventure di KRL War menyediakannya.\n\n## Di dapur kereta\n\n::game chef-kereta-indonesia\nKamu memasak hidangan Nusantara, menaruhnya di troli, lalu mengantar ke gerbong sebelum kesabaran penumpang habis. Ada 20 level: Rute 1 untuk level 1 sampai 10, lalu rute Jakarta ke Bandung untuk sisanya. Koin meningkatkan dapur. Gratis di HP dan desktop dengan muatan awal sekitar 39 MB, perkiraan 10+.\nSorotan: masak dan antar; dua rute; tingkatkan dapur\n::\n\nDi sini kereta lebih jadi latar daripada objek yang dikendalikan. Pilih ini kalau kamu suka game masak, tetapi ingin ada jarak antara dapur dan pelanggan.\n\n::tabel\n\n## Apa yang harus diperhatikan di tiap game\n\nPerhatian utama pemain berbeda-beda. Di KRL Simulator, mata ada pada panel, sinyal, dan jarak. Di War KRL, pada celah di antara penumpang serta keseimbangan. Di KRL War, pada jam absen, uang, dan Burnout Meter, karena mengejar target tabungan berarti beberapa minggu perjalanan. Di Chef Kereta, pada pesanan dan kesabaran penumpang di gerbong.\n\n## Platform dan cara membuka\n\nWar KRL tercatat untuk web dan PC, dengan kontrol keyboard yang disebut jelas. KRL Simulator dan KRL War tercatat untuk web. Chef Kereta disebut gratis di browser HP dan desktop. Kalau kamu hanya punya ponsel, cek dulu kontrol tiap game karena tidak semua tombol keyboard punya padanan yang disebutkan.\n\n## Bahasa dan suasana\n\nSemua judul berlatar Indonesia dan memakai istilah yang akrab bagi pengguna komuter. War KRL memakai gaya bahasa santai khas Jakarta, KRL War bernada parodi, KRL Simulator lebih prosedural, dan Chef Kereta mengangkat menu seperti nasi goreng, bakso, dan sate ayam.\n\nJudul lain ada di [Game Simulasi](/category/game-simulasi/) dan [Game Memasak](/category/game-memasak/).",
+ "table_of_contents": [
+  {
+   "id": "sekilas-perbedaan-peran",
+   "text": "Sekilas perbedaan peran",
+   "level": 2
+  },
+  {
+   "id": "di-kursi-masinis",
+   "text": "Di kursi masinis",
+   "level": 2
+  },
+  {
+   "id": "di-tengah-penumpang",
+   "text": "Di tengah penumpang",
+   "level": 2
+  },
+  {
+   "id": "di-dapur-kereta",
+   "text": "Di dapur kereta",
+   "level": 2
+  },
+  {
+   "id": "apa-yang-harus-diperhatikan-di-tiap-game",
+   "text": "Apa yang harus diperhatikan di tiap game",
+   "level": 2
+  },
+  {
+   "id": "platform-dan-cara-membuka",
+   "text": "Platform dan cara membuka",
+   "level": 2
+  },
+  {
+   "id": "bahasa-dan-suasana",
+   "text": "Bahasa dan suasana",
+   "level": 2
+  }
+ ],
+ "game_ids": [
+  "krl-simulator-indonesia",
+  "war-krl",
+  "krl-war",
+  "chef-kereta-indonesia"
+ ],
+ "related_articles": [],
+ "related_games": [],
+ "tags": [
+  "kereta",
+  "krl",
+  "perbandingan",
+  "simulasi"
+ ],
+ "faq": [
+  {
+   "question": "Apakah perbandingan ini hasil uji main?",
+   "answer": "Bukan. Isinya dari halaman resmi dan data situs, sehingga tidak memuat penilaian rasa bermain atau kinerja di perangkat tertentu."
+  },
+  {
+   "question": "Apa beda War KRL dan KRL War?",
+   "answer": "War KRL berfokus merebut kursi di gerbong, sedangkan KRL War membawamu dari Bogor ke kantor di SCBD dengan urusan tabungan."
+  },
+  {
+   "question": "Apakah KRL War resmi dari operator kereta?",
+   "answer": "Tidak. Pembuatnya menyebutnya parodi dan tidak terafiliasi dengan KAI, KAI Commuter, MRT Jakarta, atau Transjakarta."
+  },
+  {
+   "question": "Berapa level Chef Kereta Indonesia?",
+   "answer": "Ada 20 level yang terbagi dua rute, dengan rute kedua dari Jakarta ke Bandung setelah rute pertama selesai."
+  }
+ ],
+ "sources": [
+  {
+   "title": "Halaman resmi KRL Simulator Indonesia",
+   "url": "https://krl-simulator-indonesia.vercel.app/",
+   "type": "official",
+   "verified_at": "2026-12-31"
+  },
+  {
+   "title": "Halaman resmi War KRL",
+   "url": "https://krl.gamejenaka.workers.dev/",
+   "type": "official",
+   "verified_at": "2027-01-01"
+  },
+  {
+   "title": "Halaman resmi KRL War",
+   "url": "https://krlwar.pages.dev/",
+   "type": "official",
+   "verified_at": "2026-12-31"
+  },
+  {
+   "title": "Unggahan Threads tentang KRL War",
+   "url": "https://www.threads.com/@hdnotion/post/DhhYnMItv9u",
+   "type": "threads",
+   "verified_at": null,
+   "collected_at": "2027-01-01"
+  },
+  {
+   "title": "Halaman resmi Chef Kereta Indonesia",
+   "url": "https://chefkereta.ygtechdev.my.id/",
+   "type": "official",
+   "verified_at": "2026-12-23"
+  }
+ ],
+ "author": "redaksi",
+ "reading_time": 3,
+ "word_count": 689,
+ "canonical_url": "",
+ "replaces": "",
+ "missing_info": [],
+ "fakta_tambahan": "",
+ "status": "Published",
+ "featured": false,
+ "trending": false,
+ "views": null,
+ "published_at": "2027-01-01T13:30:24.137Z",
+ "updated_at": "2027-01-01T13:30:37.037Z",
+ "created_at": "2027-01-01T10:31:52.982Z"
+}

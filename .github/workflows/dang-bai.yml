@@ -22,7 +22,7 @@ concurrency:
 jobs:
   dang-bai:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 45
     strategy:
       fail-fast: false # một trang lỗi thì trang kia vẫn đăng
       matrix:
@@ -52,7 +52,7 @@ jobs:
       - name: Tinh phien ban
         id: ban
         run: |
-          echo "key=da-dang-$SITE-$GITHUB_SHA-$(git -C nguon rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+          echo "key=da-dang-$SITE-$GITHUB_SHA-$(git -C nguon rev-parse HEAD)-$([ "$SITE" = id ] && node blog/jadwal.mjs)" >> "$GITHUB_OUTPUT"
           mkdir -p .da-dang && date > .da-dang/luc
       - name: Da dang ban nay chua
         id: cu

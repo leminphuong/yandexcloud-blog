@@ -1,0 +1,146 @@
+{
+ "id": "news-baru-edukasi",
+ "title": "Game Edukasi Baru di Katalog, Ditambahkan 1 Januari 2027",
+ "slug": "game-edukasi-baru-masuk-katalog-situs",
+ "language": "id",
+ "category": "news",
+ "article_type": "news",
+ "seo_title": "Game Edukasi Baru di Situs: Bahasa, Hitung, dan Jaringan",
+ "seo_description": "Game edukasi baru yang ditambahkan ke situs pada 1 Januari 2027: latihan suku kata, berhitung, bisnis, jaringan komputer, dan cerita tentang kabut asap.",
+ "focus_keyword": "game edukasi baru",
+ "secondary_keywords": [
+  "game belajar anak",
+  "game matematika",
+  "game bahasa",
+  "game belajar jaringan",
+  "game edukasi browser"
+ ],
+ "excerpt": "Sejumlah game belajar masuk katalog pada 1 Januari 2027, dari mengenal suku kata sampai merangkai jaringan komputer. Ini ringkasan dan syaratnya.",
+ "featured_image": "",
+ "featured_image_alt": "Kolase sampul Suku Kata Adventure, Wira Bahasa: Misi Kontra, MathCraft, Math Quest (Petualangan Belajar Matematika)",
+ "content": "Sejumlah game edukasi baru ditambahkan ke situs ini pada 1 Januari 2027. Tanggal itu adalah saat judulnya masuk katalog, bukan tanggal rilis game. Berikut ringkasannya, dibagi menurut yang dilatih.\n\n## Bahasa dan membaca\n\n::game suku-kata-adventure\nAnak mengikuti jalur bintang dan menyusun suku kata menjadi kata. Materinya bahasa Melayu. Demo gratis, versi lengkap berbayar, sebaiknya didampingi orang tua.\nSorotan: misi singkat; hadiah sebagai penyemangat\n::\n\n::game wira-bahasa-misi-kontra\nAksi piksel menembak sambil menjawab soal Bahasa Melayu. Perlu daftar akun, tetapi cuplikan demonya bisa ditonton dulu. Usia perkiraan 7+.\nSorotan: belajar sambil beraksi; ada demo\n::\n\n## Hitung dan usaha\n\n::game mathcraft\nLatihan berhitung cepat dengan jenis operasi dan tingkat kesulitan yang bisa dipilih. Coba tingkat termudah dulu untuk mengukur tempo anak. Game ini juga tercatat dibagikan di Threads sekitar 25 Desember 2026.\nSorotan: pilih operasi; atur kesulitan\n::\n\n::game math-quest-petualangan-belajar-matematika\nUntuk murid SD kelas 1 hingga 6 yang ingin berlatih berhitung lewat permainan. Isi tiap tingkat sebaiknya dilihat langsung di gamenya.\nSorotan: sasaran anak SD; usia perkiraan 7+\n::\n\n::game belajar-bisnis-demo\nDemo berisi tiga skenario pertama, dari mencari kerja sampai usaha rintisan. Menamatkan ketiganya membuka mode bebas. Titik awalnya skenario bernama Pejuang Rupiah.\nSorotan: target per skenario; usia perkiraan 10+\n::\n\n## Sains, lingkungan, dan teknologi\n\n::game net-forge\nRangkai router, server, dan firewall di kanvas lalu uji apakah berfungsi. Ada misi Level 1 sampai 6, lab bebas, dan mode ujian.\nSorotan: anggaran perangkat; pemandu Iga\n::\n\n::game penjaga-kecil-borneo\nCerita interaktif gratis tentang kabut asap, lewat tokoh Bimo yang tinggal tiga hari di dekat Sungai Mahakam. Durasinya sekitar 20 sampai 30 menit.\nSorotan: menenangkan; enak dibahas bersama anak\n::\n\n## Judul lain untuk anak\n[Kampung Atuk](/game/kampung-atuk/) mengajak anak memungut buah dan menyiram bunga tanpa musuh, dengan bahasa Melayu atau Inggris serta mode ramah buta warna. [PAN the Panda Adventure](/game/pan-the-panda-adventure/) bermuatan kata dan kuis, dan memerlukan akun Google sehingga perlu pendampingan.\n\nSemua bisa ditemukan di [Game Edukasi](/category/game-edukasi/) atau lewat [halaman main langsung](/category/main-langsung/) untuk yang tersedia di sana.",
+ "table_of_contents": [
+  {
+   "id": "bahasa-dan-membaca",
+   "text": "Bahasa dan membaca",
+   "level": 2
+  },
+  {
+   "id": "hitung-dan-usaha",
+   "text": "Hitung dan usaha",
+   "level": 2
+  },
+  {
+   "id": "sains-lingkungan-dan-teknologi",
+   "text": "Sains, lingkungan, dan teknologi",
+   "level": 2
+  },
+  {
+   "id": "judul-lain-untuk-anak",
+   "text": "Judul lain untuk anak",
+   "level": 2
+  }
+ ],
+ "game_ids": [
+  "suku-kata-adventure",
+  "wira-bahasa-misi-kontra",
+  "mathcraft",
+  "math-quest-petualangan-belajar-matematika",
+  "belajar-bisnis-demo",
+  "net-forge",
+  "penjaga-kecil-borneo"
+ ],
+ "related_articles": [],
+ "related_games": [],
+ "tags": [
+  "edukasi",
+  "berita",
+  "anak"
+ ],
+ "faq": [
+  {
+   "question": "Apakah game ini rilis pada 1 Januari 2027?",
+   "answer": "Belum tentu. Tanggal itu hanya menunjukkan kapan judulnya ditambahkan ke katalog situs ini."
+  },
+  {
+   "question": "Mana yang memerlukan akun?",
+   "answer": "Wira Bahasa meminta pendaftaran akun, sedangkan PAN the Panda Adventure meminta masuk dengan akun Google."
+  },
+  {
+   "question": "Adakah yang berbayar?",
+   "answer": "Suku Kata Adventure menyediakan demo gratis dengan versi lengkap berbayar. Belajar Bisnis juga berupa demo dengan sebagian skenario saja."
+  }
+ ],
+ "sources": [
+  {
+   "title": "Halaman resmi Suku Kata Adventure",
+   "url": "https://stzlkhaa.github.io/suku-kata-adventure/",
+   "type": "official",
+   "verified_at": "2027-01-01"
+  },
+  {
+   "title": "Halaman resmi Wira Bahasa: Misi Kontra",
+   "url": "https://cikguhisyam91.github.io/wirabahasa/",
+   "type": "official",
+   "verified_at": "2027-01-01"
+  },
+  {
+   "title": "Halaman resmi MathCraft",
+   "url": "https://harlins.github.io/Mathcraft/",
+   "type": "official",
+   "verified_at": "2027-01-01"
+  },
+  {
+   "title": "Unggahan Threads tentang MathCraft",
+   "url": "https://www.threads.com/@harlins/post/DhXHHRhFlt9",
+   "type": "threads",
+   "verified_at": null,
+   "collected_at": "2027-01-01"
+  },
+  {
+   "title": "Halaman resmi Math Quest (Petualangan Belajar Matematika)",
+   "url": "https://mathquest.mabaryuk.id/",
+   "type": "official",
+   "verified_at": "2027-01-01"
+  },
+  {
+   "title": "Halaman resmi Belajar Bisnis (Demo)",
+   "url": "https://demo-bebisnis.netlify.app/",
+   "type": "official",
+   "verified_at": "2027-01-01"
+  },
+  {
+   "title": "Halaman resmi NET FORGE",
+   "url": "https://igoon.github.io/NetForge",
+   "type": "official",
+   "verified_at": "2027-01-01"
+  },
+  {
+   "title": "Unggahan Threads tentang NET FORGE",
+   "url": "https://www.threads.com/@nisaarani_/post/Dg_L1O9E_0b",
+   "type": "threads",
+   "verified_at": null,
+   "collected_at": "2027-01-01"
+  },
+  {
+   "title": "Halaman resmi Penjaga Kecil Borneo",
+   "url": "https://borneo.titoharis.com/",
+   "type": "official",
+   "verified_at": "2027-01-01"
+  }
+ ],
+ "author": "redaksi",
+ "reading_time": 2,
+ "word_count": 353,
+ "canonical_url": "",
+ "replaces": "",
+ "missing_info": [],
+ "fakta_tambahan": "",
+ "status": "Published",
+ "featured": false,
+ "trending": false,
+ "views": null,
+ "published_at": "2027-01-01T13:25:28.137Z",
+ "updated_at": "2027-01-01T13:30:38.666Z",
+ "created_at": "2027-01-01T10:31:53.064Z"
+}

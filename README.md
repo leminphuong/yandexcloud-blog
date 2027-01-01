@@ -117,3 +117,59 @@ Khách viết bình luận không cần đăng nhập, tên được chọn ng�
 3. GitHub > **Settings** > **Secrets and variables** > **Actions** > **Variables**: tạo `KOMENTAR_URL` với link đó, rồi chạy lại workflow.
 
 Chưa có `KOMENTAR_URL` thì trang ẩn phần bình luận. Bình luận nằm trong bucket riêng `crazygames-id-komentar`, mỗi game một file; muốn xóa bình luận thì sửa file của game đó.
+
+## Blog (`/blog/`, trang Indonesia)
+
+Blog đang bật. Đổi `publik` trong `blog/settings.json` thành `false` là tắt: website không còn trang `/blog/` nào, dữ liệu vẫn giữ.
+
+### Dùng hằng ngày
+
+```
+npm run blog          # trang quản trị: http://127.0.0.1:4790 (chỉ mở được trên máy này)
+npm run blog:cek      # kiểm tra chất lượng toàn bộ bài
+npm run blog:ekspor   # xuất 7 file JSON vào blog/ekspor/
+npm test              # kiểm thử tự động
+```
+
+Trong trang quản trị: viết, sửa (Markdown hoặc trực quan), xem trước, đăng, hẹn giờ, sửa hàng loạt, nhập/xuất, quản lý chuyên mục, nhãn, tác giả, nguồn. Nút Đăng luôn chạy kiểm tra trước; bài có lỗi bị chặn và chuyển sang "Needs Review". Thay đổi chỉ lên website sau khi commit và push.
+
+Xem thử cả website kèm bản nháp (mọi trang Blog đều `noindex`): `BLOG_PRATINJAU=1 node build.mjs id` (PowerShell: `$env:BLOG_PRATINJAU='1'; node build.mjs id`). Đừng tải bản này lên.
+
+### Đăng bài
+
+Chọn bài trong trang quản trị rồi bấm Đăng (chỉ bài qua kiểm tra mới được đăng), sau đó commit và push. Muốn hẹn giờ dần thì dùng `node blog/lich.mjs --so 10 --mulai <ngày> --pasang`.
+Workflow hằng giờ tự nhận ra bài hẹn giờ vừa tới hạn và dựng lại trang.
+
+### Dữ liệu
+
+| Chỗ | Nội dung |
+| --- | --- |
+| `blog/posts/<id>.json` | Mỗi bài một file. `content` là Markdown; HTML, mục lục, số từ và thời gian đọc tự tính |
+| `blog/data/topics.json` | Chủ đề; `missing` ghi rõ thông tin còn thiếu |
+| `blog/data/categories.json`, `authors.json` | Chuyên mục, tác giả |
+| `blog/data/calendar.json` | Lịch đăng |
+| `blog/data/threads.json` | Link, số likes của bài Threads và ngày thu thập |
+| `blog/data/proposals.json`, `task-log.json` | Đề xuất và nhật ký của việc định kỳ |
+| `blog/settings.json` | Bật/tắt Blog, từng việc định kỳ, mặc định của AI |
+| `blog/HUONG-DAN-VIET.md`, `blog/aturan.mjs` | Quy tắc viết, cũng là hướng dẫn cho AI |
+
+Website là trang tĩnh nên không có máy chủ cơ sở dữ liệu: kho là các file JSON trên. Thêm trường mới thì sửa `KOSONG` trong `blog/kho.mjs`, bài cũ tự được điền khi đọc. Trang tĩnh cũng không đếm lượt xem, nên `views` để trống.
+
+Cú pháp riêng trong bài: `::game slug` … `Sorotan: a; b` … `::`, `::tabel`, `::video <mã YouTube> | tên`, `::html` … `::`.
+
+### Tạo bài bằng AI
+
+```
+ant auth login   # or set ANTHROPIC_API_KEY, ant CLI: https://platform.claude.com/docs/en/cli-sdks-libraries/cli/quickstart
+node blog/ai.mjs viet --so 5 --loai best      # viết 5 chủ đề chưa có bài
+node blog/ai.mjs tiep                         # chạy tiếp đợt bị dừng, thử lại bài lỗi
+```
+
+- Mặc định dùng `claude-opus-5-6`, đổi được trong trang quản trị. Mô hình này yêu cầu tổ chức cho lưu dữ liệu 30 ngày. Khi bộ lọc an toàn từ chối, API tự chuyển sang mô hình dự phòng (trừ Haiku và chế độ batch).
+- `--batch` rẻ bằng nửa nhưng có thể chờ tới 24 giờ. Mỗi đợt dừng khi chạm `batas_biaya_usd`; các bài đang viết dở lúc đó vẫn tính tiền.
+- Bài đã có không bị tạo lại trừ khi chọn "Tạo lại". Chủ đề thiếu dữ liệu không được viết.
+- Khóa chỉ nằm trong biến môi trường; không bao giờ ghi vào file hay gửi ra trình duyệt.
+
+### Việc định kỳ
+
+Workflow `blog-dinh-ky.yml` chỉ chạy khi bấm tay trong tab Actions; muốn tự chạy thì thêm `schedule`. Nó chỉ ghi đề xuất, không tự đăng bài. Chạy tay: `node blog/otomatis.mjs harian`. Viết bài tự động (`tulis_dengan_ai`) mặc định tắt; muốn bật cần secret `ANTHROPIC_API_KEY` trên GitHub. Nguồn RSS theo dõi khai báo trong mục Tự động.

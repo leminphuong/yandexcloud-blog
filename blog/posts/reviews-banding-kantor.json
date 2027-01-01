@@ -1,0 +1,141 @@
+{
+ "id": "reviews-banding-kantor",
+ "title": "Perbandingan Game Kehidupan Kantor: Empat Sudut yang Berbeda",
+ "slug": "membandingkan-empat-game-dunia-kerja",
+ "language": "id",
+ "category": "reviews",
+ "article_type": "overview",
+ "seo_title": "Perbandingan Game Kehidupan Kantor: Karier sampai Horor",
+ "seo_description": "Perbandingan game kehidupan kantor dari halaman resmi: simulasi karyawan, merintis UMKM, pesta akhir tahun, dan misteri lembur. Lihat latar, tujuan, usia.",
+ "focus_keyword": "perbandingan game kehidupan kantor",
+ "secondary_keywords": [
+  "game simulasi karyawan",
+  "game bisnis UMKM",
+  "game horor kantor",
+  "game pesta kantor"
+ ],
+ "excerpt": "Empat game berbeda arah yang sama-sama berbau pekerjaan. Dibandingkan menurut latar, tujuan, cara main, platform, dan perkiraan usia, tanpa penilaian angka.",
+ "featured_image": "",
+ "featured_image_alt": "Kolase sampul Ngantor Terus, Perintis!, Tuang Bir ke Bos, Meja Nomor 13",
+ "content": "Perbandingan game kehidupan kantor ini disusun dari halaman resmi dan data kami, bukan dari hasil bermain. Kami tidak memberi nilai atau peringkat. Yang dibandingkan adalah hal yang bisa dibaca sebelum membuka game: latar, tujuan, cara main, perangkat, dan perkiraan usia.\n\nEmpat judul yang dipilih sama-sama berangkat dari dunia kerja, tetapi arahnya jauh berbeda. Satu meniru rutinitas karyawan, satu membangun usaha sendiri, satu mengubah pesta kantor menjadi tantangan kilat, dan satu lagi menjadikan lembur sebagai cerita seram.\n\n## Gambaran singkat tiap game\n\n::game ngantor-terus\nLatar: kantor di kota besar dengan rekan dari 13 daerah berlogat masing-masing. Tujuan: naik jabatan sambil menjaga stamina, stres, dompet, dan nama baik. Cara: ambil barang dari rak sebelum kesabaran tamu habis, isi ulang stok, boleh menolak permintaan. Masih beta, buatan GleamGleam, di itch.io.\nSorotan: Karyawan baru; Jaga empat kondisi; Humor kantor\n::\n\n::game perintis\nLatar: Kota Perintis. Tujuan: membawa usaha kecil naik kelas hingga menjadi perusahaan terbuka, mulai dengan kas Rp50 juta di Perumahan Melati. Cara: merekrut, menghitung biaya dan pajak, membuka cabang. Usaha tetap menghasilkan saat game ditutup, sampai 10 jam.\nSorotan: Bisnis dan kota; Kawasan terkunci; Hasil saat offline\n::\n\n::game tuang-bir-ke-bos\nLatar: pesta akhir tahun kantor Jepang. Tujuan: mengumpulkan skor dalam 60 detik. Cara: cari gelas kosong, isi separuh, dahulukan atasan, jangan tumpahkan. Bahasa Jepang dan Inggris, bertema alkohol, usia disarankan 13 tahun ke atas.\nSorotan: Ronde 60 detik; Hierarki kantor; Bahaya tumpahan\n::\n\n::game meja-nomor-13\nLatar: lantai 9 Wijaya Tower, saat listrik padam pukul 21.13. Tujuan: menyelidiki misteri meja kosong dan bertahan sampai akhir cerita. Cara: jelajahi kantor, kumpulkan barang, ambil keputusan. Lima episode sudah lengkap, di HP atau laptop dengan mode ringan.\nSorotan: Horor kantor; Lima episode; Keputusan memengaruhi akhir\n::\n\n::tabel\n\n## Beda tujuan, beda rasa\n\nNgantor Terus meniru ritme sehari-hari: absen, melayani, pulang, tidur, lalu ulangi. Tantangannya mengatur tenaga dan stok, sambil bertahan menghadapi permintaan lucu, misalnya laporan enam rangkap. Perintis! melompat ke kursi pemilik usaha. Yang dihitung bukan stamina, melainkan arus uang, gaji, dan reputasi.\n\nTuang Bir ke Bos jauh lebih pendek dan spontan. Ia tidak membangun karier, hanya satu momen sosial yang diperbesar. Meja Nomor 13 justru paling bercerita: kantor menjadi tempat misteri, dan pekerjaan hanya pintu masuknya.\n\n## Perangkat, bahasa, dan cara membuka\n\nNgantor Terus dibuka di browser lewat itch.io, sedangkan gamenya tidak dimainkan di halaman ini. Ngantor Terus menyarankan WiFi untuk unduhan awal dan memutar HP ke samping. Perintis! dibuka di situs Naracode. Tuang Bir ke Bos berbahasa Jepang atau Inggris, sehingga pemain yang tidak nyaman dengan keduanya perlu melihat dulu. Meja Nomor 13 bisa dimainkan di HP atau laptop.\n\nKelancaran di tiap perangkat belum kami uji, jadi jangan anggap data platform sebagai jaminan.\n\n## Usia dan kenyamanan\n\nPerkiraan usia Ngantor Terus dan Perintis! 10 tahun ke atas, sementara Tuang Bir ke Bos dan Meja Nomor 13 13 tahun ke atas. Yang satu bertema minuman beralkohol sebagai lelucon budaya kantor, yang lain bergenre horor. Sebelum memberikannya kepada anak, baca dulu temanya.\n\n## Detail lain yang membedakan\n\nNgantor Terus punya tombol untuk menolak permintaan dan tombol mempercepat waktu saat meja sepi. Unduhan awalnya sekitar 65 MB, dan halaman resminya menyebut proyek ini dibuat dengan bantuan AI dan mesin Godot.\n\nDi Perintis!, jam sibuk dan cuaca memengaruhi jenis usaha tertentu, dan pemilihan walikota juga bisa mengubah keadaan kota. Kemang Baru, misalnya, baru terbuka pada level 10 dengan dua usaha aktif.\n\nDi Tuang Bir ke Bos, makin tinggi pangkat orang yang dilayani, makin besar poinnya. Yang terkena tumpahan bisa marah, bahkan menyerang balik.\n\nDi Meja Nomor 13, Raka mendapati para senior selalu menghindari meja kosong di belakang kursinya, dan terdengar ketikan dari Ruang Arsip yang terkunci rantai. Kelima episodenya bisa ditamatkan tanpa menunggu lanjutan.\n\nUntuk lebih banyak, lihat [Game Simulasi](/category/game-simulasi/), [Game Kasual](/category/game-kasual/), atau [Game Horor](/category/game-horor/).",
+ "table_of_contents": [
+  {
+   "id": "gambaran-singkat-tiap-game",
+   "text": "Gambaran singkat tiap game",
+   "level": 2
+  },
+  {
+   "id": "beda-tujuan-beda-rasa",
+   "text": "Beda tujuan, beda rasa",
+   "level": 2
+  },
+  {
+   "id": "perangkat-bahasa-dan-cara-membuka",
+   "text": "Perangkat, bahasa, dan cara membuka",
+   "level": 2
+  },
+  {
+   "id": "usia-dan-kenyamanan",
+   "text": "Usia dan kenyamanan",
+   "level": 2
+  },
+  {
+   "id": "detail-lain-yang-membedakan",
+   "text": "Detail lain yang membedakan",
+   "level": 2
+  }
+ ],
+ "game_ids": [
+  "ngantor-terus",
+  "perintis",
+  "tuang-bir-ke-bos",
+  "meja-nomor-13"
+ ],
+ "related_articles": [],
+ "related_games": [],
+ "tags": [
+  "kantor",
+  "simulasi",
+  "perbandingan",
+  "karier"
+ ],
+ "faq": [
+  {
+   "question": "Apakah ini hasil uji coba tim?",
+   "answer": "Bukan. Perbandingan ini memakai halaman resmi dan data kami, sehingga tidak ada penilaian tentang kualitas atau kelancaran."
+  },
+  {
+   "question": "Game mana yang paling singkat per sesi?",
+   "answer": "Tuang Bir ke Bos punya ronde 60 detik. Keterangan tiga judul lain tidak menyebut lama satu sesi."
+  },
+  {
+   "question": "Apakah Meja Nomor 13 bisa jalan di perangkat pas-pasan?",
+   "answer": "Ada pilihan mode ringan, dan gamenya bisa dimainkan di HP atau laptop. Kelancarannya belum kami uji."
+  },
+  {
+   "question": "Apakah progres tersimpan saat game ditutup?",
+   "answer": "Perintis! menyebut usaha tetap menghasilkan sampai 10 jam saat game ditutup. Untuk judul lain, periksa keterangan di halaman resmi."
+  }
+ ],
+ "sources": [
+  {
+   "title": "Halaman resmi Ngantor Terus",
+   "url": "https://gleamgleam.itch.io/ngantor-terus",
+   "type": "official",
+   "verified_at": "2026-12-24"
+  },
+  {
+   "title": "Unggahan Threads tentang Ngantor Terus",
+   "url": "https://www.threads.com/@dimasbaguswk/post/DhVVPm-mCuL",
+   "type": "threads",
+   "verified_at": null,
+   "collected_at": "2027-01-01"
+  },
+  {
+   "title": "Halaman resmi Perintis!",
+   "url": "https://perintis.naracode.com/play",
+   "type": "official",
+   "verified_at": "2026-12-01"
+  },
+  {
+   "title": "Unggahan Threads tentang Perintis!",
+   "url": "https://www.threads.com/@naracode.id/post/DgUV3xmo_7g",
+   "type": "threads",
+   "verified_at": null,
+   "collected_at": "2027-01-01"
+  },
+  {
+   "title": "Halaman resmi Tuang Bir ke Bos",
+   "url": "https://tsuyatt.com/games/bureikou/",
+   "type": "official",
+   "verified_at": "2027-01-01"
+  },
+  {
+   "title": "Unggahan Threads tentang Tuang Bir ke Bos",
+   "url": "https://www.threads.com/@rinchengg/post/DhJ0nNLmCF1",
+   "type": "threads",
+   "verified_at": null,
+   "collected_at": "2027-01-01"
+  },
+  {
+   "title": "Halaman resmi Meja Nomor 13",
+   "url": "https://mejanomor13.web.app/",
+   "type": "official",
+   "verified_at": "2027-01-01"
+  }
+ ],
+ "author": "redaksi",
+ "reading_time": 3,
+ "word_count": 695,
+ "canonical_url": "",
+ "replaces": "",
+ "missing_info": [],
+ "fakta_tambahan": "",
+ "status": "Published",
+ "featured": false,
+ "trending": false,
+ "views": null,
+ "published_at": "2027-01-01T13:27:49.137Z",
+ "updated_at": "2027-01-01T13:30:37.370Z",
+ "created_at": "2027-01-01T10:31:53.000Z"
+}

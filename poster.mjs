@@ -12,6 +12,7 @@ export const ic = {
   PC: '<rect x="3.5" y="4.5" width="17" height="12" rx="1.5"/><path d="M9 20h6M12 16.500V20"/>',
   Web: '<circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.500c5 5 5 12 0 17c-5-5-5-12 0-17z"/>',
   Roblox: '<path d="M7 3.500L20.5 7 17 20.5 3.5 17zM10.5 10l3.5 1-1 3.5-3.5-1z"/>',
+  down: '<path d="M6.5 9.5l5.5 5.5 5.5-5.5"/>', sort: '<path d="M8 5v14M4.5 15.5L8 19l3.500-3.500M16 19V5M12.500 8.500L16 5l3.500 3.500"/>', check: '<path d="M5 12.500l4.500 4.500L19 7.500"/>', x: '<path d="M6.500 6.500l11 11M17.500 6.500l-11 11"/>',
   left: '<path d="M14.5 6l-6 6 6 6"/>', right: '<path d="M9.5 6l6 6-6 6"/>', out: '<path d="M7 17L17 7M9 7h8v8"/>',
   mix: '<path d="M4 7h3.500l9 10H20M4 17h3.500l2.5-2.800M14 9.800L16.5 7H20M17.5 4.500L20 7l-2.5 2.500M17.5 14.500L20 17l-2.5 2.5"/>',
   share: '<path d="M12 14V4M8.5 7L12 3.5 15.5 7M7 11H5.500v9h13v-9H17"/>',
@@ -28,7 +29,7 @@ const i = (n) => `<svg aria-hidden="true"><use href="#i-${n}"/></svg>`;
 const label = { Mobile: 'HP', PC: 'PC', Web: 'Web', Roblox: 'Roblox' };
 export const platforms = (g) => g.platforms ?? (/play\.google|apps\.apple/.test(g.play ?? '') ? ['Mobile'] : /roblox\.com/.test(g.play ?? '') ? ['Roblox'] : ['Web']);
 
-export default ({ e, L, t, cfg, conf, games, articles, gameUrl, catUrl, catCount, post, hue, S, hubs, hubLinks }) => {
+export default ({ e, L, t, cfg, conf, games, articles, gameUrl, catUrl, catCount, post, hue, S, hubs, hubLinks, blog }) => {
   const by = (g) => g.developer || g.category;
   const plats = (g) => `<span class="plats">${platforms(g).map((p) => `<i title="${label[p] ?? p}">${i(p)}</i>`).join('')}</span>`;
   const art = (g, eager, alt = '') => `<span class="cover" style="--h:${hue(g.slug)}"><b aria-hidden="true">${e(g.name)}</b>${g.k ? `<img src="${e(g.k)}" alt="${e(alt)}" ${eager ? '' : 'loading="lazy" '}decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">` : ''}</span>`;
@@ -73,7 +74,7 @@ ${sini.length > 20 ? `<section class="wrap">${head('play', 'Main langsung di sin
 ${inside.length ? `<section class="wrap" id="inside">${inside.map((g, n) => `<article class="in"${n ? ' hidden' : ''}><ul class="shots">${g.shotUrls.map((s, k) => `<li><img src="${s.u}" alt="${e(g.name)}, gambar ${k + 1}" loading="lazy" decoding="async"></li>`).join('')}</ul><div><p class="kick">${i('pad')}Di dalam game</p><h2>${e(g.name)}</h2><p>${e(by(g))} · ${e(g.category)}</p><div class="do">${play(g)}<a class="btn alt" href="${gameUrl(g)}">Detail</a>${heart(g)}</div><div class="pickers">${inside.map((x, k) => `<button data-in="${k}" aria-label="${e(x.name)}"${k === n ? ' aria-current="true"' : ''}><img src="${e(x.k)}" alt="" loading="lazy" decoding="async"></button>`).join('')}</div></div></article>`).join('')}</section>` : ''}
 ${makers.length ? `<section class="wrap">${head('user', 'Kenali pembuatnya', steps)}<ul class="shelf makers">${makers.map(([d, gs]) => `<li><a href="/?q=${encodeURIComponent(d)}" data-q="${e(d)}"><span class="fan">${gs.slice(0, 3).map((g) => `<img src="${e(g.k)}" alt="" loading="lazy" decoding="async">`).join('')}</span><strong>${e(d)}</strong><small>${gs.length} game</small></a></li>`).join('')}</ul></section>` : ''}
 <section class="wrap" id="game">${head('pad', `<span id="kt">${L.allGames}</span> <mark id="jml" aria-live="polite">${games.length}</mark>`, `<button class="link" data-acak>${i('mix')}Pilihkan untuk saya</button>`)}
-<div class="bar2"><div class="seg" role="group" aria-label="Platform"><button data-p="" aria-pressed="true">${L.all}</button><button data-p="main" aria-pressed="false">${i('play')}Main di sini</button>${['Mobile', 'PC', 'Web', 'Roblox'].map((p) => `<button data-p="${p}" aria-pressed="false">${i(p)}${label[p]}</button>`).join('')}<button data-p="simpan" aria-pressed="false">${i('heart')}Disimpan</button></div><div class="sel"><select id="genre" aria-label="${L.category}"><option value="">Semua genre</option>${genres.map(([c, n]) => `<option value="${e(c)}">${e(c)} (${n})</option>`).join('')}</select><select id="urut" aria-label="Urutkan"><option value="">Disarankan</option><option value="baru">Terbaru</option><option value="az">Nama A–Z</option></select></div></div>
+<div class="bar2"><div class="seg" role="group" aria-label="Platform"><button data-p="" aria-pressed="true">${L.all}</button><button data-p="main" aria-pressed="false">${i('play')}Main di sini</button>${['Mobile', 'PC', 'Web', 'Roblox'].map((p) => `<button data-p="${p}" aria-pressed="false">${i(p)}${label[p]}</button>`).join('')}<button data-p="simpan" aria-pressed="false">${i('heart')}Disimpan</button></div><div class="sel"><span class="pilih" data-judul="Pilih genre">${i('grid')}<select id="genre" aria-label="${L.category}"><option value="">Semua genre</option>${genres.map(([c, n]) => `<option value="${e(c)}">${e(c)} (${n})</option>`).join('')}</select>${i('down')}</span><span class="pilih" data-judul="Urutkan">${i('sort')}<select id="urut" aria-label="Urutkan"><option value="">Disarankan</option><option value="baru">Terbaru</option><option value="az">Nama A–Z</option></select>${i('down')}</span></div></div>
 <ul class="wall short" id="katalog"${ramai.length > AWAL ? ` data-sisa="/katalog.txt?${conf.ver}"` : ''}>${list(ramai.slice(0, AWAL))}</ul><button class="more" id="semua">${t(L.more, { n: games.length })}</button><p id="kosong" hidden></p><p class="az"><a href="/semua-game/">Daftar semua game A–Z</a></p></section>
 <section class="wrap">${head('read', L.latest, `<a href="${L.article}">${L.allArticles}</a>`)}<ul class="posts">${articles.slice(0, 4).map(post).join('')}</ul></section>${S ? `
 <section class="wrap prose"><h2>${S.introTitle}</h2>${S.intro.map((p) => `<p>${e(t(p, { n: games.length }))}</p>`).join('')}<ul class="links">${hubLinks(hubs)}</ul>${S.faq.map(([q, x]) => `<h3>${e(q)}</h3><p>${e(x)}</p>`).join('')}</section>` : ''}`;
@@ -109,9 +110,21 @@ ${komentar(g)}
   };
 
   const header = (cur) => `${sprite}<header><div class="wrap mast"><a class="brand" href="/"><img src="/icon.svg" width="38" height="38" alt=""><span>${e(cfg.name)}<small>${e(cfg.tagline)}</small></span></a>
-<nav class="top" aria-label="${L.nav}"><a href="/"${cur('/')}>${L.home}</a><a href="/#game"${cur('/#game')}>Katalog</a><a href="${L.article}"${cur(L.article)}>${L.articles}</a></nav>
+<nav class="top" aria-label="${L.nav}"><a href="/"${cur('/')}>${L.home}</a><a href="/#game"${cur('/#game')}>Katalog</a><a href="${L.article}"${cur(L.article)}>${L.articles}</a>${blog ? `<a href="/blog/"${cur('/blog/')}>Blog</a>` : ''}</nav>
 <form action="/" role="search">${svg('<circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/>')}<input type="search" name="q" placeholder="Cari game, pembuat, atau genre" aria-label="${L.search}" autocomplete="off" enterkeyhint="search"><kbd>/</kbd><ul id="saran" hidden></ul></form>
 <a class="circle fav" href="/?p=simpan#game" aria-label="Disimpan">${i('heart')}</a><a class="btn acak" href="/?acak=1" data-acak>${i('mix')}<span>Acak</span></a></div></header>`;
-  const tabs = (cur) => `<nav class="tabs" aria-label="${L.nav}">${[['/', 'home', L.home], ['/#game', 'grid', 'Katalog'], [L.article, 'read', L.articles], ['/?p=simpan#game', 'heart', 'Disimpan']].map(([h, n, x]) => `<a href="${h}"${cur(h)}>${i(n)}${x}</a>`).join('')}</nav>`;
-  return { home, sisa, game, stage, threads, komentar, header, tabs, tile, shots, platforms };
+  // Chân trang: thể loại và bộ sưu tập là liên kết thật cho người xem lẫn công cụ tìm kiếm; tên rút gọn vì đã có tiêu đề nhóm.
+  const footer = (tgl) => {
+    const grup = (judul, xs, kelas) => (xs.length ? `<div class="${kelas}"><h2>${judul}</h2><ul>${xs.join('')}</ul></div>` : '');
+    const genre = hubs.filter((x) => x.cat).sort((a, b) => b.games.length - a.games.length), topik = hubs.filter((x) => !x.cat);
+    const li = (h, x, n) => `<li><a href="${h}"><span>${e(x)}</span>${n ? `<small>${n}</small>` : ''}</a></li>`;
+    const pendek = (x) => x.h1.replace(/^Game (?=\S)/, '');
+    return `<footer class="kaki"><div class="wrap"><div class="kaki-isi"><div class="kaki-merek"><a class="brand" href="/"><img src="/icon.svg" width="44" height="44" alt=""><span>${e(cfg.name)}</span></a><p>${t(L.footer)}</p><a class="btn alt" href="/#game">${i('pad')}Lihat ${games.length} game</a></div>
+${grup('Genre game', genre.map((x) => li(x.url, pendek(x), x.games.length)), 'kaki-genre')}
+${grup('Koleksi', topik.map((x) => li(x.url, pendek(x))), 'kaki-topik')}
+${grup('Jelajahi', [li('/semua-game/', 'Game A–Z'), li(L.article, L.allArticles), ...(blog ? [li('/blog/', 'Blog')] : []), li(L.about, L.aboutNav), li('/sitemap.xml', L.sitemap)], 'kaki-info')}</div>
+<p class="copy">${t(L.copy, { date: tgl })}</p></div></footer>`;
+  };
+  const tabs = (cur) => `<nav class="tabs" aria-label="${L.nav}">${[['/', 'home', L.home], ['/#game', 'grid', 'Katalog'], [L.article, 'read', L.articles], ...(blog ? [['/blog/', 'chat', 'Blog']] : []), ['/?p=simpan#game', 'heart', 'Disimpan']].map(([h, n, x]) => `<a href="${h}"${cur(h)}>${i(n)}${x}</a>`).join('')}</nav>`;
+  return { home, sisa, game, stage, threads, komentar, header, footer, tabs, tile, shots, platforms };
 };

@@ -1,0 +1,51 @@
+name: Viec dinh ky cua Blog
+on: # chỉ chạy tay; muốn tự chạy thì thêm schedule
+  workflow_dispatch:
+    inputs:
+      viec:
+        description: 'harian, mingguan, bulanan hoặc tên một việc'
+        default: harian
+
+permissions:
+  contents: write # commit đề xuất và báo cáo trong blog/
+  actions: write # gọi workflow đăng bài khi dữ liệu bài đổi
+
+concurrency:
+  group: blog-dinh-ky
+  cancel-in-progress: false
+
+jobs:
+  chay:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/checkout@v7
+        with:
+          repository: leminphuong/lapakgim
+          path: nguon
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+      - run: npm ci
+      - name: Chay viec da bat trong blog/settings.json
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          VIEC: ${{ inputs.viec || 'harian' }}
+        run: |
+          [ -n "$ANTHROPIC_API_KEY" ] || unset ANTHROPIC_API_KEY
+          node blog/otomatis.mjs "$VIEC"
+      - name: Kiem tra bai da dang va commit
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          node blog/qc.mjs --ketat
+          git add blog
+          if git diff --cached --quiet; then echo 'Không có gì đổi.'; exit 0; fi
+          BAI=$(git diff --cached --name-only -- blog/posts | wc -l)
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Blog: cap nhat dinh ky'
+          git pull --rebase origin main
+          git push origin HEAD:main
+          if [ "$BAI" -gt 0 ]; then gh workflow run dang-bai.yml --ref main; fi

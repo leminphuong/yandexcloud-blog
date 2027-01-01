@@ -1,0 +1,123 @@
+{
+ "id": "guides-pemula-hutan",
+ "title": "Panduan Pemula: Cara Main Game Hutan dan Pendakian",
+ "slug": "cara-main-game-hutan-dan-pendakian",
+ "language": "id",
+ "category": "guides",
+ "article_type": "guide",
+ "seo_title": "Cara Main Game Hutan dan Pendakian untuk Pemula Baru",
+ "seo_description": "Panduan pemula game hutan dan pendakian: tujuan, persiapan bekal, kontrol, urutan langkah, offroad, dan hal yang perlu diperhatikan, dari lima game.",
+ "focus_keyword": "cara main game hutan dan pendakian",
+ "secondary_keywords": [
+  "game mendaki gunung",
+  "game pendakian 3D",
+  "game offroad hutan",
+  "simulator naik gunung",
+  "game rimba"
+ ],
+ "excerpt": "Cara mengatur bekal, tenaga, dan jalur di game pendakian dan rimba, lengkap dengan kontrol dan pilihan jalur pertama.",
+ "featured_image": "",
+ "featured_image_alt": "Kolase sampul UphillNaikGunung, Uphill: Simulator Naik Gunung, Puncak: Jelajah Nusantara, Denai Rimba",
+ "content": "Memahami cara main game hutan dan pendakian berarti tahu apa yang harus dijaga sepanjang jalan. Di simulator gunung ada stamina, air, dan suhu badan, sementara di offroad yang jadi urusan adalah lumpur dan sungai.\n\nPanduan ini membahas tujuan, kendali, urutan langkah, dan hal yang perlu diperhatikan pemula, dengan contoh dari game gunung, offroad, dan papan bertema rimba.\n\n## Memilih jalur pertama\n\nKalau gamenya memberi label kesulitan, mulai dari yang paling ringan. Di Puncak, Prau lewat Patak Banteng diberi tingkat Santai dengan perkiraan 20 sampai 30 menit. Di Uphill, Gunung Andong setinggi 1.726 mdpl disebut cocok untuk pertama kali dan butuh sekitar 8 menit. Di UphillNaikGunung, satu pendakian berlangsung sekitar 2 sampai 5 menit dan tersedia pilihan langkah Santai.\n\n## Contoh dari lima game\n\n::game uphillnaikgunung\nPendakian pixel art singkat, sekitar 2 sampai 5 menit, dengan gunung seperti Prau, Semeru, dan Rinjani. Tekan Mulai Mendaki tanpa akun, lalu pilih Santai, Normal, atau Ngebut. Jaga keseimbangan saat angin kencang, mampir ke Warung Pos, dan dirikan tenda sebelum hipotermia.\nSorotan: ronde singkat; tiga kecepatan; warung pos\n::\n\nAir yang diminum mengurangi berat ransel. Di Warung Pos, kamu bisa membeli mie rebus atau wedang jahe. Cuaca berubah, jalurnya bercabang, dan ada kejadian acak, jadi sisakan stamina.\n\n::game uphill\nPendakian 3D dengan gerbang, kemah semalam, dan puncak sebelum matahari terbit. Di HP, jempol kiri untuk berjalan dan kanan untuk menoleh. Di laptop, pakai WASD dan tahan klik untuk menoleh. Tombol Q membuat pendaki berjalan otomatis mengikuti jalur.\nSorotan: berkemah semalam; jalan otomatis; bisa rombongan\n::\n\nUrutan langkahnya:\n\n1. Pilih gunung, lalu kemas ransel. Air, makanan, jaket, dan senter paling sering terpakai.\n2. Selama berjalan, jawab tiap kebutuhan: air untuk haus, makanan untuk lapar, jaket untuk dingin, serta duduk sebentar ketika kehabisan napas.\n3. Untuk berinteraksi dengan orang, mata air, atau lokasi kemah, hampiri dulu, baru pakai tombol tangan atau tombol E.\n4. Malamnya, pasang tenda dan tidurlah. Bangun ketika masih gelap supaya sempat sampai di puncak untuk melihat matahari terbit dan berfoto.\n\nBentuk gunungnya dibuat dari data satelit dengan ukuran yang dikecilkan. Kamu bisa ditemani Bagas dan Nisa, atau mendaki dengan teman dalam rombongan sampai empat orang.\n\n::game puncak\nMendaki di jalur Indonesia, misalnya Lawu lewat Cetho menuju puncak. Pilih satu dari enam karakter, isi nama, siapkan bekal, berjalan dari pos ke pos, lalu turun dengan selamat. Tidak perlu daftar. Bisa bersama tim sampai lima orang dengan kode.\nSorotan: tanpa daftar; pos ke pos; turun juga penting\n::\n\nSelain Prau, ada Lawu lewat Cetho dengan tingkat Sedang, sekitar 45 sampai 60 menit. Rutenya melintasi hutan lumut, sabana Bulak Peperangan, dan warung Mbok Yem. Merbabu lewat Selo berlabel Menantang, dengan medan terbuka dan berangin setelah Batu Tulis.\n\n::game denai-rimba\nVersi kendaraan: 4x4 menembus lumpur dan sungai di hutan Malaysia. Gunakan winch saat kendaraan susah maju, dan ajak teman bila ingin konvoi. Permainannya gratis dan dijalankan langsung dari browser tanpa pemasangan.\nSorotan: winch; lumpur dan sungai; konvoi\n::\n\nUrutannya sederhana: siapkan kendaraan, lewati lumpur dan sungai dengan hati-hati, lalu pakai winch saat tersangkut. Nama denai sendiri berarti jejak atau lintasan di hutan.\n\n::game rimba-gila\nHutan dalam bentuk permainan papan 3D buatan Amirul Ikmal. Tekan Masuk hutan, latihan melawan bot dulu kalau baru pertama kali, lalu lempar dadu dan tembus rimba. Setelah paham, tantang pemain lain. Berbahasa Melayu.\nSorotan: dadu; latihan bot; bahasa Melayu\n::\n\nAda pengaturan bunyi di layar awal, berguna kalau kamu bermain di tempat umum. Saat dibuka, ada pantun soal lemparan dadu dan rimba yang ingin ditemani.\n\n## Kalau mau jalur dengan tugas\n\nRIMBA: Jejak Malaysia meminta semua tugas wajib selesai sebelum puncak bisa ditaklukkan. Berat awal ranselnya paling banyak 12 kg, dan jalurnya dibuka satu per satu mulai dari Bukit Broga. Ikuti penanda merah putih, dan berhenti atau berjalan di tanah datar untuk memulihkan stamina. Detailnya ada di [halamannya](/game/rimba-jejak-malaysia/).\n\nKendalinya di komputer memakai WASD untuk berjalan, mouse untuk melihat, Shift untuk lari kecil, dan M untuk membuka peta. Di HP, layarnya harus mendatar: seret sisi kiri untuk berjalan dan sisi kanan untuk melihat. Bahasanya Melayu, Inggris, Mandarin, atau Tamil, dan bermain tidak memerlukan akun.\n\n## Hal yang perlu diperhatikan pemula\n\n- Dirikan tenda dan api sebelum tubuh kedinginan, bukan sesudahnya.\n- Saat angin kencang di UphillNaikGunung, dahulukan keseimbangan daripada mengejar ketinggian.\n- Puncak bukan akhir di Puncak: kamu masih harus turun.\n- Game bukan panduan pendakian nyata. Untuk naik gunung sungguhan, ikuti aturan pengelola jalur.\n\nSetelah terbiasa, jelajahi judul sejenis di [Game Simulasi](/category/game-simulasi/) atau [Main langsung di browser](/category/main-langsung/).",
+ "table_of_contents": [
+  {
+   "id": "memilih-jalur-pertama",
+   "text": "Memilih jalur pertama",
+   "level": 2
+  },
+  {
+   "id": "contoh-dari-lima-game",
+   "text": "Contoh dari lima game",
+   "level": 2
+  },
+  {
+   "id": "kalau-mau-jalur-dengan-tugas",
+   "text": "Kalau mau jalur dengan tugas",
+   "level": 2
+  },
+  {
+   "id": "hal-yang-perlu-diperhatikan-pemula",
+   "text": "Hal yang perlu diperhatikan pemula",
+   "level": 2
+  }
+ ],
+ "game_ids": [
+  "uphillnaikgunung",
+  "uphill",
+  "puncak",
+  "denai-rimba",
+  "rimba-gila"
+ ],
+ "related_articles": [],
+ "related_games": [],
+ "tags": [
+  "pendakian",
+  "hutan",
+  "panduan",
+  "simulasi"
+ ],
+ "faq": [
+  {
+   "question": "Game pendakian mana yang bisa dicoba dalam beberapa menit?",
+   "answer": "UphillNaikGunung, dengan satu pendakian sekitar 2 sampai 5 menit dan akun yang tidak wajib."
+  },
+  {
+   "question": "Apakah ada yang bisa dimainkan bareng teman?",
+   "answer": "Puncak mendukung tim sampai lima orang, Uphill rombongan sampai empat, dan Denai Rimba bisa konvoi."
+  },
+  {
+   "question": "Gunung paling lama di Uphill yang mana?",
+   "answer": "Everest, sekitar 60 menit. Sebagian besar gunung lain selesai dalam 8 sampai 15 menit."
+  },
+  {
+   "question": "Apakah UphillNaikGunung harus diunduh?",
+   "answer": "Tidak. Game berjalan di browser, dan kalau mau bisa dipasang ke layar utama HP sebagai PWA."
+  }
+ ],
+ "sources": [
+  {
+   "title": "Halaman resmi UphillNaikGunung",
+   "url": "https://uphillnaikgunung.com/",
+   "type": "official",
+   "verified_at": "2026-12-31"
+  },
+  {
+   "title": "Halaman resmi Uphill: Simulator Naik Gunung",
+   "url": "https://uphill.id/",
+   "type": "official",
+   "verified_at": "2026-12-30"
+  },
+  {
+   "title": "Halaman resmi Puncak: Jelajah Nusantara",
+   "url": "https://puncak.dhimas.dev/",
+   "type": "official",
+   "verified_at": "2026-12-27"
+  },
+  {
+   "title": "Halaman resmi Denai Rimba",
+   "url": "https://cafe-grande-production.up.railway.app/denai-rimba/",
+   "type": "official",
+   "verified_at": "2026-12-25"
+  },
+  {
+   "title": "Halaman resmi Rimba Gila",
+   "url": "https://rimbagila.amirulikmal.com/",
+   "type": "official",
+   "verified_at": "2027-01-01"
+  }
+ ],
+ "author": "redaksi",
+ "reading_time": 4,
+ "word_count": 789,
+ "canonical_url": "",
+ "replaces": "",
+ "missing_info": [],
+ "fakta_tambahan": "",
+ "status": "Published",
+ "featured": false,
+ "trending": false,
+ "views": null,
+ "published_at": "2027-01-01T13:28:54.137Z",
+ "updated_at": "2027-01-01T13:30:36.462Z",
+ "created_at": "2027-01-01T10:31:52.944Z"
+}

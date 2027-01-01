@@ -5,9 +5,14 @@
   "scripts": {
     "build": "node build.mjs",
     "them": "node them.mjs",
-    "check": "node check.mjs"
+    "check": "node check.mjs",
+    "blog": "node blog/admin.mjs",
+    "blog:cek": "node blog/qc.mjs",
+    "blog:ekspor": "node blog/ekspor.mjs",
+    "test": "node --test blog/tes/*.test.mjs"
   },
   "dependencies": {
+    "@anthropic-ai/sdk": "^1.25.0",
     "@fontsource-variable/plus-jakarta-sans": "^6.0.0",
     "@fontsource/anton": "^5.3.1",
     "sharp": "^0.35.6"

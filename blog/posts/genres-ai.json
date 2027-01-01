@@ -1,0 +1,167 @@
+{
+ "id": "genres-ai",
+ "title": "Game Kecerdasan Buatan: Lawan, Lawan Bicara, dan Alat Bantu",
+ "slug": "ragam-game-kecerdasan-buatan",
+ "language": "id",
+ "category": "genres",
+ "article_type": "genre",
+ "seo_title": "Ragam Game Kecerdasan Buatan dan Cara Bijak Memilihnya",
+ "seo_description": "Apa peran AI dalam game? Dari lawan di papan dadu, tersangka yang bisa ditanyai, teman kerja sama, sampai gambar sampul. Lihat contohnya di sini.",
+ "focus_keyword": "game kecerdasan buatan",
+ "secondary_keywords": [
+  "game dengan AI",
+  "lawan komputer",
+  "game detektif AI",
+  "game buatan dengan bantuan AI"
+ ],
+ "excerpt": "Label AI dalam game punya arti yang berbeda-beda. Kenali perannya lewat contoh, supaya kamu tahu apa yang sebenarnya akan kamu hadapi.",
+ "featured_image": "",
+ "featured_image_alt": "Kolase sampul Case Zero, Panzos Dice, Takluk: Perang 13 Negeri, Catur Nusantara",
+ "content": "Istilah game kecerdasan buatan bisa menunjuk banyak hal. Kadang AI adalah lawanmu di papan catur atau arena tarung. Kadang ia berperan sebagai tokoh yang bisa diajak bicara dengan kalimat bebas. Kadang ia menjadi teman saat tidak ada pemain lain. Ada juga game yang hanya memakai AI dalam proses pembuatannya, sementara permainannya biasa saja.\n\nMengenali perbedaannya penting, sebab harapanmu akan berbeda. Orang yang ingin menginterogasi tersangka tidak akan puas dengan lawan komputer di ular tangga, begitu juga sebaliknya.\n\n## Empat peran yang sering muncul\n\nPertama, AI sebagai lawan. Komputer menggerakkan pihak seberang supaya kamu bisa bermain sendirian atau berlatih. Kedua, AI sebagai tokoh bercakap, yang menjawab pertanyaan yang kamu ketik. Ketiga, AI sebagai rekan, yang menggantikan pemain kedua di game kerja sama. Keempat, AI sebagai alat pembuat, misalnya untuk gambar sampul atau penulisan kode.\n\nAda juga game simulasi profesi yang membawa kata AI pada judulnya.\n\n## AI sebagai tokoh yang bisa ditanyai\n\nDi cabang ini kamu tidak memilih jawaban dari daftar, melainkan mengetik pertanyaan sendiri.\n\n::game case-zero\nDua puluh kasus fiktif berlatar Malaysia dengan tersangka yang diperankan AI. Kamu mengetik pertanyaan sendiri, melampirkan bukti saat ada pertentangan, lalu mengajukan satu tuduhan dalam sepuluh menit. Pelaku sudah ditetapkan sejak awal dan tidak bisa diubah AI, sehingga kasusnya tetap adil dipecahkan. Ingat, yang berbohong belum tentu pembunuhnya. Akun hanya berguna untuk menyimpan kasus yang selesai, XP, dan skor di beberapa perangkat.\nSorotan: pertanyaan bebas; pelaku ditetapkan sejak awal; waktu sepuluh menit\n::\n\n## AI sebagai lawan dan teman berlatih\n\nDi peran ini kamu bisa berlatih tanpa harus menunggu orang lain.\n\n::game panzos-dice\nPermainan papan dadu bergaya Monopoly dari TelponAI Studio: beli properti, pakai kartu aksi, tagih sewa di tujuh kota Indonesia. Bisa solo melawan AI atau bersama teman. Melawan AI bisa dipakai untuk memahami ritmenya sebelum mengajak teman. Bahasanya santai, memakai lo dan gue. Versi Androidnya masih dalam uji tertutup, jadi untuk sekarang mainkan di browser.\nSorotan: tujuh kota; kartu aksi; bisa lawan AI\n::\n\n::game takluk-perang-13-negeri\nStrategi 3D yang mempertemukan 13 negeri Malaysia. Kamu memilih negeri, membangun tentara, dan bertempur melawan AI atau teman. Ada mode cerita Hikayat Takluk bagian 1 sampai 3 yang gratis. Pertandingan melawan AI bisa jadi tempat mencoba susunan pasukan baru. Dibuat Infinite Play Studio, gamenya memakai tampilan 3D.\nSorotan: 13 negeri; mode cerita gratis; AI atau teman\n::\n\n::game catur-nusantara\nCatur dengan Majapahit berbidak emas dan Sriwijaya berbidak perunggu, di papan bermotif batik dengan gamelan. Pilih Lawan Komputer untuk latihan, Dua Pemain untuk satu layar, atau buat ruang dengan key. Aturan dasarnya catur, sehingga yang sudah hafal langkah bidak bisa langsung mulai. Untuk bermain jarak jauh, pilih Buat Ruangan lalu minta temanmu masuk lewat Gabung dengan Key.\nSorotan: tema kerajaan; ada lawan komputer; online lewat key\n::\n\n::game small-magic-sentuh\nDuel sihir di browser dengan kontrol sentuh, tanpa webcam. Ada sandbox untuk mencoba sembilan mantra, lalu duel melawan AI atau pemain online. Urutan yang masuk akal: hafalkan mantra di sandbox, uji di hadapan AI, baru hadapi manusia. Situsnya memuat panduan 24 mantra. Gamenya terbuka di HP maupun laptop tanpa unduhan dan tanpa login.\nSorotan: sembilan mantra sandbox; duel AI; tanpa login\n::\n\n## AI sebagai rekan\n\n::game separuh-cahaya\nIvan dan Indah berjalan dengan dua lentera: satu menyalakan obor, satu menarik gerobak. Kalau kamu sendirian, AI menemani; kalau ada teman, bisa berdua di satu perangkat atau lewat internet. Akhir ceritanya kalian pilih sendiri. Keduanya berangkat dari Desa Lembayung. Unduhan awalnya sekitar 25 MB, dan di HP layarnya dimiringkan.\nSorotan: rekan AI; teka-teki dua lentera; akhir cerita dipilih\n::\n\n## AI di balik layar\n\nCabang terakhir bukan soal apa yang kamu hadapi, melainkan cara game dibuat atau disajikan.\n\n::game elements\nTarung 2D dengan delapan hero berelemen berbeda, buatan Kerol dari Kerol Games. Pengembangnya terbuka bahwa gambar sampul dibuat dengan AI dan kodenya ditulis dengan bantuan AI. Di arena, mekaniknya adalah pukul, tangkis, isi tenaga, lalu lepaskan FULL POWER. Contoh bahwa AI bisa berperan di proses, bukan sebagai lawan bicara. Gerak dengan A dan D, lompat dengan W atau Spasi, dan pukul dengan J. Versi browser dan APK tersedia.\nSorotan: delapan elemen; ada mode Training; keterbukaan soal AI\n::\n\n::game hospital-emergency-tycoon\nSimulasi ruang gawat darurat dengan kasus bernuansa Indonesia, dari jerawat jelang kondangan sampai pejabat yang minta antrean dipotong. Dibuka di claude.ai. Semuanya hiburan dan bukan acuan medis, jadi jangan menjadikan isinya pegangan untuk keluhan sungguhan. Kamu bisa memilih dokter, memberinya nama, lalu menangani pasien yang datang.\nSorotan: kasus lokal; dokter bisa dinamai; dibuka di claude.ai\n::\n\n::game apoteker-ai-simulator\nMeski memakai kata AI di judul, isinya rangkaian kerja apotek: memesan ke distributor, memeriksa faktur dan kedaluwarsa, menyimpan insulin, menyaring resep, dan memberi konseling. Perlu akun, dan ada pembelian opsional untuk mempercepat. Bukan pengganti nasihat tenaga kesehatan. Gratis setelah membuat akun atau masuk dengan Google, dan kamu juga mencatat efek samping obat.\nSorotan: tugas apoteker; perlu akun; ada pembelian opsional\n::\n\n::tabel\n\n## Memilih sesuai keinginanmu\n\nKalau ingin bercakap dengan tokoh, lihat cabang pertama. Kalau ingin berlatih melawan komputer, lihat cabang lawan, sedangkan Separuh Cahaya memberi rekan AI. Lawan yang menuntut perencanaan ada di kategori [strategi](/category/game-strategi/), dan teka-teki lainnya di [asah otak](/category/game-asah-otak/).",
+ "table_of_contents": [
+  {
+   "id": "empat-peran-yang-sering-muncul",
+   "text": "Empat peran yang sering muncul",
+   "level": 2
+  },
+  {
+   "id": "ai-sebagai-tokoh-yang-bisa-ditanyai",
+   "text": "AI sebagai tokoh yang bisa ditanyai",
+   "level": 2
+  },
+  {
+   "id": "ai-sebagai-lawan-dan-teman-berlatih",
+   "text": "AI sebagai lawan dan teman berlatih",
+   "level": 2
+  },
+  {
+   "id": "ai-sebagai-rekan",
+   "text": "AI sebagai rekan",
+   "level": 2
+  },
+  {
+   "id": "ai-di-balik-layar",
+   "text": "AI di balik layar",
+   "level": 2
+  },
+  {
+   "id": "memilih-sesuai-keinginanmu",
+   "text": "Memilih sesuai keinginanmu",
+   "level": 2
+  }
+ ],
+ "game_ids": [
+  "case-zero",
+  "panzos-dice",
+  "takluk-perang-13-negeri",
+  "catur-nusantara",
+  "small-magic-sentuh",
+  "separuh-cahaya",
+  "elements",
+  "hospital-emergency-tycoon",
+  "apoteker-ai-simulator"
+ ],
+ "related_articles": [],
+ "related_games": [],
+ "tags": [
+  "ai",
+  "strategi",
+  "teka-teki",
+  "panduan genre"
+ ],
+ "faq": [
+  {
+   "question": "Apa beda lawan komputer dengan tokoh AI?",
+   "answer": "Lawan komputer menggerakkan pihak seberang, misalnya di catur atau papan dadu. Tokoh AI seperti di Case Zero menjawab pertanyaan yang kamu ketik."
+  },
+  {
+   "question": "Apakah AI bisa mengganti pelaku di Case Zero?",
+   "answer": "Tidak. Jawaban setiap kasus sudah ditentukan sejak awal. AI hanya memainkan dialog para tersangka, sehingga penyelidikanmu tetap punya jawaban pasti."
+  },
+  {
+   "question": "Mana yang bisa dimainkan tanpa akun?",
+   "answer": "Small Magic versi sentuh bisa dibuka tanpa login. Apoteker AI Simulator justru meminta akun atau masuk lewat Google sebelum bermain."
+  },
+  {
+   "question": "Apakah saran di game bertema kesehatan bisa dipakai?",
+   "answer": "Tidak. Hospital Emergency Tycoon dan Apoteker AI Simulator adalah permainan. Untuk keluhan atau obat sungguhan, tanyakan langsung kepada tenaga kesehatan."
+  }
+ ],
+ "sources": [
+  {
+   "title": "Halaman resmi Case Zero",
+   "url": "https://www.casezero.website/",
+   "type": "official",
+   "verified_at": "2026-10-08"
+  },
+  {
+   "title": "Halaman resmi Panzos Dice",
+   "url": "https://dice.my.id/",
+   "type": "official",
+   "verified_at": "2027-01-01"
+  },
+  {
+   "title": "Halaman resmi Takluk: Perang 13 Negeri",
+   "url": "https://takluk.infiniteplaystudiomy.com/",
+   "type": "official",
+   "verified_at": "2027-01-01"
+  },
+  {
+   "title": "Halaman resmi Catur Nusantara",
+   "url": "https://catur-nusantara.vercel.app/",
+   "type": "official",
+   "verified_at": "2026-12-31"
+  },
+  {
+   "title": "Halaman resmi Small Magic (Sentuh)",
+   "url": "https://smallmagic.site/",
+   "type": "official",
+   "verified_at": "2027-01-01"
+  },
+  {
+   "title": "Halaman resmi Separuh Cahaya",
+   "url": "https://schlgame.pages.dev/",
+   "type": "official",
+   "verified_at": "2027-01-01"
+  },
+  {
+   "title": "Halaman resmi ELEMENTS",
+   "url": "https://kerolgames.itch.io/elements",
+   "type": "official",
+   "verified_at": "2026-10-27"
+  },
+  {
+   "title": "Halaman resmi Hospital Emergency Tycoon",
+   "url": "https://claude.ai/artifact/MThtZthuSisUbuA8Y3jzS6",
+   "type": "official",
+   "verified_at": "2027-01-01"
+  },
+  {
+   "title": "Unggahan Threads tentang Hospital Emergency Tycoon",
+   "url": "https://www.threads.com/@_agungariwp/post/DhZ36RcE-QE",
+   "type": "threads",
+   "verified_at": null,
+   "collected_at": "2027-01-01"
+  },
+  {
+   "title": "Halaman resmi Apoteker AI Simulator",
+   "url": "https://apotekerai-simulator.netlify.app/",
+   "type": "official",
+   "verified_at": "2027-01-01"
+  }
+ ],
+ "author": "redaksi",
+ "reading_time": 5,
+ "word_count": 910,
+ "canonical_url": "",
+ "replaces": "",
+ "missing_info": [],
+ "fakta_tambahan": "",
+ "status": "Published",
+ "featured": false,
+ "trending": false,
+ "views": null,
+ "published_at": "2027-01-01T13:24:55.137Z",
+ "updated_at": "2027-01-01T13:30:32.682Z",
+ "created_at": "2027-01-01T10:31:52.745Z"
+}
