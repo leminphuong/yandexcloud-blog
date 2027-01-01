@@ -1,3 +1,4 @@
+import { tetap } from './tetap.mjs';
 // Giao diện "poster" (bìa dọc, băng chuyền nổi bật, kệ game). Bật cho một trang bằng poster: {...} trong config.mjs.
 const svg = (d, x = '') => `<svg viewBox="0 0 24 24" aria-hidden="true"${x}>${d}</svg>`;
 export const ic = {
@@ -96,7 +97,7 @@ ${makers.length ? `<section class="wrap">${head('user', 'Kenali pembuatnya', ste
 
   const game = (g, { crumb, stage, reads, guide }) => {
     const mine = g.developer ? games.filter((x) => x !== g && x.developer === g.developer).slice(0, 12) : [];
-    const same = games.filter((x) => x !== g && x.category === g.category && !mine.includes(x)).slice(0, 12);
+    const same = tetap(g.slug, games.filter((x) => x !== g && x.category === g.category && !mine.includes(x))).slice(0, 12);
     const fakta = [['Genre', `<a href="${catUrl(g.category)}">${e(g.category)}</a>`], ['Pembuat', g.developer && `<a href="/?q=${encodeURIComponent(g.developer)}#game">${e(g.developer)}</a>`], ['Platform', platforms(g).map((p) => label[p] ?? e(p)).join(', ')], ['Dimainkan', g.embed ? 'Langsung di halaman ini' : g.play ? `Di ${e(host(g))}` : 'Belum rilis'], ['Usia', g.usia && `${e(g.usia)} <small>(perkiraan)</small>`], ['Kabar game', g.sumber && `<a href="${e(g.sumber)}" target="_blank" rel="noopener nofollow">Postingan di Threads</a>`]].filter(([, v]) => v);
     return `<div class="wrap gp">${crumb}${stage}
 <div class="judul"><div><h1>${e(g.name)}</h1><p class="dev">${g.developer ? `${i('user')}<a href="/?q=${encodeURIComponent(g.developer)}#game">${e(g.developer)}</a>` : `<span>${e(g.category)}</span>`}</p></div><div class="do">${heart(g)}${threads(g, gameUrl(g))}<button class="heart" data-share aria-label="Bagikan">${i('share')}</button>${g.embed && !g.dalam ? `<a class="btn alt" data-play href="${e(g.play)}" target="_blank" rel="noopener">${i('out')}Tab baru</a>` : ''}</div></div>
@@ -114,16 +115,17 @@ ${komentar(g)}
 <form action="/" role="search">${svg('<circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/>')}<input type="search" name="q" placeholder="Cari game, pembuat, atau genre" aria-label="${L.search}" autocomplete="off" enterkeyhint="search"><kbd>/</kbd><ul id="saran" hidden></ul></form>
 <a class="circle fav" href="/?p=simpan#game" aria-label="Disimpan">${i('heart')}</a><a class="btn acak" href="/?acak=1" data-acak>${i('mix')}<span>Acak</span></a></div></header>`;
   // Chân trang: thể loại và bộ sưu tập là liên kết thật cho người xem lẫn công cụ tìm kiếm; tên rút gọn vì đã có tiêu đề nhóm.
+  // Số game và ngày cập nhật đổi liên tục nên chỉ ghi ở trang chủ (có tgl); nhờ vậy thêm một game không phải tải lại mọi trang.
   const footer = (tgl) => {
     const grup = (judul, xs, kelas) => (xs.length ? `<div class="${kelas}"><h2>${judul}</h2><ul>${xs.join('')}</ul></div>` : '');
-    const genre = hubs.filter((x) => x.cat).sort((a, b) => b.games.length - a.games.length), topik = hubs.filter((x) => !x.cat);
+    const genre = hubs.filter((x) => x.cat), topik = hubs.filter((x) => !x.cat);
     const li = (h, x, n) => `<li><a href="${h}"><span>${e(x)}</span>${n ? `<small>${n}</small>` : ''}</a></li>`;
     const pendek = (x) => x.h1.replace(/^Game (?=\S)/, '');
-    return `<footer class="kaki"><div class="wrap"><div class="kaki-isi"><div class="kaki-merek"><a class="brand" href="/"><img src="/icon.svg" width="44" height="44" alt=""><span>${e(cfg.name)}</span></a><p>${t(L.footer)}</p><a class="btn alt" href="/#game">${i('pad')}Lihat ${games.length} game</a></div>
-${grup('Genre game', genre.map((x) => li(x.url, pendek(x), x.games.length)), 'kaki-genre')}
+    return `<footer class="kaki"><div class="wrap"><div class="kaki-isi"><div class="kaki-merek"><a class="brand" href="/"><img src="/icon.svg" width="44" height="44" alt=""><span>${e(cfg.name)}</span></a><p>${t(L.footer)}</p><a class="btn alt" href="/#game">${i('pad')}Lihat ${tgl ? games.length : 'semua'} game</a></div>
+${grup('Genre game', genre.map((x) => li(x.url, pendek(x), tgl && x.games.length)), 'kaki-genre')}
 ${grup('Koleksi', topik.map((x) => li(x.url, pendek(x))), 'kaki-topik')}
 ${grup('Jelajahi', [li('/semua-game/', 'Game A–Z'), li(L.article, L.allArticles), ...(blog ? [li('/blog/', 'Blog')] : []), li(L.about, L.aboutNav), li('/sitemap.xml', L.sitemap)], 'kaki-info')}</div>
-<p class="copy">${t(L.copy, { date: tgl })}</p></div></footer>`;
+<p class="copy">${tgl ? t(L.copy, { date: tgl }) : t(L.copy, { date: '#' }).replace(/^[^.]*#\. /, '')}</p></div></footer>`;
   };
   const tabs = (cur) => `<nav class="tabs" aria-label="${L.nav}">${[['/', 'home', L.home], ['/#game', 'grid', 'Katalog'], [L.article, 'read', L.articles], ...(blog ? [['/blog/', 'chat', 'Blog']] : []), ['/?p=simpan#game', 'heart', 'Disimpan']].map(([h, n, x]) => `<a href="${h}"${cur(h)}>${i(n)}${x}</a>`).join('')}</nav>`;
   return { home, sisa, game, stage, threads, komentar, header, footer, tabs, tile, shots, platforms };

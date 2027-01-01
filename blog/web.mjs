@@ -7,6 +7,7 @@ import { luuAnh } from '../luu-anh.mjs';
 import { akar } from './data.mjs';
 import * as kho from './kho.mjs';
 import { e, hitungKata, html, label, slugify } from './md.mjs';
+import { so, tetap } from '../tetap.mjs';
 
 const MIN_TAG = 4;
 export async function siapkan({ games }) {
@@ -52,7 +53,7 @@ export async function bangun(B, { write, cfg, L, crumb, trail, org, abs, cover, 
   const { posts, set, bySlug } = B, cats = kho.kategori(), penulis = new Map(kho.daftar('authors').map((a) => [a.id, a])), P = set.per_halaman;
   await gambar(B, out);
   const aset = {};
-  for (const f of ['blog.css', 'blog.js']) { const t = await readFile(path.join(akar, 'blog/static', f)); aset[f] = `/${f}?v=${createHash('sha256').update(t).digest('hex').slice(0, 8)}`; await writeFile(path.join(out, f), t); }
+  for (const f of ['blog.css', 'blog.js']) { const t = await readFile(path.join(akar, 'blog/static', f)); const n = f.replace('.', `-${createHash('sha256').update(t).digest('hex').slice(0, 8)}.`); aset[f] = `/${n}`; await writeFile(path.join(out, n), t); }
   const kepala = `<link rel="stylesheet" href="${aset['blog.css']}"><link rel="alternate" type="application/rss+xml" title="${e(cfg.name)} Blog" href="/blog/rss.xml"><script src="${aset['blog.js']}" defer></script>`;
   const cat = new Map(cats.map((c) => [c.slug, c])), isi = (c) => posts.filter((p) => p.category === c), ada = cats.filter((c) => isi(c.slug).length);
   const hitung = new Map(); for (const p of posts) for (const t of p.tags) hitung.set(slugify(t), { n: (hitung.get(slugify(t))?.n ?? 0) + 1, t });
@@ -93,19 +94,17 @@ ${tags.length ? `<div class="head"><h2>Label populer</h2></div>${tagUl(tags.slic
   for (let n = 2; n <= N; n++) { const l = posts.slice((n - 1) * P, n * P), u = `/blog/halaman/${n}/`; await tulis({ path: u, title: `Semua Artikel Blog Game, Halaman ${n}`, desc: potong(`Halaman ${n} dari ${N} artikel Blog: ${l.slice(0, 3).map((p) => p.title).join('; ')}.`, 158), image: l.find((p) => p.m)?.m, mod: l[0].date, ld: [trail(['Blog', '/blog/'], [`Halaman ${n}`, u]), ld(l)], body: `<section class="wrap bl">${pra}${crumb(['Blog', '/blog/'], [`Halaman ${n}`])}<h1>Semua artikel, halaman ${n}</h1>${nav('')}${ulPos(l)}${hal('/blog/', n, N)}</section>` }); }
 
   // Bài cùng game và cùng nhãn lên trước; cộng thêm chút cho bài còn ít link trỏ tới để bài nào cũng được dẫn.
-  const masuk = new Map();
   const terkait = (p) => {
     const G = new Set(p.game_ids), T = new Set(p.tags), pilihan = p.related_articles.map((id) => posts.find((x) => x.id === id)).filter(Boolean);
-    const l = posts.filter((x) => x !== p && !pilihan.includes(x)).map((x) => ({ x, s: x.game_ids.filter((s) => G.has(s)).length * 2 / Math.sqrt(x.game_ids.length || 1) + x.tags.filter((t) => T.has(t)).length * 1.5 + (x.category === p.category ? 0.5 : 0) - (masuk.get(x.id) ?? 0) * 0.15 })).sort((a, b) => b.s - a.s);
-    const r = [...pilihan, ...l.map((y) => y.x)].slice(0, 6); for (const x of r) masuk.set(x.id, (masuk.get(x.id) ?? 0) + 1); return r;
+    const l = posts.filter((x) => x !== p && !pilihan.includes(x)).map((x) => ({ x, s: x.game_ids.filter((s) => G.has(s)).length * 2 / Math.sqrt(x.game_ids.length || 1) + x.tags.filter((t) => T.has(t)).length * 1.5 + (x.category === p.category ? 0.5 : 0) + so(`${p.id}|${x.id}`) * 0.6 })).sort((a, b) => b.s - a.s);
+    const r = [...pilihan, ...l.map((y) => y.x)].slice(0, 6); return r;
   };
   const plat = (g) => view.platforms(g).map((p) => label[p] ?? p).join(', ');
   const kartu = (g, b, n) => `<section class="bl-g" id="game-${g.slug}">${cover(g.slug, g.name, g.k, false, `Sampul ${g.name}`)}<div><h3>${n + 1}. <a href="${gameUrl(g)}">${e(g.name)}</a></h3><p class="m">${g.developer ? `Pembuat: <a href="/?q=${encodeURIComponent(g.developer)}#game">${e(g.developer)}</a><br>` : ''}Genre: <a href="${catUrl(g.category)}">${e(g.category)}</a><br>Perangkat: ${e(plat(g))}${g.usia ? `<br>Perkiraan usia: ${e(g.usia)}` : ''}</p></div><div class="k">${b.isi.map((x) => `<p>${e(x).replace(/\[([^\]]+)\]\((\/[^)\s]+)\)/g, '<a href="$2">$1</a>').replace(/\*+/g, '')}</p>`).join('')}${b.sorotan.length ? `<ul>${b.sorotan.map((x) => `<li>${e(x)}</li>`).join('')}</ul>` : ''}<div class="acts">${g.embed ? `<a class="btn" href="${gameUrl(g)}#main">Main sekarang</a>` : g.play ? `<a class="btn" data-play href="${e(g.play)}" target="_blank" rel="noopener">Main sekarang</a>` : ''}<a class="btn alt" href="${gameUrl(g)}">Lihat detail</a></div></div></section>`;
   for (const p of posts) {
     const c = cat.get(p.category), gs = p.game_ids.map((s) => bySlug.get(s)), a = penulis.get(p.author) ?? penulis.values().next().value;
     const H = new Set(p.related_games), Gk = new Set(gs.map((g) => g.category)), pas = [...bySlug.values()].filter((g) => !p.game_ids.includes(g.slug) && g.play && (H.has(g.slug) || Gk.has(g.category)));
-    const geser = pas.length ? Number.parseInt(createHash('sha1').update(p.id).digest('hex').slice(0, 6), 16) % pas.length : 0;
-    const rg = [...pas.filter((g) => H.has(g.slug)), ...[...pas.slice(geser), ...pas.slice(0, geser)].filter((g) => !H.has(g.slug))].slice(0, 8);
+    const rg = [...pas.filter((g) => H.has(g.slug)), ...tetap(p.id, pas.filter((g) => !H.has(g.slug)))].slice(0, 8);
     const sama = isi(p.category), di = sama.indexOf(p), sebelum = sama[di + 1], sesudah = sama[di - 1];
     const badan = html(p.content, { game: (s) => bySlug.get(s), kartu });
     const daftarIsi = `<ol>${p.table_of_contents.map((h) => `<li${h.level > 2 ? ' class="s"' : ''}><a href="#${h.id}">${e(h.text)}</a></li>`).join('')}${p.faq.length ? '<li><a href="#faq">Pertanyaan umum</a></li>' : ''}</ol>`;

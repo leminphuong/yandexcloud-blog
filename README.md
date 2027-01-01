@@ -34,7 +34,19 @@ Cần một secret trong **Settings** > **Secrets and variables** > **Actions**,
 
 Chưa có secret thì workflow chỉ báo còn bao nhiêu game chưa thêm. Chạy trên máy: `node 6767.mjs`, hoặc `node 6767.mjs peel egg` để chọn game. Muốn thay bìa thì ghi đè ảnh `them/anh/6767-*`. Muốn bỏ hẳn một game thì thêm mã của nó vào `skip` trong `6767.mjs`, vì chỉ xóa khỏi `them/games.json` thì lần sau nó được thêm lại.
 
-Khi gỡ game hoặc bài, trang cũ vẫn còn trong bucket. Bấm **Run workflow** và chọn ô xóa file cũ. Ô này xóa **toàn bộ** hai bucket rồi tải lại, nên đừng để file khác trong đó.
+Khi gỡ game hoặc bài, trang cũ vẫn còn trong bucket. Bấm **Run workflow** và chọn ô xóa file cũ. Ô này xóa mọi file trong hai bucket không thuộc website, nên đừng để file khác trong đó.
+
+### Tải lên và cache
+
+`tai-len.mjs` lấy danh sách file trong bucket (1000 file mỗi lượt, kèm mã MD5), so với bản vừa dựng và chỉ gửi file mới hoặc đã đổi. Nó không gửi HEAD cho từng file. Ảnh, CSS, JS lên trước, HTML lên sau.
+
+| File | Trình duyệt giữ |
+| --- | --- |
+| Ảnh, CSS, JS, font có mã nội dung trong tên | 1 năm |
+| Icon và ảnh chia sẻ có tên cố định | 1 ngày |
+| HTML, sitemap, RSS, dữ liệu tìm kiếm | 10 phút |
+
+Sửa luật trong `luatCache`; lần đăng kế tiếp tự gửi lại đúng các file bị ảnh hưởng. Thêm một game thường chỉ đổi vài chục file. Sửa CSS hoặc JS thì mọi trang HTML đổi theo, vì tên file mới nằm trong từng trang. Số game và ngày cập nhật ở chân trang chỉ ghi trên trang chủ, cũng vì lý do này.
 
 GitHub tự tắt lịch hằng giờ nếu repo này không có commit nào trong 60 ngày. Khi đó vào tab Actions bật lại.
 
