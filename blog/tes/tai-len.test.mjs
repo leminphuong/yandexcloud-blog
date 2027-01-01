@@ -7,7 +7,7 @@ import { tmpdir } from 'node:os';
 import path from 'node:path';
 import { after, test } from 'node:test';
 
-const kho = new Map(), log = []; let loi = [];
+const kho = new Map(), log = []; let loi = [], nhay = '&#34;';
 const md5 = (b) => createHash('md5').update(b).digest('hex');
 const sv = createServer(async (q, r) => {
   const u = new URL(q.url, 'http://x'), key = decodeURIComponent(u.pathname.split('/').slice(2).join('/')), body = Buffer.concat(await q.toArray());
@@ -17,7 +17,7 @@ const sv = createServer(async (q, r) => {
   if (q.method === 'DELETE') { kho.delete(key); r.writeHead(204); return r.end(); }
   if (key) { r.writeHead(kho.has(key) ? 200 : 404); return r.end(kho.get(key)?.body); }
   const k = [...kho.keys()].sort(), i = +(u.searchParams.get('continuation-token') ?? 0), n = 2; // hai file mỗi lượt để thử chia trang
-  r.end(`<ListBucketResult><IsTruncated>${i + n < k.length}</IsTruncated>${i + n < k.length ? `<NextContinuationToken>${i + n}</NextContinuationToken>` : ''}${k.slice(i, i + n).map((x) => `<Contents><Key>${x.replaceAll('&', '&amp;')}</Key><ETag>&quot;${md5(kho.get(x).body)}&quot;</ETag></Contents>`).join('')}</ListBucketResult>`);
+  r.end(`<ListBucketResult><IsTruncated>${i + n < k.length}</IsTruncated>${i + n < k.length ? `<NextContinuationToken>${i + n}</NextContinuationToken>` : ''}${k.slice(i, i + n).map((x) => `<Contents><Key>${x.replaceAll('&', '&amp;')}</Key><ETag>${nhay}${md5(kho.get(x).body)}${nhay}</ETag></Contents>`).join('')}</ListBucketResult>`);
 });
 await new Promise((ok) => sv.listen(0, '127.0.0.1', ok));
 process.env.S3_URL = `http://127.0.0.1:${sv.address().port}`; process.env.YC_IAM_TOKEN = 'x';
@@ -41,6 +41,7 @@ test('Không đổi thì không gửi gì và không có lệnh HEAD; đổi m�
   let r = await chay(); assert.deepEqual(r.put, []); assert.ok(!log.some((x) => x.startsWith('HEAD')));
   ghi('game/a/index.html', 'moi'); r = await chay(); assert.deepEqual(r.put, ['game/a/index.html']); assert.equal(r.moi, 1);
 });
+test('Đọc được mọi cách viết dấu ngoặc của ETag', async () => { for (nhay of ['"', '&quot;', '&#34;', '&#x22;', '']) assert.deepEqual((await chay()).put, []); nhay = '&#34;'; });
 test('Lỗi chốc lát thì thử lại; lỗi kéo dài thì dừng, không coi bucket là trống', async () => {
   loi = [403, 503]; ghi('index.html', 'nha2'); const r = await chay(); assert.deepEqual(r.put, ['index.html']);
   loi = Array(6).fill(403); await assert.rejects(chay(), /403/); assert.deepEqual(log.filter((x) => x.startsWith('PUT')), []);

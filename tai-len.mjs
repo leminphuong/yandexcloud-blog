@@ -18,7 +18,7 @@ export const cache = (key, luat = luatCache) => luat.find(([re]) => new RegExp(r
 const KIEU = { html: 'text/html; charset=utf-8', css: 'text/css; charset=utf-8', js: 'text/javascript; charset=utf-8', txt: 'text/plain; charset=utf-8', json: 'application/json', xml: 'application/xml', webmanifest: 'application/manifest+json', svg: 'image/svg+xml', webp: 'image/webp', jpg: 'image/jpeg', png: 'image/png', woff2: 'font/woff2' };
 const md5 = (b, k = 'hex') => createHash('md5').update(b).digest(k);
 const cho = (ms) => new Promise((r) => setTimeout(r, ms * (process.env.S3_URL ? 0.001 : 1)));
-const bo = (s) => s.replace(/&(lt|gt|quot|apos|amp);/g, (_, x) => ({ lt: '<', gt: '>', quot: '"', apos: "'", amp: '&' })[x]);
+const bo = (s) => s.replace(/&(?:#(\d+)|#x([0-9a-f]+)|(lt|gt|quot|apos|amp));/gi, (_, d, h, x) => (x ? { lt: '<', gt: '>', quot: '"', apos: "'", amp: '&' }[x] : String.fromCodePoint(d ? +d : parseInt(h, 16))));
 
 let token;
 async function dangNhap() {
@@ -53,8 +53,12 @@ async function lietKe(bucket) {
   for (let tiep = ''; ;) {
     const { text } = await goi(`${bucket}?list-type=2&max-keys=1000${tiep && `&continuation-token=${encodeURIComponent(tiep)}`}`);
     if (!text.includes('<ListBucketResult')) throw new Error('Danh sách file trả về không đúng dạng');
-    for (const [, x] of text.matchAll(/<Contents>([\s\S]*?)<\/Contents>/g)) co.set(bo(x.match(/<Key>([\s\S]*?)<\/Key>/)[1]), bo(x.match(/<ETag>(.*?)<\/ETag>/)?.[1] ?? '').replaceAll('"', '').toLowerCase());
-    if (!/<IsTruncated>true</.test(text)) return co;
+    for (const [, x] of text.matchAll(/<Contents>([\s\S]*?)<\/Contents>/g)) co.set(bo(x.match(/<Key>([\s\S]*?)<\/Key>/)[1]), bo(x.match(/<ETag>(.*?)<\/ETag>/)?.[1] ?? '').match(/[0-9a-f]{32}/i)?.[0].toLowerCase());
+    if (!/<IsTruncated>true</.test(text)) {
+      // Không đọc được mã nào nghĩa là dạng trả về đã đổi; dừng để không âm thầm gửi lại cả website.
+      if (co.size && ![...co.values()].some(Boolean)) throw new Error(`Không đọc được mã MD5 trong danh sách: ${text.match(/<ETag>.*?<\/ETag>/)?.[0] ?? 'thiếu ETag'}`);
+      return co;
+    }
     const moi = bo(text.match(/<NextContinuationToken>([\s\S]*?)<\/NextContinuationToken>/)?.[1] ?? '');
     if (!moi || moi === tiep) throw new Error('Danh sách file bị đứt giữa chừng');
     tiep = moi;
