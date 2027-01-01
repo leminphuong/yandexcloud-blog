@@ -97,3 +97,23 @@ Game web khác của trang Indonesia nằm ở `them/web-id.json`, nhập tay: n
 Bài viết theo từng game nằm ở `them/blog-id.json`: `{ game, title, excerpt, body, faq, date }`, địa chỉ là `/artikel/cara-main-<slug game>/`. Ảnh, link và nút chơi tự lấy theo game; xóa game thì bài cũng ẩn.
 
 SEO của trang Indonesia nằm ở `seo-id.mjs`: tiêu đề, mô tả, câu hỏi thường gặp, trang thể loại (`cats`) và trang chủ đề (`topics`). Trang nào có dưới 3 game thì không dựng.
+
+Game chưa có `play` hiện nhãn "Belum rilis", không có nút chơi; `info` là link theo dõi.
+
+### Chơi ngay trong trang hay mở tab mới
+
+Game có `embed` thì chơi ngay trong trang (iframe chỉ tải khi bấm nút). Không có thì nút chơi mở trang của tác giả ở tab mới. Chữ, ảnh và dữ liệu SEO của trang giống nhau ở cả hai kiểu. Game nào bị tác giả chặn nhúng về sau thì xóa `embed` của nó.
+
+### Bổ sung cho game cũ
+
+`them/lengkap-id.json`: `{ "<slug>": { about, how, developer, usia, sumber, embed, shots } }`. Chỉ điền vào chỗ game còn trống, không ghi đè và không đổi địa chỉ trang. `usia` là độ tuổi ước lượng, `sumber` là bài Threads giới thiệu game.
+
+### Bình luận
+
+Khách viết bình luận không cần đăng nhập, tên được chọn ngẫu nhiên. Trang tĩnh không lưu được nên cần một Cloud Function:
+
+1. Yandex Cloud > **Cloud Functions** > **Create function**, đặt tên `komentar`. Runtime **Node.js 22**, dán `komentar/index.js` vào file `index.js`, entrypoint `index.handler`, timeout 10 giây, service account là tài khoản đang dùng để tải trang lên (có `storage.editor`).
+2. Ở trang của function, bật **Public function** rồi chép **Link to invoke**.
+3. GitHub > **Settings** > **Secrets and variables** > **Actions** > **Variables**: tạo `KOMENTAR_URL` với link đó, rồi chạy lại workflow.
+
+Chưa có `KOMENTAR_URL` thì trang ẩn phần bình luận. Bình luận nằm trong bucket riêng `crazygames-id-komentar`, mỗi game một file; muốn xóa bình luận thì sửa file của game đó.

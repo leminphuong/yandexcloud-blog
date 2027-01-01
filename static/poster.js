@@ -76,6 +76,15 @@ if (wall) {
   order.value = q0.get('s') || ''; if (order.selectedIndex < 0) order.value = '';
   let p = plat.some((b) => b.dataset.p === q0.get('p')) ? q0.get('p') : '', open = false;
   const jump = () => $('#game').scrollIntoView();
+  // Phần danh mục chưa có trong trang, tải một lần khi cần.
+  let sisa = wall.dataset.sisa;
+  const total = $('#jml').textContent;
+  const penuh = () => (sisa ? (penuh.p ??= fetch(sisa).then((r) => (r.ok ? r.text() : Promise.reject())).then((h) => {
+    const t = document.createElement('template');
+    t.innerHTML = h;
+    const x = [...t.content.children];
+    cards.push(...x); base.push(...x); sisa = ''; sort(); hearts();
+  }).catch(() => { penuh.p = null; toast('Sebagian game belum termuat. Coba lagi.'); })) : Promise.resolve());
   redraw = () => {
     const words = flat(input.value).split(/\s+/).filter(Boolean), keep = saved.get();
     let n = 0;
@@ -85,22 +94,23 @@ if (wall) {
       li.hidden = !ok; n += ok;
     }
     const busy = genre.value || p || words.length;
+    if (sisa && busy) penuh().then(() => { if (!sisa) { redraw(); if (document.activeElement === input) suggest(); } });
     wall.classList.toggle('short', !open && !busy);
     more.hidden = open || !!busy;
     plat.forEach((b) => b.setAttribute('aria-pressed', b.dataset.p === p));
-    $('#jml').textContent = n;
-    none.hidden = n > 0;
+    $('#jml').textContent = sisa ? (busy ? '…' : total) : n;
+    none.hidden = n > 0 || !!sisa;
     none.textContent = p === 'simpan' && !keep.length ? 'Belum ada game yang disimpan. Ketuk ikon hati di sampul game.' : 'Tidak ada game yang cocok. Coba kata lain atau pilih Semua.';
   };
   const sort = () => { wall.append(...(order.value === 'baru' ? [...base].sort((a, b) => b.dataset.at - a.dataset.at) : order.value === 'az' ? [...base].sort((a, b) => a.dataset.name.localeCompare(b.dataset.name)) : base)); };
   plat.forEach((b) => b.addEventListener('click', () => { p = b.dataset.p; redraw(); }));
   genre.addEventListener('change', () => redraw());
-  order.addEventListener('change', sort);
-  more.addEventListener('click', () => { const next = cards.find((li) => !li.offsetParent); open = true; redraw(); $('a', next)?.focus({ preventScroll: true }); });
+  order.addEventListener('change', async () => { await penuh(); sort(); });
+  more.addEventListener('click', async () => { more.disabled = true; await penuh(); more.disabled = false; const next = cards.find((li) => !li.offsetParent); open = true; redraw(); $('a', next)?.focus({ preventScroll: true }); });
   all('[data-q]').forEach((a) => a.addEventListener('click', (ev) => { ev.preventDefault(); p = genre.value = ''; input.value = a.dataset.q; redraw(); jump(); }));
-  all('a[href="/?p=simpan#game"]').forEach((a) => a.addEventListener('click', (ev) => { ev.preventDefault(); genre.value = input.value = ''; p = 'simpan'; redraw(); jump(); }));
+  all('a[href^="/?p="]').forEach((a) => a.addEventListener('click', (ev) => { ev.preventDefault(); genre.value = input.value = ''; p = new URL(a.href).searchParams.get('p'); redraw(); jump(); }));
   $('#allgenre').addEventListener('click', () => { genre.value = input.value = p = ''; redraw(); });
-  const lucky = () => { const x = cards.filter((li) => !li.hidden); const li = (x.length ? x : cards)[Math.floor(Math.random() * (x.length || cards.length))]; location.href = $('a', li).href; };
+  const lucky = async () => { await penuh(); const x = cards.filter((li) => !li.hidden); const li = (x.length ? x : cards)[Math.floor(Math.random() * (x.length || cards.length))]; location.href = $('a', li).href; };
   all('[data-acak]').forEach((a) => a.addEventListener('click', (ev) => { ev.preventDefault(); lucky(); }));
 
   const hint = $('#saran');
@@ -115,7 +125,7 @@ if (wall) {
     hint.hidden = !hit.length;
   };
   input.addEventListener('input', () => { suggest(); redraw(); });
-  input.addEventListener('focus', suggest);
+  input.addEventListener('focus', () => { penuh(); suggest(); });
   input.form.addEventListener('submit', (ev) => { ev.preventDefault(); hint.hidden = true; redraw(); jump(); input.blur(); });
   document.addEventListener('pointerdown', (ev) => { if (!input.form.contains(ev.target)) hint.hidden = true; });
   input.form.addEventListener('keydown', (ev) => {
@@ -128,8 +138,63 @@ if (wall) {
   });
 
   sort(); redraw();
+  if (order.value) penuh().then(redraw);
   if (q0.has('acak')) lucky();
   else if (genre.value || input.value || p || order.value) jump();
-  const seen = store.get().map((s) => base.find((li) => li.dataset.slug === s)).filter(Boolean);
-  if (seen.length) { $('ul', recent).append(...seen.map((li) => { const c = li.cloneNode(true); c.hidden = false; return c; })); recent.hidden = false; }
+  const seen = () => store.get().map((s) => base.find((li) => li.dataset.slug === s)).filter(Boolean);
+  const lihat = () => { const x = seen(); if (x.length) { $('ul', recent).replaceChildren(...x.map((li) => { const c = li.cloneNode(true); c.hidden = false; return c; })); recent.hidden = false; } };
+  lihat();
+  if (sisa && seen().length < store.get().length) penuh().then(lihat);
+}
+
+// Bình luận: tên ngẫu nhiên giữ trong máy, không cần đăng nhập. Chữ của người khác chỉ đưa vào bằng textContent.
+const komen = $('#komentar');
+if (komen) {
+  const A = 'Kucing Musang Badak Komodo Elang Rusa Kancil Lele Panda Bebek Tupai Gajah Harimau Merpati Kelinci Cendrawasih Belut Kura Landak Beruang'.split(' ');
+  const B = 'Santai Gesit Ceria Kalem Sakti Jenaka Berani Ngantuk Lapar Lincah Bijak Kocak Hebat Riang Tangguh Cerdik'.split(' ');
+  const ask = (x) => x[Math.floor(Math.random() * x.length)];
+  const form = $('form', komen), list = $('ul', komen), say = $('.kirim small', komen), send = $('.kirim .btn', komen), sum = $('mark', komen), hint = say.textContent;
+  const api = komen.dataset.api, game = komen.dataset.game;
+  const hueOf = (s) => [...s].reduce((h, c) => (h * 31 + c.charCodeAt(0)) % 360, 7);
+  const face = (el, n) => { el.textContent = n[0]; el.style.setProperty('--h', hueOf(n)); };
+  let nama = '';
+  const name = (n) => { nama = n; try { localStorage.setItem('nama', n); } catch {} $('.siapa b', komen).textContent = n; face($('.ava', komen), n); };
+  const roll = () => name(`${ask(A)} ${ask(B)} ${Math.floor(Math.random() * 99) + 1}`);
+  try { const n = localStorage.getItem('nama'); if (n) name(n); else roll(); } catch { roll(); }
+  $('.siapa button', komen).addEventListener('click', roll);
+  const ago = (d) => { const m = Math.max(0, (Date.now() - Date.parse(d)) / 6e4), f = new Intl.RelativeTimeFormat('id', { numeric: 'auto' }); return m < 1 ? 'baru saja' : m < 60 ? f.format(-Math.floor(m), 'minute') : m < 1440 ? f.format(-Math.floor(m / 60), 'hour') : m < 43200 ? f.format(-Math.floor(m / 1440), 'day') : new Date(d).toLocaleDateString('id', { day: 'numeric', month: 'short', year: 'numeric' }); };
+  const row = (c) => {
+    const li = document.createElement('li'), a = document.createElement('i'), d = document.createElement('div'), b = document.createElement('b'), t = document.createElement('time'), p = document.createElement('p');
+    a.className = 'ava'; face(a, c.nama); b.textContent = c.nama; t.dateTime = c.at; t.textContent = ago(c.at); p.textContent = c.teks;
+    d.append(b, t, p); li.append(a, d);
+    return li;
+  };
+  const note = (s) => { const li = document.createElement('li'); li.className = 'kosong'; li.textContent = s; list.replaceChildren(li); };
+  const tally = (n) => { sum.textContent = n; sum.hidden = !n; };
+  let n = 0;
+  const load = async () => {
+    try {
+      const r = await fetch(`${api}?game=${game}`);
+      if (!r.ok) throw 0;
+      const { items } = await r.json();
+      n = items.length; tally(n);
+      if (n) list.replaceChildren(...items.map(row)); else note('Belum ada komentar. Jadi yang pertama!');
+    } catch { note('Komentar belum bisa dimuat. Coba muat ulang halaman.'); }
+  };
+  new IntersectionObserver((x, o) => { if (x.some((v) => v.isIntersecting)) { o.disconnect(); load(); } }, { rootMargin: '400px' }).observe(komen);
+  const why = { cepat: 'Tunggu sebentar sebelum mengirim lagi.', tautan: 'Komentar tidak boleh berisi tautan atau nomor HP.', kata: 'Ada kata yang tidak diizinkan. Coba ubah kalimatnya.', sama: 'Komentar yang sama sudah ada.', panjang: 'Tulis 2 sampai 500 huruf.' };
+  form.addEventListener('submit', async (ev) => {
+    ev.preventDefault();
+    send.disabled = true; say.textContent = 'Mengirim...'; say.className = '';
+    try {
+      // text/plain để trình duyệt không phải hỏi trước (preflight)
+      const r = await fetch(api, { method: 'POST', body: JSON.stringify({ game, nama, teks: form.teks.value, situs: form.situs.value }) });
+      const x = await r.json();
+      if (!r.ok) throw x.error;
+      if (x.item) { $('.kosong', list)?.remove(); list.prepend(row(x.item)); tally(++n); }
+      form.teks.value = ''; say.textContent = 'Terkirim. Terima kasih!';
+      setTimeout(() => { say.textContent = hint; }, 4000);
+    } catch (err) { say.className = 'salah'; say.textContent = why[err] ?? 'Gagal terkirim. Coba lagi sebentar lagi.'; }
+    send.disabled = false;
+  });
 }

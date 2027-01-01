@@ -51,12 +51,17 @@ async function build(site) {
     if (g < 0) console.warn(`${site}: ganti không thấy game ${slug}`);
     else games[g] = { ...games[g], ...moi };
   }
+  // Thông tin bổ sung cho game đã có: chỉ điền vào chỗ còn trống, không ghi đè.
+  if (cfg.poster?.lengkap) {
+    const lengkap = JSON.parse(await readFile(cfg.poster.lengkap, 'utf8'));
+    for (const g of games) for (const [k, v] of Object.entries(lengkap[g.slug] ?? {})) if (!g[k]?.length) g[k] = v;
+  }
   const gameUrl = (g) => `/game/${g.slug}/`;
   let P = cfg.poster; // giao diện poster, khai báo ở config.mjs
   if (P) {
     const populer = JSON.parse(await readFile(P.populer, 'utf8')).filter((s) => games.some((g) => g.slug === s));
     P = { ...P, populer, pilihan: populer.slice(0, 5) };
-    // Bản chơi riêng trên chatgpt.site: mọi nút đều mở game ngay trong trang, không sang tab mới.
+    // Bản chơi riêng trên chatgpt.site: mọi nút đều mở game ngay trong trang, không sang tab mới. Game nhúng khác vẫn có thêm link sang trang gốc.
     for (const g of games) g.dalam = !!g.embed && /\.chatgpt\.site$/.test(new URL(g.embed).host);
   }
   if (P?.blog && existsSync(P.blog)) {
@@ -246,9 +251,14 @@ ${view ? view.tabs(cur) : `<nav class="tabs" aria-label="${L.nav}">${tab('/', 'h
     urls.push({ u: p.path, mod: p.mod, image: p.image });
   };
 
+  if (view) {
+    const sisa = view.sisa();
+    P.ver = createHash('sha1').update(sisa).digest('hex').slice(0, 8);
+    await writeFile(path.join(out, 'katalog.txt'), sisa);
+  }
   await write({
     path: '/', nav: '/', title: S ? `${S.homeTitle} | ${cfg.name}` : `${cfg.name} | ${cfg.tagline}`, desc: t(L.homeDesc, { n: games.length }), mod: newest([...games.map((g) => ({ d: g.addedAt })), ...articles.map((a) => ({ d: a.date }))], 'd'),
-    ld: S && [{ '@type': 'WebSite', '@id': `${cfg.siteUrl}/#site`, name: cfg.name, alternateName: cfg.tagline, url: `${cfg.siteUrl}/`, inLanguage: L.lang, publisher: { '@id': org['@id'] } }, org, list(games, gameUrl, 'name')],
+    ld: S && [{ '@type': 'WebSite', '@id': `${cfg.siteUrl}/#site`, name: cfg.name, alternateName: cfg.tagline, url: `${cfg.siteUrl}/`, inLanguage: L.lang, publisher: { '@id': org['@id'] } }, org, list(P ? games.slice(0, 50) : games, gameUrl, 'name')],
     body: view ? view.home() : `<section class="wrap first"><h1>${L.hero}</h1><ul class="row feat" aria-label="${L.fresh2}">${games.slice(0, 5).map(feat).join('')}</ul></section>
 <section class="wrap" id="recent" hidden><div class="head"><h2>${L.recent}</h2></div><ul class="row"></ul></section>
 <section class="wrap" id="game"><div class="head"><h2>${L.allGames}</h2><span id="count" data-t="${L.count}" aria-live="polite">${t(L.count, { n: games.length })}</span></div>
@@ -259,8 +269,8 @@ ${view ? view.tabs(cur) : `<nav class="tabs" aria-label="${L.nav}">${tab('/', 'h
   });
   await write({
     path: L.article, nav: L.article, title: `${L.listTitle} | ${cfg.name}`, desc: L.listDesc, mod: newest(articles, 'date'),
-    ld: S && [trail([L.articles, L.article]), list(articles, postUrl, 'title')],
-    body: `<section class="wrap"><div class="head"><h1>${L.latest}</h1><span>${t(L.articleCount, { n: articles.length })}</span></div><ul class="posts${view ? ' short' : ''}">${articles.map(post).join('')}</ul>${view ? `<button class="more" data-buka>Tampilkan semua ${articles.length} artikel</button>` : ''}</section>`,
+    ld: S && [trail([L.articles, L.article]), list(P ? articles.slice(0, 50) : articles, postUrl, 'title')],
+    body: `<section class="wrap"><div class="head"><h1>${L.latest}</h1><span>${t(L.articleCount, { n: articles.length })}</span></div><ul class="posts${view ? ' short' : ''}">${articles.slice(0, view ? 72 : undefined).map(post).join('')}</ul>${view ? `<button class="more" data-buka>Tampilkan lebih banyak</button><div class="az-list"><h2>Panduan lainnya</h2><ul>${articles.slice(72).map((a) => `<li><a href="${postUrl(a)}">${e(a.title)}</a></li>`).join('')}</ul></div>` : ''}</section>`,
   });
   await write({
     path: L.about, nav: L.about, title: `${L.aboutNav} | ${cfg.name}`, desc: t(L.aboutDesc), ld: S && [org, trail([L.aboutNav, L.about])],
@@ -289,6 +299,7 @@ ${view ? view.tabs(cur) : `<nav class="tabs" aria-label="${L.nav}">${tab('/', 'h
   const out_ = 'target="_blank" rel="noopener"';
   const visit = (g) => `<a class="btn alt" data-play href="${e(g.play)}" ${out_}>${t(L.visit, { host: e(new URL(g.play).host) })}</a>`;
   const stage = (g) => {
+    if (view) return view.stage(g);
     const art = `${g.m ? ` style="--p:url('${e(g.m)}')"` : ''}>${cover(g.slug, g.name, g.m, true, S && t(S.coverAlt, g))}`;
     if (!g.embed) return g.play ? `<div class="stage"><div class="poster"${art}<a class="btn big" data-play href="${e(g.play)}" ${out_}>${L.play}</a><p>${t(L.opens, { host: e(new URL(g.play).host) })}${g.note ? `<br><strong>${e(g.note)}</strong>` : ''}</p></div></div>` : `<div class="stage"><div class="poster"${art}</div></div>`;
     return `<div class="stage frame"><div class="poster"${art}<a class="btn big" id="main" href="${e(g.play)}"${g.dalam ? '' : ` ${out_}`}>${L.play}</a></div><iframe id="play" hidden data-src="${e(g.embed)}" title="${e(g.name)}" allow="autoplay; fullscreen; gamepad; screen-wake-lock${g.camera ? '; camera' : ''}" allowfullscreen></iframe><div class="under"><strong>${e(g.name)}</strong><button class="btn" id="full" hidden data-x="${L.exit}">${L.full}</button></div></div>`;
@@ -323,13 +334,21 @@ ${stage(g)}
     }
     return html.join('');
   };
+  if (view) {
+    const az = Object.entries(Object.groupBy([...games].sort((a, b) => a.name.localeCompare(b.name, L.lang)), (g) => { const c = g.name.normalize('NFD')[0].toUpperCase(); return /[A-Z]/.test(c) ? c : '#'; })).sort(([a], [b]) => a.localeCompare(b));
+    await write({
+      path: '/semua-game/', title: `Daftar Semua Game A–Z | ${cfg.name}`, desc: `Daftar lengkap ${games.length} game Indonesia dan Malaysia dari A sampai Z: simulator, tycoon, horor, memasak, balapan, dan edukasi. Pilih huruf lalu langsung main.`, mod: games.map((g) => iso(g.addedAt)).sort().at(-1),
+      ld: [trail(['Semua game', '/semua-game/'])],
+      body: `<section class="wrap az-list">${crumb(['Semua game'])}<h1>Semua game A–Z</h1><p class="links">${az.map(([c]) => `<a href="#h-${c === '#' ? '0' : c}">${c}</a>`).join(' ')}</p>${az.map(([c, gs]) => `<h2 id="h-${c === '#' ? '0' : c}">${c}</h2><ul>${gs.map((g) => `<li><a href="${gameUrl(g)}">${e(g.name)}</a> <small>${e(g.category)}</small></li>`).join('')}</ul>`).join('')}</section>`,
+    });
+  }
   for (const a of articles) {
     const g = gameOf(a);
     const links = (a.links ?? []).filter((l) => safe(l.url));
     await write({
       path: `${L.article}${a.slug}/`, nav: L.article, title: S ? `${a.title.replace(/（[\x20-\x7e]+）$/, '')} | ${cfg.name}` : `${a.title} | ${cfg.name}`, desc: a.excerpt, image: a.m, date: iso(a.date), mod: iso(a.date),
       ld: S && [{ '@type': 'BlogPosting', headline: a.title, description: a.excerpt, image: a.m ? abs(a.m) : undefined, datePublished: iso(a.date), inLanguage: L.lang, mainEntityOfPage: abs(postUrl(a)), author: org, publisher: org, about: g ? { '@type': 'VideoGame', name: g.name, url: abs(gameUrl(g)) } : undefined }, trail([L.articles, L.article], [a.title, postUrl(a)]), ...(a.faq ? [{ '@type': 'FAQPage', mainEntity: a.faq.map((x) => ({ '@type': 'Question', name: x.q, acceptedAnswer: { '@type': 'Answer', text: x.a } })) }] : [])],
-      body: `<article class="wrap article">${crumb([L.articles, L.article], [a.title])}<h1>${e(a.title)}</h1><time datetime="${e(a.date)}">${day(a.date)}</time>${a.m ? cover(a.slug, a.title, a.m, true, S && a.title) : ''}${a.excerpt ? `<p class="lead">${e(a.excerpt)}</p>` : ''}${prose(a.body ?? [])}${view && g ? view.shots(g) : ''}${a.faq ? `<h2>Pertanyaan umum</h2>${a.faq.map((x) => `<h3>${e(x.q)}</h3><p>${e(x.a)}</p>`).join('')}` : ''}${links.length ? `<h2>${L.links}</h2><ul class="links">${links.map((l) => `<li><a href="${e(l.url)}"${l.url.startsWith('/') ? '' : ` ${out_}`}>${e(l.text)}</a></li>`).join('')}</ul>` : ''}<div class="acts">${g?.play ? `<a class="btn big" href="${gameUrl(g)}${g.embed ? '#main' : ''}">${e(t(L.heroPlay, g))}</a>` : ''}<a class="btn alt" href="/#game">${L.seeGames}</a></div></article>
+      body: `<article class="wrap article">${crumb([L.articles, L.article], [a.title])}<h1>${e(a.title)}</h1><time datetime="${e(a.date)}">${day(a.date)}</time>${a.m ? cover(a.slug, a.title, a.m, true, S && a.title) : ''}${a.excerpt ? `<p class="lead">${e(a.excerpt)}</p>` : ''}${prose(a.body ?? [])}${view && g ? view.shots(g) : ''}${a.faq ? `<h2>Pertanyaan umum</h2>${a.faq.map((x) => `<h3>${e(x.q)}</h3><p>${e(x.a)}</p>`).join('')}` : ''}${links.length ? `<h2>${L.links}</h2><ul class="links">${links.map((l) => `<li><a href="${e(l.url)}"${l.url.startsWith('/') ? '' : ` ${out_}`}>${e(l.text)}</a></li>`).join('')}</ul>` : ''}<div class="acts">${g?.play ? `<a class="btn big" href="${gameUrl(g)}${g.embed ? '#main' : ''}">${e(t(L.heroPlay, g))}</a>` : ''}${view && g ? view.threads(g, postUrl(a)) : ''}<a class="btn alt" href="/#game">${L.seeGames}</a></div>${view && g ? view.komentar(g) : ''}</article>
 <section class="wrap"><div class="head"><h2>${L.otherArticles}</h2><a href="${L.article}">${L.allArticles}</a></div><ul class="posts">${(P ? near(g, articles.filter((x) => x !== a)).slice(0, 4) : articles.filter((x) => x !== a).slice(0, 3)).map(post).join('')}</ul></section>`,
     });
   }

@@ -92,13 +92,15 @@ if (start) {
     if (history.state?.play) history.back();
     else fill(false);
   };
-  const open = () => {
+  const open = (ev) => {
     if (!game.src) {
       game.src = game.dataset.src;
       game.hidden = full.hidden = false;
       poster.hidden = true;
     }
     store.add(slug);
+    // Giao diện có data-inline: màn hình rộng thì chơi ngay trong khung, bấm nút mới phủ kín.
+    if (ev !== full && 'inline' in start.dataset && innerWidth >= 1000) { game.focus(); return; }
     if (!history.state?.play) history.pushState({ play: 1 }, '');
     fill(true);
     game.focus();
@@ -107,7 +109,7 @@ if (start) {
   poster.addEventListener('click', (ev) => { ev.preventDefault(); open(); });
   addEventListener('popstate', () => fill(false));
   document.addEventListener('fullscreenchange', () => document.fullscreenElement || close());
-  full.addEventListener('click', () => (root.classList.contains('fill') ? close() : open()));
+  full.addEventListener('click', () => (root.classList.contains('fill') ? close() : open(full)));
   if (history.state?.play) history.replaceState(null, '');
   if (location.hash === '#main') {
     history.replaceState(null, '', location.pathname);

@@ -70,6 +70,8 @@ jobs:
       - name: Dung va kiem tra
         id: dung
         if: steps.cu.outputs.cache-hit != 'true'
+        env:
+          KOMENTAR_URL: ${{ vars.KOMENTAR_URL }} # trống thì trang không hiện phần bình luận
         run: |
           npm ci
           node build.mjs "$SITE"

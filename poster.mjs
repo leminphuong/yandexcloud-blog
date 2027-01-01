@@ -17,8 +17,14 @@ export const ic = {
   share: '<path d="M12 14V4M8.5 7L12 3.5 15.5 7M7 11H5.500v9h13v-9H17"/>',
   read: '<path d="M5 4h14v16H5zM8.5 8.500h7M8.5 12h7M8.5 15.500h4"/>',
   home: '<path d="M4 11l8-7 8 7v9h-5v-6H9v6H4z"/>',
+  chat: '<path d="M4.500 5h15v11H12l-4.500 4v-4h-3z"/>',
+  dice: '<rect x="4" y="4" width="16" height="16" rx="3.500"/><path d="M8.500 8.500h.01M15.500 8.500h.01M12 12h.01M8.500 15.500h.01M15.500 15.500h.01" stroke-width="2.600"/>',
+  play: '<path d="M8 5.500v13l10.500-6.500z" fill="currentColor"/>',
+  threads: '<path stroke="none" fill="currentColor" d="M12.186 24h-.007c-3.581-.024-6.334-1.205-8.184-3.509C2.35 18.44 1.5 15.586 1.472 12.01v-.017c.03-3.579.879-6.43 2.525-8.482C5.845 1.205 8.6.024 12.18 0h.014c2.746.02 5.043.725 6.826 2.098 1.677 1.29 2.858 3.13 3.509 5.467l-2.04.569c-1.104-3.96-3.898-5.984-8.304-6.015-2.91.022-5.11.936-6.54 2.717C4.307 6.504 3.616 8.914 3.589 12c.027 3.086.718 5.496 2.057 7.164 1.43 1.783 3.631 2.698 6.54 2.717 2.623-.02 4.358-.631 5.8-2.045 1.647-1.613 1.618-3.593 1.09-4.798-.31-.71-.873-1.3-1.634-1.75-.192 1.352-.622 2.446-1.284 3.272-.886 1.102-2.14 1.704-3.73 1.79-1.202.065-2.361-.218-3.259-.801-1.063-.689-1.685-1.74-1.752-2.964-.065-1.19.408-2.285 1.33-3.082.88-.76 2.119-1.207 3.583-1.291a13.853 13.853 0 0 1 3.02.142c-.126-.742-.375-1.332-.75-1.757-.513-.586-1.308-.883-2.359-.89h-.029c-.844 0-1.992.232-2.721 1.32L7.734 7.847c.98-1.454 2.568-2.256 4.478-2.256h.044c3.194.02 5.097 1.975 5.287 5.388.108.046.216.094.321.142 1.49.7 2.58 1.761 3.154 3.07.797 1.82.871 4.79-1.548 7.158-1.85 1.81-4.094 2.628-7.277 2.65Zm1.003-11.69c-.242 0-.487.007-.739.021-1.836.103-2.98.946-2.916 2.143.067 1.256 1.452 1.839 2.784 1.767 1.224-.065 2.818-.543 3.086-3.71a10.5 10.5 0 0 0-2.215-.221z"/>',
 };
-const i = (n) => svg(ic[n]);
+// Mọi biểu tượng khai báo một lần ở đầu trang, chỗ dùng chỉ trỏ tới: danh mục gần nghìn game nhẹ đi nhiều.
+const sprite = `<svg class="vh" aria-hidden="true">${Object.entries(ic).map(([n, d]) => `<symbol id="i-${n}" viewBox="0 0 24 24">${d}</symbol>`).join('')}</svg>`;
+const i = (n) => `<svg aria-hidden="true"><use href="#i-${n}"/></svg>`;
 const label = { Mobile: 'HP', PC: 'PC', Web: 'Web', Roblox: 'Roblox' };
 export const platforms = (g) => g.platforms ?? (/play\.google|apps\.apple/.test(g.play ?? '') ? ['Mobile'] : /roblox\.com/.test(g.play ?? '') ? ['Roblox'] : ['Web']);
 
@@ -27,11 +33,11 @@ export default ({ e, L, t, cfg, conf, games, articles, gameUrl, catUrl, catCount
   const plats = (g) => `<span class="plats">${platforms(g).map((p) => `<i title="${label[p] ?? p}">${i(p)}</i>`).join('')}</span>`;
   const art = (g, eager, alt = '') => `<span class="cover" style="--h:${hue(g.slug)}"><b aria-hidden="true">${e(g.name)}</b>${g.k ? `<img src="${e(g.k)}" alt="${e(alt)}" ${eager ? '' : 'loading="lazy" '}decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">` : ''}</span>`;
   const heart = (g) => `<button class="heart" data-heart="${g.slug}" aria-pressed="false" aria-label="Simpan ${e(g.name)}">${i('heart')}</button>`;
-  const tile = (g, n) => `<li data-slug="${g.slug}" data-cat="${e(g.category)}" data-plat="${platforms(g).join(' ')}" data-at="${Date.parse(g.addedAt) || 0}" data-name="${e(`${g.name} ${g.slug.replaceAll('-', ' ')} ${g.developer ?? ''} ${g.category}`)}"><a class="card" href="${gameUrl(g)}">${art(g, n < 3)}${n >= 0 ? `<em aria-hidden="true">${n + 1}</em>` : ''}<strong>${e(g.name)}</strong><small><span>${e(by(g))}</span>${plats(g)}</small></a>${heart(g)}</li>`;
+  const tile = (g, n) => `<li data-slug="${g.slug}" data-cat="${e(g.category)}" data-plat="${platforms(g).join(' ')}${g.embed ? ' main' : ''}" data-at="${Date.parse(g.addedAt) || 0}" data-name="${e(`${g.name} ${g.slug.replaceAll('-', ' ')} ${g.developer ?? ''} ${g.category}`)}"><a class="card" href="${gameUrl(g)}">${art(g, n < 3)}${g.embed ? `<span class="sini">${i('play')}Main di sini</span>` : g.play ? '' : '<span class="sini nanti">Segera</span>'}${n >= 0 ? `<em aria-hidden="true">${n + 1}</em>` : ''}<strong>${e(g.name)}</strong><small><span>${e(by(g))}</span>${plats(g)}</small></a>${heart(g)}</li>`;
   const list = (gs) => gs.map((g) => tile(g)).join('');
   const steps = `<span class="steps"><button class="circle" data-step="-1" aria-label="Geser ke kiri">${i('left')}</button><button class="circle" data-step="1" aria-label="Geser ke kanan">${i('right')}</button></span>`;
   const head = (icon, title, extra = '') => `<div class="sec"><h2>${i(icon)}${title}</h2><span class="side-tools">${extra}</span></div>`;
-  const play = (g, cls = '') => (g.embed ? `<a class="btn big${cls}" href="${gameUrl(g)}#main">${L.play}</a>` : `<a class="btn big${cls}" data-play data-slug="${g.slug}" href="${e(g.play)}" target="_blank" rel="noopener">${L.play}</a>`);
+  const play = (g, cls = '') => (!g.embed && !g.play ? `<a class="btn big${cls}" href="${gameUrl(g)}">Lihat info</a>` : g.embed ? `<a class="btn big${cls}" href="${gameUrl(g)}#main">${L.play}</a>` : `<a class="btn big${cls}" data-play data-slug="${g.slug}" href="${e(g.play)}" target="_blank" rel="noopener">${L.play}</a>`);
 
   const hero = () => {
     const gs = conf.pilihan.map((s) => games.find((g) => g.slug === s && g.wide)).filter(Boolean);
@@ -43,14 +49,21 @@ export default ({ e, L, t, cfg, conf, games, articles, gameUrl, catUrl, catCount
   const rank = new Map(conf.populer.map((s, n) => [s, n]));
   const ramai = [...games].sort((a, b) => (rank.get(a.slug) ?? 1e6) - (rank.get(b.slug) ?? 1e6));
 
+  // Trang chủ chỉ chứa phần đầu danh mục cho nhẹ; poster.js tải phần còn lại khi cần.
+  const AWAL = 72;
+  const sisa = () => list(ramai.slice(AWAL));
+
   const home = () => {
     const genres = Object.entries(catCount).sort((a, b) => b[1] - a[1]);
     const cover = new Set();
     const makers = Object.entries(Object.groupBy(games.filter((g) => g.developer && g.k), (g) => g.developer)).filter(([, gs]) => gs.length > 2).sort((a, b) => b[1].length - a[1].length).slice(0, 10);
     const inside = ramai.filter((g) => g.shotUrls?.length > 2 && g.landscape).slice(0, 4);
+    const sini = ramai.filter((g) => g.embed);
     return `<h1 class="vh">${L.hero}</h1>${hero()}
+<ul class="wrap angka"><li><a href="#game"><b>${games.length}</b> game</a></li><li><a href="/?p=main#game"><b>${sini.length}</b> main langsung di sini</a></li><li><a href="${L.article}"><b>${articles.length}</b> panduan</a></li></ul>
 <section class="wrap" id="recent" hidden>${head('clock', L.recent)}<ul class="shelf"></ul></section>
 <section class="wrap">${head('flame', 'Paling banyak dimainkan', steps)}<ul class="shelf top">${ramai.slice(0, 12).map(tile).join('')}</ul></section>
+${sini.length > 20 ? `<section class="wrap">${head('play', 'Main langsung di sini', `<a href="/?p=main#game">Semua</a>${steps}`)}<ul class="shelf">${list(sini.slice(12, 26))}</ul></section>` : ''}
 <section class="wrap">${head('clock', 'Baru ditambahkan', `<a href="/?s=baru#game">Semua</a>${steps}`)}<ul class="shelf">${list(games.slice(0, 14))}</ul></section>
 <section class="wrap">${head('grid', 'Jelajahi genre', '<a href="#game" id="allgenre">Semua genre</a>')}<ul class="genres">${genres.slice(0, 8).map(([c, n], k) => {
     const g = ramai.find((x) => x.category === c && x.k && !cover.has(x.slug));
@@ -60,31 +73,45 @@ export default ({ e, L, t, cfg, conf, games, articles, gameUrl, catUrl, catCount
 ${inside.length ? `<section class="wrap" id="inside">${inside.map((g, n) => `<article class="in"${n ? ' hidden' : ''}><ul class="shots">${g.shotUrls.map((s, k) => `<li><img src="${s.u}" alt="${e(g.name)}, gambar ${k + 1}" loading="lazy" decoding="async"></li>`).join('')}</ul><div><p class="kick">${i('pad')}Di dalam game</p><h2>${e(g.name)}</h2><p>${e(by(g))} · ${e(g.category)}</p><div class="do">${play(g)}<a class="btn alt" href="${gameUrl(g)}">Detail</a>${heart(g)}</div><div class="pickers">${inside.map((x, k) => `<button data-in="${k}" aria-label="${e(x.name)}"${k === n ? ' aria-current="true"' : ''}><img src="${e(x.k)}" alt="" loading="lazy" decoding="async"></button>`).join('')}</div></div></article>`).join('')}</section>` : ''}
 ${makers.length ? `<section class="wrap">${head('user', 'Kenali pembuatnya', steps)}<ul class="shelf makers">${makers.map(([d, gs]) => `<li><a href="/?q=${encodeURIComponent(d)}" data-q="${e(d)}"><span class="fan">${gs.slice(0, 3).map((g) => `<img src="${e(g.k)}" alt="" loading="lazy" decoding="async">`).join('')}</span><strong>${e(d)}</strong><small>${gs.length} game</small></a></li>`).join('')}</ul></section>` : ''}
 <section class="wrap" id="game">${head('pad', `<span id="kt">${L.allGames}</span> <mark id="jml" aria-live="polite">${games.length}</mark>`, `<button class="link" data-acak>${i('mix')}Pilihkan untuk saya</button>`)}
-<div class="bar2"><div class="seg" role="group" aria-label="Platform"><button data-p="" aria-pressed="true">${L.all}</button>${['Mobile', 'PC', 'Web', 'Roblox'].map((p) => `<button data-p="${p}" aria-pressed="false">${i(p)}${label[p]}</button>`).join('')}<button data-p="simpan" aria-pressed="false">${i('heart')}Disimpan</button></div><div class="sel"><select id="genre" aria-label="${L.category}"><option value="">Semua genre</option>${genres.map(([c, n]) => `<option value="${e(c)}">${e(c)} (${n})</option>`).join('')}</select><select id="urut" aria-label="Urutkan"><option value="">Disarankan</option><option value="baru">Terbaru</option><option value="az">Nama A–Z</option></select></div></div>
-<ul class="wall short" id="katalog">${list(ramai)}</ul><button class="more" id="semua">${t(L.more, { n: games.length })}</button><p id="kosong" hidden></p></section>
+<div class="bar2"><div class="seg" role="group" aria-label="Platform"><button data-p="" aria-pressed="true">${L.all}</button><button data-p="main" aria-pressed="false">${i('play')}Main di sini</button>${['Mobile', 'PC', 'Web', 'Roblox'].map((p) => `<button data-p="${p}" aria-pressed="false">${i(p)}${label[p]}</button>`).join('')}<button data-p="simpan" aria-pressed="false">${i('heart')}Disimpan</button></div><div class="sel"><select id="genre" aria-label="${L.category}"><option value="">Semua genre</option>${genres.map(([c, n]) => `<option value="${e(c)}">${e(c)} (${n})</option>`).join('')}</select><select id="urut" aria-label="Urutkan"><option value="">Disarankan</option><option value="baru">Terbaru</option><option value="az">Nama A–Z</option></select></div></div>
+<ul class="wall short" id="katalog"${ramai.length > AWAL ? ` data-sisa="/katalog.txt?${conf.ver}"` : ''}>${list(ramai.slice(0, AWAL))}</ul><button class="more" id="semua">${t(L.more, { n: games.length })}</button><p id="kosong" hidden></p><p class="az"><a href="/semua-game/">Daftar semua game A–Z</a></p></section>
 <section class="wrap">${head('read', L.latest, `<a href="${L.article}">${L.allArticles}</a>`)}<ul class="posts">${articles.slice(0, 4).map(post).join('')}</ul></section>${S ? `
 <section class="wrap prose"><h2>${S.introTitle}</h2>${S.intro.map((p) => `<p>${e(t(p, { n: games.length }))}</p>`).join('')}<ul class="links">${hubLinks(hubs)}</ul>${S.faq.map(([q, x]) => `<h3>${e(q)}</h3><p>${e(x)}</p>`).join('')}</section>` : ''}`;
   };
 
   const shots = (g) => (g.shotUrls?.length ? `<div class="grup"><ul class="shelf pics">${g.shotUrls.map((s, k) => `<li><button data-zoom="${s.u}" aria-label="Perbesar gambar ${k + 1}"><img src="${s.u}" width="${s.w}" height="${s.h}" alt="Tampilan game ${e(g.name)}, gambar ${k + 1}" loading="lazy" decoding="async"></button></li>`).join('')}</ul></div>` : '');
 
+  const host = (g) => new URL(g.play).host.replace(/^www\./, '');
+  // Khung chơi: nhúng được thì chơi ngay tại đây, không thì nút mở trang của tác giả ở tab mới. Phần chữ của trang giống nhau nên SEO không đổi.
+  const stage = (g) => {
+    const inti = `<div class="poster" style="--p:url('${e(g.l || g.k || '')}')">${art(g, true, `Sampul game ${g.name}`)}`;
+    if (!g.play && !g.embed) return `<div class="stage">${inti}<strong class="segera">Belum rilis</strong>${g.info ? `<p>${i('out')}<a href="${e(g.info)}" target="_blank" rel="noopener nofollow">Pantau kabarnya di ${e(new URL(g.info).host.replace(/^www\./, ''))}</a></p>` : ''}</div></div>`;
+    if (!g.embed) return `<div class="stage">${inti}<a class="btn big" data-play data-slug="${g.slug}" href="${e(g.play)}" target="_blank" rel="noopener">${L.play}</a><p>${i('out')}Dibuka di ${e(host(g))}${g.note ? `<br><strong>${e(g.note)}</strong>` : ''}</p></div></div>`;
+    return `<div class="stage frame">${inti}<a class="btn big" id="main" data-inline href="${e(g.play || g.embed)}">${L.play}</a>${g.dalam ? '' : `<p>Dimuat dari ${e(host(g))}</p>`}</div><iframe id="play" hidden data-src="${e(g.embed)}" title="${e(g.name)}" allow="autoplay; fullscreen; gamepad; clipboard-write; accelerometer; gyroscope; screen-wake-lock${g.camera ? '; camera' : ''}" allowfullscreen></iframe><div class="under"><strong>${e(g.name)}</strong>${g.dalam ? '' : `<a href="${e(g.play)}" target="_blank" rel="noopener">Layar kosong? Buka di tab baru</a>`}<button class="btn" id="full" hidden data-x="${L.exit}">${L.full}</button></div></div>`;
+  };
+  const threads = (g, url) => `<a class="btn utas" href="https://www.threads.com/intent/post?${e(new URLSearchParams({ text: `Lagi main ${g.name}. ${g.excerpt ?? ''}`.trim().slice(0, 400), url: cfg.siteUrl + url }))}" target="_blank" rel="noopener">${i('threads')}Bagikan ke Threads</a>`;
+  const komentar = (g) => (conf.komentar ? `<section class="komen" id="komentar" data-api="${e(conf.komentar)}" data-game="${g.slug}">${head('chat', 'Komentar <mark hidden></mark>')}
+<form><p class="siapa"><i class="ava" aria-hidden="true"></i><span>Kamu tampil sebagai <b></b></span><button type="button" class="circle" aria-label="Ganti nama acak">${i('dice')}</button></p><label class="vh" for="teks">Komentar</label><textarea id="teks" name="teks" rows="3" minlength="2" maxlength="500" required placeholder="Gimana gamenya? Tulis di sini, tanpa perlu login."></textarea><input class="vh" name="situs" tabindex="-1" autocomplete="off" aria-hidden="true"><div class="kirim"><small aria-live="polite">Tanpa tautan, maksimal 500 huruf.</small><button class="btn">Kirim</button></div></form><ul aria-live="polite"></ul></section>` : '');
+
   const game = (g, { crumb, stage, reads, guide }) => {
     const mine = g.developer ? games.filter((x) => x !== g && x.developer === g.developer).slice(0, 12) : [];
     const same = games.filter((x) => x !== g && x.category === g.category && !mine.includes(x)).slice(0, 12);
-    const host = g.play && !g.dalam ? new URL(g.play).host.replace(/^www\./, '') : '';
-    const info = `<div class="det">${g.embed ? '' : `<div class="big-art">${art(g, true, `Sampul game ${g.name}`)}</div>`}<div><p class="kick">${e(g.category)}</p><h1>${e(g.name)}</h1>${g.developer ? `<p class="dev">${i('user')}<a href="/?q=${encodeURIComponent(g.developer)}#game">${e(g.developer)}</a></p>` : ''}<p class="tags">${platforms(g).map((p) => `<span>${i(p)}${label[p] ?? e(p)}</span>`).join('')}</p><div class="do">${g.embed ? '' : g.play ? play(g) : ''}${heart(g)}<button class="heart" data-share aria-label="Bagikan">${i('share')}</button></div>${host ? `<p class="host"><a data-play href="${e(g.play)}" target="_blank" rel="noopener">${i('out')}${e(host)}</a></p>` : ''}</div></div>`;
-    return `<div class="wrap gp">${crumb}${g.embed ? stage : ''}${info}
-<div class="info">${g.excerpt ? `<p>${e(g.excerpt)}</p>` : ''}${g.about ? g.about.split('\n\n').map((p) => `<p>${e(p)}</p>`).join('') : ''}${g.how ? `<h2>${L.how}</h2><ol>${g.how.map((s) => `<li>${e(s)}</li>`).join('')}</ol>` : ''}${guide ? `<p class="pandu"><a href="${L.article}${guide.slug}/">${i('read')}<span>${e(guide.title)}</span></a></p>` : ''}${hubs.some((x) => x.games.includes(g)) ? `<ul class="links">${hubLinks(hubs.filter((x) => x.games.includes(g)))}</ul>` : ''}</div>
+    const fakta = [['Genre', `<a href="${catUrl(g.category)}">${e(g.category)}</a>`], ['Pembuat', g.developer && `<a href="/?q=${encodeURIComponent(g.developer)}#game">${e(g.developer)}</a>`], ['Platform', platforms(g).map((p) => label[p] ?? e(p)).join(', ')], ['Dimainkan', g.embed ? 'Langsung di halaman ini' : g.play ? `Di ${e(host(g))}` : 'Belum rilis'], ['Usia', g.usia && `${e(g.usia)} <small>(perkiraan)</small>`], ['Kabar game', g.sumber && `<a href="${e(g.sumber)}" target="_blank" rel="noopener nofollow">Postingan di Threads</a>`]].filter(([, v]) => v);
+    return `<div class="wrap gp">${crumb}${stage}
+<div class="judul"><div><h1>${e(g.name)}</h1><p class="dev">${g.developer ? `${i('user')}<a href="/?q=${encodeURIComponent(g.developer)}#game">${e(g.developer)}</a>` : `<span>${e(g.category)}</span>`}</p></div><div class="do">${heart(g)}${threads(g, gameUrl(g))}<button class="heart" data-share aria-label="Bagikan">${i('share')}</button>${g.embed && !g.dalam ? `<a class="btn alt" data-play href="${e(g.play)}" target="_blank" rel="noopener">${i('out')}Tab baru</a>` : ''}</div></div>
+<div class="dua"><div class="info">${g.excerpt ? `<p class="lead">${e(g.excerpt)}</p>` : ''}${g.about ? `<h2>Tentang ${e(g.name)}</h2>${g.about.split('\n\n').map((p) => `<p>${e(p)}</p>`).join('')}` : ''}${g.how ? `<h2>${L.how}</h2><ol>${g.how.map((s) => `<li>${e(s)}</li>`).join('')}</ol>` : ''}${guide ? `<p class="pandu"><a href="${L.article}${guide.slug}/">${i('read')}<span>${e(guide.title)}</span></a></p>` : ''}${hubs.some((x) => x.games.includes(g)) ? `<ul class="links">${hubLinks(hubs.filter((x) => x.games.includes(g)))}</ul>` : ''}</div>
+<aside class="fakta"><h2>Info game</h2><dl>${fakta.map(([k, v]) => `<div><dt>${k}</dt><dd>${v}</dd></div>`).join('')}</dl></aside></div>
 ${g.shotUrls?.length ? `<section>${head('pad', 'Di dalam game', g.shotUrls.length > 2 ? steps : '')}<ul class="shelf pics">${g.shotUrls.map((s, k) => `<li><button data-zoom="${s.u}" aria-label="Perbesar gambar ${k + 1}"><img src="${s.u}" width="${s.w}" height="${s.h}" alt="${e(g.name)}, gambar ${k + 1}" loading="lazy" decoding="async"></button></li>`).join('')}</ul></section>` : ''}
 ${mine.length ? `<section>${head('user', 'Lainnya dari pembuat ini', mine.length > 5 ? steps : '')}<ul class="shelf">${list(mine)}</ul></section>` : ''}
 ${same.length ? `<section>${head('grid', L.similar, same.length > 5 ? steps : '')}<ul class="shelf">${list(same)}</ul></section>` : ''}
+${komentar(g)}
 <section>${head('read', L.readAlso)}<ul class="posts">${reads}</ul></section></div>`;
   };
 
-  const header = (cur) => `<header><div class="wrap mast"><a class="brand" href="/"><img src="/icon.svg" width="38" height="38" alt=""><span>${e(cfg.name)}<small>${e(cfg.tagline)}</small></span></a>
+  const header = (cur) => `${sprite}<header><div class="wrap mast"><a class="brand" href="/"><img src="/icon.svg" width="38" height="38" alt=""><span>${e(cfg.name)}<small>${e(cfg.tagline)}</small></span></a>
 <nav class="top" aria-label="${L.nav}"><a href="/"${cur('/')}>${L.home}</a><a href="/#game"${cur('/#game')}>Katalog</a><a href="${L.article}"${cur(L.article)}>${L.articles}</a></nav>
 <form action="/" role="search">${svg('<circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/>')}<input type="search" name="q" placeholder="Cari game, pembuat, atau genre" aria-label="${L.search}" autocomplete="off" enterkeyhint="search"><kbd>/</kbd><ul id="saran" hidden></ul></form>
 <a class="circle fav" href="/?p=simpan#game" aria-label="Disimpan">${i('heart')}</a><a class="btn acak" href="/?acak=1" data-acak>${i('mix')}<span>Acak</span></a></div></header>`;
   const tabs = (cur) => `<nav class="tabs" aria-label="${L.nav}">${[['/', 'home', L.home], ['/#game', 'grid', 'Katalog'], [L.article, 'read', L.articles], ['/?p=simpan#game', 'heart', 'Disimpan']].map(([h, n, x]) => `<a href="${h}"${cur(h)}>${i(n)}${x}</a>`).join('')}</nav>`;
-  return { home, game, header, tabs, tile, shots, platforms };
+  return { home, sisa, game, stage, threads, komentar, header, tabs, tile, shots, platforms };
 };

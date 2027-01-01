@@ -75,6 +75,8 @@ const posterId = {
   populer: 'them/populer-id.json',
   kanan: ['tumbuk-mochi-simulator-3d', 'ramuan-ajaib-simulator', 'lobster-simulator-3d'],
   tambahan: ['them/web-id.json', 'them/localgames.json'],
+  lengkap: 'them/lengkap-id.json', // { slug: { about, how, usia, sumber, embed, shots } } bổ sung cho game đã có, chỉ điền chỗ còn trống
+  komentar: process.env.KOMENTAR_URL || '', // địa chỉ hàm lưu bình luận (komentar/index.js), lấy từ biến KOMENTAR_URL trên GitHub; trống thì ẩn phần bình luận
   blog: 'them/blog-id.json', // mỗi game một bài: { game, title, excerpt, body, faq, date }
 };
 

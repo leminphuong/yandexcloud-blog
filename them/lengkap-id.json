@@ -1,0 +1,3023 @@
+{
+ "eat-the-earth": {
+  "usia": "10+"
+ },
+ "rimba-jejak-malaysia": {
+  "usia": "13+",
+  "sumber": "https://www.threads.com/@ajinasie_/post/DhXwv-wDVKe"
+ },
+ "abang-zul": {
+  "about": "Di Abang Zul, kamu menjalani hari sebagai petugas perawatan di sebuah rumah sakit Malaysia. Kerjanya mendorong pasien, mengantar darah, dan menjaga orang sakit, bukan memeriksa seperti dokter.\n\nSetiap sif yang selesai membuka satu babak drama, jadi ada alasan untuk terus bekerja. Kontrolnya dibuat untuk layar sentuh dan total ceritanya 14 babak.",
+  "how": [
+   "Mulai satu sif dan lihat daftar tugas serta waktunya di layar.",
+   "Seret jari di kiri bawah untuk berjalan, di sisi kanan untuk menoleh.",
+   "Antar pasien atau barang ke ruangan yang diminta.",
+   "Selesaikan sif untuk membuka babak drama berikutnya."
+  ],
+  "embed": "https://abangzulppk.ariefakmal.app/",
+  "shots": [
+   "/anh/abang-zul-1.webp"
+  ]
+ },
+ "pengarah-ipt": {
+  "about": "Di Pengarah IPT kamu duduk di kursi pimpinan sebuah perguruan tinggi bergaya Malaysia. Kampusnya ditampilkan dalam 2.5D, dan menu permainannya berbahasa Melayu.\n\nBangunan, asrama, dosen, sampai acara di stadion ada di tanganmu. Setiap keputusan perlu dihitung karena anggaran terbatas, sementara mahasiswa tetap harus betah hingga hari wisuda.",
+  "how": [
+   "Pilih Permainan Baharu, atau Sambung Permainan kalau sudah punya simpanan.",
+   "Masuk sebagai tamu bila tidak ingin memakai akun Google.",
+   "Tata gedung, rekrut pensyarah, dan jaga anggaran dari semester ke semester.",
+   "Kejar peringkat bintang 5 untuk kampusmu."
+  ],
+  "embed": "https://pengarahipt.pages.dev/",
+  "shots": [
+   "/anh/pengarah-ipt-1.webp"
+  ]
+ },
+ "ronda-sabah": {
+  "about": "Ronda Sabah mengajakmu keliling Kota Kinabalu dan Sandakan di jalan yang disusun dari peta asli. Kamu bisa memakai mobil, motor, bus, truk, sampai alat berat.\n\nTidak ada garis finis yang wajib dikejar. Kalau jenuh di aspal, berubahlah jadi naga dan lihat kotanya dari udara.",
+  "how": [
+   "Pilih kendaraan dan warnanya di lobi.",
+   "Pilih waktu berkendara, lalu mulai berkeliling kota.",
+   "Cari tempat yang kamu kenal di Kota Kinabalu atau Sandakan.",
+   "Ganti ke naga kalau ingin terbang di atas kota."
+  ],
+  "developer": "Andi Labs",
+  "usia": "Semua umur",
+  "embed": "https://rondasabah.andilabs.my/",
+  "shots": [
+   "/anh/ronda-sabah-1.webp"
+  ]
+ },
+ "kejar-setoran": {
+  "about": "Kejar Setoran menaruhmu di balik setir bus antarkota. Ada trayek seperti Pantura, Lintas Sumatra, dan Trans Sulawesi, plus saingan dari PO Sebelah yang mengincar penumpang yang sama.\n\nTujuannya sederhana tapi menekan: angkut penumpang, turunkan mereka di halte yang benar, dan penuhi target setoran sebelum tiba di pos.",
+  "how": [
+   "Pilih rute, bodi bus, livery, dan jam berangkat.",
+   "Atur gas dengan W dan S, lalu setir dengan A dan D.",
+   "Berhenti tepat di garis putih agar penumpang bisa turun.",
+   "Masuk terminal, patuhi lampu merah, dan capai target setoran."
+  ]
+ },
+ "build-it-kuala-lumpur": {
+  "about": "Build It: Kuala Lumpur adalah game konstruksi 3D berbahasa Inggris dengan latar ibu kota Malaysia. Pekerjaannya mulai dari membetulkan rumah kampung: bata, listrik, pipa, dan cat.\n\nSetelah itu kamu bisa merancang rumah sendiri atau membangun satu lingkungan bersama teman. Ada bagian khusus anak kecil dan bagian untuk usia 12 tahun ke atas.",
+  "how": [
+   "Pilih bagian Kids atau Youth di halaman depan.",
+   "Ambil mode Career untuk memulai dari perbaikan rumah kampung.",
+   "Buka Sandbox kalau ingin memilih lahan dan membangun bebas.",
+   "Ajak teman di mode multiplayer untuk membangun bersama."
+  ],
+  "usia": "10+"
+ },
+ "mistik-kebangkitan-nusantara": {
+  "about": "Hantu-hantu Nusantara naik ke arena di MISTIK 4.0, game pertarungan 3D karya naufal12 di itch.io. Pontianak, Pocong, Genderuwo, dan Toyol punya gaya serang yang diambil dari cerita masing-masing.\n\nKamu bisa berlatih melawan AI, mengikuti cerita, berduel berdua di satu perangkat, atau mencari lawan online.",
+  "how": [
+   "Buka halaman itch.io lalu tekan Run game.",
+   "Pilih mode dan satu sosok hantu.",
+   "Baca gerakan lawan, misalnya lompati retakan yang merambat di tanah.",
+   "Latih tangkisan sempurna dengan menekan tombol pada saat yang pas."
+  ]
+ },
+ "ronda-batu-pahat": {
+  "about": "Ronda Batu Pahat menaruh kamu di balik setir mobil atau motor khas Malaysia, di jalan yang dibuat dari peta Batu Pahat. Jam, cuaca, dan kepadatan jalannya terasa berubah seperti kota sungguhan. Game ini berbahasa Melayu.\n\nUang dari kerja bisa dipakai membeli dan memodifikasi kendaraan, lalu diadu di sirkuit atau drag 402 meter.",
+  "how": [
+   "Kerjakan pekerjaan dari menu Kerja untuk mengumpulkan ringgit.",
+   "Beli atau modifikasi kendaraan di garasi dan bengkel.",
+   "Ikut balapan sirkuit delapan mobil atau drag di tepi laut."
+  ],
+  "usia": "10+",
+  "embed": "https://ronda-batu-pahat.vercel.app/",
+  "shots": [
+   "/anh/ronda-batu-pahat-1.webp"
+  ]
+ },
+ "tanggal-tua-simulator": {
+  "about": "Gaji datang, tagihan menyusul. Tanggal Tua Simulator dari Kliimora Game mengikuti hidup perantau yang ngantor di kota, mengurus uang kos, bos, pinjol, dan urusan jodoh sambil bermimpi punya rumah.\n\nGame ini untuk usia 18 tahun ke atas karena memuat drama percintaan dan kehidupan klub malam.",
+  "how": [
+   "Isi kartu karyawan, pilih tokoh dan divisi kerja.",
+   "Pantau Energi, Kenyang, Waras, Bugar, dan Tenang.",
+   "Bagi waktu antara kerja, makan, istirahat, dan sampingan.",
+   "Sisihkan uang sambil mengejar jabatan sampai rumahmu terbangun."
+  ],
+  "developer": "Kliimora Game",
+  "usia": "18+",
+  "sumber": "https://www.threads.com/@kliimora.id/post/DhWCMeKkstT"
+ },
+ "berkasnya-pak": {
+  "about": "Berkasnya, Pak! menempatkanmu di balik loket kantor kelurahan. Warga datang membawa berkas seperti KTP dan KK, dan kamu yang memutuskan apakah stempel boleh turun.\n\nSuasananya akrab bagi siapa pun yang pernah antre mengurus surat. Permainan ini punya lima ending, jadi keputusanmu patut diperhatikan.",
+  "how": [
+   "Terima warga yang datang ke loket beserta berkasnya.",
+   "Baca data pada KTP dan KK sampai selesai.",
+   "Beri keputusan dan stempel sesuai isi berkas.",
+   "Mainkan ulang untuk mencari ending lain."
+  ]
+ },
+ "dokter-life-simulator": {
+  "about": "Dokter Life Simulator buatan UMMACADEMY membawamu ke keseharian seorang koas di Kampung Kenanga. Saat jaga, IGD dan pasien menunggu. Selepas itu, ada makan, istirahat, dan tetangga yang perlu disapa.\n\nGamenya gratis dan berbahasa Indonesia, bisa dipasang di Android atau dibuka lewat browser di iPhone, iPad, dan laptop.",
+  "how": [
+   "Pasang dari Google Play, atau buka versi browser.",
+   "Tangani pasien IGD langkah demi langkah, termasuk memasang infus.",
+   "Bersiap saat Kode Biru muncul.",
+   "Selesai jaga, pulang untuk makan dan istirahat."
+  ],
+  "usia": "10+",
+  "sumber": "https://www.threads.com/@mnhjmbrk/post/Dg2QTAfFuhs"
+ },
+ "town-hustle": {
+  "about": "Town Hustle adalah simulasi cari uang lewat kerja paruh waktu di Tokyo. Kamu menjelajah Shibuya, Shinjuku, dan Harajuku, menyelesaikan sif pendek, lalu membelanjakan yen hasilnya. Nanti kamu bisa naik kereta ke Osaka untuk jualan takoyaki.\n\nMenunya berbahasa Inggris. Kamu bisa main sebagai tamu dan progresnya disimpan di browser.",
+  "how": [
+   "Isi nama, pilih penampilan, lalu mulai.",
+   "Buka menu Kerja dan pilih tempat seperti Momo Mart atau Sora Ramen.",
+   "Ikuti lingkaran emas menuju tugas berikutnya.",
+   "Gerak dengan WASD atau panah, atau joystick di layar sentuh.",
+   "Kumpulkan yen, lalu coba jualan di Osaka."
+  ],
+  "developer": "antonybudianto",
+  "usia": "10+",
+  "sumber": "https://www.threads.com/@antonybudianto/post/DhRiU6ME87O",
+  "embed": "https://town-hustle.netlify.app/",
+  "shots": [
+   "/anh/town-hustle-1.webp"
+  ]
+ },
+ "dunia-ria": {
+  "about": "Dunia Ria adalah taman hiburan 3D buatan Malaysia dengan teks berbahasa Melayu. Ada 4 taman bertema berbeda, dari tepi laguna dan pegunungan sampai arena di dalam gedung.\n\nDi dalamnya tersebar 42 permainan. Setiap yang kamu selesaikan memberi cap dan nilai bintang, jadi selalu ada alasan untuk kembali.",
+  "how": [
+   "Pilih salah satu taman lalu berjalan-jalan di dalamnya.",
+   "Naik wahana atau ikuti permainan kecil yang kamu temui.",
+   "Kumpulkan cap dan koin.",
+   "Ulangi permainan yang bintangnya masih sedikit."
+  ],
+  "embed": "https://duniaria.my/",
+  "shots": [
+   "/anh/dunia-ria-1.webp"
+  ]
+ },
+ "semarang-quest": {
+  "about": "Semarang Quest adalah petualangan naik motor keliling Semarang, dari Tugu Muda ke Kota Lama, Lawang Sewu, Sam Poo Kong, dan Pantai Marina. Bab pertamanya soal membantu Mbah Darmo merampungkan Warak Ngendog sebelum kirab Dugderan.\n\nJalannya berdasar peta OpenStreetMap, sedangkan nama toko, pelat, dan tokohnya rekaan.",
+  "how": [
+   "Mulai berkendara dari Tugu Muda dan ambil misi.",
+   "Tekan panah atas untuk gas, bawah untuk rem, kiri kanan untuk belok.",
+   "Tekan Spasi untuk klakson dan R untuk mengulang posisi.",
+   "Datangi tempat terkenal untuk mengumpulkan cap."
+  ]
+ },
+ "kejar-hak-anda": {
+  "about": "Di game lari tanpa ujung ini, kamu boleh berada di dua sisi cerita: jadi orang yang mengejar, atau jadi yang kabur. Latarnya jalan pertokoan dengan sampul bertuliskan \"Tuntut atau tunduk\".\n\nSepanjang lintasan ada ringgit untuk dipungut dan rintangan yang siap menghentikan langkahmu.",
+  "how": [
+   "Buka halaman game di situs GameHive.",
+   "Pilih peran pengejar atau pelari yang kabur.",
+   "Hindari rintangan dan ambil ringgit yang aman dijangkau.",
+   "Ikuti petunjuk tombol yang muncul di layar."
+  ]
+ },
+ "serbu-speedball": {
+  "about": "Serbu Speedball adalah paintball lima lawan lima di arena bernama KL Arena. Tim Lime dan Pink saling menembak dari balik bunker tiup, dan yang lebih dulu memenangkan tiga ronde menang.\n\nKamu bisa melawan bot atau mengundang teman. Ada mode Flag, Knockout, dan tantangan harian dengan aturan khusus.",
+  "how": [
+   "Pilih mode dan tingkat kesulitan, Easy cocok untuk awal.",
+   "Bergerak dengan WASD dan bidik memakai mouse.",
+   "Klik atau tekan Spasi untuk menembak dari balik bunker.",
+   "Di mode Flag, ambil bendera lalu bawa pulang."
+  ]
+ },
+ "gocak": {
+  "about": "Gocak membawa becak ke arena balap. Karya Akbar Alfarizi ini punya empat sirkuit: Gang Kenanga, Simpang Lima Gumul, Bromo, dan Kenjeran.\n\nKamu mengayuh dan menyetir, sedangkan penumpang ikut beraksi dengan kelapa, jebakan, dan telolet. Kumpulkan poin demi podium Grand Prix, lalu belanjakan koin di garasi.",
+  "how": [
+   "Pilih pengemudi dan mulai balapan.",
+   "Di laptop, gas dengan W dan belok dengan A atau D. Di HP, geser jempol kiri.",
+   "Tahan miring di tikungan, lalu lepas untuk boost.",
+   "Ambil kotak agar penumpang bisa menyerang atau memasang jebakan."
+  ],
+  "developer": "Akbar Alfarizi",
+  "usia": "7+",
+  "embed": "https://gocak.site/main/",
+  "shots": [
+   "/anh/gocak-1.webp"
+  ]
+ },
+ "sukan-kampung": {
+  "about": "Sukan Kampung mengumpulkan 18 permainan tradisional Malaysia, misalnya tarik tambang, congkak, sepak takraw, dan baling selipar. Banyak yang mirip mainan masa kecil di Indonesia, hanya beda nama.\n\nSatu HP cukup untuk bermain bergantian. Tidak ada iklan dan tidak ada chat, sehingga nyaman untuk anak. Targetnya 39 medali.",
+  "how": [
+   "Pilih satu permainan dari daftar.",
+   "Atur tingkat kesulitan sesuai pemain.",
+   "Kalahkan lawan untuk membawa pulang medali.",
+   "Serahkan HP ke teman kalau ingin main bergiliran."
+  ],
+  "developer": "Jentera Games",
+  "usia": "Semua umur"
+ },
+ "ronda-kl": {
+  "about": "Ronda KL dari Jentera Games mengajakmu bersepeda menyusuri Kuala Lumpur, sendirian atau bersama pemain lain. Ada 49 mercu tanda untuk dicap dan 30 tempat tersembunyi untuk dicari.\n\nPeta dibuat dari data jalan dan bangunan asli, tetapi banyak detailnya rekaan. Tombol BM mengubah bahasa ke Melayu.",
+  "how": [
+   "Ikuti panah menuju mercu tanda berikutnya dan ambil capnya.",
+   "Hindari lubang, pekerjaan jalan, dan kucing.",
+   "Balapan melawan bot untuk mengubah cap menjadi emas.",
+   "Cari tempat tersembunyi hanya berbekal foto."
+  ],
+  "developer": "Jentera Games",
+  "usia": "Semua umur"
+ },
+ "hikayat": {
+  "about": "Hikayat: Warriors of Nusantara adalah adu silat satu lawan satu dengan sepuluh pendekar dan enam gelanggang. Laksamana dengan kerisnya seimbang, Badang lambat tetapi pukulannya berat, dan Liang menyerang beruntun.\n\nSebagian pendekar masih terkunci di awal. Pilih bahasa dari menu bahasa di bagian atas layar.",
+  "how": [
+   "Pilih bahasa, lalu pilih pendekar yang sudah terbuka.",
+   "Baca gerakan lawan sebelum memukul, menendang, atau menangkis.",
+   "Simpan jurus pamungkas untuk saat lawan terbuka.",
+   "Kalahkan pendekar terkunci di mode Arcade agar bisa dipakai."
+  ],
+  "developer": "Jentera Games",
+  "usia": "7+"
+ },
+ "nasi-katok-rush": {
+  "about": "Nasi Katok Rush berputar pada bungkusan khas Brunei yang isinya nasi, ayam goreng, dan sambal. Tantangannya ada pada pesanan yang berbeda-beda: potongan ayam, jenis sambal, dan kadang nasi tambahan.\n\nBisa dimainkan santai untuk hafal letak alat, atau dikejar waktu 3 menit di Tauke Challenge.",
+  "how": [
+   "Goreng ayam dan pastikan nasi selalu tersedia.",
+   "Isi nasi, potongan ayam, dan sambal sesuai pesanan.",
+   "Bungkus lalu serahkan, atau tekan Buang bila salah.",
+   "Tambah pekerja dan kejar pendapatan sebelum hati habis."
+  ],
+  "embed": "https://nasikatokrush.izira.xyz/",
+  "shots": [
+   "/anh/nasi-katok-rush-1.webp"
+  ]
+ },
+ "dr-lim-boleh-bah": {
+  "about": "Dr. Lim: Boleh Bah! bercerita tentang dokter kota yang ditugaskan ke Klinik Nunuk Batu, klinik kayu di pedalaman Sabah. Kisahnya berjalan selama enam tahun.\n\nSelain merawat pasien, kamu bisa memancing, berkeliling kampung, dan membaca pesan yang masuk. Ada pesan aneh soal lampu yang sebaiknya tidak kamu abaikan.",
+  "how": [
+   "Mulai dari Tahun 1, babak Hari Pertama.",
+   "Ikuti daftar tugas dan rawat pasien yang datang.",
+   "Ngobrol dengan warga serta baca pesan Wasap.",
+   "Sempatkan memancing atau berjalan di kampung."
+  ],
+  "embed": "https://drlimbolehbah.ariefakmal.app/",
+  "shots": [
+   "/anh/dr-lim-boleh-bah-1.webp"
+  ]
+ },
+ "pramudi": {
+  "about": "Pramudi adalah proyek penggemar yang mensimulasikan bus kota Jakarta, tidak terkait dengan PT Transportasi Jakarta. Ada 14 koridor dengan data rute dan halte asli, walau jalan dan gedungnya disederhanakan.\n\nWaktu, cuaca, dan tingkat kekacauan jalan bisa kamu tentukan sendiri, termasuk Mode Chaos.",
+  "how": [
+   "Pilih koridor, halte awal, dan tujuan di peta.",
+   "Atur waktu, cuaca, dan tingkat huru-hara.",
+   "Berhenti pas di halte, buka pintu, lalu tunggu penumpang.",
+   "Tutup pintu dengan F sebelum menekan W."
+  ]
+ },
+ "di-bawah-tenda": {
+  "about": "Di Bawah Tenda adalah idle tycoon santai tentang warung pecel lele Bapak yang sedang sepi. Setelah lamaran kerja ke-127 ditolak, tokoh utamanya pulang dan menemukan catatan rencana Bapak di laci gerobak.\n\nPelanggan datang dan membayar sendiri. Tugasmu memilih perbaikan mana yang dibeli lebih dulu supaya warung makin ramai.",
+  "how": [
+   "Buka warung saat magrib dan biarkan pelanggan datang.",
+   "Kumpulkan uang dari pesanan yang dibayar.",
+   "Beli perbaikan dari daftar catatan, satu per satu.",
+   "Cek tugas di tiap level sebelum malam berikutnya."
+  ]
+ },
+ "geng": {
+  "about": "GENG, yang di halaman resminya berjudul GENG Rempit, adalah game balap mobil malam hari di jalanan Malaysia. Tersedia 25 trek dari Kuala Lumpur sampai Penang, termasuk tikungan Genting.\n\nKarakter dan mobil bisa kamu atur sendiri. Ceritanya rekaan, jadi aksi ngebutnya cukup tinggal di dalam game.",
+  "how": [
+   "Buat karakter dan pilih mobil.",
+   "Modifikasi mobil sesuai selera.",
+   "Di HP, putar layar ke posisi melintang.",
+   "Pilih trek lalu tantang tikungannya."
+  ],
+  "developer": "Pembuat belum dikenal pasti",
+  "usia": "13+"
+ },
+ "water-taxi": {
+  "about": "Water Taxi menjadikanmu penambang di Sungai Brunei, mengantar warga antara pusat kota dan Kampong Ayer. Ongkos yang kamu terima dipakai untuk bensin, perbaikan, dan mendandani perahu.\n\nMengemudinya perlu halus, karena guncangan membuat penumpang mengeluh, bahkan bisa tercebur. Ada juga memancing dan balapan.",
+  "how": [
+   "Atur gas dengan W dan S, belok dengan A dan D, atau pakai dua penggeser.",
+   "Bawa penumpang ke dermaga tujuan dengan tenang.",
+   "Turunkan laju di bawah 5 km/jam sebelum menyentuh tangga dermaga.",
+   "Pakai ongkos untuk bensin dan perbaikan perahu."
+  ],
+  "embed": "https://lordsayur.github.io/water-taxi-sim/",
+  "shots": [
+   "/anh/water-taxi-1.webp"
+  ]
+ },
+ "puncak": {
+  "about": "Puncak: Jelajah Nusantara karya masarisgk mengajakmu mendaki gunung dalam 3D. Di Lawu lewat Jalur Cetho, kamu melewati lima pos, Gupakan Menjangan, Pasar Dieng, dan Hargo Dalem sebelum puncak 3.265 mdpl.\n\nTidak perlu daftar. Pendaki lain di jalur yang sama juga bisa saling melihat.",
+  "how": [
+   "Pilih satu dari enam karakter dan isi nama.",
+   "Siapkan bekal lalu berjalan dari pos ke pos.",
+   "Dirikan tenda saat dibutuhkan.",
+   "Capai puncak, kemudian turun dengan selamat."
+  ],
+  "developer": "masarisgk",
+  "usia": "10+",
+  "embed": "https://puncak.dhimas.dev/",
+  "shots": [
+   "/anh/puncak-1.webp"
+  ]
+ },
+ "tukang-martabak": {
+  "about": "Tukang Martabak membawamu membuka lapak di pinggir jalan Jakarta. Kamu belanja bahan, mengaduk adonan, memasak, memotong, lalu menyerahkan kotaknya ke pembeli.\n\nAda martabak manis dan telur dengan banyak pilihan isi. Toko tempat belanja berpengaruh: bahan murah bisa ditawar, sedangkan bahan mahal bisa menaikkan tip.",
+  "how": [
+   "Beri nama lapak dan pilih koki.",
+   "Belanja bahan sesuai daftar di Catatan Mbah.",
+   "Timbang terigu dengan teliti, lalu aduk adonan.",
+   "Masak, potong, dan kemas pesanan untuk pembeli."
+  ],
+  "embed": "https://tukangmartabak.lnstudiogame.id/",
+  "shots": [
+   "/anh/tukang-martabak-1.webp"
+  ]
+ },
+ "gaspol-ojol-driver": {
+  "about": "Gaspol Ojol Driver menghadirkan Jakarta sebagai dunia terbuka untuk pengemudi ojek online. Di balik order yang masuk tersimpan cerita misteri.\n\nGamenya gratis di browser dan punya APK Android. Saat pertama dibuka, pemuatannya cukup lama, jadi tunggu sampai bilahnya penuh. Kotanya bisa kamu jelajahi dari satu order ke order berikutnya.",
+  "how": [
+   "Tunggu proses memuat selesai.",
+   "Ambil order, lalu antar penumpang atau makanan.",
+   "Hindari pelanggaran yang bisa tertangkap kamera ETLE dan lewati genangan pelan-pelan.",
+   "Pakai penghasilanmu untuk hidup dan meningkatkan motor."
+  ],
+  "usia": "10+",
+  "sumber": "https://www.threads.com/@almunajatzain_/post/DhXXhG_mud0",
+  "embed": "https://gaspolojoldriver.web.id/main/",
+  "shots": [
+   "/anh/gaspol-ojol-driver-1.webp"
+  ]
+ },
+ "korean-train-simulator": {
+  "about": "Korean Train Simulator menempatkanmu di kursi masinis kereta cepat dari Seoul ke Busan. Kamu mengatur tenaga dan rem sepanjang perjalanan.\n\nBagian paling menantang adalah berhenti tepat di tanda stasiun. Kereta secepat itu butuh jarak panjang, jadi pikirkan pengereman jauh sebelum peron terlihat dekat.",
+  "how": [
+   "Berangkat dari Seoul dan naikkan tenaga bertahap.",
+   "Kurangi tenaga jauh sebelum stasiun berikutnya.",
+   "Rem perlahan sampai kereta berhenti di tanda.",
+   "Catat jarak meluncurnya untuk perhentian selanjutnya."
+  ],
+  "embed": "https://korearail.pages.dev/",
+  "shots": [
+   "/anh/korean-train-simulator-1.webp"
+  ]
+ },
+ "madinatul-bayan": {
+  "about": "Badai membuat sebuah kota kehilangan harakatnya, dan kamu memulihkannya dengan ilmu Nahwu. Madinatul Bayan membungkus pelajaran tata bahasa Arab tingkat dasar sebagai petualangan 3D.\n\nMaterinya mengikuti urutan An-Nahwu al-Wadhih juz 1 dalam 16 bab di lima wilayah, dengan contoh dan soal yang ditulis baru.",
+  "how": [
+   "Temui penghuni kota yang membimbing bab tersebut.",
+   "Baca contoh, pembahasan, dan kaidahnya.",
+   "Centang poin yang sudah kamu pahami.",
+   "Selesaikan tantangan seperti memasang harakat atau memilah kata."
+  ],
+  "embed": "https://nahwu.fadfad.my.id/main/",
+  "shots": [
+   "/anh/madinatul-bayan-1.webp"
+  ]
+ },
+ "patty-lah": {
+  "about": "Patty Lah! adalah game truk burger di pasar malam Malaysia. Kamu menyiapkan bahan, memanggang daging dan ayam, menyusun burger, lalu melayani antrean.\n\nSuasananya dirancang nyaman, dengan lampu gantung dan tenda di tepi jalan. Urusan tiap malam ada di tanganmu, dari panggangan sampai tempat ambil pesanan.",
+  "how": [
+   "Siapkan truk dan bahan sebelum buka.",
+   "Nyalakan panggangan, lalu masak daging atau ayam.",
+   "Susun burger sesuai pesanan pembeli.",
+   "Serahkan pesanan dan layani antrean berikutnya."
+  ],
+  "developer": "Pembuat belum dikenal pasti",
+  "usia": "Semua umur",
+  "embed": "https://mhdafqqq-prog.github.io/patty-lah/",
+  "shots": [
+   "/anh/patty-lah-1.webp"
+  ]
+ },
+ "cafe-grande": {
+  "about": "Kedai kopi peninggalan Tok Wan menunggu dihidupkan lagi. Di Cafe Grande, game 3D berbahasa Melayu, kamu menyeduh minuman, menata ruangan, dan mengenal tetangga yang masing-masing punya cerita.\n\nSebagian resep hilang. Kamu harus mencari halaman bukunya dan menebak racikan dari ingatan Nek Som.",
+  "how": [
+   "Mulai Hari 1 dengan uang RM0.",
+   "Buat minuman untuk pelanggan dan hias kedaimu.",
+   "Pilih jawaban saat mengobrol agar cerita berlanjut.",
+   "Coba racikan dari petunjuk sampai rasanya pas."
+  ]
+ },
+ "denai-rimba": {
+  "about": "Denai Rimba adalah game offroad 4x4 di hutan Malaysia. Jalurnya berupa lumpur dan sungai yang harus kamu terobos, dan winch tersedia saat kendaraan susah maju.\n\nKamu juga bisa mengajak teman untuk konvoi. Permainannya gratis dan dijalankan langsung dari browser.",
+  "how": [
+   "Buka permainan di browser dan siapkan kendaraan 4x4.",
+   "Lewati lumpur dan sungai dengan hati-hati.",
+   "Gunakan winch saat kendaraan tersangkut.",
+   "Ajak teman kalau ingin konvoi."
+  ]
+ },
+ "badminton-legend": {
+  "about": "Badminton Legend menggabungkan karier atlet dengan pertandingan online. Pemain di browser juga bisa berhadapan dengan pengguna versi Android.\n\nSetiap laga memakai sistem best of 3 dengan 15 poin per gim, tersedia untuk tunggal maupun ganda. Arah dan laju kok dibuat realistis sehingga posisi badan penting.",
+  "how": [
+   "Buka game dan tunggu pemuatan selesai.",
+   "Buat atletmu.",
+   "Jalani mode karier untuk berlatih, atau langsung cari lawan online.",
+   "Menangkan dua gim lebih dulu."
+  ],
+  "embed": "https://badminton.digitalgroup.id/",
+  "shots": [
+   "/anh/badminton-legend-1.webp"
+  ]
+ },
+ "warisan-gen-z": {
+  "about": "Warisan Gen Z mengikuti Nadia, yang pulang membawa kunci dari Nenek setelah berhenti bekerja di Jakarta. Kamu membantunya mengisi petak tanah kosong dengan usaha kecil seperti warung, kos, atau kebun, sambil mempekerjakan tetangga.\n\nTargetnya menjaga tanah itu selama sembilan bulan. Tersedia bahasa Indonesia dan Inggris.",
+  "how": [
+   "Pilih usaha untuk empat petak pertama.",
+   "Pekerjakan tetangga dan jalankan usahanya.",
+   "Jaga tanah Nenek tetap aman sampai sembilan bulan.",
+   "Perluas lahan dan hias bangunan kalau keuangan cukup."
+  ],
+  "developer": "zencaster911",
+  "usia": "10+",
+  "sumber": "https://www.threads.com/@zencaster/post/DhXBaxwjwKa"
+ },
+ "tutup-pintunya": {
+  "about": "Lift Hotel Kencana berhantu, dan kamu turun dari lantai 25 sambil menolong orang yang berlari minta tumpangan. Masalahnya, tidak semua yang mendekat adalah manusia.\n\nTutup Pintunya! menyajikan horor sudut pandang orang pertama, berlatar malam 1 Suro dan hilangnya juru kunci Mbah Darmo.",
+  "how": [
+   "Cek angka di pojok kiri atas untuk jumlah sosok di lantai itu.",
+   "Amati cara mereka berjalan dan jangan mudah percaya suara.",
+   "Biarkan manusia masuk, lalu tutup pintu sebelum penyusup ikut.",
+   "Selamatkan minimal separuh orang yang ada."
+  ],
+  "embed": "https://tutup-pintunya.zehn-ir26.workers.dev/",
+  "shots": [
+   "/anh/tutup-pintunya-1.webp"
+  ]
+ },
+ "bang-jago-ghost-catcher": {
+  "about": "Bang Jago, penjual motor asal Bekasi, mendadak jadi penangkap hantu setelah menerima paket dari neneknya. Isinya Kendi Sedot dan buku mantra, yang kemudian dibawanya ke Rumah Kenanga di Bandung.\n\nNuansanya horor komedi. Tiap hantu punya aturan sendiri dari cerita rakyat, dan episode pertamanya masih berstatus beta.",
+  "how": [
+   "Susuri ruangan dengan senter dan WASD.",
+   "Tahan doa ruangan untuk merasakan hantu yang bersembunyi.",
+   "Pelajari kelemahan tiap hantu, lalu pukul dengan J atau klik kiri.",
+   "Saat hantu linglung, sedot ke dalam kendi."
+  ],
+  "usia": "13+",
+  "sumber": "https://www.threads.com/@fariskodel/post/DhWrQT7FVs1"
+ },
+ "zero-apex": {
+  "about": "Zero Apex adalah balap mobil 3D bergaya touge di sebelas jalan bukit Malaysia, dari Genting dan Cameron Highlands sampai rute di Sabah serta Sarawak.\n\nKamu bisa melawan catatan waktumu sendiri atau pemain lain secara online, siang maupun malam, saat cerah atau hujan. Kredit hasil balapan dipakai di bengkel.",
+  "how": [
+   "Pilih mobil dan satu jalan.",
+   "Tentukan arah naik atau turun serta kondisi cuaca.",
+   "Rem tepat waktu dan cari jalur terbaik di tikungan.",
+   "Tingkatkan komponen mobil dengan kredit."
+  ],
+  "developer": "Pembuat belum dikenal pasti",
+  "usia": "7+",
+  "embed": "https://zeroapex.pages.dev/",
+  "shots": [
+   "/anh/zero-apex-1.webp"
+  ]
+ },
+ "futsal-27": {
+  "about": "Futsal 27 adalah futsal lima lawan lima untuk Android dan PC Windows, gratis tanpa iklan. Perjalananmu bermula di lapangan gang dan bisa berakhir di arena nasional.\n\nKamu boleh menjadi satu pemain yang berjuang dari bangku cadangan, atau mengurus klub sendiri lengkap dengan logo dan seragam.",
+  "how": [
+   "Coba adu penalti kecil di situs resminya dengan menggeser jari.",
+   "Unduh versi Android atau PC Windows.",
+   "Pilih karier pemain atau bangun klubmu sendiri.",
+   "Menangkan piala mulai dari tingkat antar-RT."
+  ]
+ },
+ "salip-palu": {
+  "about": "Jalanan Kota Palu jadi arena di Salip Palu. Kamu menyelip di antara kendaraan dengan motor, memakai nama jalan dari data peta terbuka.\n\nRute pertama membentang 4,8 km menuju Pantai Talise saat magrib, dan rute kedua 13,6 km ke kampus Untad pada pagi hari. Lampu merahnya rekaan pembuat.",
+  "how": [
+   "Gas dengan lingkaran kiri di HP atau tombol panah di komputer.",
+   "Pindah celah untuk menyalip dan bunyikan klakson dengan Spasi.",
+   "Saat rambu hijau muncul, pilih lurus atau jalan tikus.",
+   "Jaga poin dari 12.000 agar tidak habis sebelum tiba."
+  ],
+  "embed": "https://salip-palu.pages.dev/",
+  "shots": [
+   "/anh/salip-palu-1.webp"
+  ]
+ },
+ "seram": {
+  "about": "Seram adalah game horor dari Malaysia tentang kabur dari rumah yang dihuni pontianak, yang di sini dikenal sebagai kuntilanak. Ada pula pocong yang bergerak saat kamu tidak melihatnya.\n\nGame berbahasa Melayu ini punya tingkat Biasa dan Seram gila, dan bisa dimainkan di HP maupun komputer.",
+  "how": [
+   "Pilih tingkat kesulitan.",
+   "Geledah meja, laci, dan kolong tempat tidur, pelan lebih aman daripada cepat.",
+   "Kumpulkan kunci dan tiga paku.",
+   "Buka pintu depan dan tancapkan paku supaya tidak diikuti."
+  ],
+  "developer": "Aizzul Luqman",
+  "usia": "13+",
+  "sumber": "https://www.threads.com/@minfiy/post/DhXsmZIEcS_",
+  "embed": "https://seram.pages.dev/",
+  "shots": [
+   "/anh/seram-1.webp"
+  ]
+ },
+ "ngantor-terus": {
+  "about": "Ngantor Terus buatan GleamGleam mengikuti karyawan baru di kota besar: bangun di kos, melayani tamu kantor, pulang, lalu tidur. Stamina, stres, dompet, dan nama baik semuanya harus dijaga.\n\nRekan kerja datang dari 13 daerah dengan logat sendiri. Gamenya masih versi beta, dengan unduhan awal sekitar 65 MB.",
+  "how": [
+   "Buka di jaringan Wi-Fi bila bisa, lalu putar HP ke samping.",
+   "Ambil barang dari rak sebelum kesabaran tamu habis.",
+   "Isi ulang stok dan jaga kondisi tubuh.",
+   "Selesaikan tugas untuk naik jabatan sampai direksi."
+  ],
+  "developer": "GleamGleam",
+  "usia": "10+",
+  "sumber": "https://www.threads.com/@dimasbaguswk/post/DhVVPm-mCuL"
+ },
+ "pelari-nusantara": {
+  "about": "Pelari Nusantara adalah game lari bergaya voxel berisi 12 race yang terinspirasi ajang lari Indonesia. Rutenya mencakup Jakarta, Borobudur, Bali, sampai jalur trail di Merbabu dan Slamet.\n\nTiap race punya tiga jarak, sehingga ada 36 medali untuk dikoleksi. Daya pelari perlu diatur agar sampai finis.",
+  "how": [
+   "Pilih race dan jarak yang ingin diikuti.",
+   "Di HP, geser jari untuk pindah jalur.",
+   "Gunakan lari hemat, sprint, atau lompat sesuai keadaan.",
+   "Jangan habiskan daya di awal, lalu ambil medali di finis."
+  ],
+  "embed": "https://pelari-kalcer-delta.vercel.app/",
+  "shots": [
+   "/anh/pelari-nusantara-1.webp"
+  ]
+ },
+ "balik-kampung-bakar-batu": {
+  "about": "Naimlud Studio mengubah Kampung Bakar Batu di Johor Bahru menjadi tempat jalan-jalan virtual. Peta disusun dari data OpenStreetMap, dan radio mobilnya memutar siaran langsung Hot FM, Suria FM, serta Era FM.\n\nKamu boleh berkendara santai atau mengejar waktu terbaik, dengan jam dan cuaca yang bisa diatur.",
+  "how": [
+   "Pilih kendaraan, warna, waktu, dan cuaca.",
+   "Ambil Pandu Bebas untuk santai atau Jelajah Kampung untuk mencatat waktu.",
+   "Nyalakan radio saat terhubung internet.",
+   "Tekan F kalau ingin turun dan berjalan kaki."
+  ],
+  "developer": "Naimlud Studio",
+  "usia": "Semua umur"
+ },
+ "kopo-punya-cerita": {
+  "about": "Kopo Punya Cerita adalah game motor di Jalan Kopo, Bandung. Tujuh warga punya urusan masing-masing, dari titipan mi goreng sampai flashdisk skripsi yang tertinggal di angkot.\n\nDenah jalannya dari OpenStreetMap, sedangkan toko dan orangnya karangan. Kumpulkan 21 bintang untuk meraih gelar Legenda Kopo.",
+  "how": [
+   "Pilih karakter cowok atau cewek.",
+   "Temui warga dan ambil permintaan mereka.",
+   "Selip macet dengan motor untuk mengantar atau menjemput.",
+   "Kumpulkan bintang dari tiap misi."
+  ],
+  "embed": "https://kopo-punya-cerita.pages.dev/",
+  "shots": [
+   "/anh/kopo-punya-cerita-1.webp"
+  ]
+ },
+ "pelari-kalcer": {
+  "about": "Lari maraton bisa jadi ajang gaya. Di Pelari Kalcer kamu memilih kostum, lalu menyalip 29 peserta di Jakarta, Bandung, Bali, atau Yogyakarta.\n\nSelain berbelok, melompat, dan menunduk, ada aksi usil berupa melempar barang atau menyikut pelari lain. Lompatan kedua di udara memunculkan trik.",
+  "how": [
+   "Pilih kota dan pakaian, lalu tekan \"Mulai lari\".",
+   "Belok dengan panah kiri atau kanan.",
+   "Lompat dengan Spasi dan menunduk dengan panah bawah.",
+   "Gunakan F untuk mengganggu lawan."
+  ]
+ },
+ "jalan-pulang": {
+  "about": "Jalan Pulang mengajakmu rebahan di kamar sleeper bus malam sambil menonton hujan di jendela. Tidak ada skor atau musuh, hanya rute, selimut, camilan, dan TV kecil.\n\nKamu bisa memutar link YouTube atau Spotify, dan mengundang teman untuk menonton serempak sambil ngobrol suara. Earphone membuat suasananya lebih terasa.",
+  "how": [
+   "Pilih rute, misalnya Jakarta ke Yogyakarta.",
+   "Atur cuaca, gorden, minuman, dan camilan.",
+   "Tempel link video atau musik untuk TV bus.",
+   "Kirim link undangan kalau ingin ditemani."
+  ],
+  "developer": "Gilang Nanda",
+  "usia": "13+",
+  "sumber": "https://www.threads.com/@skycollapse/post/DhUelOgEvF-",
+  "embed": "https://jalan-pulang-bus.vercel.app/",
+  "shots": [
+   "/anh/jalan-pulang-1.webp"
+  ]
+ },
+ "ngider-bandung": {
+  "about": "Ada Ayang yang menunggu di Braga, dan Asia Afrika sedang macet. Ngider Bandung adalah game skuter matic sudut pandang pengendara yang menilai cara berkendaramu, bukan hanya kecepatanmu.\n\nKalau tidak mau diburu waktu, pilih jalan-jalan saja. Di perjalanan kamu bisa jajan cuanki atau memotret.",
+  "how": [
+   "Pilih mode Jemput Ayang atau Jalan-jalan.",
+   "Atur waktu dan cuaca.",
+   "Jaga jarak, patuhi lampu merah, dan awasi penyeberang.",
+   "Turunkan grafis ke Ringan bila gerakannya patah-patah."
+  ],
+  "usia": "7+",
+  "embed": "https://ngider.madariyanhadi.com/",
+  "shots": [
+   "/anh/ngider-bandung-1.webp"
+  ]
+ },
+ "loket-2": {
+  "about": "Loket 2: Kelurahan Sukamaju menempatkanmu sebagai petugas yang memeriksa berkas warga. Foto, e-KTP, dan surat RT harus cocok sebelum kamu menekan ACC.\n\nBumbunya sindiran birokrasi, dan jabatanmu bisa naik sampai Kepala Dinas. Hati-hati soal suap, utang, dan nilai pelayanan karena bisa mengakhiri cerita.",
+  "how": [
+   "Baca SOP hari itu, lalu tekan tombol panggil.",
+   "Cocokkan wajah warga dengan foto di berkas.",
+   "Pakai Perbesar, Bandingkan, atau Cek Berkas bila ragu.",
+   "ACC kalau sesuai, atau tolak dengan alasan yang tepat."
+  ]
+ },
+ "juragan-laundry": {
+  "about": "Dari satu toko laundry kiloan, kamu membangun usaha sampai layak disebut juragan. Game buatan HEHA Studio ini berbahasa Indonesia dan mengurusi penerimaan cucian, penetapan harga, serta gaji karyawan.\n\nUnduhan pertamanya sekitar 57 MB. Di awal tersedia pilihan membuat akun, masuk dengan Google, atau bermain sebagai tamu.",
+  "how": [
+   "Biarkan halaman terbuka sampai selesai dimuat.",
+   "Pilih daftar akun, masuk, atau mode tamu.",
+   "Terima dan timbang cucian pelanggan.",
+   "Atur harga agar cukup menutup gaji, lalu kembangkan usaha."
+  ],
+  "developer": "HEHA Studio",
+  "usia": "10+",
+  "sumber": "https://www.threads.com/@nisaarani_/post/Dg_L1O9E_0b",
+  "embed": "https://juraganlaundry.my.id/",
+  "shots": [
+   "/anh/juragan-laundry-1.webp"
+  ]
+ },
+ "jom-niaga": {
+  "about": "Jom Niaga! membuatmu berdiri di balik lapak pasar malam Malaysia. Kamu bisa menjual apam balik, keropok lekor, satai, ayam gunting, char kuey teow, dan lainnya.\n\nSelain memasak, kamu menghitung kembalian dan berteriak memanggil pembeli. Bahasanya Melayu, bisa dimainkan di browser atau dipasang di HP.",
+  "how": [
+   "Pilih jenis jualan untuk lapakmu.",
+   "Siapkan makanan, misalnya tuang adonan lalu tabur isi.",
+   "Layani antrean dan hitung kembaliannya.",
+   "Pakai untung yang terkumpul untuk mengembangkan usaha."
+  ],
+  "developer": "Zulhakimi Zambari",
+  "usia": "10+",
+  "embed": "https://qiemx.github.io/jom-niaga/",
+  "shots": [
+   "/anh/jom-niaga-1.webp"
+  ]
+ },
+ "chef-kereta-indonesia": {
+  "about": "Dapur Chef Kereta Indonesia ada di dalam kereta yang melaju. Buatan ygtechdev ini menyuruhmu memasak hidangan Nusantara, menaruhnya di troli, lalu membawanya ke penumpang.\n\nBisa dibuka di HP maupun laptop, dengan muatan awal sekitar 39 MB. Bintang dan koin menjadi hadiah pelayanan yang cepat.",
+  "how": [
+   "Isi nama pemain, dan pakai nama yang sama untuk melanjutkan.",
+   "Masak sesuai pesanan lalu taruh di troli.",
+   "Antar ke gerbong sebelum kesabaran penumpang habis.",
+   "Gunakan koin untuk meningkatkan dapur."
+  ],
+  "developer": "ygtechdev",
+  "usia": "10+",
+  "embed": "https://chefkereta.ygtechdev.my.id/",
+  "shots": [
+   "/anh/chef-kereta-indonesia-1.webp"
+  ]
+ },
+ "roti-bakar-empire": {
+  "about": "Roti Bakar Empire berawal dari gerobak di tepi Sungai Musi, Palembang. Kamu mengoles margarin, mengisi sesuai nota, menjaga api, lalu membalik roti sebelum gosong.\n\nKalau pelanggan puas, usahamu bisa tumbuh sampai punya cabang dan mitra di kota lain. Ada gaya bermain Santai, Normal, Sulit, dan Bebas.",
+  "how": [
+   "Pilih gaya bermain dan beri nama usahamu.",
+   "Cek stok bahan untuk menu yang aktif.",
+   "Panggang sesuai nota dan selera pelanggan.",
+   "Kecilkan api bila roti cepat menggelap, lalu sajikan."
+  ],
+  "embed": "https://roti-bakar-empire.pages.dev/",
+  "shots": [
+   "/anh/roti-bakar-empire-1.webp"
+  ]
+ },
+ "kopi-senja-3d": {
+  "about": "Kopi Senja 3D menempatkanmu di belakang meja sebuah kedai kecil di Bandung. Satu pesanan melewati beberapa meja kerja, dari kasir, mesin espresso, sampai tempat menuang.\n\nMode karier mengenalkan para langganan satu per satu. Kalau hanya punya waktu sebentar, ada tantangan 3 menit untuk mengejar skor.",
+  "how": [
+   "Baca pesanan di Kasir lalu ambil mug atau gelas.",
+   "Giling, padatkan, dan seduh espresso dengan melepas tahanan di zona hijau.",
+   "Tuang bahan sesuai bon.",
+   "Ambil kue pendamping bila ada, kemudian tekan Sajikan."
+  ],
+  "embed": "https://kedaikopisenja.pages.dev/",
+  "shots": [
+   "/anh/kopi-senja-3d-1.webp"
+  ]
+ },
+ "tangled-paws": {
+  "about": "Tangled Paws adalah platformer tentang dua kucing, Ginger dan Tux, yang terikat satu benang wol. Satu bisa menjadi jangkar saat yang lain berayun, sampai keduanya masuk kardus yang hangat.\n\nGambarnya bergaya cat air, dengan 20 bab di empat dunia. Bisa dimainkan sendiri atau berdua di satu keyboard.",
+  "how": [
+   "Pilih Solo Play atau Local Duo.",
+   "Untuk berdua, pakai WASD dan tombol panah.",
+   "Jadikan satu kucing tumpuan supaya pasangannya bisa berayun.",
+   "Hemat tarikan benang karena jumlahnya terbatas."
+  ],
+  "embed": "https://tangled-paws.pages.dev/",
+  "shots": [
+   "/anh/tangled-paws-1.webp"
+  ]
+ },
+ "jangan-disambung": {
+  "about": "Tahun 1984, sentral telepon Cendana, dan suara di ujung kabel yang mirip suaramu. Jangan Disambung adalah Bab III antologi horor Selepas Gelap karya Syech Pranata, dan bisa dimainkan tanpa mengikuti bab lain dulu.\n\nKamu memerankan Sri, operator jaga malam yang harus membawa Sundari pulang.",
+  "how": [
+   "Pilih nomor ruangan, angkat panggilan, dan sambungkan kabelnya.",
+   "Saat menekan Dengar, perhatikan jarum di bawah panel.",
+   "Pancing Peniru menjauh dengan dering di ruangan lain.",
+   "Matikan senter, jalan pelan, dan sembunyi bila ia mendekat."
+  ],
+  "embed": "https://selepasgelap.pages.dev/jangan-disambung/",
+  "shots": [
+   "/anh/jangan-disambung-1.webp"
+  ]
+ },
+ "peran-pengganti": {
+  "about": "Peran Pengganti adalah horor psikologis tentang mencari Clara, yang tidak kembali dari Teater Orpheus pada 1988. Pesan terakhirnya: jangan naik ke panggung.\n\nSesuatu di gedung itu mengingat ketukan dan langkahmu, lalu menirunya. Kamu memecahkan teka-teki di belakang panggung dan menentukan akhir ceritanya sendiri.",
+  "how": [
+   "Cari pesan Clara di papan jadwal.",
+   "Ambil kunci ruang rias dan jelajahi belakang panggung.",
+   "Pecahkan teka-teki di tiap area.",
+   "Jangan langsung percaya pada suara yang terasa familier."
+  ],
+  "embed": "https://selepasgelap.pages.dev/peran-pengganti/",
+  "shots": [
+   "/anh/peran-pengganti-1.webp"
+  ]
+ },
+ "jaga-malam": {
+  "about": "Jaga Malam menguji seberapa tenang kamu sebagai penjaga sampai matahari terbit. Senter, aplikasi kamera RUMAHKU, dan kunci pintu adalah bekalmu.\n\nPembaruan Ronda memperluas permainan dari depan lima CCTV menjadi 18 ruang di tiga lokasi dengan cerita enam malam. Rekaman kamera pun tidak selalu jujur.",
+  "how": [
+   "Pantau kamera lalu cocokkan jam dan sensornya.",
+   "Kunci pintu dan tutup pintu di belakangmu.",
+   "Saat sembunyi, tekan Tahan napas ketika muncul \"Sekarang!\".",
+   "Padamkan senter jika dibuntuti dan ubah-ubah urutan tindakanmu."
+  ]
+ },
+ "rumah-terakhir": {
+  "about": "Rumah Terakhir adalah misteri point and click di sebuah rumah tua yang terkunci dari luar, padahal masih ada yang mengetuk dari dalam. Hujan sudah turun tiga malam.\n\nKamu mengumpulkan barang, memecahkan teka-teki, dan menyusun sejarah keluarga penghuninya. Ceritanya bercabang ke banyak akhir yang tersimpan di galeri.",
+  "how": [
+   "Klik benda untuk melihat atau mengambilnya.",
+   "Pilih barang di inventaris, lalu sentuh tujuannya.",
+   "Gunakan Periksa untuk membaca detail kecil.",
+   "Tekan F atau ikon lingkaran kalau bingung mencari."
+  ],
+  "developer": "Syech Pranata",
+  "usia": "13+",
+  "embed": "https://rumah-terakhir.pages.dev/",
+  "shots": [
+   "/anh/rumah-terakhir-1.webp"
+  ]
+ },
+ "dugdug-nusantara": {
+  "about": "Wajan, api, dan gerobak: itu dunia DugDug Nusantara. Ada 162 resep dari berbagai daerah, mulai Nasi Goreng Tek-Tek di tutorial, dan kamu bisa menyajikan kreasi sendiri.\n\nGamenya berbahasa Indonesia dan berukuran di bawah 4 MB. Selain masak bebas, ada mode cepat dan shift malam.",
+  "how": [
+   "Ikuti tutorial Nasi Goreng Tek-Tek.",
+   "Seret bahan dan saus ke tengah wajan.",
+   "Usap ke atas dari tengah untuk melontarkan masakan.",
+   "Atur api agar tidak gosong, lalu sajikan."
+  ],
+  "usia": "10+"
+ },
+ "tarkam": {
+  "about": "Tarkam: Antar Kampung adalah sepak bola gang dengan bola plastik dan gawang sandal. Tim pertama yang mencetak 5 gol menang, dengan angkot yang bisa melintas kapan saja.\n\nAda pertandingan tunggal, turnamen lima kampung, dan jenjang dari RT ke kecamatan. Saat dicek pada Desember 2026, mode online sedang ditutup.",
+  "how": [
+   "Pilih mode, atau buat kampungmu sendiri.",
+   "Gerak dengan WASD atau panah, tahan Shift untuk lari.",
+   "Tekan J untuk mengoper dan Spasi untuk menembak.",
+   "Cetak 5 gol lebih dulu."
+  ],
+  "developer": "awtian",
+  "usia": "7+",
+  "sumber": "https://www.threads.com/@awtian/post/DhPxGALoMWK"
+ },
+ "volleyball-3d": {
+  "about": "Voli di pasir dan voli di dalam gedung terasa berbeda, dan Volleyball 3D karya Enyu Chen memuat keduanya. Versi pantai mempertemukan dua lawan dua, sedangkan indoor enam lawan enam dengan rotasi dan taktik.\n\nLawanmu bisa komputer atau teman. Game ini masih terus dikembangkan.",
+  "how": [
+   "Pilih voli pantai atau indoor.",
+   "Coba mode latihan untuk spike, servis, dan penerimaan bola.",
+   "Dekati net dan tekan Spasi untuk memblok spike lawan.",
+   "Tahan Spasi kalau butuh lompatan lebih tinggi."
+  ],
+  "embed": "https://enyu913-3dvolleyball.static.hf.space/index.html",
+  "shots": [
+   "/anh/volleyball-3d-1.webp"
+  ]
+ },
+ "nyelip": {
+  "about": "NYELIP! adalah game motor tentang jam pulang kantor di Jalan TB Simatupang, dari Lebak Bulus sampai Pasar Rebo. Kamu mencari celah di antara mobil yang nyaris diam.\n\nSkor turun seiring waktu, naik saat menyelip tipis, dan dipotong kalau menabrak. Tidak perlu akun, dan bisa dimainkan di HP atau laptop.",
+  "how": [
+   "Tulis nama panggilan dan pilih motor.",
+   "Tekan GAS untuk mulai.",
+   "Gerak dengan stik di HP atau panah di laptop.",
+   "Selip tanpa menyenggol, dan hindari trotoar serta lampu merah."
+  ],
+  "usia": "13+",
+  "sumber": "https://www.threads.com/@dhanyindraswara/post/DhRdgpkDR7s"
+ },
+ "wok-hei": {
+  "about": "Aroma wajan panas jadi tema Wok Hei, game masak 3D berbahasa Inggris tentang lapak pasar malam Penang. Jim Luong dari Doghouse Pixels mengisinya dengan 15 masakan, dari Maggi goreng sampai chilli crab.\n\nMenu bahasa bisa diganti ke Indonesia. Ada panduan untuk pemula dan mode bebas untuk yang sudah hafal.",
+  "how": [
+   "Nyalakan kompor dengan tombol Light burner atau Spasi.",
+   "Masukkan bahan lalu seret di atas makanan untuk mengaduk.",
+   "Sajikan pesanan kepada pembeli.",
+   "Pakai hasil jualan untuk memperbaiki lapak."
+  ],
+  "usia": "10+",
+  "sumber": "https://www.threads.com/@snowcherryreal/post/DhPrw20IxxS",
+  "embed": "https://doghousepixels.com/wokhei/",
+  "shots": [
+   "/anh/wok-hei-1.webp"
+  ]
+ },
+ "berkelana": {
+  "about": "Berkelana adalah perjalanan mobil santai di jalan tol utara-selatan Malaysia, antara Johor Bahru dan Bukit Kayu Hitam. Mobilnya kendaraan harian seperti Myvi, Saga, dan Vios.\n\nWaktu, cuaca, dan radio bisa mengikuti keadaan nyata atau diatur sendiri. Tampilannya berbahasa Inggris, dan mode balapan belum dibuka.",
+  "how": [
+   "Pilih mobil, jalan, dan titik mulai.",
+   "Atur waktu serta cuaca sesuai suasana yang kamu mau.",
+   "Menyetir santai, atau nyalakan auto drive.",
+   "Nikmati rute dari selatan ke utara atau sebaliknya."
+  ],
+  "usia": "Semua umur",
+  "sumber": "https://www.threads.com/@ridhuandaud/post/DhK6OgKDoei"
+ },
+ "warkop-simulator": {
+  "about": "Shift malam di Warkop Mbah Kus dimulai pukul 22.00. Kamu meracik kopi sambil mendengar keluh kesah pelanggan, sampai sadar bahwa malam ini seperti sudah pernah terjadi.\n\nWarkop Simulator buatan @ahmddzul memadukan urusan dapur dengan teka-teki tentang tamu yang selalu muncul pukul 03.33.",
+  "how": [
+   "Belanja bahan dengan uang laci sebelum buka.",
+   "Pilih wadah, susun bahan berurutan, lalu tahan untuk menuang air.",
+   "Sesuaikan minuman dengan suasana hati pelanggan.",
+   "Simak ceritanya untuk mengungkap tamu pukul 03.33."
+  ],
+  "usia": "13+",
+  "sumber": "https://www.threads.com/@fikaaaofficial/post/DgHvrvUE5bP",
+  "embed": "https://warkopsimulator.pages.dev/",
+  "shots": [
+   "/anh/warkop-simulator-1.webp"
+  ]
+ },
+ "kak-bukain": {
+  "about": "Kak, Bukain adalah horor cerita di rumah kos tua pada Oktober 2003. Suara adikmu minta dibukakan pintu dari dua kamar yang seharusnya kosong, padahal adikmu hanya satu.\n\nPilihanmu menentukan akhirnya. Ada jumpscare dan kilatan cahaya, jadi berhati-hatilah bila kamu sensitif terhadap keduanya.",
+  "how": [
+   "Periksa ruangan dan cari kunci.",
+   "Baca surat serta catatan buku kos untuk mencari kejanggalan.",
+   "Aktifkan Tanpa batas waktu di menu jeda bila hitungan waktu mengganggu.",
+   "Putuskan suara mana yang kamu percaya sebelum membuka pintu."
+  ],
+  "usia": "13+",
+  "embed": "https://selepasgelap.pages.dev/kak-bukain/",
+  "shots": [
+   "/anh/kak-bukain-1.webp"
+  ]
+ },
+ "jomskate-simulator": {
+  "about": "Jomskate Simulator memindahkan skatepark sungguhan di Malaysia ke layar, lebih dari 50 lokasi dari Perlis sampai Sabah. Pembuatnya, Jomskate, juga mendata tempat dan kelas skateboard di negara itu.\n\nKamu bisa berburu skor dalam 90 detik atau berlatih tanpa batas waktu di free skate.",
+  "how": [
+   "Pilih skatepark, skater, tingkat kesulitan, dan kuda-kuda.",
+   "Dorong dan arahkan papan dengan tombol panah.",
+   "Tekan X untuk melompat, Z untuk flip, dan C untuk memutar papan.",
+   "Lompat ke rail untuk grind dan jaga keseimbangan."
+  ],
+  "embed": "https://main.jomskate.xyz/",
+  "shots": [
+   "/anh/jomskate-simulator-1.webp"
+  ]
+ },
+ "pawang-hajatan": {
+  "about": "Pawang Hajatan adalah game pixel art tentang merintis wedding organizer dari ruko kecil dengan modal Rp1 juta. Kamu mencari klien, memilih vendor, dan menjaga anggaran sampai hari H.\n\nKlien yang bisa ditangani awalnya hanya tiga. Ada mode santai dan papan peringkat, serta bisa main sebagai tamu atau masuk dengan Google.",
+  "how": [
+   "Masuk sebagai tamu atau dengan Google.",
+   "Buka menu Leads dan dekati calon klien.",
+   "Pilih vendor sambil menjaga anggaran dan tenggat.",
+   "Naikkan tingkat kantor untuk menerima lebih banyak acara."
+  ],
+  "usia": "10+",
+  "sumber": "https://www.threads.com/@wgvnska/post/Dg68AOkAIRA",
+  "embed": "https://pawang-hajatan.online/",
+  "shots": [
+   "/anh/pawang-hajatan-1.webp"
+  ]
+ },
+ "papi-kos-simulator": {
+  "about": "Papi Kos Simulator dari MAHBAR, disebut juga Papi Kost, menjadikanmu juragan kos-kosan. Kamu membangun kamar, memilih penghuni, menagih sewa, dan menghadapi drama serta pungli.\n\nUsahamu bisa melebar ke warung dan bisnis lain. Gamenya tersedia di browser HP dan PC, juga di App Store dan Google Play.",
+  "how": [
+   "Bangun kamar untuk disewakan.",
+   "Pilih penghuni lalu tagih sewanya.",
+   "Hadapi drama penghuni dan pungli.",
+   "Naikkan level untuk membuka warung, daerah baru, dan peringkat."
+  ],
+  "usia": "10+",
+  "sumber": "https://www.threads.com/@papikos.simulator/post/DhFifXLH_x2",
+  "embed": "https://play.mahbar.id/papikos/",
+  "shots": [
+   "/anh/papi-kos-simulator-1.webp"
+  ]
+ },
+ "kehidupan-wni": {
+  "about": "Kehidupan WNI adalah board game satire tentang bertahan hidup sebagai warga Indonesia. Bedanya dari game papan properti biasa: lewat START tidak memberi uang kalau kamu belum punya pekerjaan.\n\nTiap profesi punya kemampuan khusus. Kamu bisa melawan bot, bergantian di satu HP, atau online sampai enam orang.",
+  "how": [
+   "Pilih lawan: bot, teman di satu HP, atau online.",
+   "Lempar dadu dan kelilingi papan.",
+   "Cari pekerjaan, ambil magang bila modal belum cukup.",
+   "Beli properti dan jaga uang serta kesehatanmu."
+  ],
+  "usia": "13+",
+  "sumber": "https://www.threads.com/@rorenciagabriella/post/Dg7p1SNkiqd"
+ },
+ "warung-madura-simulator": {
+  "about": "Warung Madura terkenal hampir tidak pernah tutup, dan di game 3D buatan Juragan Games ini kamulah penjaganya. Pembeli berdatangan, tetapi tidak semuanya jujur.\n\nDi luar warung ada lingkungan yang bisa kamu jelajahi, termasuk pos ronda, saung catur, dan kolam pancing. Gamenya masih terus diperbarui.",
+  "how": [
+   "Layani pembeli yang datang ke warung.",
+   "Periksa transaksi agar tidak kena tipu.",
+   "Kulakan lagi sebelum rak kosong.",
+   "Jelajahi sekitar, lalu lanjutkan permainanmu di lain waktu."
+  ],
+  "usia": "10+",
+  "sumber": "https://www.threads.com/@rizkya_gusti/post/DgUTv-WEnYG"
+ },
+ "sppgame": {
+  "about": "SPPGame menjadikanmu kepala dapur SPPG yang memasok makanan ke sekolah. Kamu mengambil bahan, memasak, mengisi ompreng, lalu mengirimnya sebelum tiket kedaluwarsa.\n\nBayarannya bergantung pada ketepatan gizi, bukan sekadar penuh. Bisa main sebagai tamu, atau masuk dengan Google untuk menyimpan progres.",
+  "how": [
+   "Lihat target gizi pada tiket pesanan.",
+   "Ambil bahan di Stok, lalu masak di Kompor.",
+   "Gabungkan isi di area Kemas sesuai target, jangan kurang atau berlebih.",
+   "Kirim sebelum waktu habis dan jaga reputasi dapur."
+  ],
+  "usia": "10+",
+  "sumber": "https://www.threads.com/@arkanperdana/post/DgMiQeilVa-",
+  "embed": "https://dapursppgame.pages.dev/",
+  "shots": [
+   "/anh/sppgame-1.webp"
+  ]
+ },
+ "marsmen": {
+  "about": "Lima orang biasa mendarat di Mars lebih dulu, sementara 95 lainnya masih menunggu kabar di Bumi. Marsmen dari IO Universe mengajakmu mengubah satu kubah menjadi koloni bergaya pixel.\n\nKisah para penghuni terbuka lewat surat, catatan, dan siaran radio. Produksi tetap jalan saat game ditutup.",
+  "how": [
+   "Olah mineral menjadi metal dan kentang menjadi makanan.",
+   "Susun bangunan agar saling terhubung.",
+   "Naikkan Stage Command Center untuk membuka lahan baru.",
+   "Kembali sesekali untuk mengambil hasil produksi."
+  ],
+  "usia": "10+",
+  "sumber": "https://www.threads.com/@tetanggaux/post/Dgp2aurk0pl",
+  "embed": "https://marsmen.my.id/play/",
+  "shots": [
+   "/anh/marsmen-1.webp"
+  ]
+ },
+ "mycitysim": {
+  "about": "MYCitySim adalah game membangun kota yang berawal dari kampung Malaysia tahun 1980. Sedikit demi sedikit kampung itu bisa kamu kembangkan menjadi metropolis.\n\nSuasananya lokal, lengkap dengan candaan soal teh tarik dan ayam di jalan. Game ini masih versi awal, jadi isinya bisa bertambah. Selain bahasa Inggris, tampilannya bisa memakai bahasa Indonesia.",
+  "how": [
+   "Mulai dari kampung kecilmu.",
+   "Tambahkan jalan, rumah, dan usaha secara bertahap.",
+   "Perhatikan kebutuhan warga sebelum memperluas lahan.",
+   "Kembangkan terus sampai menjadi kota besar."
+  ],
+  "developer": "Muhaimin Juhari",
+  "usia": "Semua umur",
+  "sumber": "https://www.threads.com/@mycitysim.app/post/DhR1Hg8o5sG"
+ },
+ "checkout-kak": {
+  "about": "Baru lulus, merantau ke Rezeki Jaya, bermodal Rp300.000 dan satu HP. Di Checkout Kak! buatan Kelana Studio, kamar kos menjadi studio live jualan pertamamu.\n\nSatu hari terbagi antara belanja stok, mengirim paket, dan siaran malam. Tersedia bahasa Indonesia dan Inggris, dengan simpanan lewat akun Google.",
+  "how": [
+   "Pilih host Rara atau Raka.",
+   "Belanja stok di pagi hari dan tawar harganya.",
+   "Kirim paket siang hari supaya uang penjualan cair.",
+   "Live malam hari, balas chat, dan simpan flash sale untuk saat ramai."
+  ],
+  "usia": "10+"
+ },
+ "juragan-dapur-simulator": {
+  "about": "Di Juragan Dapur Simulator, kamu baru kena PHK dan hanya punya Rp2 juta serta resep Nenek. Modal itu dipakai untuk jualan daging marinasi dari rumah petak.\n\nFreezer dan kurirmu terbatas, jadi produksi banyak belum tentu cepat menghasilkan uang. Bisa main sebagai tamu, atau masuk dengan Google agar progres aman.",
+  "how": [
+   "Siapkan bahan dan buat marinasi.",
+   "Simpan box jadi di freezer sesuai kapasitas.",
+   "Atur harga dan lakukan promosi.",
+   "Buka menu Pesanan, lalu kirim ke pembeli."
+  ],
+  "usia": "13+",
+  "sumber": "https://www.threads.com/@greeyyyaaaa/post/DgmGIqREk46"
+ },
+ "chiron-igd-sim": {
+  "about": "Chiron IGD Sim melatih pengambilan keputusan di ruang gawat darurat dengan pasien fiktif. Sasarannya dokter umum, dokter internsip, dan mahasiswa kedokteran klinik, dan akses kasusnya berbayar.\n\nKondisi pasien berubah seiring waktu nyata dan tindakanmu, lalu setiap kasus diakhiri nilai serta ulasan.",
+  "how": [
+   "Pilih kasus berdasarkan keluhan pasien.",
+   "Lakukan anamnesis, pemeriksaan fisik, dan minta penunjang.",
+   "Beri obat, cairan, atau tindakan stabilisasi, konsultasi bila perlu.",
+   "Tentukan pulang, rawat, atau rujuk, kemudian baca ulasannya."
+  ]
+ },
+ "bos-warung": {
+  "about": "Bos Warung adalah simulasi warung kelontong online yang tetangganya dibuka pemain sungguhan. Kamu kulakan di grosir, menata rak, memasang harga, lalu melayani anak sekolah sampai ojol yang memborong.\n\nWarungmu bisa dihias, dan satu kota mengejar target mingguan bersama. Ada juga mode petualangan.",
+  "how": [
+   "Pilih kavling bertanda Dijual di kota.",
+   "Kulakan barang dan isi rak dengan modal awal.",
+   "Pasang harga yang tidak terlalu mahal atau terlalu murah.",
+   "Layani pembeli dan isi lagi barang yang cepat habis."
+  ],
+  "usia": "13+",
+  "sumber": "https://www.threads.com/@nisaarani_/post/Dg_L1O9E_0b"
+ },
+ "spbu-simulator": {
+  "about": "Satu pompa di Pantura, lalu semuanya kamu kerjakan sendiri. SPBU Simulator dari Novasi Studio menguji ketelitian saat mengisi BBM, menghitung kembalian, dan membongkar truk tangki.\n\nSeiring usaha tumbuh, kamu bisa menambah toko, toilet, mushola, ATM, dan staf. Satu akun berlaku di browser dan Android.",
+  "how": [
+   "Cek tanda nozzle agar jenis BBM tidak salah.",
+   "Isi BBM dengan menahan tombol, lalu lepaskan persis di jumlah yang diminta.",
+   "Untuk subsidi, cocokkan pelat dan periksa sisa kuota.",
+   "Kembalikan uang dengan pas, lalu rekrut staf."
+  ],
+  "usia": "10+",
+  "sumber": "https://www.threads.com/@didihansya/post/Df7tcY8kddb"
+ },
+ "perintis": {
+  "about": "Perintis! adalah simulasi bisnis buatan Naracode tentang membawa UMKM kecil di Kota Perintis naik kelas. Kamu membuka usaha, merekrut pegawai, dan menambah cabang dengan modal awal Rp50 juta.\n\nSebagian kawasan masih terkunci sampai syaratnya terpenuhi. Pemilihan walikota juga bisa memengaruhi keadaan kota.",
+  "how": [
+   "Buka usaha pertama di kawasan yang tersedia.",
+   "Rekrut pegawai dan layani pesanan.",
+   "Hitung biaya bahan, gaji, perawatan, serta pajak.",
+   "Naikkan level dan reputasi untuk membuka kawasan baru."
+  ],
+  "usia": "10+",
+  "sumber": "https://www.threads.com/@naracode.id/post/DgUV3xmo_7g"
+ },
+ "pakpres-simulator": {
+  "about": "Dari tanah kosong dan sepuluh perintis, kamu diminta membangun sebuah negara. PAKPRES Simulator memberimu kendali atas jalan, listrik, air bersih, pajak, dan kebijakan.\n\nWarga yang puas membuka peluang menang pemilu berikutnya. Ada koran, misi, serta peringkat antarpemain, dan tidak perlu mendaftar.",
+  "how": [
+   "Beri nama negara lalu tekan \"Dirikan negara\".",
+   "Buat jalan, lahan rumah, sawah, dan lahan toko.",
+   "Penuhi kebutuhan air, listrik, dan pengolahan sampah.",
+   "Atur pajak agar kas terisi tanpa membuat warga kecewa."
+  ],
+  "usia": "10+",
+  "sumber": "https://www.threads.com/@evanhesa45/post/Dg6Tc1TmOma"
+ },
+ "warung-life-simulator": {
+  "about": "Warung Life Simulator mengisahkan Pak Misran, pemilik warung kecil di Cianjur yang berjuang membiayai kuliah anaknya, Agus. Kamu memesan stok, melayani pembeli, dan mengenal warga kampung.\n\nAda sepuluh level tugas dengan impian punya kios sendiri. Pembeli tidak sabar menunggu lama, jadi kerjakan pesanan dengan sigap.",
+  "how": [
+   "Pesan stok lewat HP di dalam game dan tunggu kurir.",
+   "Buka warung lalu dengarkan pesanan pembeli.",
+   "Seret barang ke kantong plastik sebelum mereka kesal.",
+   "Atur harga dan selesaikan tugas untuk naik level."
+  ],
+  "usia": "10+",
+  "sumber": "https://www.threads.com/@agushermawann/post/DhPJqrcmHR4"
+ },
+ "warteg-simulator": {
+  "about": "Warteg Simulator dari Perlium Developer adalah game Android yang menggabungkan jualan nasi dengan hidup di desa. Etalase, penggorengan, dan kembalian jadi kesibukan utama.\n\nDi sela itu ada kebun, ternak, memancing, sampai menikah. Perlu diketahui, game ini memuat iklan dan pembelian di dalam aplikasi.",
+  "how": [
+   "Tata lauk di etalase dan tentukan harga.",
+   "Goreng ayam atau ikan, lalu layani antrean.",
+   "Beri kembalian dengan pecahan yang tepat.",
+   "Bandingkan harga pasar tiap minggu dan panen sebelum musim berganti."
+  ],
+  "usia": "10+",
+  "sumber": "https://www.threads.com/@schwan_007/post/Dg7XszmDcOh"
+ },
+ "tanggal-tua": {
+  "about": "Sebelas hari terasa panjang kalau sebagian gaji sudah dikirim ke kampung. Dalam Tanggal Tua: Pejuang Gajian buatan KAS Studio, kamu tinggal di Kosan Gang Kancil dan harus bertahan dari tanggal 20 sampai gajian tanggal 1.\n\nSelain isi dompet, lambung dan kewarasanmu ikut dihitung. Gamenya dibuat untuk Android dan iOS.",
+  "how": [
+   "Belanja sepulang kerja di gerobak Bang Udin atau cari diskon di Kosmart",
+   "Simpan bahan di kulkas bersama, lalu masak dengan Magic Com, paling banyak tiga bahan",
+   "Jaga beban listrik kamar supaya tidak melewati 450VA",
+   "Hadapi chat malam hari, termasuk tawaran pinjaman online ilegal",
+   "Seimbangkan uang, lambung, dan kewarasan sampai tanggal 1"
+  ]
+ },
+ "orang-susah-simulator": {
+  "about": "Orang Susah Simulator | WNI buatan RioGames memulai kisahmu dengan uang pas-pasan dan kontrakan yang harus dibayar. Penghasilan datang dari kerja jalanan.\n\nGame ini hanya untuk Android. Gratis, tetapi ada iklan dan pembelian di dalam aplikasi. Tujuanmu bertahan dari hari ke hari.",
+  "how": [
+   "Beri nama karaktermu.",
+   "Cari uang dari mulung, tambal ban, manusia silver, atau Pak Ogah.",
+   "Pantau kesehatan, energi, lapar, haus, dan stamina.",
+   "Dahulukan makan dan minum, lalu sisihkan uang kontrakan."
+  ],
+  "usia": "13+",
+  "sumber": "https://www.threads.com/@kiwiranto/post/DgWPDjlEk-k"
+ },
+ "uphill": {
+  "usia": "10+"
+ },
+ "55-jaga-kedai-boba-sendirian": {
+  "usia": "13+",
+  "sumber": "https://www.threads.com/@volleyping920/post/DhEhRtVEsCD"
+ },
+ "after-fall": {
+  "developer": "WalZetass",
+  "usia": "13+",
+  "embed": "https://www.afterfall.my.id/"
+ },
+ "algorimath": {
+  "developer": "Algorimath Studio",
+  "usia": "7+",
+  "sumber": "https://www.threads.com/@algorimath.official/post/DhXZuDXlM5C"
+ },
+ "angkringan-hujan": {
+  "developer": "Alfhunt Studio",
+  "usia": "10+",
+  "embed": "https://angkringan-hujan.vercel.app/"
+ },
+ "angkringan-simulator": {
+  "usia": "10+"
+ },
+ "antkingdom": {
+  "embed": "https://antkingdom.netlify.app/"
+ },
+ "ba-ugal": {
+  "developer": "Meowtret",
+  "usia": "7+",
+  "sumber": "https://www.threads.com/@meowtret/post/DhXm0gsI2L0",
+  "embed": "https://ba-ugal.pages.dev/"
+ },
+ "bangunngalam": {
+  "usia": "10+"
+ },
+ "baraya-arena": {
+  "developer": "Deri Komara",
+  "usia": "10+"
+ },
+ "bas-terakhir": {
+  "usia": "13+",
+  "sumber": "https://www.threads.com/@najmi_hamdi/post/DhXIAvPj-7P"
+ },
+ "battle-of-paws": {
+  "developer": "NuanNuan",
+  "usia": "13+",
+  "embed": "https://battle-of-paws.netlify.app/"
+ },
+ "belah-sumpit": {
+  "usia": "7+",
+  "sumber": "https://www.threads.com/@mrtikamn/post/Dg_8ajAIAHx"
+ },
+ "bengkel-simulator": {
+  "developer": "Solverstudio.id",
+  "usia": "10+",
+  "embed": "https://bengkelsimulator.vercel.app/"
+ },
+ "berburu-hantu": {
+  "usia": "13+",
+  "sumber": "https://www.threads.com/@adnanjogja/post/DgM7lO_h8Pk",
+  "embed": "https://berburu-hantu.vercel.app/"
+ },
+ "between-jobs": {
+  "usia": "10+",
+  "sumber": "https://www.threads.com/@thvndernun/post/DhPRNT7mNsr"
+ },
+ "bimotown": {
+  "usia": "10+",
+  "embed": "https://bimotown.com/"
+ },
+ "bola-kampung": {
+  "embed": "https://bolakampung.vercel.app/"
+ },
+ "buset-games": {
+  "usia": "10+",
+  "sumber": "https://www.threads.com/@bapak2sidequest/post/DgpPjKckY3T",
+  "embed": "https://www.busetgames.com/"
+ },
+ "busy-nurse": {
+  "usia": "10+",
+  "sumber": "https://www.threads.com/@_haodaily_/post/DewIX6SnyIF",
+  "embed": "https://busy-nurse.vercel.app/"
+ },
+ "cerdiq": {
+  "developer": "ishq studio",
+  "usia": "10+"
+ },
+ "chihuahua-simulator": {
+  "usia": "10+",
+  "sumber": "https://www.threads.com/@_haodaily_/post/DewIX6SnyIF",
+  "embed": "https://chihuahua-sim.pages.dev/"
+ },
+ "com-tam-ba-thao": {
+  "usia": "10+",
+  "sumber": "https://www.threads.com/@sbrnana.png/post/Dgw8fSWEUc6",
+  "embed": "https://comtambathao.pages.dev/"
+ },
+ "cozy-kost": {
+  "usia": "10+",
+  "sumber": "https://www.threads.com/@yoka_siko/post/DgV5zzIkkHZ",
+  "embed": "https://cozykost.pages.dev/"
+ },
+ "dapur-ngebut": {
+  "usia": "10+",
+  "sumber": "https://www.threads.com/@kotdeetech/post/DgMcUrxCdfp",
+  "embed": "https://dapurngebut.my.id/"
+ },
+ "deep-purr": {
+  "usia": "7+",
+  "sumber": "https://www.threads.com/@rohit.the.builder/post/DhWGhbQD7Id"
+ },
+ "dental-clinic-tycoon": {
+  "embed": "https://dental-clinic-tycoon.vercel.app/"
+ },
+ "dorodango": {
+  "developer": "PIXEL ANGEL",
+  "usia": "10+",
+  "embed": "https://dorodango.vercel.app/"
+ },
+ "downwild": {
+  "usia": "10+",
+  "embed": "https://downwild.pages.dev/"
+ },
+ "ear-cleaner": {
+  "usia": "10+",
+  "sumber": "https://www.threads.com/@mrtikamn/post/Dg_8ajAIAHx"
+ },
+ "fakhmi-world": {
+  "developer": "ziuzistudio",
+  "usia": "7+",
+  "embed": "https://fakhmi-world.pages.dev/"
+ },
+ "fasa-farm": {
+  "usia": "13+"
+ },
+ "feral-pit": {
+  "usia": "13+",
+  "sumber": "https://www.threads.com/@blackwireinteractive/post/DhJ4Se0gHzp",
+  "embed": "https://feral-pit.vercel.app/"
+ },
+ "fire-season": {
+  "usia": "13+",
+  "sumber": "https://www.threads.com/@thecodexe/post/DhOttCkjWk_",
+  "embed": "https://fire-season.pages.dev/"
+ },
+ "game-nostalgia": {
+  "usia": "10+",
+  "sumber": "https://www.threads.com/@gamenostalgia_id/post/DhRrcllJUgl"
+ },
+ "gamebareng": {
+  "usia": "13+",
+  "sumber": "https://www.threads.com/@sweetsbaby67/post/Dg4gVPNkjhE"
+ },
+ "gamekita": {
+  "developer": "GameKita",
+  "usia": "13+"
+ },
+ "garuda-emas": {
+  "usia": "7+",
+  "embed": "https://garudaemas.pages.dev/"
+ },
+ "gudang-rusuh": {
+  "usia": "13+",
+  "sumber": "https://www.threads.com/@faturazhari/post/Df30jQaHVzV",
+  "embed": "https://gudangrusuh.online/"
+ },
+ "halufood": {
+  "developer": "Fathan Auzan",
+  "usia": "10+",
+  "embed": "https://halufood.vercel.app/"
+ },
+ "hanzato-konbini": {
+  "usia": "10+",
+  "embed": "https://hanzatokonbini.pages.dev/"
+ },
+ "hearthhold": {
+  "embed": "https://hearthhold.pages.dev/"
+ },
+ "hidup-malaysia": {
+  "developer": "Izzham Burhan",
+  "usia": "13+",
+  "embed": "https://hidupmalaysia.com/"
+ },
+ "hollow-board-games": {
+  "usia": "10+",
+  "embed": "https://hollowboardgames.netlify.app/"
+ },
+ "hompa": {
+  "usia": "10+",
+  "sumber": "https://www.threads.com/@wttanjaya/post/DgeqcSOkWPh"
+ },
+ "hou-games": {
+  "developer": "Hou Games",
+  "usia": "13+",
+  "embed": "https://hougames.web.id/"
+ },
+ "idn-bus-manager": {
+  "developer": "Ucelles Interactive",
+  "usia": "10+"
+ },
+ "indonesia-democrazy": {
+  "usia": "13+",
+  "embed": "https://indonesia-democrazy.pages.dev/"
+ },
+ "jadi-bartender": {
+  "usia": "18+",
+  "sumber": "https://www.threads.com/@mrtikamn/post/Dg_8ajAIAHx"
+ },
+ "jajan-pop": {
+  "embed": "https://jajan-pop.vercel.app/"
+ },
+ "jangan-balas": {
+  "usia": "13+"
+ },
+ "jangan-typo": {
+  "usia": "13+",
+  "sumber": "https://www.threads.com/@ahmddzul/post/DgEmCgXI3UE",
+  "embed": "https://jangantypo.pages.dev/"
+ },
+ "jepara-og": {
+  "developer": "Loyalty Std",
+  "usia": "13+",
+  "embed": "https://jeparaog.pages.dev/"
+ },
+ "juragan-empang": {
+  "developer": "HEHA Studio",
+  "usia": "10+",
+  "sumber": "https://www.threads.com/@nisaarani_/post/Dg_L1O9E_0b",
+  "embed": "https://juraganempang.my.id/"
+ },
+ "juragan-kost": {
+  "usia": "10+"
+ },
+ "juragan-padel": {
+  "usia": "10+",
+  "sumber": "https://www.threads.com/@turnamenpadelcom/post/DhXNib8mADd",
+  "embed": "https://juragan.trekkr.online/"
+ },
+ "kafe-oyen": {
+  "usia": "10+",
+  "embed": "https://kafeoyen.pages.dev/"
+ },
+ "kampung-kita": {
+  "embed": "https://kampung-kita.vercel.app/"
+ },
+ "kampung-komen": {
+  "developer": "Kampung Komen",
+  "usia": "10+",
+  "sumber": "https://www.threads.com/@kampungkomen/post/DhWoFUmn8Pf",
+  "embed": "https://app.kampungkomen.id/"
+ },
+ "kanto-cart": {
+  "usia": "10+",
+  "sumber": "https://www.threads.com/@lyzarojo/post/DhIpZsFmNDs"
+ },
+ "katakata": {
+  "developer": "KataKata",
+  "usia": "7+",
+  "embed": "https://katakata.fun/"
+ },
+ "kedai-printing": {
+  "usia": "Semua umur",
+  "embed": "https://kedai-printing.vercel.app/"
+ },
+ "kelana-ilmu": {
+  "usia": "7+",
+  "sumber": "https://www.threads.com/@fiiluthfiii/post/DhXrBnHm61j"
+ },
+ "kelas-pepilo": {
+  "usia": "7+",
+  "sumber": "https://www.threads.com/@pepilo.cake/post/DhXkC6AEiz7",
+  "embed": "https://kelas-pepilo.vercel.app/"
+ },
+ "kiosk-chef-wan": {
+  "usia": "10+",
+  "sumber": "https://www.threads.com/@sbrnana.png/post/Dgw8fSWEUc6",
+  "embed": "https://kiosk-chef-wan.netlify.app/"
+ },
+ "klinik-haiwan-kampung": {
+  "developer": "Pembuat belum dikenal pasti",
+  "usia": "Semua umur",
+  "embed": "https://klinikhaiwankampung.netlify.app/"
+ },
+ "kopitiam-tycoon": {
+  "developer": "@cawanmadu_vibeee",
+  "usia": "7+",
+  "embed": "https://kopitiamtycoon.netlify.app/"
+ },
+ "korupsi": {
+  "usia": "13+"
+ },
+ "krek": {
+  "usia": "10+",
+  "sumber": "https://www.threads.com/@imnotkebi/post/Dgo-iDnFuVK"
+ },
+ "krl-simulator-indonesia": {
+  "usia": "10+",
+  "embed": "https://krl-simulator-indonesia.vercel.app/"
+ },
+ "krl-war": {
+  "usia": "10+",
+  "sumber": "https://www.threads.com/@hdnotion/post/DhhYnMItv9u",
+  "embed": "https://krlwar.pages.dev/"
+ },
+ "kukurai": {
+  "developer": "Ilham Muhammad Firdaus",
+  "usia": "13+"
+ },
+ "lembah-bintang": {
+  "usia": "Semua umur"
+ },
+ "lompat-atap": {
+  "usia": "13+",
+  "sumber": "https://www.threads.com/@mulaskara_/post/DhXg-VsH2Tt",
+  "embed": "https://lompat-atap.pages.dev/"
+ },
+ "lori-sawit": {
+  "usia": "10+"
+ },
+ "mamak-aneh": {
+  "developer": "easonchooi",
+  "usia": "10+",
+  "embed": "https://mamakaneh.com/"
+ },
+ "manager-madness": {
+  "developer": "RumiZel Studio",
+  "usia": "10+"
+ },
+ "mancing-sosial": {
+  "developer": "lagibikin",
+  "usia": "13+"
+ },
+ "mancingverse": {
+  "usia": "10+",
+  "sumber": "https://www.threads.com/@yandanp/post/DgEvu1-kVad"
+ },
+ "meijo-yakou": {
+  "developer": "雪月風花の詩旅 (@sgftabi)",
+  "usia": "13+",
+  "embed": "https://meijo-yakou.pages.dev/"
+ },
+ "mengo": {
+  "usia": "10+"
+ },
+ "misi-perkalian": {
+  "developer": "Spicaism",
+  "usia": "7+",
+  "embed": "https://misi-perkalian.netlify.app/"
+ },
+ "muncak-lawas": {
+  "usia": "13+",
+  "embed": "https://muncaklawas.vercel.app/"
+ },
+ "my-little-pets": {
+  "embed": "https://my-little-pets.vercel.app/"
+ },
+ "negeri-warganet": {
+  "usia": "13+",
+  "sumber": "https://www.threads.com/@negeriwarganet/post/DhWx26ClJjs",
+  "embed": "https://negeriwarganet.com/"
+ },
+ "night-lift": {
+  "embed": "https://night-lift.pages.dev/"
+ },
+ "nori-desk": {
+  "developer": "PIXEL ANGEL",
+  "usia": "10+",
+  "embed": "https://nori-desk.vercel.app/"
+ },
+ "nowhere-train": {
+  "usia": "13+",
+  "sumber": "https://www.threads.com/@volleyping920/post/DhEhRtVEsCD",
+  "embed": "https://nowheretrain.pages.dev/"
+ },
+ "numerouno-62": {
+  "usia": "10+"
+ },
+ "order-boss": {
+  "developer": "Neno Studio",
+  "usia": "Semua umur",
+  "embed": "https://order-boss.app/"
+ },
+ "padconsole": {
+  "usia": "10+",
+  "embed": "https://padconsole.com/"
+ },
+ "padel-dulu": {
+  "usia": "7+",
+  "embed": "https://padeldulu.netlify.app/"
+ },
+ "pkl-simulator": {
+  "usia": "10+",
+  "sumber": "https://www.threads.com/@fanyyd23/post/DgplW2YE9NS"
+ },
+ "plankstruction": {
+  "developer": "Unserious Dev",
+  "usia": "7+",
+  "embed": "https://plankstruction.com/"
+ },
+ "playseed": {
+  "developer": "Rosewater Labs",
+  "usia": "7+",
+  "sumber": "https://www.threads.com/@rosewaterlabs/post/Dgt1iYEk6ct"
+ },
+ "pourlatte": {
+  "usia": "10+",
+  "sumber": "https://www.threads.com/@mrtikamn/post/Dg_8ajAIAHx",
+  "embed": "https://pourlatte.com/"
+ },
+ "quack-heroes": {
+  "developer": "Rakumaro",
+  "usia": "13+",
+  "sumber": "https://www.threads.com/@quack_heroes/post/DhWi6PvGf5p"
+ },
+ "raja-kuliner": {
+  "usia": "10+",
+  "sumber": "https://www.threads.com/@nisaarani_/post/Dg_L1O9E_0b",
+  "embed": "https://www.rajakuliner.my.id/"
+ },
+ "rem-blong": {
+  "usia": "7+",
+  "sumber": "https://www.threads.com/@abay.edukasi/post/DhZLlCIjwSZ"
+ },
+ "rental-tycoon-simulator": {
+  "developer": "Violet Games",
+  "usia": "10+"
+ },
+ "ring-satu": {
+  "usia": "10+"
+ },
+ "rise-of-nusantara": {
+  "usia": "13+",
+  "sumber": "https://www.threads.com/@giriayon/post/DhWeruCgQj_",
+  "embed": "https://rise-of-nusantara.vercel.app/"
+ },
+ "road-of-banners": {
+  "developer": "jalanngoding",
+  "usia": "13+",
+  "sumber": "https://www.threads.com/@jalanngoding/post/Dg70NPymob6",
+  "embed": "https://roadofbanners.com/"
+ },
+ "ruinsong": {
+  "usia": "13+",
+  "sumber": "https://www.threads.com/@ruinsong.game/post/DgNfDeuCKxD"
+ },
+ "salam-ada-cod": {
+  "usia": "10+",
+  "embed": "https://salam-ada-cod.pages.dev/"
+ },
+ "salin-kata": {
+  "usia": "7+",
+  "sumber": "https://www.threads.com/@gani.meda/post/DhW3UCTnWCr",
+  "embed": "https://salinkata.vercel.app/"
+ },
+ "salip-ngalam": {
+  "developer": "NgalamLab",
+  "usia": "7+"
+ },
+ "satu-match-lagi": {
+  "usia": "13+"
+ },
+ "satu-orderan-lagi": {
+  "developer": "Sein Kiri",
+  "usia": "13+",
+  "embed": "https://satuorderanlagi.pages.dev/"
+ },
+ "second-account-simulator": {
+  "developer": "ahmddzul",
+  "usia": "13+",
+  "sumber": "https://www.threads.com/@galuh.na/post/DhFGtv3kZHm",
+  "embed": "https://second-account-simulator.pages.dev/"
+ },
+ "semangkuk-mie-ayam": {
+  "developer": "Muhamad Bagas",
+  "usia": "7+",
+  "embed": "https://semangkuk-mie-ayam.pages.dev/"
+ },
+ "shadow-supper": {
+  "usia": "7+",
+  "sumber": "https://www.threads.com/@space_h_wei/post/DhABaIWhScJ",
+  "embed": "https://kokumagames.pages.dev/shadow-supper/"
+ },
+ "sif-malam": {
+  "developer": "fadeltd",
+  "usia": "13+",
+  "embed": "https://sifmalam.id/"
+ },
+ "simulasi-warga-62": {
+  "embed": "https://simulasiwarga62.vercel.app/"
+ },
+ "simulator-kota": {
+  "usia": "10+",
+  "sumber": "https://www.threads.com/@arifarman29/post/DgVILAIiT34"
+ },
+ "skybound-spire": {
+  "developer": "raveendra.ak",
+  "usia": "13+",
+  "sumber": "https://www.threads.com/@raveendra.ak/post/DhTCpuDEd3e",
+  "embed": "https://skybound-spire.pages.dev/"
+ },
+ "sliplap": {
+  "developer": "Sliplap",
+  "usia": "13+",
+  "sumber": "https://www.threads.com/@sliplap_game/post/DhWPZaqCsTO"
+ },
+ "strada-passo-sera": {
+  "usia": "7+",
+  "sumber": "https://www.threads.com/@muhawaluddin__/post/DhFeb-oE2AV",
+  "embed": "https://strada-passo-sera.pages.dev/"
+ },
+ "taipei-main-station": {
+  "usia": "13+",
+  "sumber": "https://www.threads.com/@volleyping920/post/DhEhRtVEsCD"
+ },
+ "tekalahh": {
+  "usia": "7+"
+ },
+ "the-little-oddity-arcade": {
+  "developer": "Spicaism",
+  "usia": "13+",
+  "embed": "https://thelittleoddityarcade.netlify.app/"
+ },
+ "triviaku": {
+  "usia": "10+",
+  "sumber": "https://www.threads.com/@ajinovianto21/post/DhIekAkkftm"
+ },
+ "tukang-sate": {
+  "usia": "13+",
+  "sumber": "https://www.threads.com/@hafizrivaldi/post/DhXTHGeDrN7",
+  "embed": "https://tukang-sate.vercel.app/"
+ },
+ "turun-dari-taipei-101": {
+  "usia": "13+",
+  "sumber": "https://www.threads.com/@volleyping920/post/DhEhRtVEsCD",
+  "embed": "https://101.termcavetw.com/"
+ },
+ "uphillnaikgunung": {
+  "developer": "UphillNaikGunung",
+  "usia": "10+",
+  "embed": "https://uphillnaikgunung.com/"
+ },
+ "wander-tales": {
+  "usia": "13+",
+  "sumber": "https://www.threads.com/@rizkiiwildan/post/DgpGpMIkh1j",
+  "embed": "https://www.wandertales.my.id/"
+ },
+ "warga-62": {
+  "embed": "https://warga62.vercel.app/"
+ },
+ "warga-62-simulator": {
+  "embed": "https://warga-62-simulator.vercel.app/"
+ },
+ "wargacraft": {
+  "developer": "RangrLab",
+  "usia": "13+"
+ },
+ "warkop-cc": {
+  "usia": "7+",
+  "sumber": "https://www.threads.com/@warkopcc/post/DhXkh74jcu7",
+  "embed": "https://warkop.cc/"
+ },
+ "warnet-perintis": {
+  "developer": "mikhaelhrm",
+  "usia": "10+",
+  "sumber": "https://www.threads.com/@mikhaelhrm/post/DgpBPBAn7an",
+  "embed": "https://warnet-perintis.pages.dev/"
+ },
+ "warung-bu-kost": {
+  "usia": "10+",
+  "sumber": "https://www.threads.com/@om_ajiell/post/DhkZDjUCa6i",
+  "embed": "https://warungbukost.pages.dev/"
+ },
+ "warung-laris-manis": {
+  "usia": "7+",
+  "sumber": "https://www.threads.com/@mdedirudianto/post/DhkjYBQGfZs"
+ },
+ "warung-mama-rush": {
+  "usia": "10+",
+  "sumber": "https://www.threads.com/@tauke_roticanai70/post/DeTYvNkn9yI",
+  "embed": "https://warung-mama-rush.netlify.app/"
+ },
+ "zhennai-bikin-boba": {
+  "usia": "10+",
+  "sumber": "https://www.threads.com/@murrrr.zip/post/DfbO2wzmWSW",
+  "embed": "https://zhennai.pages.dev/"
+ },
+ "pamidangan": {
+  "usia": "13+",
+  "sumber": "https://www.threads.com/@iqbalsyahrulsiddiq/post/DhXGLi4kvs2",
+  "embed": "https://pamidangan.pages.dev/"
+ },
+ "pasar-malam-simulator": {
+  "usia": "10+",
+  "sumber": "https://www.threads.com/@mikhaelhrm/post/DhLVYWjvCWq",
+  "embed": "https://pasar-malam-simulator.pages.dev/"
+ },
+ "sound-horeg-simulator": {
+  "embed": "https://sound-horeg-simulator.vercel.app/"
+ },
+ "td-nusantara": {
+  "usia": "13+",
+  "sumber": "https://www.threads.com/@minfiy/post/DhWs2WxiKdm",
+  "embed": "https://td-nusantara.pages.dev/"
+ },
+ "sulap": {
+  "about": "Sulap adalah game pixel art buatan Kokon Studio tentang hidup di kampung Sabah, bukan soal trik sulap. Kamu mengumpulkan bahan, merawat hewan, menaikkan level rumah, dan membangun kampung.\n\nMengambil bahan dan berburu menguras tenaga. Teks gamenya berbahasa Inggris, dan akun Google wajib untuk bermain.",
+  "how": [
+   "Masuk dengan akun Google.",
+   "Kumpulkan kayu, batu, dan hasil sekitar kampung.",
+   "Makan atau pulang beristirahat sebelum tenaga habis.",
+   "Antar bahan bangunan untuk menaikkan rumahmu."
+  ],
+  "usia": "Semua umur"
+ },
+ "purrlo": {
+  "about": "Purrlo karya Leo menawarkan jeda yang tenang bersama seekor kucing di kamar yang nyaman. Tidak ada skor dan tidak ada cara untuk kalah.\n\nSelain mengelus kucing sambil mendengar hujan, kamu bisa mendandaninya, memancing di tepi laut, atau berkendara menyusuri jalanan Malaysia.",
+  "how": [
+   "Ketuk tanda hati untuk memberi nama dan memilih penampilan kucing.",
+   "Usap badannya sampai mendengkur.",
+   "Buka tombol kaki untuk memberi camilan atau mengajak bermain.",
+   "Cek tombol Gifts sekali sehari untuk hadiah."
+  ],
+  "embed": "https://purrlo.nuzzlegame.workers.dev/"
+ },
+ "gerai-kecoh": {
+  "about": "Gerai Kecoh adalah game masak bertempo cepat dari Malaysia. Kamu menerima pesanan, memasak, mengantar, dan mencuci piring sebelum pelanggan pergi. Gerainya mulai dari bawah payung di tepi jalan.\n\nBisa dimainkan sendiri atau ramai-ramai sampai empat orang. Tombol dan istilahnya memakai bahasa Melayu.",
+  "how": [
+   "Pilih main sendiri atau bersama teman.",
+   "Pakai Ambil untuk mengangkat dan Buat untuk mengolah.",
+   "Tahan lalu lepas Letak untuk melempar bahan mentah.",
+   "Antar pesanan dan tingkatkan gerai."
+  ],
+  "usia": "Semua umur",
+  "embed": "https://gerai-kecoh.bandeat.workers.dev/"
+ },
+ "adda-romping-corner": {
+  "about": "Kedai makan Malaysia yang sibuk menantimu di Adda Romping Corner, game masak 3D buatan Amirul Farihin. Menunya beragam, dari nasi lemak dan thosai sampai cendol.\n\nSetiap pesanan punya langkah dan batas waktu, jadi urutan kerjamu menentukan apakah meja terlayani tepat waktu.",
+  "how": [
+   "Baca kartu pesanan beserta catatan pelanggan.",
+   "Kerjakan tiap langkah lewat mini-game, misalnya memotong dan menggoreng.",
+   "Dahulukan kartu yang mulai memerah.",
+   "Ulangi langkah yang sulit di Dapur Latihan."
+  ],
+  "embed": "https://addarompingcorner.my/"
+ },
+ "maple-cebun-bug-haven-3d": {
+  "about": "Maple & Cebun: Bug Haven 3D adalah game santai tentang menangkap serangga, merawat dua hewan peliharaan, dan menghias tempat tinggal berbentuk jamur.\n\nPagi dan malam silih berganti, begitu juga cuacanya. Serangga berkilau sangat jarang muncul, tetapi harga jualnya jauh lebih tinggi daripada yang biasa.",
+  "how": [
+   "Gerak dengan WASD atau stik di layar sentuh.",
+   "Dekati serangga pelan-pelan.",
+   "Tunggu lingkaran hijau, lalu tekan TANGKAP.",
+   "Rawat Maple dan Cebun serta hias Haven."
+  ],
+  "embed": "https://t16q.github.io/MC-HAVEN-/"
+ },
+ "sumi-no-machi": {
+  "about": "Sumi No Machi dari LunaeQuinx adalah pembangun kota dengan tampilan lukisan tinta. Judul Jepangnya berarti kota tinta.\n\nKamu memulihkan kota yang hilang, dari gubuk sederhana hingga kuil dan kastel, dengan rumah, bengkel, toko, dan hiasan yang saling menopang. Kotanya tumbuh sedikit demi sedikit.",
+  "how": [
+   "Tekan Build lalu dirikan rumah di dekat jalan.",
+   "Ketuk gelembung koin di atas atap.",
+   "Jalankan bengkel, tunggu, dan ambil hasilnya.",
+   "Jual lewat toko dan pasang hiasan untuk menambah pendapatan rumah."
+  ],
+  "embed": "https://sumi-no-machi.vercel.app/"
+ },
+ "warung-tycoon-3d": {
+  "about": "Warung Tycoon 3D adalah simulasi warung makan Malaysia yang dimulai dari usaha kecil di kampung dengan RM100. Kamu mengambil pesanan, memasak, menghidang, membeli bahan, dan mencuci piring.\n\nVersinya masih v0.9.7, jadi isinya mungkin berubah. Layar posisi melintang paling nyaman untuk memainkannya.",
+  "how": [
+   "Tekan Buka Warung dan tunggu pelanggan duduk.",
+   "Ketuk meja untuk mengambil pesanan.",
+   "Siapkan makanan dan minuman, lalu antarkan.",
+   "Cuci piring kotor dan belanja bahan saat stok menipis."
+  ],
+  "usia": "Semua umur",
+  "embed": "https://warung-tycoon-3d.pages.dev/",
+  "shots": [
+   "/anh/warung-tycoon-3d-1.webp"
+  ]
+ },
+ "maple-evolution-3d": {
+  "about": "Maple dan Cebun, dua jagoan bulat buatan MIRZA, bertarung melintasi arena sambil berevolusi. Kamu bebas bertukar karakter di tengah pertarungan.\n\nSetiap stage terdiri dari dua arena yang dihubungkan jembatan lalu boss, dengan 15 dunia tertera di menu utama. Koin hasil pertarungan membantu keduanya.",
+  "how": [
+   "Bergerak dengan WASD atau tombol sentuh.",
+   "Serang dengan J, K, L, E, dan F sesuai situasi.",
+   "Tekan C saat HP menipis untuk menukar jagoan.",
+   "Belanjakan koin di Tamer Shop."
+  ],
+  "embed": "https://tsaqib7163-hue.github.io/MAPLE-EVOLUTION-3D/"
+ },
+ "akurider": {
+  "about": "akurider adalah simulasi jadi pengantar makanan dan barang di enam kota Malaysia, termasuk Kuala Lumpur, Ipoh, dan Johor Bahru. Nama jalannya berasal dari peta nyata.\n\nKamu memilih motor dengan karakter berbeda dan mengejar target penghasilan harian. Bisa main tanpa akun, sendiri atau bersama teman.",
+  "how": [
+   "Pilih kota, motor, dan platform kerja.",
+   "Atur target pendapatan serta jam mulai.",
+   "Terima pesanan dan ikuti petunjuk arah.",
+   "Antar sampai tujuan untuk mengejar target."
+  ],
+  "usia": "Semua umur",
+  "embed": "https://lubokmaju.github.io/akurider"
+ },
+ "game-shop-simulator": {
+  "about": "Di Game Shop Simulator karya Vey, kamu mengurus toko game retro, sendirian atau bersama teman. Halaman resminya memakai nama Game Store Simulator.\n\nUrusan utamanya memberi harga, memperbaiki barang tukar tambah, dan memburu foil tersegel sampai toko kecilmu menjadi arkade tiga lantai.",
+  "how": [
+   "Tentukan harga barang di rak.",
+   "Perbaiki barang tukar tambah sebelum dijual.",
+   "Cari sealed foil.",
+   "Kembangkan toko lantai demi lantai."
+  ]
+ },
+ "konvoi": {
+  "about": "Konvoi adalah game touring motor di jalan raya nyata Malaysia, seperti Genting, Bentong, dan Fraser's Hill. Ada 39 motor dan konvoi sampai delapan orang.\n\nTiap hentian punya cap paspor untuk dikumpulkan. Menu asalnya bahasa Inggris, dengan pilihan bahasa Melayu.",
+  "how": [
+   "Pilih motor dan rute, mulai dari potongan pendek bila masih baru.",
+   "Berkendara sendiri, dengan teman AI, atau konvoi.",
+   "Nyalakan sein dengan J atau K, ganti kamera dengan C.",
+   "Berhenti di hentian untuk mengambil cap."
+  ],
+  "usia": "7+"
+ },
+ "lead-uni": {
+  "about": "LEAD@Uni karya aimanhm mensimulasikan masa kuliah di Malaysia selama enam sampai sepuluh semester. Targetmu bisa Anugerah Dekan atau menang pemilihan raya kampus.\n\nDari 25 program studi, setiap pilihan membawa soal ujian sendiri. Keputusanmu juga memperlihatkan gaya kepemimpinanmu. Waktu tiap minggu terbatas.",
+  "how": [
+   "Pilih program studi.",
+   "Bagi delapan poin aksi setiap minggu.",
+   "Pilih cara menghadapi dilema, misalnya teman kelompok yang menghilang.",
+   "Siapkan diri untuk ujian di minggu ke-8, 15, dan 16."
+  ],
+  "usia": "Semua umur"
+ },
+ "redline": {
+  "about": "Redline adalah game terbang jet di atas peta satelit nyata untuk HP dan komputer. Kamu bisa mendarat di bandara sungguhan, membawa kargo, mengisi bahan bakar di udara, atau bertempur melawan pemain lain.\n\nTiga pesawat gratis. Pesawat tambahan, cat, dan cuaca real-time berbayar.",
+  "how": [
+   "Pilih rute, pesawat, dan cuaca.",
+   "Tentukan titik awal, misalnya landasan atau langsung di udara.",
+   "Terbang, manfaatkan autopilot bila perlu.",
+   "Antar kargo, isi bahan bakar, atau cari duel udara."
+  ],
+  "usia": "7+"
+ },
+ "nuzzle": {
+  "about": "Hujan di luar, lampu kamar hangat, dan Mochi si kucing ada di dekatmu. Nuzzle karya wandaniel dibuat untuk bersantai tanpa target apa pun.\n\nKamu bisa mengelus dan mendandani kucing, mengatur tirai serta lampu, mengganti pemandangan jendela, atau mengajaknya jalan-jalan naik mobil.",
+  "how": [
+   "Ketuk ikon hati untuk memberi nama dan memilih penampilan kucing.",
+   "Elus Mochi atau beri camilan.",
+   "Atur lampu, tirai, dan pemandangan lewat tombol Scene.",
+   "Ketuk tombol Gifts saat muncul titik emas."
+  ],
+  "usia": "7+",
+  "sumber": "https://www.threads.com/@vwniel/post/DhXXWgHDzLb",
+  "embed": "https://nuzzle.nuzzlegame.workers.dev/"
+ },
+ "gepuk-boss-empayar-ayam-gepuk": {
+  "about": "GEPUK BOSS adalah simulasi bisnis ayam gepuk, dari memelihara ayam di kandang sampai menjual paket nasi di kios. Kamu menjadi CEO bermodal awal RM50.000.\n\nTujuannya membesarkan satu kios menjadi banyak cabang hingga Menara HQ sambil menjaga reputasi. Kamu boleh bermain sebagai tamu.",
+  "how": [
+   "Beri pakan dan besarkan ayam di Reban Kampung.",
+   "Olah di Dapur & Lesung: rendam, gepuk, masak, bungkus.",
+   "Layani pembeli di Kiosk Gepuk.",
+   "Urus perusahaan di Menara HQ."
+  ],
+  "usia": "Semua umur",
+  "embed": "https://gepuk-bos.edgeone.dev/"
+ },
+ "chess": {
+  "about": "Chess karya BudakJepun, berjudul Classic Chess di dalam halamannya, menyajikan catur di papan kayu dengan koordinat dan daftar langkah.\n\nKamu bisa berduel dengan teman atau menantang komputer pada tingkat Easy, Medium, atau Hard. Aturan khusus seperti rokade, en passant, dan promosi pion juga berlaku.",
+  "how": [
+   "Pilih lawan komputer atau dua pemain.",
+   "Tentukan warna bidak, dengan Putih melangkah lebih dulu.",
+   "Pilih bidak lalu petak tujuannya.",
+   "Gunakan Undo, Draw, atau Surrender bila diperlukan."
+  ],
+  "embed": "https://azrizdanial-sketch.github.io/Chess/"
+ },
+ "kampung-merong-the-last-escape": {
+  "about": "Di Kampung Merong: The Last Escape, kamu memandu empat pelajar keluar dari kampung terkutuk sebelum Magrib. Pandangannya isometrik, dan ancamannya makhluk dari cerita rakyat.\n\nWaktu terus berjalan, jadi bersembunyi terlalu lama bukan pilihan. Tujuan di bagian atas layar menunjukkan ke mana rombonganmu harus bergerak berikutnya.",
+  "how": [
+   "Baca tujuan di atas layar dan cari cahaya hijau penandanya.",
+   "Gerakkan para pelajar di antara rumah dan pepohonan.",
+   "Bersembunyi saat makhluk mendekat.",
+   "Selesaikan semua tujuan sebelum waktu habis."
+  ]
+ },
+ "case-pending-reformasi-unchained": {
+  "about": "Seorang kurir, satu berkas rahasia, dan tujuh level di Kuala Lumpur. Case Pending dari bluefelix adalah platformer pixel art bernada satir politik yang sepenuhnya fiktif.\n\nStory cocok untuk percobaan pertama, Arcade lebih ketat dengan hitungan waktu, dan ada tantangan harian yang skornya bisa dibagikan.",
+  "how": [
+   "Pilih mode Story, Arcade, atau Daily challenge.",
+   "Gerak dengan tombol panah, lompat dengan Space, dan lari dengan Shift.",
+   "Tekan E untuk berinteraksi.",
+   "Di HP, putar layar mendatar dan pakai tombol sentuh."
+  ]
+ },
+ "do-you-smell-what-im-cooking": {
+  "about": "DO YOU SMELL WHAT IM COOKING sebenarnya lebih mirip alat bantu dapur daripada game. Kamu memasukkan bahan yang ada, lalu daftar masakan yang bisa dibuat muncul.\n\nTidak ada level atau skor. Nama bahan bisa diketik dalam beberapa bahasa, termasuk Indonesia, sedangkan garam, minyak goreng, dan air dianggap sudah tersedia.",
+  "how": [
+   "Hapus bahan contoh di halaman awal.",
+   "Ketik atau pilih bahan yang kamu punya.",
+   "Lihat hidangan yang cocok di tab Masak sekarang.",
+   "Pilih satu untuk dimasak di dapurmu."
+  ],
+  "embed": "https://doyousmellcooking.fsfapps.workers.dev/",
+  "shots": [
+   "/anh/do-you-smell-what-im-cooking-1.webp"
+  ]
+ },
+ "muat-tak-rumah-mak-penuh": {
+  "about": "Lebaran di rumah Mak, semua pulang, dan tempat tidur cuma satu kamar. Puzzle buatan Kicks ini menantangmu menata sampai 20 saudara dengan posisi tidur yang aneh-aneh.\n\nMasing-masing punya permintaan, dari minta dekat kipas sampai dekat toilet. Ada rumah baru setiap hari.",
+  "how": [
+   "Seret orang dari pintu ke petak lantai.",
+   "Ketuk untuk melihat keinginannya dan tekan Pusing untuk memutar.",
+   "Cek wajah merah untuk tahu penyebab kesalnya.",
+   "Buat semua nyaman lalu matikan lampu, dan ikuti pesan Mak untuk bintang tambahan."
+  ],
+  "usia": "Semua umur"
+ },
+ "simulasi-kebun": {
+  "about": "Simulasi Kebun mengikuti satu musim padi di kampung Malaysia. Dengan traktor, mesin tanam, drone, dan mesin panen, kamu mengolah tanah kosong sampai gabahnya terjual.\n\nBahasanya Melayu dan layarnya dimainkan mendatar. Hama muncul sebagai petak cokelat, jadi sawah tidak bisa ditinggal begitu saja.",
+  "how": [
+   "Bajak sawah, lalu airi dan tanami.",
+   "Gerak dengan WASD di laptop atau layar sentuh di HP.",
+   "Semprot petak hama memakai drone dan tebar pupuk.",
+   "Panen dan jual padi sesuai kartu tugas di kiri atas."
+  ],
+  "usia": "Semua umur",
+  "embed": "https://simulasi-kebun.pages.dev/"
+ },
+ "dam-haji-warung": {
+  "about": "Dam Haji Warung membawa permainan dam ala kedai kopi Malaysia ke layar, lengkap dengan teks berbahasa Melayu. Buatan BudakJepun ini melayani duel dengan komputer atau kawan.\n\nAda papan 8x8 dan 12x12, serta pilihan aturan Santai bagi yang belum siap kehilangan buah karena lalai makan.",
+  "how": [
+   "Pilih lawan, ukuran papan, warna, dan tingkat komputer.",
+   "Jalankan buah secara menyerong, dimulai dari Merah.",
+   "Lompati buah lawan untuk memakannya.",
+   "Bawa buah ke baris ujung agar naik haji."
+  ],
+  "usia": "Semua umur",
+  "embed": "https://azrizdanial-sketch.github.io/Dam_Haji/"
+ },
+ "arachnyct": {
+  "about": "ArachNyct adalah horor sudut pandang orang pertama tentang malam pertama kerja sebagai satpam di penampungan hewan tutup di tengah hutan. Tempatnya ternyata tidak kosong.\n\nLaba-laba raksasa memburumu di gedung maupun hutan sekitarnya. Shotgun membantu, tetapi persediaannya terbatas, sehingga tujuan akhirnya adalah mencari jalan keluar.",
+  "how": [
+   "Jelajahi area penampungan dan hutan di sekitarnya.",
+   "Perhatikan batang kesehatan serta sisa peluru.",
+   "Tekan Q untuk memakai kotak obat.",
+   "Cari rekanmu dan jalan keluar sambil menghindari laba-laba."
+  ]
+ },
+ "zerohour": {
+  "about": "Taiwan, Desember 2036, dikuasai jaringan mesin bernama F.A.L.L.E.N. Zerohour dari Rizen Space Studios adalah tembak-menembak orang pertama yang memberi ruang untuk menyelinap.\n\nYang bisa dimainkan saat ini versi awal gratis di browser. Versi Windows sedang dibangun ulang dan belum punya tanggal rilis.",
+  "how": [
+   "Buka versi awal di browser.",
+   "Hemat peluru dan hindari musuh bila bisa.",
+   "Merunduk di rumput, pakai asap, atau lempar pengalih perhatian.",
+   "Cari kelemahan tiap mesin, atau matikan dari belakang."
+  ]
+ },
+ "pulih-painting-restoration": {
+  "about": "Pulih adalah simulasi merawat lukisan tua untuk iPhone dan iPad. Kamu membeli peti berisi lukisan, membersihkan serta memperbaikinya, lalu memajangnya di galerimu.\n\nKoleksinya berisi 143 karya sejarah nyata, termasuk koleksi Indonesia dan Raden Saleh. Lukisan yang lebih langka dibayar lebih tinggi setelah dipulihkan.",
+  "how": [
+   "Pilih gerobak di pasar dan beli.",
+   "Geser deretan peti, lalu ambil satu.",
+   "Periksa kerusakan lukisan di meja kerja.",
+   "Bersihkan, perbaiki, lalu pajang di galeri."
+  ]
+ },
+ "halfway-rock": {
+  "about": "Sebuah pom bensin di pinggir galaksi akan tutup hari Jumat, dan lima malam terakhirnya kamu yang jaga. Halfway Rock dari Postbox Games adalah cerita santai tanpa skor.\n\nPara pelancong sering membayar dengan barang, dan barang itu bisa jadi pas untuk tamu lain. Ceritanya berbahasa Inggris.",
+  "how": [
+   "Dengarkan cerita tamu di jendela.",
+   "Seduh kopi atau isi bahan bakar sesuai pesanan.",
+   "Simpan barang pemberian di rak Trades.",
+   "Berikan barang yang cocok kepada tamu yang membutuhkan."
+  ],
+  "usia": "7+",
+  "embed": "https://postbox.games/play/halfway-rock/"
+ },
+ "makan-sudoku": {
+  "about": "Makan Sudoku mengganti angka 1 sampai 9 dengan sembilan isian khas nasi lemak dan teman-temannya, seperti sambal, telur, timun, dan rendang. Aturannya sama dengan sudoku biasa.\n\nAda peta berisi puluhan hari dengan kesulitan yang naik pelan, plus Gerai Harian yang memberi teka-teki sama untuk semua pemain.",
+  "how": [
+   "Kenali dulu gambar kesembilan makanan.",
+   "Isi kotak agar tiap baris, kolom, dan blok 3 × 3 tidak berulang.",
+   "Tulis catatan pensil kalau masih ragu.",
+   "Selesaikan tanpa salah dan tanpa petunjuk untuk tiga bintang."
+  ],
+  "usia": "7+",
+  "embed": "https://postbox.games/play/makan-sudoku/"
+ },
+ "makan-tiga": {
+  "about": "Makan Tiga dari Postbox Games mengubah warung menjadi teka-teki ubin. Kamu mengambil nasi lemak, roti canai, atau kuih dari tumpukan untuk tiga pelanggan.\n\nNampan hanya punya tujuh tempat, dan tiga makanan sama baru hilang jika ada yang memesan. Tersedia lebih dari 80 level.",
+  "how": [
+   "Lihat tiga pesanan aktif dan antrean berikutnya.",
+   "Ketuk makanan paling atas agar masuk ke dulang.",
+   "Kumpulkan tiga jenis yang sedang dipesan.",
+   "Pakai Balik, Tapau, atau Kacau saat terjepit."
+  ],
+  "usia": "7+",
+  "embed": "https://postbox.games/play/makan-tiga/"
+ },
+ "makan-match": {
+  "about": "Makan Match adalah puzzle match-3 di warung Malaysia. Dua bahan bersebelahan ditukar agar tiga atau lebih yang sama berjajar, lalu hasilnya dikirim ke pelanggan di antrean.\n\nLangkahmu dibatasi. Susunan empat atau lima menghasilkan bahan spesial yang membersihkan garis atau area lebih luas.",
+  "how": [
+   "Lihat pesanan pelanggan terdepan.",
+   "Tukar dua bahan bersebelahan untuk membuat deretan.",
+   "Buat deretan empat atau bentuk L dan T untuk efek besar.",
+   "Layani semua pembeli sebelum langkah habis."
+  ],
+  "usia": "7+",
+  "embed": "https://postbox.games/play/makan-match/"
+ },
+ "tunas-a-little-sprout-journey": {
+  "about": "Sebutir biji kecil bernama Tunas memulai petualangan di platformer pixel art buatan Kerol Games. Air dan cahaya membuatnya menumbuhkan daun yang bisa ditembakkan.\n\nVersi browsernya demo gratis berisi dua stage pendek dan satu pertarungan melawan Baguk, kumbang hitam raksasa. Ada juga peringkat bintang.",
+  "how": [
+   "Gerak dengan panah atau A dan D, lalu lompat dengan Space.",
+   "Ambil air dan cahaya sesuai urutan di atas layar.",
+   "Penuhi bar GROW untuk menumbuhkan daun.",
+   "Saat tanda ATTACK! muncul, tembak dengan X, S, atau B."
+  ]
+ },
+ "one-little-life": {
+  "about": "One Little Life mengikuti satu orang sejak bayi sampai hari tua. Pilihanmu membentuk sekolah, karier, cinta, keluarga, dan hobinya, dengan nuansa kehidupan Muslim Malaysia.\n\nKesehatan, kebahagiaan, pikiran, hubungan, dan uang ikut berubah. Teksnya berbahasa Inggris, dan musik lo-fi bisa dimatikan.",
+  "how": [
+   "Baca kejadian di tiap tahap usia.",
+   "Pilih tanggapan dan lihat dampaknya pada lima nilai.",
+   "Buka Pets, Ride, Shop, atau Hobbies di sela cerita.",
+   "Baca kisah hidup dan skor setelah tokohmu tiada."
+  ],
+  "usia": "10+"
+ },
+ "sawit-tycoon": {
+  "about": "Di Sawit Tycoon karya Artworkmyway, kamu mengelola kebun kelapa sawit bersuasana kampung Malaysia. Hasil panen yang terjual membuka jalan ke lahan di seberang sungai.\n\nDi sela urusan kebun, tersedia memancing, berburu, balap drag motor kampung, takraw, dan badminton. Semuanya tampil dalam 3D.",
+  "how": [
+   "Tanam dan siram sawit serta bersihkan rumput.",
+   "Geser jari atau mouse pada buah oranye untuk memanen.",
+   "Jual lewat menu Jual & Lori sebelum kapasitas penuh.",
+   "Pakai hasilnya untuk alat, pekerja, dan lahan."
+  ]
+ },
+ "betty-meow-fighter-from-the-future": {
+  "about": "Betty, kucing berzirah, berpatroli di kota masa depan yang diguyur hujan. Kamu mencakar, menendang, dan menembak monster serta robot sambil mengejar sumber wabah.\n\nGambarnya pixel art dengan teks Inggris dan Melayu. Setelah versi utama tamat, stage bonus dengan robot raksasa terbuka.",
+  "how": [
+   "Gerakkan Betty dengan panah atau WASD, bisa juga di HP.",
+   "Serang musuh sambil terus maju.",
+   "Lindungi Dr. Lena dan selesaikan lima stage.",
+   "Buka Kaiju Rush di menu Stage Select."
+  ],
+  "usia": "13+"
+ },
+ "kb-town": {
+  "about": "KB Town mengajakmu berkeliling Kota Belud di Sabah di atas kuda bernama Kilat. Roryjack mengisinya dengan pekerjaan kampung, dari memancing dan berkebun sampai mengantar makanan.\n\nTujuanmu memimpin pawai Tamu Besar. Gamenya cukup berat, jadi HP lama bisa terasa lambat. Suasananya khas Sabah.",
+  "how": [
+   "Tekan \"Mula main\", atau baca \"Cara main\" dulu.",
+   "Tunggang Kilat keliling kota.",
+   "Cari uang lewat pekerjaan yang tersedia.",
+   "Beli kendaraan dan menuju perarakan Tamu Besar."
+  ],
+  "usia": "Semua umur"
+ },
+ "arena-juara": {
+  "about": "Arena Juara menampung delapan permainan dalam satu halaman, dari badminton, tenis, dan boling sampai gasing, catur, dan Susun Kata.\n\nKamu bisa melawan pemain lain secara online atau komputer. Halamannya mungkin butuh sekitar semenit untuk terbuka, jadi tunggu sebentar sebelum menyerah.",
+  "how": [
+   "Tunggu game terbuka, lalu pilih cabang.",
+   "Tentukan lawan online atau komputer.",
+   "Gerakkan pemain dengan joystick di kiri layar.",
+   "Pakai tombol aksi di kanan, misalnya Pukul atau Lob pada tenis."
+  ],
+  "usia": "Semua umur"
+ },
+ "floor-14": {
+  "about": "Seorang pria jatuh dari lantai yang tidak ada. Floor 14 buatan Dushy menjadikanmu detektif swasta di Brickfields yang mengurai kasus bernuansa noir lewat teka-teki.\n\nGamenya berbahasa Inggris dan progres bisa dibawa ke perangkat lain dengan nama serta PIN. Pembuatnya menyarankan headphone.",
+  "how": [
+   "Buat profil detektif beserta keahliannya.",
+   "Pilih tingkat kesulitan teka-teki.",
+   "Selidiki kasus The Fall dan ikuti petunjuknya.",
+   "Timbang kesaksian sebelum menuduh siapa pun."
+  ],
+  "usia": "7+",
+  "sumber": "https://www.threads.com/@imnotkebi/post/Dgo-iDnFuVK",
+  "embed": "https://floor14.app/"
+ },
+ "kliniktaikun": {
+  "about": "Kliniktaikun adalah game manajemen klinik berbahasa Melayu. Dari satu ruko kosong di Pontian, Johor, kamu membangun klinik dokter umum dan mengejar untung di bulan pertama.\n\nStatusnya masih demo dan butuh pendaftaran gratis memakai Google atau email. Semua pasien serta kasusnya fiksi.",
+  "how": [
+   "Daftar gratis dengan Google atau email.",
+   "Renovasi ruko dan pasang perabot.",
+   "Taruh meja daftar dekat pintu dan ruang tunggu dekat dokter.",
+   "Rekrut staf, lalu layani pasien yang datang."
+  ],
+  "usia": "Semua umur"
+ },
+ "natey-virtual-pet": {
+  "about": "Semuanya berawal dari sebutir telur yang isinya tidak bisa ditebak. Natey dari Jactsadje Mobile Studio adalah hewan virtual yang kamu beri nama, rawat, dan dampingi sampai berevolusi.\n\nIsi kamarnya ikut menentukan arah pertumbuhan, karena setiap dekorasi membawa elemen tersendiri. Rawatlah dengan rutin.",
+  "how": [
+   "Ketuk telur sampai menetas lalu beri nama.",
+   "Jaga Food, Energy, dan Love lewat Feed, Play, dan Bed.",
+   "Bersihkan kamar setiap hari.",
+   "Pasang dekorasi, latih di Gym, lalu tekan Evolve saat bar penuh."
+  ],
+  "embed": "https://natey.jactsadje.workers.dev/"
+ },
+ "nightclubtown": {
+  "about": "NightClubTown memberimu tempat kosong dan $5.000 untuk dijadikan kelab malam paling ramai. Kamu memasang lantai dansa, bar, kursi, dekorasi, serta merekrut DJ dan bartender.\n\nPendapatan tetap jalan saat kamu pergi, tetapi hanya menumpuk sampai 12 jam. Teman juga bisa diajak nongkrong.",
+  "how": [
+   "Tata lantai dansa, bar, dan tempat duduk.",
+   "Ketuk gelembung pesanan bila belum punya bartender.",
+   "Bersihkan sampah dan usir tamu pembuat onar dengan ketukan.",
+   "Tekan Collect sebelum batas 12 jam untuk mengambil uang."
+  ],
+  "usia": "13+",
+  "embed": "https://nightclub.hansfiq.com/",
+  "shots": [
+   "/anh/nightclubtown-1.webp"
+  ]
+ },
+ "garagetown": {
+  "about": "Bengkel kecilmu di GarageTown, karya hansfiq, dimulai dengan sebuah Perodua Kancil. Pelanggan datang membawa masalah, dari ganti oli sampai servis AC.\n\nUang dari servis membantu menambah koleksi mobil untuk dimodifikasi dan diadu waktunya dengan teman. Game ini memerlukan akun Google.",
+  "how": [
+   "Masuk dengan akun Google.",
+   "Selesaikan tutorial untuk bonus koin dan XP.",
+   "Kerjakan servis pelanggan sesuai lama waktunya.",
+   "Beli dan tala mobil, lalu tantang waktu balap teman."
+  ],
+  "usia": "Semua umur"
+ },
+ "kuih-empire": {
+  "about": "Kuih Empire adalah match-3 dengan kue tradisional Melayu, seperti onde-onde dan kuih lapis. Ceritanya tentang Aina di Kuching yang menghidupkan lagi gerai keluarga dengan buku resep neneknya.\n\nTiap level meminta kuih tertentu, dan bintang yang kamu dapat dipakai untuk meningkatkan gerai.",
+  "how": [
+   "Lihat pesanan kuih di awal level.",
+   "Geser untuk menyusun tiga atau lebih kuih sejenis.",
+   "Utamakan kuih yang diminta pelanggan.",
+   "Pakai bintang untuk mempercantik gerai."
+  ]
+ },
+ "jomcamping": {
+  "about": "JomCamping buatan DuaBit Studio mengajakmu berkemah di hutan, danau, pantai, dan dataran tinggi Malaysia. Perjalanan dimulai dari pangkalan Singgah Rimba.\n\nKamu menyetir sendiri ke lokasi, lalu mengurus tenda, api, masakan, dan pancing. Akun diperlukan, dan di HP layarnya melintang. Suasananya khas alam terbuka.",
+  "how": [
+   "Masuk ke akun lalu siapkan perlengkapan di tas.",
+   "Tekan Mula Camping dan pilih tujuan.",
+   "Setir dengan W, A, S, D menuju lokasi.",
+   "Pasang tenda dengan E, lalu tekan H bila lupa tombol."
+  ],
+  "usia": "Semua umur",
+  "embed": "https://duabitstudio.com/play/jomcamping/"
+ },
+ "rumah-hantu-tycoon": {
+  "about": "Rumah Hantu Tycoon mengajakmu membangun wahana horor ala Malaysia, lengkap dengan pocong, pontianak, dan toyol. Jalur, atraksi, staf, dan harga tiket jadi urusanmu.\n\nPengunjung harus takut secukupnya tanpa kabur. Empat petak jalur pertama dan Bilik Seram perdana diberikan gratis.",
+  "how": [
+   "Tarik jalur dari pintu gerbang.",
+   "Pasang Bilik Seram dengan pintu menghadap jalur.",
+   "Tambah hantu, rekrut bomoh, dan sambungkan minimal empat atraksi.",
+   "Atur cara menarik uang serta jaga fasilitas taman."
+  ],
+  "usia": "Semua umur"
+ },
+ "geng-bas-sekolah": {
+  "about": "Warisan Pak Long berupa van tua bisa tumbuh menjadi perusahaan antar-jemput sekolah. Geng Bas Sekolah dari Xpyonedge menguji kemampuanmu menyusun rute dan mengurus orang.\n\nMacet, hujan, dan pohon tumbang bisa mengacaukan jadwal. Tersedia bahasa Melayu, Inggris, dan Indonesia. Sopirmu punya cerita sendiri.",
+  "how": [
+   "Terima keluarga baru.",
+   "Kelompokkan murid yang searah dalam satu van.",
+   "Susun rute pagi dan sore agar tepat waktu.",
+   "Rekrut staf, bangun depo, dan buka kota baru."
+  ],
+  "usia": "Semua umur",
+  "sumber": "https://www.threads.com/@gengbassekolahgame/post/DgUkIu-mP0E"
+ },
+ "look-at-them-growing": {
+  "about": "Look at them growing adalah game bertani santai tentang memulihkan kebun keluarga yang lama terbengkalai. Kamu membajak, menanam, memanen, lalu menjual hasilnya.\n\nAda juga hewan, pohon, dan hadiah untuk ladang lain. Sebagian besar teksnya bahasa Inggris dan kamu perlu membuat akun.",
+  "how": [
+   "Masuk dengan akun.",
+   "Bersihkan semak lalu olah tanah.",
+   "Bangun sumur dan isi alat siram.",
+   "Panen, jual di pasar, dan belanjakan lagi di kota."
+  ],
+  "usia": "Semua umur"
+ },
+ "langkah-fit": {
+  "about": "Langkah Fit membuat joging di treadmill terasa seperti berlari di dunia 3D bersama orang lain. HP di badanmu membaca langkah, dan layar berbrowser menampilkan pelarimu.\n\nRutenya bervariasi, dari putaran 3,25 km sampai lintasan 35,5 km menuju Ringlet. Jam tangan pintar tidak dibutuhkan.",
+  "how": [
+   "Siapkan treadmill, HP, dan layar dengan browser.",
+   "Hubungkan lewat Bluetooth, atau masuk ke akun yang sama di dua perangkat.",
+   "Pilih rute dan titik awal.",
+   "Pasang HP di badan lalu mulai joging."
+  ],
+  "embed": "https://langkahfit.app/",
+  "shots": [
+   "/anh/langkah-fit-1.webp"
+  ]
+ },
+ "air-pasang-perbani": {
+  "about": "Air Pasang Perbani adalah game bertahan hidup di pulau yang terancam tenggelam. Setelah kapalmu hancur, kamu mengumpulkan bahan untuk membangun perahu sebelum air naik.\n\nPasang besar datang setelah hitungan mundur 15 menit. Akun Google wajib untuk bermain.",
+  "how": [
+   "Masuk dengan akun Google.",
+   "Kumpulkan kayu, batu, jerami, dan rongsokan, bergerak dengan WASD.",
+   "Buat kapak, palu, gergaji, dan obeng.",
+   "Rakit rangka, mesin, dan bagian lain, lalu cari bahan bakar."
+  ],
+  "usia": "Semua umur"
+ },
+ "spellblocks": {
+  "about": "Spellblocks dari GilaGames, berjudul Spellbricks di layar pembukanya, memadukan susun balok, penyusunan deck, dan roguelike dalam duel dua papan.\n\nBalokmu berasal dari kartu. Baris yang bersih berubah menjadi serangan, sementara kombo dan empat elemen memberi gaya bertarung yang berbeda. Duelnya menuntut cepat berpikir.",
+  "how": [
+   "Susun balok yang datang dari kartumu.",
+   "Hapus dua baris atau lebih sekaligus untuk menyerang.",
+   "Bersihkan baris saat ada serangan menuju papanmu agar batal.",
+   "Jaga tumpukan jangan sampai menyentuh garis merah."
+  ]
+ },
+ "warung-wars": {
+  "about": "Warung Wars adalah tycoon pixel art tentang berjualan nasi lemak sambil bersaing dengan gerai Kak Ton dan Ah Seng. Petugas DBKL juga perlu kamu hindari.\n\nSatu hari di game mewakili satu bulan usaha, jadi salah langkah terasa besar. Cuaca dan musim ikut mengubah selera pelanggan.",
+  "how": [
+   "Buka warung dan cek selera pelanggan di atas layar.",
+   "Sesuaikan resep dan harga dengan cuaca.",
+   "Rekrut pekerja saat uang sudah cukup.",
+   "Saingi gerai tetangga tanpa tertangkap petugas."
+  ],
+  "usia": "7+"
+ },
+ "little-lifetime": {
+  "about": "Datang dengan kantong tipis ke sebuah pekan lama, lalu pelan-pelan membangun hidup. Itulah inti Little Lifetime dari Moonshot Studio, tersedia dalam bahasa Melayu dan Inggris.\n\nSelain bekerja dan bergaul dengan tetangga, kamu bisa naik kereta ke Lil City atau berperahu ke pulau Little Cove.",
+  "how": [
+   "Sewa kamar termurah di Vista.",
+   "Cari kerja dan bayar sewa tepat waktu.",
+   "Kenali warga dan ikuti cerita mereka.",
+   "Naik kereta atau perahu untuk membuka tempat baru."
+  ],
+  "usia": "7+",
+  "embed": "https://littlelifetime.app/",
+  "shots": [
+   "/anh/little-lifetime-1.webp"
+  ]
+ },
+ "super-takraw-league": {
+  "about": "Super Takraw League mengajakmu memimpin tim sepak takraw dari musim ke musim sebagai manajer. Ada karier, pertandingan lepas, latihan, tantangan harian, MyTeam, dan papan peringkat.\n\nBahasanya bisa dipilih antara Melayu dan Inggris, belum ada keterangan soal bahasa Indonesia.",
+  "how": [
+   "Pilih BM atau EN di bagian atas.",
+   "Coba Training untuk mengenali permainan.",
+   "Geser menu untuk melihat semua mode.",
+   "Buat karier baru atau mainkan Exhibition Match."
+  ],
+  "embed": "https://super-takraw-league.vercel.app/",
+  "shots": [
+   "/anh/super-takraw-league-1.webp"
+  ]
+ },
+ "goldies": {
+  "about": "Food truck ayam goreng milikmu buka di Goldies, game masak 3D buatan DuaBit Studio. Tepung, penggorengan, kotak, dan pelanggan yang tidak mau menunggu lama jadi urusanmu.\n\nAda Mod Tahap untuk belajar langkah demi langkah dan Mod Bebas kalau ingin berjualan sesuka hati.",
+  "how": [
+   "Pilih Mod Tahap atau Mod Bebas.",
+   "Balur ayam dengan tepung lalu goreng.",
+   "Angkat saat tanda hijau, sebelum berubah jingga.",
+   "Isi kotak sesuai pesanan, tutup, dan berikan ke pelanggan."
+  ],
+  "usia": "Semua umur",
+  "embed": "https://duabitstudio.com/play/goldies/",
+  "shots": [
+   "/anh/goldies-1.webp"
+  ]
+ },
+ "kalutlah": {
+  "about": "KalutLah adalah game manajemen waktu tentang rumah yang berantakan sebelum ibu pulang. Nasi, teh tarik, cucian, adik, dan tamu semuanya menunggu diurus.\n\nBintang dihitung dari skor, dan suasana hati keluarga perlu diperhatikan. Di HP, posisi mendatar paling nyaman.",
+  "how": [
+   "Baca Senarai Kerja di layar.",
+   "Susun tugas berdekatan dalam antrean.",
+   "Selesaikan masakan, cucian, dan urusan adik.",
+   "Pantau waktu serta mood keluarga sampai ibu datang."
+  ],
+  "usia": "Semua umur",
+  "embed": "https://duabitstudio.com/play/kalutlah/",
+  "shots": [
+   "/anh/kalutlah-1.webp"
+  ]
+ },
+ "imancity": {
+  "about": "ImanCity karya Mohammad Alif Zabri adalah pembangun kota bernuansa Islami. Dari kampung kecil, kamu menuju metropolis yang punya masjid, pasar, rumah sakit, dan waktu salat yang berjalan.\n\nAkun gratis wajib dibuat untuk bermain. Tombol BM menyediakan bahasa Melayu. Kotanya tersimpan di server.",
+  "how": [
+   "Daftar akun lalu beri nama kotamu.",
+   "Ikuti panduan delapan langkah.",
+   "Seret satu jari untuk membangun dan dua jari untuk mengatur pandangan.",
+   "Tangani misi serta keadaan darurat yang muncul."
+  ],
+  "usia": "Semua umur"
+ },
+ "golek-roll-against-nature": {
+  "about": "Golek adalah platformer tentang segi enam kecil yang berguling melawan angin dan cuaca. Kamu melompat, melaju, berubah bentuk, lalu berhadapan dengan Snow Giant.\n\nYang tersedia adalah demo gratis berdurasi pendek, cocok untuk sekali main beberapa menit.",
+  "how": [
+   "Berguling dengan panah kiri dan kanan, atau tombol sentuh di HP.",
+   "Lompat dengan Spasi dan melaju dengan Shift.",
+   "Tekan S untuk perisai dan T untuk Transform.",
+   "Lewati stage awal lalu hadapi bos salju."
+  ]
+ },
+ "banjir-flood-rescue": {
+  "about": "Air terus naik dan keluargamu masih di dalam rumah. Banjir: Flood Rescue dari Kerol Games adalah teka-teki tentang memilih siapa yang diselamatkan dulu.\n\nMode Puzzle memberi waktu berpikir dengan tiga undo, sedangkan Panic berjalan langsung. Demonya memuat lima level. Urutan langkah sangat menentukan.",
+  "how": [
+   "Pilih mode Puzzle atau Panic.",
+   "Bergerak dengan panah atau WASD.",
+   "Tekan Spasi untuk aksi dan Enter untuk mengakhiri giliran.",
+   "Bawa semua anggota keluarga ke tempat aman."
+  ]
+ },
+ "cozy-room": {
+  "about": "Cozy Room adalah game Android tentang menata ruangan bersama kucing oranye bernama Oyen. Kamu menaruh perabot sesuai keinginan penghuni dan mengatur warnanya.\n\nDekorasinya bernuansa Malaysia, dari batik sampai tikar mengkuang. Ceritanya berpindah dari kampung ke rumah pertama, lalu ke Kuala Lumpur.",
+  "how": [
+   "Baca permintaan perabot dari penghuni.",
+   "Tata barang dan pilih warnanya.",
+   "Penuhi daftar untuk menyelesaikan kamar.",
+   "Kejar target bonus agar dapat tiga bintang."
+  ]
+ },
+ "typerush": {
+  "about": "Di TypeRush, jari adalah mesin balapmu. Game Roblox karya Musidev Games ini mengadu kecepatan mengetik, baik sendirian maupun melawan pemain lain.\n\nTersedia latihan solo, duel 1v1 dan 2v2, serta lomba sampai delapan orang. Tantangan baru muncul setiap hari. Koin bisa ditukar dengan hiasan.",
+  "how": [
+   "Buka TypeRush di Roblox.",
+   "Latih diri di mode Normal, Sudden Death, atau Sentences.",
+   "Duduk di meja duel atau masuk Lobby Race.",
+   "Ketik rapi untuk menjaga kombo."
+  ]
+ },
+ "dapur-kalut": {
+  "about": "Dapur Kalut adalah game memasak di Roblox berlatar kedai mamak yang ramai. Roti canai, teh tarik, nasi lemak, dan mi goreng harus keluar sebelum pelanggan kesal.\n\nKamu bisa main sendiri atau berempat, dengan mode klasik tiga menit, Survival, dan peta cerita.",
+  "how": [
+   "Buka lewat Roblox dan pilih mode.",
+   "Bagi peran dengan teman sebelum ronde.",
+   "Pakai satu tombol untuk ambil, masak, dan sajikan.",
+   "Dahulukan pesanan yang paling lama menunggu."
+  ]
+ },
+ "majlis-rendah-1968": {
+  "about": "Majlis Rendah 1968 membawamu ke sekolah asrama Malaysia tempo dulu lewat Roblox. Musidev Games mempertemukan empat rumah, yaitu Tuah, Kasturi, Lekir, dan Lekiu.\n\nKemenangan duel silat menambah poin rumah dan membuka jalan dari murid Junior sampai jabatan tertinggi. Latarnya tahun 1968.",
+  "how": [
+   "Masuk lewat Roblox.",
+   "Ikuti bagian pekan sekolah, dari Ujian sampai Perhimpunan.",
+   "Bertarung dengan Tumbuk, Sepak, Tahan, Elak, dan Jurus.",
+   "Kumpulkan Mata Rumah untuk naik jabatan."
+  ]
+ },
+ "ronda-malam": {
+  "about": "Ronda Malam adalah horor kerja sama di Roblox tentang menjaga kampung selama lima malam. Tiap malam hantu berbeda datang, seperti Pocong, Toyol, atau Penanggal.\n\nMasing-masing punya pantangan yang tidak boleh kamu langgar. Catatan di Buku Pantang membantumu bertahan sampai Subuh.",
+  "how": [
+   "Masuk lewat Roblox bersama tim.",
+   "Cari tahu hantu yang datang malam itu.",
+   "Buka Buku Pantang dan patuhi larangannya.",
+   "Dengarkan suara sekitar dan bertahan sampai Subuh."
+  ]
+ },
+ "hullbreaker": {
+  "about": "Hullbreaker dari Ace Lab menyelamkan kapal selam piksel ke perairan yang makin berbahaya. Ini game aksi bertahan hidup untuk Android.\n\nGelombang musuh, bos dengan pola sendiri, dan peningkatan yang bisa digabung membuat setiap penyelaman menuntut gerak yang terus aktif. Makin dalam, makin menantang.",
+  "how": [
+   "Gerakkan kapal selam untuk menghindari tembakan.",
+   "Tembak gerombolan musuh dan kumpulkan koin serta permata.",
+   "Pilih peningkatan saat naik level.",
+   "Amati pola bos, lalu serang saat ada celah."
+  ]
+ },
+ "card-shop-pocket": {
+  "about": "CARD SHOP POCKET menempatkanmu sebagai pemilik toko kartu koleksi. Kamu menyetok pack, mengatur harga, memindai barang di kasir, dan menerima pembayaran tunai atau kartu.\n\nSaldo awalnya $300, dengan target pertama delapan pelanggan. Rak sudah terisi, jadi toko bisa segera dibuka.",
+  "how": [
+   "Atur harga di menu Stock & prices.",
+   "Buka toko dan tunggu pelanggan ke kasir.",
+   "Pindai setiap pack yang mereka bawa.",
+   "Beri kembalian pas atau tagih kartunya."
+  ],
+  "embed": "https://devzuan.2bd.net/tcgsimulator/",
+  "shots": [
+   "/anh/card-shop-pocket-1.webp"
+  ]
+ },
+ "shoppa": {
+  "about": "Satu ponsel penuh godaan: grup keluarga, toko, bank, dan penipu. Shoppa buatan Ikmal Azis adalah parodi belanja online, mulai dari mencari tudung untuk Mak berbujet RM40.\n\nKamu juga bisa membuka toko dan berjualan langsung. Bahasanya Melayu, Inggris, atau Indonesia. Waspadai pesan yang aneh.",
+  "how": [
+   "Isi nama dan selesaikan tutorial.",
+   "Cari barang lalu bandingkan toko sebelum membayar.",
+   "Pilih \"semak dulu\" kalau ada pesan mencurigakan.",
+   "Tidur untuk berganti hari dan menggerakkan paket."
+  ],
+  "usia": "7+",
+  "embed": "https://shoppa-game.netlify.app/",
+  "shots": [
+   "/anh/shoppa-1.webp"
+  ]
+ },
+ "bitsurvival": {
+  "about": "BitSurvival adalah tycoon bertahan hidup buatan DuaBit Studio. Siang hari kamu menebang, berburu, menambang, dan berdagang; malamnya markas diserang zombi.\n\nDi HP, game ini dirancang untuk posisi tegak. Bisa main sebagai tamu, dan tutorialnya boleh dilewati.",
+  "how": [
+   "Sentuh lalu seret layar untuk bergerak.",
+   "Kumpulkan bahan pada siang hari.",
+   "Isi kios supaya pembeli tidak menunggu lama.",
+   "Buka peningkatan lalu pertahankan markas saat malam."
+  ],
+  "usia": "7+",
+  "embed": "https://duabitstudio.com/play/bitsurvival/",
+  "shots": [
+   "/anh/bitsurvival-1.webp"
+  ]
+ },
+ "didik-app": {
+  "about": "Didik App dari Nota Tech menggabungkan soal sekolah dasar Malaysia Tahun 1 sampai 6 dengan permainan seperti tarik tambang dan lomba perahu.\n\nPelajarannya mengikuti kurikulum setempat, termasuk Matematika, Sains, bahasa, dan KAFA. Ada juga sudut santai tanpa soal. Cocok untuk belajar di rumah.",
+  "how": [
+   "Pilih mata pelajaran dan tahun.",
+   "Tentukan topik bila ingin materi tertentu.",
+   "Pilih arena permainan.",
+   "Jawab soal untuk menggerakkan permainan."
+  ],
+  "embed": "https://didik.app/",
+  "shots": [
+   "/anh/didik-app-1.webp"
+  ]
+ },
+ "hariaku": {
+  "about": "HariAku mengajakmu menjalani satu hari biasa di Malaysia, mulai dari alarm yang berbunyi. Setiap situasi memberi pilihan, dan akhirnya kamu mendapat Report Card.\n\nAda beberapa sudut pandang: pekerja, suami, isteri, atau remaja. Hari yang belum selesai hilang kalau kamu menggantinya.",
+  "how": [
+   "Pilih sudut pandang yang ingin dijalani.",
+   "Baca situasi dan pilih tindakanmu.",
+   "Selesaikan satu hari tanpa berpindah peran.",
+   "Lihat nilai hari itu di Report Card."
+  ],
+  "usia": "Semua umur",
+  "embed": "https://duabitstudio.com/play/hariaku/",
+  "shots": [
+   "/anh/hariaku-1.webp"
+  ]
+ },
+ "jual2": {
+  "about": "Bagasi mobil kecil bisa jadi awal usaha. JUAL2 dari DuaBit Studio mengajakmu membuka lapak barang bekas dan tawar-menawar dengan pengunjung secara santai.\n\nSebagian besar teksnya berbahasa Inggris. Barangnya benda rumahan, dari pot tanah liat sampai kamera digital. Ukuran lapaknya bisa tumbuh.",
+  "how": [
+   "Beri nama lapak dan isi tempat kosong dengan barang.",
+   "Buka lapak lalu tunggu pembeli.",
+   "Terima atau tolak tawaran mereka.",
+   "Tutup lapak dan baca laporan harian."
+  ],
+  "usia": "Semua umur",
+  "embed": "https://duabitstudio.com/play/jual2/",
+  "shots": [
+   "/anh/jual2-1.webp"
+  ]
+ },
+ "nusantara-perang-kampung": {
+  "about": "Nusantara: Perang Kampung adalah strategi membangun kampung di HP, seluruhnya berbahasa Melayu. Dari Istana kecil, kamu mengumpulkan emas dan beras lalu melatih pasukan.\n\nKalau sudah kuat, serang kampung pemain lain untuk merebut hartanya. Pertahanan sendiri juga harus diperhatikan dengan benteng dan menara.",
+  "how": [
+   "Bangun tambang emas dan sawah.",
+   "Naikkan tingkat bangunan dari hasilnya.",
+   "Latih pasukan sesuai kebutuhan.",
+   "Serang kampung lain dan perkuat pertahananmu."
+  ]
+ },
+ "soloist": {
+  "about": "Sepuluh pemain, tanpa tim, satu pemenang. Soloist buatan DuaBit Studio adalah tembak-menembak orang pertama bergaya kotak yang langsung jalan di browser.\n\nSelain arena antarpemain, ada latihan, Mode Zombi sampai 100 gelombang, dan mode cerita berjudul Bangkit. Semua orang di arena adalah saingan.",
+  "how": [
+   "Pilih mode dari menu utama.",
+   "Siapkan senjata utama dan sekunder.",
+   "Di Mode Zombi, belanjakan poin saat jeda gelombang.",
+   "Jadi yang terakhir unggul di arena."
+  ],
+  "embed": "https://duabitstudio.com/play/soloist/",
+  "shots": [
+   "/anh/soloist-1.webp"
+  ]
+ },
+ "elements": {
+  "about": "ELEMENTS adalah tarung 2D warna-warni untuk browser dan Android. Delapan hero membawa elemen berbeda, dari api dan air sampai petir dan logam.\n\nPukulan dan tangkisan mengisi tenaga untuk jurus FULL POWER. Pembuatnya menyebut gambar sampul dan kodenya dibantu AI.",
+  "how": [
+   "Pilih hero, coba dulu di mode Training.",
+   "Gerak dengan A dan D, lompat dengan W atau Spasi.",
+   "Pukul dengan J, tendang dengan K, jurus khusus dengan L.",
+   "Isi bar tenaga lalu lepaskan FULL POWER."
+  ]
+ },
+ "legenda-takraw": {
+  "about": "Legenda Takraw karya Gerhana Studio menempatkanmu sebagai manajer tim sepak takraw. Perjalanan klub berawal di gelanggang kampung dan mengarah ke liga STL.\n\nKamu membina regu, melatih pemain, dan memperhatikan kondisi mereka. Akun Google wajib untuk bermain. Tujuan akhirnya membangun legasi klub.",
+  "how": [
+   "Masuk dengan akun Google.",
+   "Pilih tekong, apit kanan, dan apit kiri yang sehat.",
+   "Latih pemain dan pulihkan yang belum siap.",
+   "Pantau pertandingan atau simulasikan sampai selesai."
+  ],
+  "usia": "Semua umur"
+ },
+ "bitbarista": {
+  "about": "BitBarista menaruhmu di balik meja kopitiam Malaysia. Kamu membaca pesanan, menyeduh kopi atau teh, menyiapkan roti dan nasi lemak, lalu menerima pembayaran.\n\nHasil jualan dipakai untuk memperbesar kedai. Di telepon, mainkan dengan posisi layar melintang.",
+  "how": [
+   "Cocokkan pesanan dengan daftar centang.",
+   "Siapkan gelas, tuang bahan, dan tambahkan es atau kocok bila perlu.",
+   "Angkat makanan sebelum hangus.",
+   "Terima tunai atau QR, lalu periksa jumlahnya."
+  ],
+  "usia": "Semua umur",
+  "embed": "https://duabitstudio.com/play/kedaikopi/",
+  "shots": [
+   "/anh/bitbarista-1.webp"
+  ]
+ },
+ "kamus-wanita": {
+  "about": "\"Diam\" saja bisa punya banyak arti. Kamus Wanita karya Nairo adalah kuis jenaka berbahasa Melayu tentang pesan tersembunyi dalam obrolan pasangan.\n\nTampilannya mirip buku rujukan tebal dan lembar ujian sekolah, dengan 50 kata dan 150 soal plus tantangan harian. Nadanya untuk hiburan.",
+  "how": [
+   "Baca arti kata dan contoh situasinya.",
+   "Kerjakan kertas ujian berisi tiga soal.",
+   "Waspadai jawaban jebakan seperti membela diri.",
+   "Baca ulasan untuk tahu alasan benar atau salahnya."
+  ],
+  "usia": "13+",
+  "embed": "https://kamus-wanita.pages.dev/",
+  "shots": [
+   "/anh/kamus-wanita-1.webp"
+  ]
+ },
+ "bola-tepuk": {
+  "about": "Bola Tepuk menghidupkan mainan jam istirahat sekolah dalam bentuk 3D: jersey kertas lipat disentil sampai menendang bola ke gawang.\n\nAda klub, kostum, turnamen, dan duel di satu telepon. Tampilan awalnya Inggris, tetapi bisa diganti ke bahasa Melayu.",
+  "how": [
+   "Posisikan sentilan di belakang jersey untuk menentukan arah.",
+   "Jentik untuk mengoper atau menembak.",
+   "Lewati penjaga gawang dengan cungkilan atau bola lengkung.",
+   "Tantang teman bergantian di satu HP."
+  ],
+  "usia": "Semua umur",
+  "embed": "https://bolatepuk.com/",
+  "shots": [
+   "/anh/bola-tepuk-1.webp"
+  ]
+ },
+ "cybercafe-simulator": {
+  "about": "Semua dimulai dari KEDAI PC ABU yang sudah usang. Di CYBERCAFE SIMULATOR buatan Akhmal Azmi, kamu mengubah warnet kecil menjadi jaringan cabang di Malaysia.\n\nUang sewa harian terus berjalan, jadi layanan yang teliti penting. Di HP, mainkan dengan layar melintang.",
+  "how": [
+   "Sambut pelanggan dan atur jam sewanya dengan tombol plus atau minus.",
+   "Mulai sesi dan jaga reputasi kedai.",
+   "Tingkatkan PC, tempat, staf, dan koleksi game.",
+   "Buka cabang dan kejar daftar 10 terbaik."
+  ],
+  "usia": "Semua umur",
+  "embed": "https://cybercafe-sim.pages.dev/",
+  "shots": [
+   "/anh/cybercafe-simulator-1.webp"
+  ]
+ },
+ "anti-scammer-jangan-terpedaya": {
+  "about": "Anti Scammer adalah simulasi ponsel untuk melatih mengenali penipuan. Pesan dan telepon mencurigakan datang, lalu kamu menyelidiki sebelum memutuskan asli atau palsu.\n\nKasusnya akrab, seperti keluarga yang mengaku ganti nomor. PIN di game hanya rekaan, jadi jangan pakai PIN aslimu.",
+  "how": [
+   "Baca pesan atau terima panggilan masuk.",
+   "Tanyakan hal keluarga atau hubungi nomor lama untuk memastikan.",
+   "Perhatikan reaksi pengirim yang menghindar atau mendesak.",
+   "Putuskan apakah dia penipu atau bukan."
+  ],
+  "usia": "13+",
+  "embed": "https://jangan-terpedaya.pages.dev/",
+  "shots": [
+   "/anh/anti-scammer-jangan-terpedaya-1.webp"
+  ]
+ },
+ "memory-rush": {
+  "about": "Memory Rush dari zrain.dev menguji ingatan lewat tiga permainan: urutan angka di kotak, mengingat deretan digit, dan pola kotak yang menyala.\n\nKamu hanya punya tiga nyawa per sesi, dan nyawa tidak terisi lagi ketika naik level. Fokus sejak awal sangat membantu.",
+  "how": [
+   "Pilih salah satu permainan.",
+   "Pelajari angka atau pola yang tampil.",
+   "Ulangi dari ingatan dengan urutan yang benar.",
+   "Kelompokkan digit panjang agar lebih mudah diingat."
+  ],
+  "embed": "https://memoryrush-zrain.web.app/",
+  "shots": [
+   "/anh/memory-rush-1.webp"
+  ]
+ },
+ "guess-the-flag": {
+  "about": "Guess The Flag menguji ingatanmu pada 193 bendera negara. Lihat benderanya, pilih negaranya, dan kumpulkan jawaban benar.\n\nSelain mode latihan, ada Time Attack dua menit, Survival dengan tiga nyawa, dan Extreme yang hanya memberi lima detik serta satu nyawa.",
+  "how": [
+   "Buka See All Country Flags untuk belajar dulu.",
+   "Latih diri di Practice Mode dengan jumlah soal pilihanmu.",
+   "Pilih Time Attack, Survival, atau Extreme.",
+   "Tebak negara sesuai bendera yang muncul."
+  ],
+  "embed": "https://guesstheflag-zrain.web.app/",
+  "shots": [
+   "/anh/guess-the-flag-1.webp"
+  ]
+ },
+ "waris-relik-tanah-melayu": {
+  "about": "Artefak sejarah Melayu berubah menjadi kartu tempur di Waris: Relik Tanah Melayu. Nairo memakai gaya 16-bit dengan inspirasi dari Lembah Bujang dan Kesultanan Melaka.\n\nSusun dek untuk menghadang penjajah atau pemain lain. Tiap kartu disertai keterangan zaman dan maknanya. Pilihan kartu menentukan pertahananmu.",
+  "how": [
+   "Tulis nama pendekar, lalu pilih gelar dan lambang.",
+   "Ambil lima artefak awal.",
+   "Susun dek dengan menimbang nyawa, serangan, dan kemampuan.",
+   "Mainkan kartu untuk mempertahankan tanah air."
+  ],
+  "usia": "7+",
+  "embed": "https://waris-relik-tanah-melayu.pages.dev/",
+  "shots": [
+   "/anh/waris-relik-tanah-melayu-1.webp"
+  ]
+ },
+ "janaka": {
+  "about": "Janaka mengisahkan hari-hari seorang Bapak: bekerja di Pos Janaka, mencari uang, lalu pulang untuk istri dan anak. Tenaga dan stresnya perlu dijaga.\n\nGame ini berbahasa Melayu. Kamu bisa main sebagai tamu atau pakai akun DuaBit Play, dan sebagian resep dijual terpisah.",
+  "how": [
+   "Masuk kerja jam 8, cek pesanan, dan susun stok.",
+   "Kemas paket, lalu antar.",
+   "Seret area bawah layar untuk bergerak.",
+   "Pulang, bantu di rumah, dan makan bersama keluarga."
+  ],
+  "usia": "Semua umur",
+  "embed": "https://duabitstudio.com/play/janaka/",
+  "shots": [
+   "/anh/janaka-1.webp"
+  ]
+ },
+ "the-brick-break": {
+  "about": "Namanya terdengar seperti game pemecah bata, tetapi The Brick Break karya Ghulam Rusli justru soal membangun. Kamu menyusun balok dengan santai di browser.\n\nIkuti pola seperti rumah, roket, atau kucing, atau berkreasi bebas di papan kosong dengan warna pilihanmu. Tempo bermainnya bebas.",
+  "how": [
+   "Pilih pola atau papan kosong.",
+   "Seret balok dari baki.",
+   "Tempatkan sesuai garis pola.",
+   "Ganti warna sesuai selera sampai bangunan jadi."
+  ],
+  "embed": "https://thebrickbreak.vercel.app/",
+  "shots": [
+   "/anh/the-brick-break-1.webp"
+  ]
+ },
+ "word-shooter": {
+  "about": "Word Shooter memaksa jarimu cepat: alien turun membawa kata, dan roketmu baru menembak kalau kamu mengetiknya dengan benar. Kata yang terlihat berbahasa Inggris.\n\nAda mode kata, kalimat, hitungan, dan petualangan. Sesudah ronde, skor, kecepatan mengetik, dan akurasi ditampilkan.",
+  "how": [
+   "Pilih mode, pemula lebih enak mulai dari Words.",
+   "Ketik kata yang dibawa alien sebelum ia mendekat.",
+   "Jaga ketepatan, jangan hanya kecepatan.",
+   "Lihat WPM dan akurasi untuk memantau kemajuan."
+  ],
+  "embed": "https://wordshooter.vercel.app/",
+  "shots": [
+   "/anh/word-shooter-1.webp"
+  ]
+ },
+ "oncall": {
+  "about": "Giliran jaga dimulai, dan pasien tidak datang satu per satu dengan sopan. Oncall dari Bijoko Venture menguji apakah kamu bisa bertahan sampai shift selesai dan naik dari magang ke kepala bagian.\n\nMenunya berbahasa Inggris. Tanpa akun tetap bisa main, tetapi hanya tiga medali yang tersimpan.",
+  "how": [
+   "Mulai sebagai HO dan datangi pasien.",
+   "Kerjakan prosedur lewat mini-game.",
+   "Jaga Energy dan Morale di atas 50 persen.",
+   "Lulus penilaian akhir; buat akun gratis bila ingin peringkat dan semua medali."
+  ],
+  "usia": "10+",
+  "sumber": "https://www.threads.com/@nraieshmyraa/post/Deg6t_cE6nq",
+  "embed": "https://oncall.bijoko.com/",
+  "shots": [
+   "/anh/oncall-1.webp"
+  ]
+ },
+ "pentas-digital": {
+  "about": "Pentas Digital adalah tycoon tentang menghidupkan lagi lapangan pertunjukan kampung. Dari tikar sederhana, kamu menggelar karaoke, ceramah, layar tancap, sampai konser.\n\nPendapatan acara membangun panggung dan fasilitas baru. Targetnya naik tingkat sampai Stadium Impian.",
+  "how": [
+   "Gelar acara untuk menarik penonton.",
+   "Bangun loket, pengeras suara, lampu, dan kios.",
+   "Tunggu tukang selesai sebelum memulai proyek baru.",
+   "Promosikan acara dan naikkan tingkat tempat."
+  ],
+  "usia": "Semua umur",
+  "embed": "https://pentas.digital/",
+  "shots": [
+   "/anh/pentas-digital-1.webp"
+  ]
+ },
+ "my-little-cashier-v2-pack-order": {
+  "about": "Kakak, adik, dan Mochi mengelola toko mungil di game buatan Sazrella Brand Design Studio. Kamu melayani kasir dan menyiapkan paket pesanan yang dihias rapi.\n\nTeksnya campuran Melayu dan Inggris. Modal hari pertama RM100, dan sebuah struk lama bergambar mahkota membuka ceritanya.",
+  "how": [
+   "Baca slip lalu ambil barang dari rak.",
+   "Pindai saat garis berada di zona hijau.",
+   "Terima tunai, kartu, atau QR dan beri kembalian yang pas.",
+   "Kemas barang, lalu untuk paket tambahkan hadiah dan bubble wrap."
+  ],
+  "usia": "Semua umur"
+ },
+ "warung-tycoon": {
+  "about": "WARUNG TYCOON dimulai dari RM100 dan dapur rumah, dengan impian punya warung besar bercabang. Bahasanya Melayu.\n\nPesanan dirakit sendiri: ambil wadah, susun bahan sesuai resep, hidangkan, lalu bereskan meja. Ada latihan resep, tantangan antarwarung, dan papan peringkat.",
+  "how": [
+   "Berlatih dulu di Trial Dapur Rumah.",
+   "Cek stok dan harga sebelum buka, lalu beli di Pasar Bahan.",
+   "Rakit pesanan sesuai resep dan layani meja.",
+   "Sisakan modal untuk sewa tapak harian."
+  ],
+  "usia": "Semua umur",
+  "embed": "https://warung-tycoon.pages.dev/",
+  "shots": [
+   "/anh/warung-tycoon-1.webp"
+  ]
+ },
+ "jom-bina-masjid": {
+  "about": "Membangun masjid di sini bukan cuma menaruh dinding. Jom! Bina Masjid. karya Nairo meminta kamu mengurus dana, izin, dan bahan di 14 negeri Malaysia.\n\nAda beberapa rancangan untuk dipilih, dari gaya kayu tradisional sampai masjid terapung. Hasil akhirnya diresmikan untuk warga sekitar.",
+  "how": [
+   "Isi profil lalu ketuk pin lokasi di peta.",
+   "Pilih rancangan masjid.",
+   "Jalankan kampanye sedekah sebelum bahan habis.",
+   "Lengkapi bahan dan izin hingga 100 persen, lalu resmikan."
+  ],
+  "usia": "Semua umur",
+  "embed": "https://bina-masjid.pages.dev/",
+  "shots": [
+   "/anh/jom-bina-masjid-1.webp"
+  ]
+ },
+ "rani": {
+  "about": "Di RANI, harimu dimulai pukul 06.30 sebagai seorang Ibu: sarapan, menyapu, cucian, antar anak sekolah, lalu jualan lewat HP. Temponya santai dan pencapaian tanpa tenggat.\n\nGamenya berbahasa Melayu dan bisa dimainkan sebagai tamu. Sebagian resep dijual terpisah.",
+  "how": [
+   "Seret layar untuk menggerakkan Ibu.",
+   "Dekati debu, dapur, atau cucian agar pekerjaan dimulai.",
+   "Pantau tenaga dan stres, istirahat bila perlu.",
+   "Buka menu Rutin Rumah kalau bingung arah berikutnya."
+  ],
+  "usia": "Semua umur",
+  "embed": "https://duabitstudio.com/play/rani/",
+  "shots": [
+   "/anh/rani-1.webp"
+  ]
+ },
+ "the-journey-cabin-crew": {
+  "about": "Dari melamar ke maskapai sampai menangani keadaan darurat, THE JOURNEY : CABIN CREW karya Naseem Farhan mengikuti karier seorang awak kabin, termasuk waktu singgah di antara penerbangan.\n\nPilihanmu memengaruhi pekerjaan dan reputasi. Tersedia bahasa Melayu dan Inggris. Ketelitian membaca situasi sangat membantu.",
+  "how": [
+   "Lamar pekerjaan dan jalani pelatihan.",
+   "Baca semua jawaban sebelum memilih.",
+   "Layani penumpang dengan tenang sesuai prosedur.",
+   "Akrabkan diri dengan kru dan tentukan kegiatan saat singgah."
+  ],
+  "usia": "13+"
+ },
+ "kampung-1998": {
+  "about": "Kampung 1998 membawamu jadi anak desa di Kubang Pasu, Kedah, bersama pemain lain. Kamu bisa memancing, bersepeda, ngobrol dengan warga, dan bermain permainan tradisional.\n\nAda sawah, sungai, sekolah, sampai pantai untuk dijelajahi, dan bagian sekolah khusus untuk guru serta murid.",
+  "how": [
+   "Jalan dengan WASD atau panah, atau lingkaran kiri bawah di HP.",
+   "Tekan E untuk berbicara atau memakai benda.",
+   "Beli sepeda, lalu tekan B untuk naik atau turun.",
+   "Tekan M untuk melihat peta."
+  ],
+  "usia": "Semua umur"
+ },
+ "bitbubble": {
+  "about": "BitBubble dari DuaBit Studio membawa tembak gelembung ke cerita pemulihan lima dunia. Judul lengkapnya Bit Bubble: Chain Reaction.\n\nSelain mencocokkan warna, kamu memanfaatkan gelembung khusus seperti Prism dan Pulse untuk memicu reaksi berantai. Posternya menyebut 250 level tanpa iklan. Bidik dengan cermat.",
+  "how": [
+   "Geser atau gerakkan kursor untuk membidik.",
+   "Lepas atau klik untuk menembak, dan bentuk kelompok tiga sewarna.",
+   "Ketuk peluncur untuk menukar warna.",
+   "Jaga gelembung tidak melewati garis batas."
+  ],
+  "embed": "https://duabitstudio.com/play/bitbubble/",
+  "shots": [
+   "/anh/bitbubble-1.webp"
+  ]
+ },
+ "kenduri-empire": {
+  "about": "Kenduri Empire menjadikanmu pemilik katering hajatan di Sarawak. Nasi minyak dan lauknya harus matang dan tersaji sambil menjaga hati Mak Pengantin.\n\nKlien bisa menawar harga, dan sisa uang mereka setelah belanja jadi keuntunganmu. Ada 20 lokasi, mode cerita, serta tantangan harian.",
+  "how": [
+   "Pilih kampung di peta dan terima pesanan.",
+   "Setujui, tawar, atau tolak permintaan diskon.",
+   "Belanja di Pasar Kenduri sampai bar hijau.",
+   "Tata tenda dan meja lewat menu BINA, lalu layani tamu."
+  ],
+  "usia": "Semua umur",
+  "embed": "https://kenduri-empire.vercel.app/",
+  "shots": [
+   "/anh/kenduri-empire-1.webp"
+  ]
+ },
+ "deko-kek": {
+  "about": "Krim, hiasan, dan papan harga: tiga hal yang kamu urus di Deko Kek buatan DuaBit Studio. Kue dan cupcake hasil kreasimu bisa dipajang di rak atau dikirim sebagai pesanan.\n\nPembeli berkomentar soal hiasan maupun harga, jadi kue cantik pun bisa tertahan kalau terlalu mahal.",
+  "how": [
+   "Pilih warna krim sesuai pesanan.",
+   "Tempel hiasan dan atur tingkat atau tulisannya.",
+   "Pasang minimal tiga hiasan sebelum menaruh di rak.",
+   "Tentukan harga, jual, dan kumpulkan poin DK."
+  ],
+  "usia": "Semua umur",
+  "embed": "https://duabitstudio.com/play/decokek/",
+  "shots": [
+   "/anh/deko-kek-1.webp"
+  ]
+ },
+ "detektif-shadow-of-the-truth": {
+  "about": "DETEKTIF SHADOW OF THE TRUTH berisi 18 berkas kasus untuk detektif junior, dari yang ringan sampai tingkat Mastermind. Semuanya berbasis teks berbahasa Melayu.\n\nKamu membandingkan alibi, mengumpulkan bukti, lalu menuduh satu orang. Ketepatanmu tercatat di statistik.",
+  "how": [
+   "Baca latar perkara di tab Kes & Cerita.",
+   "Klik benda di TKP & Bukti.",
+   "Bandingkan alibi para tersangka.",
+   "Buka Bantuan bila buntu, lalu ajukan Pertuduhan dengan bukti."
+  ],
+  "usia": "13+",
+  "embed": "https://detektifbaharu.pages.dev/",
+  "shots": [
+   "/anh/detektif-shadow-of-the-truth-1.webp"
+  ]
+ },
+ "cik-matcha-run": {
+  "about": "Gadis berkerudung merah muda terus berlari, dan larinya makin kencang. Cik Matcha Run! karya Aurell adalah game lompat dengan kontrol sentuhan saja.\n\nKamu punya tiga hati, musik lo-fi sebagai teman, dan Boss Strawberi yang menyerbu setiap dua menit. Mainkan dalam posisi landscape.",
+  "how": [
+   "Putar HP ke posisi mendatar.",
+   "Sentuh untuk melompat, sentuh lagi di udara untuk lompat ganda.",
+   "Kumpulkan matcha, stroberi, dan hati.",
+   "Injak kepala bos lima kali."
+  ],
+  "usia": "Semua umur"
+ },
+ "trainrun": {
+  "about": "TrainRun dimulai dari pondok stasiun kayu di kampung yang kamu kembangkan menjadi terminal modern. Stasiunnya menghubungkan kota-kota di Semenanjung Malaysia.\n\nBangunan di sekitarnya punya fungsi berbeda, dari toilet, kedai kopi, sampai surau. Seluruh teks utamanya berbahasa Melayu.",
+  "how": [
+   "Bangun stasiun kecil pertamamu.",
+   "Tambahkan bangunan sesuai kebutuhan penumpang.",
+   "Naikkan Era stasiun dengan pemasukan yang terkumpul.",
+   "Buka wilayah baru dan sambungkan kota lain."
+  ],
+  "usia": "Semua umur",
+  "embed": "https://trainrun.app/",
+  "shots": [
+   "/anh/trainrun-1.webp"
+  ]
+ },
+ "traffic-life-3d": {
+  "about": "Traffic Life 3D dari Khuzaii membawamu mengurus SIM di Kota Sentosa, dari kelas teori sampai ujian praktik, dalam gaya kartun. Kamu juga bisa berperan sebagai petugas JPJ.\n\nIni hiburan semata, bukan layanan resmi JPJ. Di HP, game dimainkan mendatar. Kesalahan kecil ikut dinilai.",
+  "how": [
+   "Daftar di institut mengemudi dan ikuti kelas teori.",
+   "Lulus ujian komputer.",
+   "Latih sirkuit dan jalan raya tanpa menyentuh kerucut atau garis.",
+   "Beri sein dan cek titik buta sebelum pindah lajur."
+  ],
+  "usia": "Semua umur",
+  "embed": "https://play.khuzaii.my/trafficlife/",
+  "shots": [
+   "/anh/traffic-life-3d-1.webp"
+  ]
+ },
+ "farmasi-jona": {
+  "about": "Farmasi Jona adalah simulasi satu sif di apotek rumah sakit Malaysia. Kamu mengecek resep, mengambil obat, memanggil nomor, dan menjelaskan cara pakainya.\n\nAda resep bermasalah yang perlu ditangkap, dan kebutuhanmu sendiri harus diurus. Bahasanya Melayu, bisa juga Inggris.",
+  "how": [
+   "Pilih tingkat kesulitan.",
+   "Cek resep: alergi, dosis, obat ganda, dan tanda tangan dokter.",
+   "Ambil obat, dahulukan yang lebih cepat kedaluwarsa.",
+   "Pastikan identitas pasien lalu beri penjelasan."
+  ],
+  "usia": "Semua umur",
+  "sumber": "https://www.threads.com/@niez211z/post/DeEm2P5k-6i",
+  "embed": "https://farmasijona.testariefakmal.workers.dev/",
+  "shots": [
+   "/anh/farmasi-jona-1.webp"
+  ]
+ },
+ "surgeon-hero": {
+  "about": "Rumah Sakit Ungku Ismat terlihat tenang, tetapi Kelab Kot Putih tidak senang pada dokter baru yang terlalu jujur. Surgeon Hero karya arief akmal mencampur tugas bedah dengan pencarian bukti.\n\nGame 3D ini berbahasa Melayu dan bisa dimainkan di HP. Ketelitianmu dinilai dengan bintang.",
+  "how": [
+   "Buat karakter lalu lapor ke Matron Rosnah.",
+   "Ikuti peta ke lokasi tugas dan kerjakan prosedur.",
+   "Isi logbook serta kumpulkan bukti.",
+   "Naik pangkat dari HO menuju Ketua Jabatan."
+  ],
+  "usia": "7+"
+ },
+ "carat-counter": {
+  "about": "Carat Counter menaruhmu di kasir toko emas dan permata di Kuala Lumpur. Berat barang dikalikan harga per karat atau per gram, dijumlahkan, lalu ditagih.\n\nMeleset satu sen atau terlalu lambat membuat penjualan hilang. Tampilannya bahasa Inggris.",
+  "how": [
+   "Lihat papan harga hari ini.",
+   "Kalikan berat tiap barang dengan harganya, pakai kalkulator.",
+   "Jumlahkan semua, masukkan angka, lalu tekan CHARGE.",
+   "Jaga penjualan gagal di bawah 25 persen."
+  ],
+  "usia": "10+"
+ },
+ "budak-penyiaran": {
+  "about": "Di balik tayangan TV ada kru yang sibuk dengan kabel, kamera, dan aba-aba. Budak Penyiaran buatan Ayie Studio menempatkanmu di posisi itu, dari gladi sampai acara selesai.\n\nSaat siaran, setiap perintah hanya memberi 12 detik, dan sinyal bisa hilang kapan saja.",
+  "how": [
+   "Ambil tugas pelatih untuk mengenal alur kabel.",
+   "Siapkan kamera dan perlengkapan.",
+   "Pilih kamera yang diminta lalu tekan TAKE.",
+   "Saat ada gangguan, amankan gambar dulu baru perbaiki sumbernya."
+  ],
+  "usia": "Semua umur",
+  "embed": "https://budak-penyiaran-tv-malaysia.pages.dev/",
+  "shots": [
+   "/anh/budak-penyiaran-1.webp"
+  ]
+ },
+ "bit-junkyard": {
+  "about": "Bit JunkYard adalah tycoon rongsokan: ketuk tumpukan sampah, temukan barang, lalu jual menjadi Junkcoin. Lokasi awalnya Junkyard Kampung.\n\nGudang cepat penuh, jadi menjual secara rutin itu penting. Pekerja bisa menggali otomatis, dan ada lima lokasi untuk dibuka.",
+  "how": [
+   "Ketuk tumpukan sampai barang keluar.",
+   "Tekan QUICK SELL saat gudang hampir penuh.",
+   "Beli alat dan perluas gudang.",
+   "Rekrut pekerja serta buka lokasi baru."
+  ],
+  "usia": "Semua umur",
+  "embed": "https://duabitstudio.com/play/bitjunkyard/",
+  "shots": [
+   "/anh/bit-junkyard-1.webp"
+  ]
+ },
+ "dentist-hero": {
+  "about": "Antrean pasien menunggu di klinik gigi pemerintah Malaysia. Dentist Hero karya arief akmal adalah game 3D santai berbahasa Melayu yang menyelipkan fakta kesehatan gigi.\n\nDurasi sif dan tingkat keramaian bisa kamu tentukan, dari yang leha-leha sampai sibuk sekali. Dokter pun perlu istirahat.",
+  "how": [
+   "Pilih dokter, tingkat kesulitan, dan durasi.",
+   "Panggil pasien dan lakukan perawatan.",
+   "Pantau persediaan alat steril.",
+   "Jaga tenaga dokter dengan makan dan istirahat."
+  ],
+  "usia": "Semua umur",
+  "sumber": "https://www.threads.com/@ariefakmalfauzi/post/DeNiBKIkzdd"
+ },
+ "last-shift": {
+  "about": "Last Shift adalah horor dari Malaysia tentang penjaga malam yang harus mengamankan gedung dalam delapan menit. Makhluk halus berkeliaran di lorong, dan suara keras berbahaya.\n\nMenara Seri bisa dimainkan sebagai tamu, sedangkan gedung sekolah dijual sebagai tambahan. Bahasanya Inggris.",
+  "how": [
+   "Pakai headphone dan periksa tiap lantai.",
+   "Jaga kewarasan, stamina, dan baterai senter.",
+   "Sembunyi sebentar di loker bila terdesak.",
+   "Selesaikan tugas dan bertahan sampai waktu habis."
+  ],
+  "usia": "13+",
+  "embed": "https://duabitstudio.com/play/lastshift",
+  "shots": [
+   "/anh/last-shift-1.webp"
+  ]
+ },
+ "my-little-island": {
+  "about": "My Little Island karya Amirul menawarkan hidup santai di pulau sendiri: membangun, bertani, dan berteman.\n\nSaat dibuka, kamu memilih tampilan 3D Cel-Shading yang lebih berat atau 2D Klasik bergaya piksel yang lebih ringan. Teks pembukanya berbahasa Melayu. Cocok untuk bermain tanpa terburu-buru.",
+  "how": [
+   "Buka game di browser.",
+   "Pilih gaya grafik sesuai kemampuan perangkat.",
+   "Mulai membangun, bertani, dan berteman.",
+   "Ganti gaya lewat Tetapan atau menu jeda bila perlu."
+  ],
+  "usia": "Semua umur",
+  "embed": "https://mylittleisland.merakistore.app/",
+  "shots": [
+   "/anh/my-little-island-1.webp"
+  ]
+ },
+ "tommytrace": {
+  "about": "TommyTrace menempatkanmu di lokasi nyata lewat Street View, lalu memintamu menandai posisinya di peta. Jarak meleset menentukan skor tiap ronde.\n\nTersedia peta Dunia, Malaysia, dan Sabah dengan tiga tingkat kesulitan. Nama pemain unik diperlukan, sedangkan akun permanen boleh dilewati.",
+  "how": [
+   "Buat nama pemain, lalu pilih peta dan tingkat.",
+   "Amati arah lalu lintas, papan nama, rambu, dan tumbuhan.",
+   "Cocokkan beberapa petunjuk sebelum menebak.",
+   "Tandai peta dan kunci tebakan sebelum waktu habis."
+  ],
+  "embed": "https://tommytrace.com/",
+  "shots": [
+   "/anh/tommytrace-1.webp"
+  ]
+ },
+ "jeli": {
+  "about": "Sebutir telur di taman menyimpan Jeli, peliharaan mungil karya Zozozo. Yang unik, langkah kakimu di dunia nyata berubah menjadi energi untuk kebutuhan tambahannya.\n\nMakanan dasarnya gratis dan kemajuan Jeli tidak hilang meski lama ditinggal. Makin sering berjalan, makin banyak energi yang terkumpul untuknya.",
+  "how": [
+   "Ketuk telur sampai menetas.",
+   "Beri makan, mandikan, ajak bermain, dan tidurkan.",
+   "Buka menu Jalan dan biarkan layar menyala saat berjalan.",
+   "Rawat sampai ia remaja dan menemukan elemennya."
+  ],
+  "embed": "https://jeli.zozozo.xyz/",
+  "shots": [
+   "/anh/jeli-1.webp"
+  ]
+ },
+ "hr-life": {
+  "about": "HR Life memberimu kursi anak magang di bagian personalia kantor Malaysia. Kerjanya menghitung gaji dan lembur, mewawancarai pelamar, serta menulis surat.\n\nSebagian keputusan menyangkut nasib karyawan, jadi pikirkan keadilannya. Bahasanya Melayu atau Inggris, dan bisa dimainkan sebagai tamu.",
+  "how": [
+   "Pilih bahasa dan mulai hari pukul 09.00.",
+   "Kerjakan kasus satu per satu, dari OT sampai wawancara.",
+   "Ambil kursus di game bila istilahnya asing.",
+   "Selesaikan semuanya sebelum pukul 18.00."
+  ],
+  "usia": "13+",
+  "sumber": "https://www.threads.com/@thvndernun/post/DeWCJIZGEI5"
+ },
+ "kaunterlah": {
+  "about": "KaunterLah dari DuaBit Studio menempatkanmu di meja kasir toko kelontong. Barang dipindai atau ditimbang, lalu kembaliannya harus benar sebelum pelanggan kehabisan sabar.\n\nAkun gratis wajib dibuat. Saat dibuka tersedia pilihan Bahasa Indonesia dengan rupiah. Selain kasir, ada kegiatan lain yang bisa dicoba saat bosan.",
+  "how": [
+   "Buat akun gratis.",
+   "Seret barang ke pemindai atau timbangan.",
+   "Terima pembayaran dan hitung kembalian.",
+   "Tingkatkan toko, kerjakan misi harian, atau coba pasar malam."
+  ],
+  "usia": "Semua umur",
+  "embed": "https://kaunterlah.com/"
+ },
+ "luukis": {
+  "about": "Luukis mengubah gambar buatan anak di kertas menjadi stiker digital yang bisa dimainkan. Anak cukup memakai krayon atau spidol, lalu karyanya difoto.\n\nAda versi gratis dengan batasan, dan versi penuh berbayar sekali seharga 3,99 dolar AS. Situsnya menyatakan tanpa iklan maupun pelacak.",
+  "how": [
+   "Gambar di kertas polos dengan garis tebal.",
+   "Foto dari depan dengan cahaya cukup.",
+   "Geser, putar, atau ubah ukuran stikernya.",
+   "Tempatkan di latar pilihan atau coba permainan mini."
+  ],
+  "embed": "https://luukis.com/",
+  "shots": [
+   "/anh/luukis-1.webp"
+  ]
+ },
+ "wardrun": {
+  "about": "Tiga puluh tempat tidur, telepon yang tidak berhenti, dan perut kosong. WardRun karya Ben.devmax menggambarkan rasanya jaga bangsal lewat cerita fiksi berbahasa Inggris, bukan nasihat medis.\n\nKamu bisa menjadi HO, MO, atau perawat, dengan mode cerita dan mode keliling tanpa tugas.",
+  "how": [
+   "Pilih peran atau mode.",
+   "Putar layar ke posisi mendatar agar nyaman.",
+   "Urutkan tugas dari yang paling mendesak.",
+   "Sisihkan waktu istirahat agar kondisi tidak anjlok."
+  ],
+  "usia": "10+",
+  "sumber": "https://www.threads.com/@niez211z/post/DeEm2P5k-6i"
+ },
+ "case-zero": {
+  "about": "Case Zero berisi 20 kasus fiktif berlatar Malaysia yang harus dipecahkan dalam sepuluh menit. Tersangkanya diperankan AI, jadi kamu mengetik pertanyaan sendiri.\n\nPelaku tiap kasus sudah ditetapkan sejak awal. Yang berbohong belum tentu pembunuhnya, sebab ada yang menyembunyikan rahasia lain.",
+  "how": [
+   "Buka semua barang bukti di lokasi.",
+   "Tanyai tersangka dengan kalimat biasa.",
+   "Lampirkan bukti saat menemukan pertentangan.",
+   "Ajukan satu tuduhan sebelum sepuluh menit habis."
+  ],
+  "embed": "https://www.casezero.website/",
+  "shots": [
+   "/anh/case-zero-1.webp"
+  ]
+ },
+ "institute-of-merapu": {
+  "about": "Sekolah ini memang tidak beres. Institute of Merapu dari Gohead Gaucho mengikuti dua belas murid pindahan dalam RPG komedi berisi hantu yang bisa ditangkap dan kejuaraan robot.\n\nSatu aturan khusus: jangan berkedip di depan Tokwan. Di HP, mainkan mendatar. Humornya terasa sejak awal.",
+  "how": [
+   "Jelajahi sekolah dan cari hantu liar.",
+   "Kurangi HP hantu, buka BEG, lalu lempar Merapu Ball.",
+   "Susun tim berjenis beragam.",
+   "Ambil kit dari Abang Koperasi untuk kejuaraan RoboMerapu."
+  ],
+  "usia": "13+"
+ },
+ "the-twilight-shadow-warrior-pendekar-bayang-senja": {
+  "about": "Pendekar Bayang Senja adalah RPG aksi retro untuk Android. Batu Nur Kala hancur, makhluk bayangan menyerang desa, dan anak-anak diculik.\n\nKamu menjelajahi hutan, gua, dan reruntuhan untuk menghentikan mereka. Menurut halaman Google Play, game ini bisa dimainkan offline tanpa sistem bayar untuk menang.",
+  "how": [
+   "Pasang dari Google Play.",
+   "Gerakkan pendekar dengan tombol arah di kiri.",
+   "Serang dengan tombol aksi dan pantau HP serta stamina.",
+   "Bersihkan area, selamatkan warga, lalu lanjutkan cerita."
+  ]
+ },
+ "fotografer-kalit": {
+  "about": "Pesta pernikahan selalu ramai, dan kamu harus mengabadikan semuanya. Fotografer Kalit karya Tira Zulkifli, yang di layarnya tertulis Fotografer Kalut, mengikuti kesibukan juru foto Bang Afiq atau Kak Tira.\n\nMengumpulkan keluarga dan menekan jepretan pada saat tepat sama pentingnya. Suasananya sibuk.",
+  "how": [
+   "Pilih fotografer dan cek daftar tugas.",
+   "Ikuti pintu yang berkedip kuning.",
+   "Ketuk untuk SNAP, lalu ketuk lagi saat garis di zona hijau.",
+   "Kumpulkan keluarga untuk foto di pelaminan."
+  ],
+  "usia": "Semua umur",
+  "embed": "https://fotograferkalut.tiraz.workers.dev/",
+  "shots": [
+   "/anh/fotografer-kalit-1.webp"
+  ]
+ },
+ "matrider": {
+  "about": "MatRider membuatmu jadi kurir makanan mamak. Perjalananmu bermula dengan sepatu roda, lalu menabung untuk sepeda dan kendaraan berikutnya.\n\nTip bergantung pada waktu, jarak, dan combo. Hati-hati, benturan bisa menumpahkan pesanan panas. Di telepon, mainkan dalam posisi melintang.",
+  "how": [
+   "Terima pesanan dengan Enter atau tolak dengan N.",
+   "Rem di lingkaran kuning untuk mengambil makanan.",
+   "Ikuti peta ke lingkaran hijau.",
+   "Antar tepat waktu tanpa menabrak demi tip."
+  ],
+  "usia": "Semua umur",
+  "embed": "https://duabitstudio.com/play/matrider/",
+  "shots": [
+   "/anh/matrider-1.webp"
+  ]
+ },
+ "mossbell": {
+  "about": "MossBell, atau Little Mossbell, adalah game piksel dari DuaBit Studio tentang hidup sebagai kurir di kota kecil. Tidak ada jam yang memburumu.\n\nDi sela antaran, kamu bisa masuk toko, mengobrol dengan warga, dan mencari catatan pendek yang disembunyikan di sudut kota.",
+  "how": [
+   "Buat karaktermu.",
+   "Bergerak dengan WASD, panah, klik, atau joystick.",
+   "Ambil paket lalu antar ke tujuan.",
+   "Belanjakan Mosscoin di toko antara pukul 7 pagi dan 9 malam."
+  ],
+  "embed": "https://duabitstudio.com/play/mossbell/",
+  "shots": [
+   "/anh/mossbell-1.webp"
+  ]
+ }
+}
