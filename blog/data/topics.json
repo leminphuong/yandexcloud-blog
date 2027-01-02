@@ -7335,8 +7335,8 @@
   "id": "guides-ronda-sabah",
   "category": "guides",
   "type": "guide",
-  "title": "Cara main Ronda Sabah",
-  "angle": "Panduan lengkap satu game. Ini memperbarui artikel lama /artikel/cara-main-ronda-sabah/, jadi jangan membuat halaman dengan maksud yang sama.",
+  "title": "Ronda Sabah: Cara Main, Race, Multiplayer, dan Mode Naga",
+  "angle": "Bài riêng cho Ronda Sabah, tên game đứng đầu tiêu đề.",
   "focus": "cara main Ronda Sabah",
   "game_ids": [
    "ronda-sabah"
@@ -15995,6 +15995,249 @@
   ],
   "missing": [],
   "min_games": 2,
+  "status": "Ready"
+ },
+ {
+  "id": "best-games-futsal-27",
+  "category": "best-games",
+  "type": "best",
+  "title": "Futsal 27 dan 7 Game Bola Tarkam Terbaik untuk HP dan PC",
+  "angle": "Bài riêng cho Futsal 27, tên game đứng đầu tiêu đề.",
+  "focus": "game bola tarkam",
+  "game_ids": [
+   "futsal-27",
+   "bola-petang",
+   "bola-kampung",
+   "tarkam",
+   "bola-kampung-tarkam",
+   "tarkam-xyz",
+   "kickborn",
+   "tarkam-champ"
+  ],
+  "missing": [],
+  "min_games": 0,
+  "status": "Ready"
+ },
+ {
+  "id": "best-games-rantopia",
+  "category": "best-games",
+  "type": "best",
+  "title": "Rantopia dan 7 Game Anak Rantau Terbaik untuk Dicoba",
+  "angle": "Bài riêng cho Rantopia, tên game đứng đầu tiêu đề.",
+  "focus": "game anak rantau",
+  "game_ids": [
+   "rantopia",
+   "alfaapril",
+   "tanggal-tua",
+   "ngojek",
+   "game-angkot-kejar-setoran-90-detik",
+   "simulator-war-krl",
+   "orang-susah-simulator",
+   "desa-gali-pov-setelah-phk"
+  ],
+  "missing": [],
+  "min_games": 0,
+  "status": "Ready"
+ },
+ {
+  "id": "best-games-ring-satu",
+  "category": "best-games",
+  "type": "best",
+  "title": "Ring Satu dan 7 Game Satir Indonesia Terbaik",
+  "angle": "Bài riêng cho Ring Satu: Sopir Pejabat, tên game đứng đầu tiêu đề.",
+  "focus": "game satir Indonesia",
+  "game_ids": [
+   "ring-satu",
+   "kabinet-simulator",
+   "loket-2",
+   "gas-tol",
+   "game-angkot-kejar-setoran-90-detik",
+   "simulator-war-krl",
+   "ditanya-mulu",
+   "desa-gali-pov-setelah-phk"
+  ],
+  "missing": [],
+  "min_games": 0,
+  "status": "Ready"
+ },
+ {
+  "id": "best-games-ronda-sabah",
+  "category": "best-games",
+  "type": "best",
+  "title": "Ronda Sabah dan 7 Game dengan Peta Jalan Asli Terbaik",
+  "angle": "Bài riêng cho Ronda Sabah, tên game đứng đầu tiêu đề.",
+  "focus": "peta jalan asli",
+  "game_ids": [
+   "ronda-sabah",
+   "touring-fun",
+   "berkelana",
+   "ronda-batu-pahat",
+   "akurider",
+   "rantopia",
+   "gas-tol",
+   "nyelip"
+  ],
+  "missing": [],
+  "min_games": 0,
+  "status": "Ready"
+ },
+ {
+  "id": "guides-futsal-27",
+  "category": "guides",
+  "type": "guide",
+  "title": "Futsal 27: Cara Main, Syarat HP, dan Cara Pasang Versi 1.3.1",
+  "angle": "Bài riêng cho Futsal 27, tên game đứng đầu tiêu đề.",
+  "focus": "cara main Futsal 27",
+  "game_ids": [
+   "futsal-27"
+  ],
+  "missing": [],
+  "min_games": 0,
+  "status": "Ready"
+ },
+ {
+  "id": "guides-rantopia",
+  "category": "guides",
+  "type": "guide",
+  "title": "Rantopia: Cara Main, Daftar Kerja, Kontrol, dan Syarat Level",
+  "angle": "Bài riêng cho Rantopia, tên game đứng đầu tiêu đề.",
+  "focus": "cara main Rantopia",
+  "game_ids": [
+   "rantopia"
+  ],
+  "missing": [],
+  "min_games": 0,
+  "status": "Ready"
+ },
+ {
+  "id": "guides-ring-satu",
+  "category": "guides",
+  "type": "guide",
+  "title": "Ring Satu: Cara Main, Tombol Sirene, Pangkat, dan Kode Sopir",
+  "angle": "Bài riêng cho Ring Satu: Sopir Pejabat, tên game đứng đầu tiêu đề.",
+  "focus": "cara main Ring Satu",
+  "game_ids": [
+   "ring-satu"
+  ],
+  "missing": [],
+  "min_games": 0,
+  "status": "Ready"
+ },
+ {
+  "id": "tips-and-tricks-futsal-27",
+  "category": "tips-and-tricks",
+  "type": "tips",
+  "title": "Futsal 27: Tips Menang, Taktik Oper, dan Gocekan untuk Pemula",
+  "angle": "Bài riêng cho Futsal 27, tên game đứng đầu tiêu đề.",
+  "focus": "tips Futsal 27",
+  "game_ids": [
+   "futsal-27"
+  ],
+  "missing": [],
+  "min_games": 0,
+  "status": "Ready"
+ },
+ {
+  "id": "tips-and-tricks-rantopia",
+  "category": "tips-and-tricks",
+  "type": "tips",
+  "title": "Rantopia: Tips Cepat Kaya tanpa Tumbang Kurang Tidur",
+  "angle": "Bài riêng cho Rantopia, tên game đứng đầu tiêu đề.",
+  "focus": "tips Rantopia",
+  "game_ids": [
+   "rantopia"
+  ],
+  "missing": [],
+  "min_games": 0,
+  "status": "Ready"
+ },
+ {
+  "id": "tips-and-tricks-ring-satu",
+  "category": "tips-and-tricks",
+  "type": "tips",
+  "title": "Ring Satu: Tips Dapat Tip Besar tanpa Bikin Warga Emosi",
+  "angle": "Bài riêng cho Ring Satu: Sopir Pejabat, tên game đứng đầu tiêu đề.",
+  "focus": "tips Ring Satu",
+  "game_ids": [
+   "ring-satu"
+  ],
+  "missing": [],
+  "min_games": 0,
+  "status": "Ready"
+ },
+ {
+  "id": "tips-and-tricks-ronda-sabah",
+  "category": "tips-and-tricks",
+  "type": "tips",
+  "title": "Ronda Sabah: 9 Tips Hemat Bensin, Jalan Rusak, dan Menang Race",
+  "angle": "Bài riêng cho Ronda Sabah, tên game đứng đầu tiêu đề.",
+  "focus": "tips Ronda Sabah",
+  "game_ids": [
+   "ronda-sabah"
+  ],
+  "missing": [],
+  "min_games": 0,
+  "status": "Ready"
+ },
+ {
+  "id": "viral-games-futsal-27",
+  "category": "viral-games",
+  "type": "viral",
+  "title": "Futsal 27: Kenapa Game Futsal Kampung Ini Ramai Dicoba Kreator",
+  "angle": "Bài riêng cho Futsal 27, tên game đứng đầu tiêu đề.",
+  "focus": "Futsal 27 viral",
+  "game_ids": [
+   "futsal-27",
+   "tarkam"
+  ],
+  "missing": [],
+  "min_games": 0,
+  "status": "Ready"
+ },
+ {
+  "id": "viral-on-threads-rantopia",
+  "category": "viral-on-threads",
+  "type": "viral",
+  "title": "Rantopia di Threads: Game Anak Rantau Jakarta yang Ramai Dibahas",
+  "angle": "Bài riêng cho Rantopia, tên game đứng đầu tiêu đề.",
+  "focus": "Rantopia viral",
+  "game_ids": [
+   "rantopia",
+   "orang-susah-simulator",
+   "nyelip"
+  ],
+  "missing": [],
+  "min_games": 0,
+  "status": "Ready"
+ },
+ {
+  "id": "viral-on-threads-ring-satu",
+  "category": "viral-on-threads",
+  "type": "viral",
+  "title": "Ring Satu Viral di Threads: Jadi Sopir Pejabat dengan Tot Tot Wuk Wuk",
+  "angle": "Bài riêng cho Ring Satu: Sopir Pejabat, tên game đứng đầu tiêu đề.",
+  "focus": "Ring Satu viral",
+  "game_ids": [
+   "ring-satu",
+   "nyelip"
+  ],
+  "missing": [],
+  "min_games": 0,
+  "status": "Ready"
+ },
+ {
+  "id": "viral-on-threads-ronda-sabah",
+  "category": "viral-on-threads",
+  "type": "viral",
+  "title": "Ronda Sabah Viral di Threads: Kenapa Warga Sabah Ikut Nostalgia",
+  "angle": "Bài riêng cho Ronda Sabah, tên game đứng đầu tiêu đề.",
+  "focus": "Ronda Sabah viral",
+  "game_ids": [
+   "ronda-sabah",
+   "berkelana"
+  ],
+  "missing": [],
+  "min_games": 0,
   "status": "Ready"
  }
 ]

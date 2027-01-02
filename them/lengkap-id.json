@@ -33,11 +33,12 @@
   ]
  },
  "ronda-sabah": {
-  "about": "Ronda Sabah mengajakmu keliling Kota Kinabalu dan Sandakan di jalan yang disusun dari peta asli. Kamu bisa memakai mobil, motor, bus, truk, sampai alat berat.\n\nTidak ada garis finis yang wajib dikejar. Kalau jenuh di aspal, berubahlah jadi naga dan lihat kotanya dari udara.",
+  "about": "Ronda Sabah mengajakmu keliling Sabah di jalan yang disusun dari peta asli, dari Kota Kinabalu dan Sandakan sampai Tawau dan Labuan. Kamu bisa memakai mobil, motor, bus, truk, sampai alat berat.\n\nJelajahnya bebas, tetapi ada juga mode Race melawan mobil lain dan Multiplayer sampai 8 pemain. Kalau jenuh di aspal, berubahlah jadi naga dan lihat kotanya dari udara.",
   "how": [
-   "Pilih kendaraan dan warnanya di lobi.",
-   "Pilih waktu berkendara, lalu mulai berkeliling kota.",
-   "Cari tempat yang kamu kenal di Kota Kinabalu atau Sandakan.",
+   "Pilih kendaraan dan petanya di lobi, lalu tekan Mula.",
+   "Cari pom bensin lebih dulu karena tangki awal hanya seperempat.",
+   "Jelajahi kota, atau klik tempat di peta untuk pindah ke sana.",
+   "Tekan Race untuk balapan, atau buat room untuk main bersama teman.",
    "Ganti ke naga kalau ingin terbang di atas kota."
   ],
   "developer": "Andi Labs",

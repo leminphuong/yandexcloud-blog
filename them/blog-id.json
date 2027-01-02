@@ -18183,9 +18183,9 @@
    "Pertandingannya memakai dua wasit, batas lima pelanggaran, dan aturan empat detik. Kalau ada pemain yang kena kartu merah, timmu tinggal berempat, jadi jangan asal menekel.",
    "Tersedia 29 gocekan, antara lain Stepovers, Elastico, Roulette, Panna, dan Rainbow Flick. Situs resminya menampilkan peragaan tiap gerakan sehingga kamu bisa mempelajarinya sebelum bertanding.",
    "## Main berdua atau online",
-   "Dua orang bisa bermain di satu layar memakai stik, atau lewat dua HP dalam jaringan WiFi tanpa internet. Versi 1.1.3 juga memuat mode online, Ranked, papan peringkat, dan event.",
+   "Dua orang bisa bermain di satu layar memakai stik, atau lewat dua HP dalam jaringan WiFi tanpa internet. Dua orang juga bisa bermain di tim yang sama. Versi 1.1.3 juga memuat mode online, Ranked, papan peringkat, dan event.",
    "## Syarat perangkat dan pemasangan",
-   "Untuk Android, syarat minimalnya Android 7.0, RAM 4 GB, dan ruang kosong 600 MB. Agar lancar, disarankan Android 11 ke atas dengan RAM 6 GB. Angka RAM dan prosesor ini masih perkiraan pembuatnya.",
+   "Untuk Android, versi 1.3.1 berukuran sekitar 476 MB. Syarat minimalnya Android 7.0, RAM 4 GB, dan ruang kosong 1 GB. Agar lancar, disarankan Android 11 ke atas dengan RAM 6 GB dan ruang kosong 1,5 GB. Angka RAM dan prosesor ini masih perkiraan pembuatnya.",
    "Unduh APK dari situs resmi, buka berkasnya, izinkan pemasangan dari browser bila diminta, lalu ketuk Pasang. Di PC, ekstrak berkas zip dan jalankan FUTSAL 27.exe. Versi PC mendukung Windows 10 dan 11."
   ],
   "faq": [
@@ -18195,7 +18195,7 @@
    },
    {
     "q": "Berapa ukuran Futsal 27 di Android?",
-    "a": "Berkasnya sekitar 250 MB, tetapi siapkan ruang kosong minimal 600 MB."
+    "a": "Versi 1.3.1 sekitar 476 MB, jadi siapkan ruang kosong minimal 1 GB."
    },
    {
     "q": "Bisa main bareng tanpa internet?",
