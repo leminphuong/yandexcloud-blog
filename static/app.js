@@ -82,8 +82,28 @@ if (start) {
   const poster = start.parentElement;
   const label = full.textContent;
   const root = document.documentElement;
+  // Nút phóng to: giấu hẳn thanh tên game, chỉ chừa một tab nhỏ ở mép trên để mở lại.
+  // iPhone không cho web xin toàn màn hình nên đây là cách rộng nhất ở đó.
+  const max = document.createElement('button');
+  const [besar, kecil] = root.lang.startsWith('zh') ? ['放大', '顯示選單'] : ['Perbesar', 'Tampilkan menu'];
+  max.id = 'max';
+  max.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4H4v5M15 4h5v5M9 20H4v-5M15 20h5v-5"/><path d="M5 9l7 7 7-7"/></svg>';
+  const penuh = (on) => {
+    root.classList.toggle('penuh', on);
+    max.setAttribute('aria-label', on ? kecil : besar);
+    max.title = on ? kecil : besar;
+  };
+  penuh(false);
+  full.before(max);
+  max.addEventListener('click', () => {
+    const on = !root.classList.contains('penuh');
+    penuh(on);
+    if (on && !document.fullscreenElement) poster.parentElement.requestFullscreen?.().catch(() => {});
+    game.focus();
+  });
   const fill = (on) => {
     root.classList.toggle('fill', on);
+    if (!on) penuh(false);
     full.textContent = on ? full.dataset.x : label;
     if (!on && document.fullscreenElement) document.exitFullscreen().catch(() => {});
   };
