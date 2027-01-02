@@ -1,5 +1,838 @@
 [
  {
+  "game": "layangan",
+  "title": "Cara Main Layangan: Atur Tegangan, Putuskan Benang Lawan",
+  "date": "2027-01-02T02:04:51.158Z",
+  "excerpt": "Panduan Layangan untuk pemula: kapan menarik dan mengulur benang, tombol di laptop, fungsi daun sirih, serta beda tiga mode permainannya.",
+  "body": [
+   "Layangan membawa adu benang ke browser. Tugasmu sederhana untuk diucapkan: jaga layangan tetap terbang, lalu gesek benang lawan sampai putus.",
+   "## Baca tiga indikator di layar",
+   "Di kiri atas ada batang Benang dan Gulungan. Di dekatnya, indikator Angin menunjukkan seberapa kuat tiupan saat itu. Lingkaran Tarik di kanan bawah memuat ukuran tegangan, jadi lirik bagian ini sebelum menarik lebih keras.",
+   "Kalau angin menguat, ulur dulu. Benang yang terus ditahan dalam kondisi tegang lebih cepat rusak. Saat kondisinya memburuk, arahkan layangan ke daun sirih untuk memulihkannya.",
+   "## Tombol di laptop dan HP",
+   "WASD atau tombol panah mengarahkan layangan. Spasi menarik, Shift mengulur, dan E menyentak. Di HP, ketiga aksi itu muncul sebagai tombol bulat di sisi kanan, dengan layar diputar mendatar.",
+   "## Tiga mode, tiga suasana",
+   "Adventure dimulai dari Ladang terasering, sementara stage lain masih terkunci di awal. Survival dan Online battle tersedia di menu yang sama. Kalau baru pertama kali main, selesaikan stage awal lebih dulu supaya tanganmu hafal irama tarik dan ulur sebelum bertemu pemain lain."
+  ],
+  "faq": [
+   {
+    "q": "Apakah Layangan bisa dimainkan melawan orang lain?",
+    "a": "Bisa. Pilih Online battle di menu mode sebelum menekan Mulai."
+   },
+   {
+    "q": "Bagaimana cara memulihkan benang?",
+    "a": "Arahkan layangan ke daun sirih ketika kondisi benang mulai memburuk."
+   }
+  ]
+ },
+ {
+  "game": "kabinet-simulator",
+  "title": "Kabinet Simulator: Cara Menang Pemilu dan Menjaga Koalisi",
+  "date": "2027-01-02T02:04:50.158Z",
+  "excerpt": "Kenali alur Kabinet Simulator, dari debat calon presiden sampai reshuffle. Simak arti empat indikator dan isi buku aturan yang layak dibaca dulu.",
+  "body": [
+   "Pemilu Republik Saraya tinggal hitungan bulan, dan rivalmu sudah siap menyerang. Dari titik itu Kabinet Simulator menyerahkan kampanye, lalu pemerintahan, ke tanganmu.",
+   "## Janji yang ikut ke istana",
+   "Jawaban di panggung debat tidak hilang begitu acara selesai. Sebagian dicatat sebagai janji kampanye. Jawaban yang terdengar manis bisa menjadi beban ketika kas negara terbatas, jadi pilih yang sanggup kamu tepati.",
+   "## Empat angka yang harus dijaga",
+   "Rakyat, Kas, Koalisi, dan Stabilitas tampil terus di bagian atas layar. Permainan baru dimulai dengan Rakyat 50, Koalisi 50, Stabilitas 55, dan kas Rp450 triliun.",
+   "Ketua partai mengusulkan menteri pilihannya sendiri. Menolak semuanya bisa mengganggu koalisi, sedangkan menerima semuanya belum tentu cocok dengan rencanamu. Bandingkan juga dengan usulan wakil presiden.",
+   "## Buka Aturan Main sebelum mulai",
+   "Menu Aturan Main berisi 16 bagian. Di dalamnya ada kalender setahun, rapat siang, krisis malam, pidato dan APBN, sampai reshuffle dan rapor. Membaca bagian Tujuan dan Skor lebih dulu akan membantumu tahu apa yang dinilai. Tingkat kesulitannya ada tiga, jadi pemula bisa mulai dari yang paling ringan."
+  ],
+  "faq": [
+   {
+    "q": "Apakah Republik Saraya negara sungguhan?",
+    "a": "Bukan. Republik Saraya adalah negara fiktif, dan kamu boleh mengganti namanya di awal permainan."
+   },
+   {
+    "q": "Apakah jawaban debat berpengaruh?",
+    "a": "Ya. Sebagian jawaban dicatat sebagai janji kampanye yang perlu kamu tepati."
+   }
+  ]
+ },
+ {
+  "game": "sabet",
+  "title": "Sabet, Duel Wayang Kulit: Tokoh, Mode, dan Cara Mulai",
+  "date": "2027-01-02T02:04:49.158Z",
+  "excerpt": "Mau mencoba duel wayang di browser? Ini perbedaan tiga mode Sabet, jurus khas Gatotkaca dan Karna, serta cara membuka tokoh yang terkunci.",
+  "body": [
+   "Blencong menyala, kelir berubah jingga, dan dua bayangan wayang saling berhadapan. Sabet menjadikan pertunjukan wayang kulit sebagai arena duel.",
+   "## Pilih tokoh lewat jurusnya",
+   "Setiap tokoh membawa jurus sendiri. Gatotkaca punya Terbang Menyambar, Aji Narantaka, dan Brajamusti. Lawannya bisa Karna dengan Panah Mundur, Aji Naracabala, dan Kunta Wijayandanu. Daftar jurus itu muncul di layar pemilihan, jadi kamu bisa membandingkannya sebelum bertarung.",
+   "Ada sepuluh tokoh Mahabharata. Tiga bisa langsung dipakai, yaitu Gatotkaca, Arjuna, dan Werkudara. Sisanya dibuka dengan kepeng yang terkumpul selama bermain.",
+   "## Urutan mode yang enak untuk pemula",
+   "Mulai dari Duel bebas dengan tingkat Mudah. Tombol Latihan dan Kombo ada di layar yang sama. Setelah hafal satu tokoh, lanjutkan ke Mode Lakon yang membawanya sampai berhadapan dengan raksasa Batara Kala.",
+   "Perang Brubuh lebih cocok untuk menguji daya tahan. Lawan datang satu demi satu, dan permainan baru berhenti ketika kamu tumbang.",
+   "## Suara para Punakawan",
+   "Petruk, Gareng, dan Semar berkomentar sepanjang laga. Dialog berbahasa Jawa disertai terjemahan Indonesia di bawahnya, misalnya pada adegan pembuka."
+  ],
+  "faq": [
+   {
+    "q": "Bagaimana cara membuka tokoh lain di Sabet?",
+    "a": "Kumpulkan kepeng dari permainan, lalu gunakan untuk membuka tokoh yang masih bergembok."
+   },
+   {
+    "q": "Bisakah Sabet dimainkan di HP?",
+    "a": "Bisa. Keterangan resminya menyebut PC dan HP, langsung lewat browser."
+   }
+  ]
+ },
+ {
+  "game": "kang-parkir-minimarket",
+  "title": "Cara Main Kang Parkir Minimarket agar Target Tercapai",
+  "date": "2027-01-02T02:04:48.158Z",
+  "excerpt": "Tips Kang Parkir Minimarket: cara membagi petak motor dan mobil, mengurai antrean, menagih ongkos, dan kapan sebaiknya mencoba mode Lembur.",
+  "body": [
+   "Halaman minimarket tampak lega pada pukul tujuh malam. Beberapa menit kemudian, motor, mobil, dan truk pemasok bisa datang hampir bersamaan. Kang Parkir Minimarket dibangun dari kesibukan kecil seperti itu.",
+   "## Jangan habiskan petak lebar untuk motor",
+   "Di layar tersedia hitungan 12 petak motor dan 6 petak mobil pada malam pertama. Petak mobil lebih sedikit, jadi simpan untuk kendaraan yang benar-benar membutuhkannya. Satu motor di petak lebar bisa membuat mobil berikutnya tertahan di pintu masuk.",
+   "## Urutan kerja yang aman",
+   "Dahulukan kendaraan yang sudah menunggu, lalu tagih pengunjung yang hendak pulang. Ongkos motor Rp2.000. Sebagian orang mencoba pergi tanpa membayar, sehingga mereka yang baru keluar dari toko perlu diawasi.",
+   "Saat truk pemasok datang, perhatikan juga kendaraan yang akan keluar. Jalur yang tersumbat membuat antrean bertambah dan bintangmu turun.",
+   "## Lima malam, lalu Lembur",
+   "Malam pertama meminta Rp50.000 dan diberi keterangan masih sepi. Malam berikutnya terbuka satu per satu. Setelah paham polanya, mode Lembur membiarkanmu mengatur parkiran tanpa batas jam tutup."
+  ],
+  "faq": [
+   {
+    "q": "Jam berapa giliran jaga berakhir?",
+    "a": "Giliran biasa berlangsung dari pukul 19.00 sampai 22.00 menurut waktu di dalam game."
+   },
+   {
+    "q": "Apakah ada bahasa Inggris?",
+    "a": "Ada. Tombol English tersedia di menu utama."
+   }
+  ]
+ },
+ {
+  "game": "warkop-tengah-malam",
+  "title": "Cara Main Warkop Tengah Malam: Masak Tanpa Gosong",
+  "date": "2027-01-02T02:04:47.158Z",
+  "excerpt": "Panduan dapur Warkop Tengah Malam: berapa kali mengaduk nasi goreng, cara memakai rak, arti jarum hijau, dan tombol keyboard untuk pemain PC.",
+  "body": [
+   "Pukul sebelas malam lewat, warung Aa Asep baru mulai ramai. Di Warkop Tengah Malam kamu mengurus semua pesanan sendirian, jadi urutan kerja lebih penting daripada tangan yang cepat.",
+   "## Aturan tiap masakan berbeda",
+   "Nasi goreng dan mi goreng diaduk tiga kali. Mi rebus cukup diangkat sekali. Roti bakar harus dibalik dulu, baru diangkat. Untuk ketiganya, ketuk saat jarum berada di hijau atau emas.",
+   "Bubur, topping, dan minuman tidak perlu dimasak, tinggal diketuk. Kerjakan bagian ini sambil menunggu wajan.",
+   "## Pakai rak supaya kompor cepat kosong",
+   "Masakan yang matang pindah ke rak. Dari sana, ketuk untuk menaruhnya di nampan. Cara ini berguna ketika dua pesanan berbagi bahan yang sama. Perhatikan pula pelanggan yang minta dibungkus.",
+   "## Yang membuat warkop tutup",
+   "Pelanggan yang kabur mengurangi bintang, sedikit pada malam awal dan satu bintang penuh nantinya. Kalau bintang habis, warkop tutup. Wajan merah yang dibiarkan terlalu lama bisa memicu kebakaran. Sebaliknya, penyajian cepat memberi tip besar.",
+   "Di PC, bahan punya tombol 1 sampai 0 dan Q sampai P. Huruf A, S, D, dan F dipakai untuk memilih jenis masakan."
+  ],
+  "faq": [
+   {
+    "q": "Menu apa saja yang dimasak?",
+    "a": "Antara lain nasi goreng, mi goreng, mi rebus, dan roti bakar, ditambah minuman seperti kopi, teh manis, dan bajigur."
+   },
+   {
+    "q": "Apa yang terjadi kalau bintang habis?",
+    "a": "Warkop langsung tutup, jadi usahakan pelanggan tidak pergi sebelum dilayani."
+   }
+  ]
+ },
+ {
+  "game": "time-on-his-hands",
+  "title": "Time on His Hands: Panduan Hari Libur Wendell Pockett",
+  "date": "2027-01-02T02:04:46.158Z",
+  "excerpt": "Berkenalan dengan Time on His Hands: siapa Wendell, apa guna jam di pojok layar, cara mencari 45 tombol, dan hubungannya dengan game sebelumnya.",
+  "body": [
+   "Dalam sebelas tahun, Wendell Pockett belum pernah mengambil cuti sehari pun. Time on His Hands dimulai ketika liburnya akhirnya datang, tepat pukul sembilan pagi.",
+   "## Kota yang berubah menurut jam",
+   "Jam di pojok kiri atas bukan hiasan. Warga dan kejadian di Little Dithering bergantung pada waktu, dan kamu bisa memutarnya. Pilih satu sudut kota yang mudah diingat, lihat siapa yang ada di sana, lalu datangi lagi pada jam lain.",
+   "Cara ini memudahkanmu menemukan hal yang baru muncul. Percakapan dengan warga juga memberi konteks tentang apa yang sedang terjadi.",
+   "## Mencari 45 tombol",
+   "Penghitung di atas layar menunjukkan berapa tombol yang sudah kamu dapat dari total 45. Ada yang terlihat di jalan berbatu, jadi sisir tempat terbuka dulu sebelum memeriksa pojok yang lebih jauh.",
+   "## Perlu main One Minute to Lunch dulu?",
+   "Game ini disebut sebagai spin-off, dengan lembah, tokoh, gambar, dan musiknya sendiri. Pemain yang sudah mengenal cerita makan siang Wendell akan menangkap beberapa rujukan di pembukanya. Seluruh teks berbahasa Inggris, dan pembuatnya melabeli permainan ini sebagai komedi untuk orang dewasa."
+  ],
+  "faq": [
+   {
+    "q": "Apakah Time on His Hands tersedia dalam bahasa Indonesia?",
+    "a": "Teks yang tampil saat kami periksa berbahasa Inggris."
+   },
+   {
+    "q": "Berapa jumlah tombol yang harus dicari?",
+    "a": "Totalnya 45, dan penghitungnya terlihat di bagian atas layar."
+   }
+  ]
+ },
+ {
+  "game": "berlayar",
+  "title": "Berlayar: Rute Pulau, Tarif Tamu, dan Mode Balapan",
+  "date": "2027-01-02T02:04:45.158Z",
+  "excerpt": "Panduan awal Berlayar: memilih kapal, membandingkan tarif tiap pulau dari Dermaga Ketapang, membuka Anak Krakatau, dan bermain bareng teman.",
+  "body": [
+   "Kapal kayu tua itu datang bersama utang di warung. Di Berlayar, kamu meneruskan pekerjaan Datuk Umar sebagai kapten di Teluk Lampung.",
+   "## Hitung jarak dan ongkos",
+   "Dari Dermaga Ketapang, tujuan terdekat adalah Pulau Mahitam, sekitar 530 meter dengan tarif Rp13.000 per orang. Pulau Pahawang berjarak 2 kilometer dan membayar Rp26.000 per orang. Teluk Kiluan lebih jauh, 5,2 kilometer, dengan tarif Rp55.000.",
+   "Kapal wisata membawa delapan penumpang. Setiap perjalanan punya batas waktu, misalnya 3 menit 20 detik menuju Pahawang. Mulai dari rute pendek untuk mengenal gerak kapal di atas ombak.",
+   "## Halaman log membuka pulau",
+   "Pulau Legundi, Sebuku, Sebesi, dan Anak Krakatau masih terkunci pada awal permainan. Keempatnya meminta halaman 1 sampai 3 dari buku log Datuk.",
+   "## Kalau ingin yang lebih cepat",
+   "Pilih Balapan untuk melawan komputer. Menu Bareng membuka permainan online. Di sela perjalanan ada pilihan memancing dan Toko kapal. Keuntungan usaha juga bisa dipakai untuk membeli loket, penginapan, atau dermaga."
+  ],
+  "faq": [
+   {
+    "q": "Bagaimana cara membuka Anak Krakatau?",
+    "a": "Kumpulkan halaman 1 sampai 3 dari buku log, lalu tujuan itu bisa dipilih di peta."
+   },
+   {
+    "q": "Apakah progres Berlayar tersimpan?",
+    "a": "Ya, progres disimpan otomatis di perangkat yang kamu pakai."
+   }
+  ]
+ },
+ {
+  "game": "alfaapril",
+  "title": "Panduan ALFAAPRIL: Hari Pertama Kerja di Minimarket",
+  "date": "2027-01-02T02:04:44.158Z",
+  "excerpt": "Baru mulai ALFAAPRIL? Pelajari tugas kasir hari pertama, empat kebutuhan karakter, dan cara membagi uang antara kos, makan, dan simpanan.",
+  "body": [
+   "Jumat pagi, pukul tujuh, uang di saku Rp150.000. Itulah keadaan awalmu di ALFAAPRIL, sebuah simulator tentang kerja minimarket dan hidup sebagai anak kos.",
+   "## Selesaikan latihan kasir",
+   "Target pertama jelas: layani tiga pelanggan. Dekati mesin kasir dan tekan E, atau pakai tombol Aksi di layar sentuh. Jumlah orang yang mengantre tampil di sebelah tugas, sehingga kamu tahu kapan harus kembali ke meja.",
+   "Ketika toko sepi, gunakan waktunya untuk memeriksa rak. Mengisi stok termasuk pekerjaanmu, bukan hanya memindai barang.",
+   "## Empat batang yang mudah terlupa",
+   "Di bawah daftar tugas ada lapar, haus, energi, dan bersih. Keempatnya terus dipantau selama hari berjalan. Biasakan melihatnya setiap selesai melayani antrean.",
+   "## Gaji punya dua tujuan",
+   "Uang hasil kerja dipakai untuk biaya tempat tinggal dan kebutuhan sehari-hari. Menyisihkan uang kos begitu gajian membuat sisanya lebih mudah dihitung. Di luar jam toko, kamu bisa berjalan di sekitar lingkungan dan berinteraksi dengan warga. Mode cerita juga tersedia."
+  ],
+  "faq": [
+   {
+    "q": "Tombol apa yang dipakai untuk membuka kasir?",
+    "a": "Tekan E di keyboard atau tombol Aksi di layar saat berada di dekat mesin kasir."
+   },
+   {
+    "q": "Apakah ALFAAPRIL hanya soal kerja di toko?",
+    "a": "Tidak. Kamu juga mengatur gaji, kos, dan kebutuhan harian karakter."
+   }
+  ]
+ },
+ {
+  "game": "survive-down-under",
+  "title": "Survive Down Under, 56 Mini Game Kejutan Budaya Australia",
+  "date": "2027-01-02T02:04:43.158Z",
+  "excerpt": "Kenapa Survive Down Under sengaja tidak memberi instruksi? Lihat cara kerjanya, kontrol untuk HP dan laptop, serta gunanya mode Practice.",
+  "body": [
+   "Pindah ke negara baru berarti sering salah tingkah. Survive Down Under mengubah momen itu menjadi 56 mini game yang masing-masing menuntut reaksi dalam lima detik.",
+   "## Sengaja tanpa penjelasan",
+   "Layar pembukanya menulis bahwa instruksi memang tidak diberikan. Kamu mendapat satu petunjuk kecil, lalu harus menebak sendiri. Salah pada percobaan pertama itu wajar, sebab rasa bingung pendatang adalah bahan leluconnya.",
+   "Contoh situasinya antara lain berkendara di sisi kiri, memberi jalan di bundaran, menempelkan kartu saat naik angkutan, dan menghindari magpie.",
+   "## Satu gerakan untuk semuanya",
+   "Di HP cukup ketuk layar. Di komputer, klik mouse atau tekan Spasi, yang dihitung sebagai ketukan di posisi kursor. Karena kontrolnya sama, perhatianmu bisa dipakai untuk membaca situasi.",
+   "## Latihan dulu atau langsung main",
+   "Practice cocok untuk mengenali mini game yang sering membuatmu gagal. Play mencatat hasil terbaik pada Best run, dan papan peringkat ada di menu Leaderboard. Jika bermain bergantian dengan keluarga, coba ceritakan kebiasaan mana yang paling mengejutkan setelah satu putaran."
+  ],
+  "faq": [
+   {
+    "q": "Berapa jumlah mini game di Survive Down Under?",
+    "a": "Keterangan resminya menyebut 56 mini game."
+   },
+   {
+    "q": "Apakah permainannya memakai bahasa Indonesia?",
+    "a": "Tidak. Menu dan petunjuknya berbahasa Inggris."
+   }
+  ]
+ },
+ {
+  "game": "ngojek",
+  "title": "Cara Main NgOjeK: Seminggu Narik demi Laptop Sari",
+  "date": "2027-01-02T02:04:42.158Z",
+  "excerpt": "Panduan NgOjeK untuk pengemudi baru: arti target Rp900.000, tugas hari Senin, pilihan motor awal, dan kebiasaan sebelum menerima order.",
+  "body": [
+   "Satu motor, satu shift, satu kota yang menghalangi. Kalimat pembuka NgOjeK itu cukup menggambarkan pekerjaanmu di tengah macet Jakarta.",
+   "## Target satu minggu",
+   "Mode Narik seminggu terdiri dari tujuh hari. Di layar tugas ada tabungan laptop Sari dengan sasaran Rp900.000. Angka itu membantu menilai apakah penghasilan harianmu sudah cukup atau perlu dikejar besok.",
+   "## Senin, hari makanan berkuah",
+   "Hari pertama hanya berisi pesanan makanan. Catatannya meminta kamu menghafal jalan dan menjaga kuah tetap di mangkuk. Jadi, pelankan motor saat berbelok daripada mengejar beberapa detik lalu merusak pesanan.",
+   "Setiap order punya dua titik. Datangi tempat penjemputan lebih dulu, baru lanjut ke tujuan. Kebiasaan memeriksa alamat akhir sebelum berangkat membuat rute lebih mudah ditebak.",
+   "## Motor dan bengkel",
+   "Pilihan awalnya Matik Lega 110 dengan lokasi Sudirman dan Thamrin. Menu motor juga memuat penyewaan dan bengkel. Simpan sebagian penghasilan, karena tabungan untuk Sari dan perawatan motor berasal dari kantong yang sama."
+  ],
+  "faq": [
+   {
+    "q": "Di mana NgOjeK berlangsung?",
+    "a": "Di Jakarta. Lokasi awal yang tampil di menu adalah Sudirman dan Thamrin."
+   },
+   {
+    "q": "Apa tujuan mode Narik seminggu?",
+    "a": "Mengumpulkan Rp900.000 dalam tujuh hari untuk tabungan laptop Sari."
+   }
+  ]
+ },
+ {
+  "game": "one-minute-to-lunch",
+  "title": "One Minute to Lunch: Bantu Wendell Memperbaiki Jam Kota",
+  "date": "2027-01-02T02:04:41.158Z",
+  "excerpt": "Tersangkut di One Minute to Lunch? Simak cara memakai daftar benda, peta, dan percakapan warga dalam petualangan komedi lima bab ini.",
+  "body": [
+   "Pukul 11.59 sudah berlangsung cukup lama di Little Dithering. Jam kota rusak, dan warga tidak boleh makan siang sebelum tengah hari resmi berbunyi. One Minute to Lunch menyerahkan kekacauan itu kepada Wendell Pockett.",
+   "## Hari pertama yang buruk",
+   "Wendell berusia 38 tahun dan sebelumnya bekerja 19 tahun di bagian kain dan perlengkapan rumah. Sekarang ia pemutar jam kota. Ceritanya dibagi menjadi lima bab, dengan kereta, lobster, dan banyak sup.",
+   "## Saat petunjuk terasa buntu",
+   "Mulailah dari tombol List what's here. Fitur ini menampilkan apa saja yang ada di ruangan, sehingga kamu tidak perlu menyapu layar dengan kursor. Sesudah itu, periksa lagi barang di tas Wendell.",
+   "Ingat percakapan terakhir. Warga biasanya menyebut masalah atau tempat yang bisa dihubungkan dengan benda temuanmu. Ruang jam punya peta berisi sepuluh tempat, jadi jangan terpaku di satu lokasi.",
+   "## Koleksi untuk yang teliti",
+   "Di bagian atas tercatat 439 crumbs dan 28 blushes. Angka ini bisa menjadi alasan untuk kembali setelah cerita utama selesai. Perlu diingat, seluruh teks berbahasa Inggris dan leluconnya ditujukan untuk orang dewasa."
+  ],
+  "faq": [
+   {
+    "q": "Ada berapa bab di One Minute to Lunch?",
+    "a": "Ada lima bab, dan menu awal menyediakan pilihan bab."
+   },
+   {
+    "q": "Apakah cocok untuk anak?",
+    "a": "Pembuatnya menulis bahwa humornya untuk orang dewasa, jadi sebaiknya orang tua memeriksanya lebih dulu."
+   }
+  ]
+ },
+ {
+  "game": "wengi",
+  "title": "WENGI Karya IAAN: Horor Desa Yogyakarta di Browser",
+  "date": "2027-01-02T02:04:40.158Z",
+  "excerpt": "Apa itu WENGI, di mana latarnya, dan apa bedanya dengan Wengi Trowulan? Simak juga pilihan bermain lewat browser atau Android.",
+  "body": [
+   "Desa itu tampak tenang, tetapi ada rahasia yang seharusnya tidak dibangunkan. WENGI memakai suasana pedesaan Yogyakarta sebagai panggung horor orang pertama.",
+   "## Apa yang kamu lakukan",
+   "Permainan ini menggabungkan penjelajahan dan cerita. Kamu menyusuri lingkungan desa, mencari petunjuk, lalu menyusun kisah keluarga yang berkaitan dengan makhluk tak biasa. Suara sekitar dan kejadian ganjil ikut membangun suasananya.",
+   "Menu utamanya memuat Mulai permainan, Lanjutkan permainan, Koleksi, Pengaturan, dan trailer. Menonton trailer dulu bisa membantumu menilai apakah tingkat seramnya sesuai selera.",
+   "## Browser atau Android",
+   "Halaman resminya menawarkan dua cara. Tombol Mainkan WENGI menjalankannya langsung di browser, sedangkan berkas APK tersedia untuk Android. Bahasa permainannya Indonesia.",
+   "## Jangan tertukar dengan Wengi Trowulan",
+   "Dua judul ini berasal dari pembuat berbeda. WENGI adalah karya IAAN dengan latar desa di Yogyakarta. Wengi Trowulan dibuat MCPC Studio dan berkisah tentang Alas Wengi. Periksa nama pengembang kalau kamu mencari salah satunya."
+  ],
+  "faq": [
+   {
+    "q": "Siapa yang membuat WENGI?",
+    "a": "IAAN, yang mengembangkannya secara independen."
+   },
+   {
+    "q": "Apakah WENGI harus diunduh?",
+    "a": "Tidak harus. Versi browser bisa langsung dibuka, sementara APK Android bersifat pilihan."
+   }
+  ]
+ },
+ {
+  "game": "game-angkot-kejar-setoran-90-detik",
+  "title": "Cara Main Game Angkot: Lunasi Setoran dalam 90 Detik",
+  "date": "2027-01-02T02:04:39.158Z",
+  "excerpt": "Rincian ongkos, kenaikan setoran, dan tips mengerem di Game Angkot. Cocok dibaca sebelum angkot saingan nomor 07 muncul di hari ketiga.",
+  "body": [
+   "Sembilan puluh detik cukup untuk untung, cukup juga untuk nombok. Game Angkot: Kejar Setoran 90 Detik menaruhmu di belakang setir angkot 01 dengan delapan kursi penumpang.",
+   "## Hitung ongkosnya",
+   "Setiap penumpang membayar Rp5.000, ditambah Rp1.000 kalau kamu menurunkannya dengan cepat. Kelewatan jauh membuat bayarannya turun menjadi Rp2.000. Setoran hari pertama Rp40.000, lalu bertambah Rp6.000 tiap hari. Kalau tidak lunas, hari itu diulang.",
+   "## Rem lebih awal",
+   "Pindah ke lajur kiri dulu, baru mengerem. Semakin pelan angkot, semakin lambat ia berganti lajur. Angkot tidak bisa mundur, jadi kotak kuning yang terlewat berarti penumpang hilang.",
+   "Satu pemberhentian bisa menyelesaikan dua urusan. Jika ada yang minta turun dekat penumpang baru, berhentilah di kotak kuning. Yang turun didahulukan, lalu yang menunggu naik.",
+   "## Bahaya di jalan",
+   "Lubang hanya ada di lajur tengah dan kanan. Tabrakan menghentikan angkot dan memakan biaya sampai Rp5.000. Pada sepuluh detik terakhir, utamakan penumpang yang sudah meminta turun, karena yang masih duduk saat waktu habis tidak membayar.",
+   "Tabungan membuka warna baru: biru di Rp60.000, merah di Rp180.000, dan ungu di Rp400.000. Membukanya tidak mengurangi tabungan."
+  ],
+  "faq": [
+   {
+    "q": "Apakah perlu mengunduh atau mendaftar?",
+    "a": "Tidak. Game ini gratis dan berjalan di browser HP atau laptop tanpa akun."
+   },
+   {
+    "q": "Kapan angkot saingan muncul?",
+    "a": "Mulai hari ketiga, dengan nomor 07. Kalau ia lewat lebih dulu, penumpang di trotoar ikut dia."
+   }
+  ]
+ },
+ {
+  "game": "turun-gunung",
+  "title": "Tips Turun Gunung: Cara Menikung dengan Longboard",
+  "date": "2027-01-02T02:04:38.158Z",
+  "excerpt": "Pelajari kontrol Turun Gunung, beda mengetuk dan menahan Spasi, waktu terbaik menyusul rival, serta pilihan suasana dari subuh sampai malam.",
+  "body": [
+   "Papan melaju 45 km/jam hanya empat detik setelah start. Di Turun Gunung, gravitasi sudah mengurus kecepatan. Pekerjaanmu adalah mengendalikannya.",
+   "## Spasi punya dua fungsi",
+   "Ketuk Spasi untuk slide pendek yang mempertajam belokan. Tahan lebih lama kalau ingin mengurangi laju. Mencampur keduanya secara tidak sengaja sering membuat pemain keluar jalur, jadi latih masing-masing di ruas yang lebar.",
+   "Panah atas membuat pemain merunduk. Pakai di jalan lurus, lalu lepaskan sebelum tikungan. Kecepatan dalam permainan bisa melewati 80 km/jam.",
+   "## Waktu yang tepat untuk menyalip",
+   "Jarak rival tertulis di atas layar, dan peta kecil di kanan memperlihatkan bentuk jalan. Cocokkan keduanya. Menyusul di ruas panjang memberi ruang untuk menghindari truk, sedangkan menyusul tepat sebelum belokan membuat pilihanmu sempit.",
+   "## Pilih suasana",
+   "Ada Subuh, Siang bolong, Sore atau Senja, dan Malam. Lintasan, pemain, serta garasi bisa dibuka dari menu. Antarmukanya memakai bahasa Inggris, sementara nama waktunya ditulis dalam bahasa Indonesia."
+  ],
+  "faq": [
+   {
+    "q": "Apakah Turun Gunung bisa dimainkan tanpa memasang aplikasi?",
+    "a": "Bisa. Game ini berjalan gratis di browser."
+   },
+   {
+    "q": "Apa fungsi tombol R?",
+    "a": "Tombol R mengulang lintasan dari awal, sedangkan N mengganti gunung."
+   }
+  ]
+ },
+ {
+  "game": "wengi-trowulan",
+  "title": "Wengi Trowulan: Cerita Alas Wengi dan Jadwal Dibuka",
+  "date": "2027-01-02T02:04:37.158Z",
+  "excerpt": "Yang sudah diketahui tentang Wengi Trowulan: tiga peran, kartu lelembut, kode penguji, dan jadwal pembukaan untuk umum awal Januari 2027.",
+  "body": [
+   "Wengi Trowulan belum terbuka untuk semua orang ketika halaman ini ditulis. Gerbangnya baru menerima penguji yang memegang kode, sementara publik dijadwalkan masuk pada 4 Januari 2027 pukul 00.00 WIB.",
+   "## Satu orang yang kembali",
+   "Ceritanya berangkat dari rombongan dua belas orang di Alas Wengi. Hanya satu penyintas yang pulang, dan dialah karaktermu. Nasib yang lain menjadi misteri yang mendorong permainan.",
+   "## Tiga peran",
+   "MCPC Studio memperkenalkan pemanah, prajurit, dan ahli ajian. Ketiganya menghadapi lelembut Nusantara dengan pendekatan berbeda. Selain bertarung, pemain dapat mengumpulkan kartu makhluk yang mereka temui.",
+   "## Sebelum hari pembukaan",
+   "Kode penguji cukup dimasukkan sekali pada perangkat yang sama. Halaman masuknya juga menyediakan tautan untuk meminta kode. Pengumuman awal menyebut browser HP dan laptop sebagai perangkat yang didukung. Jadwal bisa berubah, jadi periksa lagi situs resminya pada hari itu."
+  ],
+  "faq": [
+   {
+    "q": "Kapan Wengi Trowulan dibuka untuk umum?",
+    "a": "Jadwal di halaman resminya adalah Senin, 4 Januari 2027, pukul 00.00 WIB."
+   },
+   {
+    "q": "Apakah ini sama dengan WENGI buatan IAAN?",
+    "a": "Bukan. Keduanya judul berbeda dari pengembang berbeda."
+   }
+  ]
+ },
+ {
+  "game": "gas-tol",
+  "title": "Cara Main Gas Tol: Pilih Jalur dan Siapkan Saldo E-Toll",
+  "date": "2027-01-02T02:04:36.158Z",
+  "excerpt": "Bandingkan dua jalur BSD ke Ancol di Gas Tol, pelajari tombolnya, dan cari tahu cara membuat kamar untuk balapan bersama teman.",
+  "body": [
+   "Dari BSD ke Ancol ada dua pilihan, dan yang lebih singkat ternyata sedikit lebih jauh. Gas Tol penuh keputusan semacam ini, bahkan sebelum mobil bergerak.",
+   "## Bandingkan jalur sebelum berangkat",
+   "Lewat Tomang dan Dalam Kota, jaraknya 45,6 km dengan empat gerbang dan tarif Rp46.000. Lewat JORR W1 Penjaringan, jaraknya 46,9 km dengan tiga gerbang dan tarif Rp37.500. Perkiraan waktunya 58 dan 55 menit dalam permainan. Jarak bisa dipadatkan, sehingga satu perjalanan selesai dalam beberapa menit sungguhan.",
+   "Saldo awal kartu yang tampil Rp23.500. Isi dulu sebelum berangkat. Kalau kurang, kamu harus mengisinya di gerbang sementara waktu terus berjalan.",
+   "## Aturan di jalan",
+   "Ikuti papan hijau untuk mengetahui lajur yang benar. Di gerbang, berhenti di samping mesin sampai kartu terbaca. Saat hujan, lepas gas sebelum genangan dalam supaya mobil tidak tergelincir. Polisi juga menilang pengemudi yang ngebut atau salah jalan.",
+   "Di laptop, Spasi berfungsi sebagai rem tangan, H klakson, L lampu dim, dan V wiper.",
+   "## Balapan dengan teman",
+   "Satu orang membuat kamar dan mengirim tautan. Teman membukanya lalu menekan Masuk kamar. Dua sampai empat pemain bisa berangkat bersamaan dari perangkat masing-masing."
+  ],
+  "faq": [
+   {
+    "q": "Ke mana saja tujuan di Gas Tol?",
+    "a": "Ancol, Tanjung Priok, Soekarno-Hatta, dan TMII, semuanya berangkat dari BSD."
+   },
+   {
+    "q": "Bisakah dimainkan sendirian?",
+    "a": "Bisa. Pilih kejar waktu atau balapan melawan tiga mobil komputer."
+   }
+  ]
+ },
+ {
+  "game": "rintis-4x4",
+  "title": "RINTIS 4x4: Misi Offroad Sukateles dan Akses Beta",
+  "date": "2027-01-02T02:04:35.158Z",
+  "excerpt": "Kenali RINTIS 4x4 sebelum mendaftar beta: misi trafo ke Desa Sukateles, peran jip dan truk 6x6, fungsi winch, serta syarat masuknya.",
+  "body": [
+   "Desa Sukateles gelap setelah bencana, dan satu-satunya harapan adalah trafo yang harus menempuh jalan rusak. Itulah misi yang diperlihatkan RINTIS 4x4, simulator offroad yang masih menjalani beta tertutup.",
+   "## Dua kendaraan, dua tugas",
+   "Jip berangkat lebih dulu untuk menyurvei jalur. Setelah kondisinya diketahui, truk 6x6 membawa trafo seberat 480 kg, termasuk saat melewati jembatan kayu. Pembagian ini membuat rute yang aman bagi jip belum tentu aman bagi truk.",
+   "## Winch dan kabin",
+   "Cuplikannya menampilkan winch untuk menarik kendaraan dari kubangan. Dari dalam kabin, pengemudi dapat melihat spion, membaca peta, dan menyalakan wiper. Detail itu berguna ketika lumpur atau hujan mengurangi pandangan.",
+   "## Cara masuk beta",
+   "Halaman resmi versi 0.1.47 menulis bahwa pendaftaran dibuka. Kamu masuk dengan akun Google dan bisa langsung bermain selama kuota masih ada. Kalau kuota habis, simpan alamatnya dan periksa lagi. Kami menandai game ini sebagai belum rilis sampai tersedia untuk umum."
+  ],
+  "faq": [
+   {
+    "q": "Apakah RINTIS 4x4 sudah rilis?",
+    "a": "Belum. Statusnya beta tertutup dengan pendaftaran dan kuota."
+   },
+   {
+    "q": "Apa beda jip dan truk di game ini?",
+    "a": "Jip memeriksa jalur, sedangkan truk 6x6 mengangkut trafo listrik."
+   }
+  ]
+ },
+ {
+  "game": "asisten-killer-tycoon",
+  "title": "Cara Main Asisten Killer Tycoon: Stempel Laporan dengan Tepat",
+  "date": "2027-01-02T02:04:34.158Z",
+  "excerpt": "Pekan pertama Asisten Killer Tycoon punya tiga aturan. Lihat cara memeriksa margin, tinta, dan jam kumpul, serta arti tiga indikatornya.",
+  "body": [
+   "Lima laporan, tiga menit, dan tiga aturan baru. Shift pertama di Asisten Killer Tycoon sudah menuntut mata yang jeli.",
+   "## Aturan pekan pertama",
+   "Memo pembuka mewajibkan margin 4-3-3-3, tinta biru, dan tidak ada toleransi telat. Margin yang salah atau tinta yang keliru termasuk alasan REVISI. Keterlambatan masuk kategori berat dengan stempel NOL.",
+   "Jam masuk tertulis di atas berkas, bersama batas waktunya. Periksa bagian ini dulu, karena laporan yang telat tidak perlu diukur lagi. Sesudah itu buka sampul, halaman depan, dan halaman belakang. Aturan yang aktif juga dirangkum di kolom kanan.",
+   "## Tiga indikator",
+   "Kepatuhan nol berarti dipecat. Simpati nol membuatmu masuk redlist. Stamina nol mengirimmu ke IGD. Semua dimulai dari angka 60, jadi jangan hanya mengejar satu.",
+   "## Setelah jam lab",
+   "Malam hari, praktikan, kakak tingkat, dan kepala lab mengirim pesan. Jawabanmu ikut memengaruhi keadaan. Targetnya bertahan sampai EAS pada pekan ke-14. Ada empat ending, ditambah mode tanpa akhir bernama Praktikum Tiada Akhir."
+  ],
+  "faq": [
+   {
+    "q": "Berapa lama cerita utamanya?",
+    "a": "Cerita utamanya berlangsung 14 pekan dalam satu semester."
+   },
+   {
+    "q": "Kapan laporan diberi nilai NOL?",
+    "a": "Untuk pelanggaran berat. Pada pekan pertama, contohnya laporan yang dikumpulkan terlambat."
+   }
+  ]
+ },
+ {
+  "game": "lereng-3d",
+  "title": "Tips Lereng 3D: Cara Turun Gunung tanpa Jatuh ke Jurang",
+  "date": "2027-01-02T02:04:33.158Z",
+  "excerpt": "Lintasan mana yang cocok untuk mulai di Lereng 3D? Simak tombol penting, cara membaca tanda belok, dan empat mode yang tersedia.",
+  "body": [
+   "Kesalahan kecil di Lereng 3D bisa berakhir dengan tulisan Jatuh ke Jurang. Karena itu, percobaan pertama sebaiknya dipakai untuk mengenal jalan, bukan mengejar waktu.",
+   "## Mulai dari Merbabu via Selo",
+   "Lintasan ini sepanjang 1,45 km dan diberi label Mudah. Tanda Belok kiri atau kanan muncul di layar sebelum tikungan, sehingga kamu punya waktu untuk bersiap. Setelah lancar, coba Guntur, Gede, Sindoro, Papandayan, atau Slamet. Tersedia pula filter Salju, Puncak, dan Ekstrem 45 derajat.",
+   "## Rem dulu, boost belakangan",
+   "Kurangi kecepatan sebelum masuk belokan dengan panah bawah. Simpan boost di panah atas untuk ruas lurus. Spasi membuat sepeda melompat. Kalau sudut pandang terasa menyulitkan, tekan V untuk mengganti kamera.",
+   "## Empat cara bermain",
+   "Balap mencatat waktu sendirian, sedangkan vs CPU memberi lawan komputer. Jelajah cocok untuk melihat jalur tanpa tekanan. Multiplayer membuka balapan dengan teman secara online. Setelah terjatuh, permainan menampilkan jarak terjauhmu, angka yang enak dijadikan target berikutnya."
+  ],
+  "faq": [
+   {
+    "q": "Ada berapa lintasan di Lereng 3D?",
+    "a": "Menu pilihannya menampilkan sebelas lintasan saat kami periksa."
+   },
+   {
+    "q": "Bisakah bermain bersama teman?",
+    "a": "Bisa, lewat pilihan Multiplayer di menu utama."
+   }
+  ]
+ },
+ {
+  "game": "kelana-dunia",
+  "title": "Kelana Dunia: Kuis Harian Geografi dan Sejarah",
+  "date": "2027-01-02T02:04:32.158Z",
+  "excerpt": "Cara memakai Kelana Dunia untuk belajar sedikit demi sedikit: tiga pulau tantangan, jadwal soal harian, paspor, dan pilihan bahasanya.",
+  "body": [
+   "Peta Kelana Dunia hanya berisi tiga pulau, tetapi isinya menjangkau banyak negara. Setiap pulau mewakili satu kelompok pertanyaan yang diperbarui tiap hari.",
+   "## Jatah soal hari ini",
+   "Saat kami periksa, Indonesia dan Dunia masing-masing menyediakan empat tantangan, sedangkan Dunia Islam punya tiga. Hitungan mundur di bagian atas menunjukkan kapan soal berikutnya datang. Jumlah ini pas untuk dijadikan kebiasaan singkat, misalnya sebelum belajar.",
+   "## Petunjuk, bukan sekadar hafalan",
+   "Pertanyaannya bisa berupa bendera, tempat, atau kisah sejarah. Baca petunjuknya sampai selesai, lalu hubungkan dengan wilayah yang kamu kenal. Kalau jawabannya meleset, catat nama tempat itu untuk dicari nanti.",
+   "## Mengisi paspor",
+   "Menu Paspor memperlihatkan perjalananmu, dan Belajar bisa dibuka ketika ingin menambah pengetahuan. Selain itu, kamu bisa mengumpulkan poin dan membangun pulau. Orang tua dapat mengganti bahasa ke Inggris untuk latihan tambahan, lalu mengembalikannya ke Indonesia lewat tombol yang sama."
+  ],
+  "faq": [
+   {
+    "q": "Kapan soal Kelana Dunia berganti?",
+    "a": "Setiap hari. Sisa waktunya terlihat di layar utama."
+   },
+   {
+    "q": "Apakah cocok untuk anak?",
+    "a": "Keterangan gamenya menyebut untuk semua umur, dengan topik geografi, sejarah, dan budaya."
+   }
+  ]
+ },
+ {
+  "game": "poker-tongkrongan",
+  "title": "Aturan Poker Tongkrongan: Bom, Pass, dan Larangan Kartu 2",
+  "date": "2027-01-02T02:04:31.158Z",
+  "excerpt": "Belajar Poker Tongkrongan dari nol: cara membalas kombinasi, kapan memakai bom, kenapa kartu 2 berbahaya di akhir, dan cara ajak teman.",
+  "body": [
+   "Aturan paling penting di Poker Tongkrongan sudah tertulis di layar depannya: habiskan kartu, jangan menutup memakai kartu 2. Permainan ini tidak memakai taruhan uang.",
+   "## Cara membalas",
+   "Ikuti jenis kombinasi yang ada di meja, lalu keluarkan nilai yang lebih tinggi. Pasangan dibalas pasangan, bukan kartu tunggal. Kalau balasannya akan merusak susunan kartumu, pass sering kali lebih masuk akal sambil menunggu meja bersih.",
+   "## Simpan bom untuk kartu 2",
+   "Kartu 2 kuat selama permainan berjalan. Lawan yang memakainya bisa menguasai meja, kecuali kamu punya bom untuk memotongnya. Karena itu, jangan buru-buru mengeluarkan bom ketika masih ada pemain yang mungkin menyimpan kartu 2.",
+   "Di tanganmu sendiri, kartu 2 harus dilepas sebelum akhir. Menutup dengan kartu itu membuatmu langsung kalah.",
+   "## Bot, teman, atau Ranked",
+   "Pemanasan melawan bot cocok untuk menghafal aturan. Setelah itu, bagikan kode kepada teman atau coba Ranked. Menu utamanya juga memuat Aturan main dan Klasemen. Rencanakan kartu penutup sejak tanganmu tinggal sedikit."
+  ],
+  "faq": [
+   {
+    "q": "Apakah Poker Tongkrongan memakai uang sungguhan?",
+    "a": "Tidak. Layar pembukanya menyatakan tidak ada yang memasang uang dan mendukung larangan judi online."
+   },
+   {
+    "q": "Apa akibatnya kalau kartu terakhir adalah 2?",
+    "a": "Kamu langsung kalah, jadi keluarkan kartu 2 sebelum giliran penutup."
+   }
+  ]
+ },
+ {
+  "game": "simulator-crane",
+  "title": "Tips Simulator Crane: Meredam Ayunan Beban Proyek",
+  "date": "2027-01-02T02:04:30.158Z",
+  "excerpt": "Beban terus bergoyang di Simulator Crane? Kenali penyebabnya, cara mengikuti arahan rigger, dan apa yang terbuka setelah level tiga.",
+  "body": [
+   "Memindahkan palet bata ke lantai dua terdengar mudah sampai bebannya mulai berayun. Simulator Crane membuat setiap gerakan tuas punya akibat, apalagi ketika angin ikut mendorong.",
+   "## Gerak pendek, lalu tunggu",
+   "Jangan menggeser lengan crane dan menurunkan beban sekaligus saat masih belajar. Gerakkan sedikit, lihat arah ayunan, lalu beri waktu sampai tenang. Dengan cara ini kamu tahu gerakan mana yang membuat beban bergoyang.",
+   "## Saat tujuan tidak kelihatan",
+   "Salah satu tantangan menempatkan gedung bioskop di antara kabin dan titik tujuan. Di sini kamu mengandalkan rigger yang memberi arahan lewat HT. Dengarkan sampai selesai sebelum menyentuh tuas lagi.",
+   "Jenis alatnya juga bertambah, dari tower crane kecil ke menara 40 meter dan mobile crane berkapasitas 50 ton.",
+   "## Nama dan papan skor",
+   "Permainan baru bisa dimulai setelah nama pemain diisi, sebab hasilnya masuk papan skor online. Gunakan nama panggilan kalau tidak ingin nama aslimu tampil. Menu levelnya mencatat 12 level, dan Proyek Sampingan terbuka setelah kamu lulus level 3."
+  ],
+  "faq": [
+   {
+    "q": "Mengapa beban di Simulator Crane terus bergoyang?",
+    "a": "Simulasinya menghitung gerakan tuas dan dorongan angin, jadi gerakkan beban sedikit demi sedikit."
+   },
+   {
+    "q": "Apakah bisa dimainkan di HP?",
+    "a": "Bisa. Halaman resminya menyebut gratis di HP dan laptop."
+   }
+  ]
+ },
+ {
+  "game": "selepas-gelap",
+  "title": "Selepas Gelap: Urutan Lima Bab dan Bab untuk Pemula",
+  "date": "2027-01-02T02:04:29.158Z",
+  "excerpt": "Bingung mulai dari mana di Selepas Gelap? Ini gambaran lima babnya, tahun latarnya, cara progres tersimpan, dan peringatan efeknya.",
+  "body": [
+   "Selepas Gelap tidak memaksamu mulai dari bab pertama. Lima kisahnya berdiri sendiri, jadi kamu bisa memilih berdasarkan tempat yang paling menarik.",
+   "## Lima bab, lima tahun",
+   "Kak, Bukain berlatar 2003. Peran Pengganti membawa kamu ke 1988, Jangan Disambung ke 1984, dan Sini, Ibu yang Foto ke 1998. Bab kelima, Tungguin Bapak, Ya, berlatar 2006.",
+   "Di bab Jangan Disambung kamu menyambungkan kabel telepon di Sentral Cendana. Peran Pengganti menelusuri bagian belakang Teater Orpheus.",
+   "## Mulai dari mana",
+   "Pilih bab terbaru kalau tertarik pada cerita keluarga. Wening diminta menemani jenazah Bapak, lalu suara Bapak bertanya dari dapur siapa yang meninggal. Kalau lebih suka pekerjaan teknis yang mencekam, coba sentral telepon.",
+   "## Siapkan volume",
+   "Ada suara mendadak dan kilatan cahaya. Pembuatnya menyarankan headphone, tetapi mulai dengan volume rendah. Kalau browser mengizinkan, progres tiap bab tersimpan terpisah di perangkatmu. Buka bab yang sama untuk melanjutkan."
+  ],
+  "faq": [
+   {
+    "q": "Apakah Selepas Gelap harus dimainkan berurutan?",
+    "a": "Tidak. Kelima bab bisa dipilih sejak awal."
+   },
+   {
+    "q": "Apakah ada efek yang perlu diwaspadai?",
+    "a": "Ada suara mendadak dan kilatan cahaya, jadi mulai dengan volume rendah."
+   }
+  ]
+ },
+ {
+  "game": "hours-of-waste",
+  "title": "Cara Bertahan Lima Malam di Hours of Waste",
+  "date": "2027-01-02T02:04:28.158Z",
+  "excerpt": "Panduan Hours of Waste: memilah tiga jenis sampah, mengurus benda basah dan kabel, menghadapi Mr. Nap, dan menyalakan lampu kembali.",
+  "body": [
+   "Mr. Nap selalu tersenyum, selalu mengawasi, dan membawa kapak. Di Hours of Waste, cara terbaik untuk tetap hidup adalah bekerja dengan teliti dari pukul sebelas malam sampai enam pagi.",
+   "## Siapkan sampah sebelum dibuang",
+   "Tidak semua benda bisa langsung masuk tong. Sampah basah dikeringkan dulu di kipas. Kabel yang menempel dipotong dengan cutter. Setelah itu, tentukan apakah benda tersebut organik, anorganik, atau medis.",
+   "Empat kertas di meja berisi petunjuk. Dengan 26 jenis sampah, dari apel sampai lengan mainan cacat, kertas itu lebih bisa diandalkan daripada tebakan.",
+   "## Setelah kesalahan pertama",
+   "Salah memilah membuat Mr. Nap turun dari langit-langit. Jangan panik. Pilah benda berikutnya dengan benar dan ia naik lagi. Kalau salah lagi saat ia masih ada, permainan berakhir.",
+   "## Saat lampu padam",
+   "Bakar sesuatu di insinerator secepatnya, tetapi hanya benda yang tercantum di daftar bakar. Hafalkan satu atau dua nama di awal giliran supaya kamu tidak perlu mencarinya dalam gelap. Target tong harus terpenuhi sebelum pukul enam, dan tiap malam lebih sulit dari sebelumnya."
+  ],
+  "faq": [
+   {
+    "q": "Apakah Hours of Waste gratis?",
+    "a": "Ya. Di itch.io game ini berlabel gratis dan bisa dimainkan lewat browser."
+   },
+   {
+    "q": "Bahasa apa yang dipakai?",
+    "a": "Halaman dan petunjuknya berbahasa Inggris."
+   }
+  ]
+ },
+ {
+  "game": "touring-fun",
+  "title": "Touring Fun: Cara Memulai Perjalanan Motor Sabang-Lombok",
+  "date": "2027-01-02T02:04:27.158Z",
+  "excerpt": "Sebelum main Touring Fun, simak ukuran unduhannya, tombol motor, fungsi Auto steer, dan tiga sirkuit untuk pemain yang mengejar waktu.",
+  "body": [
+   "Tidak ada target yang mengejarmu di Touring Fun. Motor dipilih, jalan terbuka, dan kamu sendiri yang menentukan kapan harus berhenti.",
+   "## Siapkan koneksi di awal",
+   "Permainan mengunduh sekitar 56 MB sebelum dimulai. Dalam percobaan memuat kami, layar persiapan bertahan lebih dari setengah menit, jadi beri waktu dan jangan buru-buru menutup halaman. Di HP, tekan tombol Layar penuh mendatar.",
+   "## Kemudi untuk pemula",
+   "W atau panah atas untuk gas, S untuk rem, A dan D untuk berbelok. Auto steer membantu menjaga arah, cocok ketika kamu lebih ingin melihat pemandangan. Helm dan jaket juga bisa disesuaikan sebelum mengambil foto.",
+   "## Dari jalan santai ke sirkuit",
+   "Buka peta ketika ingin berpindah tempat. Perjalanan melewati desa, pesisir, dan pegunungan, dengan feri untuk menyeberang antarpulau. Bosan berjalan pelan? Sentul, Gery Mang, dan Mandalika punya papan waktu harian dan mingguan.",
+   "Coba satu putaran tanpa mengejar rekor lebih dulu. Mengenal bentuk tikungan akan lebih berguna daripada langsung memakai gas penuh."
+  ],
+  "faq": [
+   {
+    "q": "Apakah Touring Fun punya misi?",
+    "a": "Mode perjalanannya bebas dan tidak memakai daftar misi."
+   },
+   {
+    "q": "Apakah perlu mengunduh aplikasi?",
+    "a": "Tidak, tetapi browser perlu memuat data sekitar 56 MB terlebih dulu."
+   }
+  ]
+ },
+ {
+  "game": "warkop-simulator-pak-karso",
+  "title": "Warkop Simulator Fivedev: Tips Merawat Warung Bapak",
+  "date": "2027-01-02T02:04:26.158Z",
+  "excerpt": "Warkop Simulator dari Fivedev Studio punya karakter, permintaan warga, dan usaha sampingan. Simak cara menjaga bintang pesanan sejak awal.",
+  "body": [
+   "Nama bawaannya Warkop Pak Karso, tetapi kamu boleh menggantinya. Setelah itu, warung peninggalan Bapak resmi menjadi urusanmu di Warkop Simulator buatan Fivedev Studio.",
+   "## Pilih siapa yang berjualan",
+   "Di pilihan laki-laki ada Cak Arif yang tenang, Cak Mat yang hafal selera pelanggan lama, dan Mas Raka yang cekatan. Tokoh yang tidak dipilih bisa direkrut menjadi pegawai, jadi keputusan ini tidak menutup kesempatan bertemu mereka lagi.",
+   "## Dua hal yang menentukan bintang",
+   "Pertama, takaran. Tuang air dari ceret dengan sabar. Kedua, warna gorengan. Angkat ketika kuning keemasan, karena yang gosong mengurangi penilaian. Saat ramai, kerjakan kopi sambil tetap melirik wajan.",
+   "## Kampung ikut bercerita",
+   "Warga bisa datang meminta tolong mencari kucing atau mengambil elpiji. Hajatan hadir dua kali sebulan. Keuntungan warung membuka pilihan cabang, konter HP, dan kos-kosan.",
+   "Ada game lain dengan nama serupa, yaitu Warkop Simulator: Malam yang Berulang karya @ahmddzul. Ceritanya berbeda, jadi periksa nama pembuatnya sebelum bermain."
+  ],
+  "faq": [
+   {
+    "q": "Apakah harus masuk dengan akun Google?",
+    "a": "Tidak harus untuk memulai. Tombol Buka warung tersedia di samping pilihan masuk dengan Google."
+   },
+   {
+    "q": "Bagaimana memainkannya di HP?",
+    "a": "Miringkan HP ke posisi mendatar, lalu buka layar penuh kalau diperlukan."
+   }
+  ]
+ },
+ {
+  "game": "ditanya-mulu",
+  "title": "Cara Main Ditanya Mulu: Sabar, Ngeles, atau Nyinyir?",
+  "date": "2027-01-02T02:04:25.158Z",
+  "excerpt": "Lihat akibat setiap gaya jawaban di Ditanya Mulu, isi versi gratis 52 minggu, dan apa saja yang baru terbuka kalau membeli Premium.",
+  "body": [
+   "Belum sempat mengambil minum, Tante Maya sudah melambaikan tangan. Ditanya Mulu langsung memulai tahun dengan pertanyaan soal pekerjaan di rumah Nenek.",
+   "## Tidak ada jawaban yang selalu aman",
+   "Sabar membuatmu disayang, tetapi Kewarasan turun. Balas nyinyir terasa lega, hanya saja Restu ikut berkurang. Ngeles menjadi jalan tengah ketika kamu ingin mengganti topik.",
+   "Lihat dulu batang Kewarasan. Kalau masih tinggi, bersabar tidak terlalu berat. Saat menipis, pertimbangkan jawaban yang melindungi dirimu.",
+   "## Hidup di luar acara keluarga",
+   "Kamu baru lulus dan perlu mencari kerja. Versi gratis menyediakan tujuh jalur karier, pekerjaan sampingan seperti ojek online, dan pencarian jodoh sampai tahap pacaran. Bahkan setelah pulang, obrolan berlanjut di grup WA keluarga.",
+   "## Gratis dan Premium",
+   "Tahun 2027 dengan 52 minggunya bisa dimainkan tanpa biaya dan tanpa akun. Premium dibayar sekali, bukan langganan. Isinya antara lain lamaran, pernikahan, anak, rumah sendiri, serta cerita lanjutan sampai 2036. Semua tokoh dan berita di dalam permainan bersifat fiksi."
+  ],
+  "faq": [
+   {
+    "q": "Apakah Ditanya Mulu gratis?",
+    "a": "Tahun pertama sepanjang 52 minggu gratis. Kelanjutannya memerlukan Premium."
+   },
+   {
+    "q": "Apakah harus membuat akun?",
+    "a": "Tidak. Versi gratis bisa dimainkan tanpa mendaftar."
+   }
+  ]
+ },
+ {
+  "game": "streetball-basketball",
+  "title": "Cara Main Streetball Basketball: Tembakan Hijau dan Dunk",
+  "date": "2027-01-02T02:04:24.158Z",
+  "excerpt": "Kuasai dasar Streetball Basketball: melepas tembakan di zona hijau, memakai crossover dan spin, memilih durasi, serta membuat duel online.",
+  "body": [
+   "Dua puluh satu poin lebih dulu, kamu menang. Streetball Basketball memakai aturan itu untuk laga tiga lawan tiga yang dimainkan di lapangan pantai.",
+   "## Tiga langkah pertama",
+   "Gerakkan pemain dengan joystick kiri, lalu oper memakai X. Tahan B dan lepaskan ketika indikator masuk zona hijau. Kalau sudah dekat ring, tekan A untuk slam dunk. Y dipakai untuk sprint.",
+   "Bulatan kuning di kaki menandai pemain yang sedang kamu kendalikan. Warnanya berubah hijau ketika ia membawa bola.",
+   "## Lepas dari penjagaan",
+   "Crossover, Spin, dan Stepback menghabiskan stamina. Pakai ketika lawan benar-benar menempel. Stepback menaikkan akurasi tembakan, sementara operan lebih aman jika jalur ke ring tertutup.",
+   "## Pilih mode menurut waktu",
+   "Pertandingan dua menit cocok untuk latihan cepat, lima menit untuk bermain santai, dan sepuluh menit memakai aturan FIBA. Free training membantu melatih tembakan. Untuk menantang teman, pilih Online 1 vs 1 dan gunakan kode ruang.",
+   "Pemuatan pertama bisa memakan waktu sekitar setengah menit. Tunggu sampai menu mode muncul."
+  ],
+  "faq": [
+   {
+    "q": "Bisakah memakai keyboard atau gamepad?",
+    "a": "Bisa. Selain layar sentuh, permainan menerima keyboard dan gamepad."
+   },
+   {
+    "q": "Bagaimana cara menang di pertandingan 3 lawan 3?",
+    "a": "Tim pertama yang mencapai 21 poin menjadi pemenang."
+   }
+  ]
+ },
+ {
+  "game": "desa-gali-pov-setelah-phk",
+  "title": "Desa Gali: Memulai Lagi di Kampung Setelah PHK",
+  "date": "2027-01-02T02:04:23.158Z",
+  "excerpt": "Tentang apa Desa Gali, berapa lama tamatnya, dan bagaimana empat kartu aksi bekerja? Baca panduan singkat tanpa bocoran akhir cerita.",
+  "body": [
+   "Ibu senang kamu pulang. Masalahnya, kamu belum sanggup mengatakan bahwa pekerjaanmu sudah hilang. Dari rahasia itu, Desa Gali membangun cerita tentang memulai lagi.",
+   "## Empat kartu setiap hari",
+   "Kamu mendapat tiga kesempatan pada siang hari dan satu pada malam hari. Kartu itu bisa dipakai untuk bertemu warga, minum kopi, memancing, atau kegiatan lain. Karena jumlahnya terbatas, pilih satu orang yang ceritanya ingin kamu ikuti lebih dulu.",
+   "## Jujur atau menunda",
+   "Menyembunyikan keadaan dapat menambah stres. Mengakuinya bisa memberi kelegaan, walau percakapannya tidak mudah. Permainan memakai pilihan seperti ini untuk mengarahkan hidupmu ke salah satu dari empat akhir.",
+   "## Sebelum memulai",
+   "Satu perjalanan sampai tamat diperkirakan empat jam. Permainannya gratis dan tidak memerlukan akun. Bahasa Indonesia adalah versi aslinya, dengan terjemahan Inggris. Bahasa Jepang dan Mandarin baru mencakup hari pertama.",
+   "Di laptop, WASD untuk berjalan, E untuk bicara, dan M untuk peta. Ada juga Mode Streamer serta fitur impor simpanan."
+  ],
+  "faq": [
+   {
+    "q": "Berapa lama Desa Gali sampai tamat?",
+    "a": "Layar pembukanya memperkirakan sekitar empat jam."
+   },
+   {
+    "q": "Apakah Desa Gali berbayar?",
+    "a": "Tidak. Permainannya gratis dan bisa dibuka tanpa akun."
+   }
+  ]
+ },
+ {
+  "game": "cerita-5-gembel",
+  "title": "Cerita 5 Gembel: Kisah Lima Sahabat dalam 12 Bab",
+  "date": "2027-01-02T02:04:22.158Z",
+  "excerpt": "Siapa saja tokoh Cerita 5 Gembel, berapa lama ceritanya, dan apa yang dilakukan selain membaca dialog? Ini gambaran sebelum memulai.",
+  "body": [
+   "Berkumpul menjadi semakin sulit ketika satu teman mengejar pekerjaan dan teman lain baru punya anak. Cerita 5 Gembel mengikuti lima sahabat pada masa seperti itu.",
+   "## Melihat dari lima sisi",
+   "Apip, Atal, Abdur, Dany, dan Om dimainkan bergantian. Karena sudut pandangnya berpindah, kamu bisa memahami alasan seseorang datang terlambat atau memilih tetap hadir. Seluruh dialognya bersuara, jadi sediakan headset kalau bermain di tempat ramai.",
+   "## Ada gaple di antara cerita",
+   "Kamu memilih tanggapan saat mengobrol, berjalan-jalan, naik motor, dan bermain gaple. Selingan itu membuat ceritanya tidak hanya berisi teks.",
+   "## Durasi dan simpanan",
+   "Permainan memuat prolog dan dua belas bab, dengan perkiraan waktu sekitar dua jam. Menu utamanya menyediakan Pilih bab, Simpanan, serta Album. Masuk dengan Google tersedia di sudut layar.",
+   "Kisahnya diadaptasi dari novel yang ditulis salah satu anggota tim. Kalau menyukai cerita persahabatan yang tenang, mulai dari prolog supaya hubungan kelimanya mudah diikuti."
+  ],
+  "faq": [
+   {
+    "q": "Siapa saja lima sahabat itu?",
+    "a": "Apip, Atal, Abdur, Dany, dan Om."
+   },
+   {
+    "q": "Berapa lama Cerita 5 Gembel dimainkan?",
+    "a": "Dua belas babnya diperkirakan selesai dalam sekitar dua jam."
+   }
+  ]
+ },
+ {
+  "game": "main-pingpong",
+  "title": "Main Pingpong: Cara Servis dan Membuat Ruang Berdua",
+  "date": "2027-01-02T02:04:21.158Z",
+  "excerpt": "Servis selalu gagal di Main Pingpong? Pelajari gerakan dasarnya, pilihan tingkat lawan, format set, dan langkah membuka ruang dua pemain.",
+  "body": [
+   "Bola sudah di depan meja dan tulisan Servis menunggu. Main Pingpong langsung mengajarkan gerakan utamanya: geser ke atas, lalu ayun.",
+   "## Servis tanpa terburu-buru",
+   "Gerakan pertama menyiapkan bola, gerakan kedua memukulnya. Setelah servis melewati net, perhatikan arah balasan sebelum memindahkan bet. Pesan Tidak terjangkau berarti bola lewat di luar jangkauan, jadi pada reli berikutnya bergeraklah lebih awal.",
+   "## Atur lawan dan panjang laga",
+   "Pengaturan menyediakan Santai, Normal, dan Cepat. Untuk sesi pertama, pilih Santai dengan format terbaik dari tiga set. Kamu bisa beralih ke lima atau tujuh set ketika sudah mampu menjaga reli.",
+   "Bahasa Indonesia dan Inggris juga bisa dipilih dari menu yang sama. Layar penuh membantu memperluas ruang gerak jari di HP.",
+   "## Ajak satu teman",
+   "Tekan Main 2 Orang, isi nama pengguna, lalu pilih Buat Ruang. Sepakati jumlah set sebelum mulai supaya kalian tahu kapan pertandingan berakhir."
+  ],
+  "faq": [
+   {
+    "q": "Apakah Main Pingpong punya tingkat kesulitan?",
+    "a": "Ada tiga pilihan untuk lawan komputer: Santai, Normal, dan Cepat."
+   },
+   {
+    "q": "Bagaimana cara bermain berdua?",
+    "a": "Pilih Main 2 Orang, isi nama, lalu buat ruang untuk temanmu."
+   }
+  ]
+ },
+ {
+  "game": "simulator-war-krl",
+  "title": "Cara Main Simulator war KRL: Dapat Kursi sampai Tujuan",
+  "date": "2027-01-02T02:04:20.158Z",
+  "excerpt": "Panduan Simulator war KRL berisi tombol lari, duduk, minum, dan peta, pilihan penumpang, serta cara berangkat bersama teman di satu kereta.",
+  "body": [
+   "Pintu kereta terbuka, semua orang bergerak, dan kursi kosong tinggal sedikit. Simulator war KRL mengambil momen itu lalu menjadikannya permainan 3D. Di halaman mainnya, judul yang tertulis adalah War Kursi KRL.",
+   "## Tombol yang perlu dihafal",
+   "Di PC, WASD untuk berjalan, Shift untuk lari, dan Spasi untuk menyikut. Tekan E di dekat kursi supaya karakter duduk. Q untuk minum, M membuka peta, dan T untuk chat.",
+   "Di HP, sisi kiri layar menggerakkan karakter, sementara sisi kanan memutar kamera. Coba memutar pandangan sebelum pintu terbuka agar kursi lebih cepat terlihat.",
+   "## Siapa yang naik kereta",
+   "Pilihan penumpangnya beragam, mulai dari laki-laki, perempuan, kakek, dan nenek sampai ibu hamil, ibu yang membawa bayi, serta pengguna kruk. Baju dan tas juga bisa diganti.",
+   "## Rute dan teman",
+   "Pilih perjalanan dengan semua pemberhentian atau versi ringkas. Periksa peta kalau harus transit. Untuk berangkat bersama teman, buat ruang pribadi lalu salin undangannya dari menu."
+  ],
+  "faq": [
+   {
+    "q": "Bagaimana cara duduk?",
+    "a": "Dekati kursi kosong lalu tekan E di PC."
+   },
+   {
+    "q": "Apakah ada pemain lain di dalam kereta?",
+    "a": "Ada. Permainannya online, dan jumlah pemain yang aktif tampil di menu utama."
+   }
+  ]
+ },
+ {
   "game": "librecorsa",
   "title": "LibreCorsa: Latihan Balap Serius Langsung di Browser",
   "date": "2027-01-01T09:57:07.228Z",

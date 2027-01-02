@@ -1,5 +1,880 @@
 [
  {
+  "slug": "layangan",
+  "name": "Layangan",
+  "category": "Aksi",
+  "platforms": [
+   "Web",
+   "Mobile",
+   "PC"
+  ],
+  "play": "https://vibequest.my.id/layangan/",
+  "excerpt": "Terbangkan layangan di Layangan, jaga benang dari tarikan angin, lalu gesek benang lawan sampai putus. Ada mode Adventure, Survival, dan Online battle.",
+  "about": "Di Layangan kamu mengadu benang di langit sawah terasering. Tarik dan ulur sesuai angin, dekati layangan lawan, lalu gesek benangnya sampai putus.\n\nBenang yang aus bisa dipulihkan lewat daun sirih. Stage berikutnya terbuka bertahap, dan ada mode online untuk menantang pemain lain.",
+  "how": [
+   "Pilih layangan, karakter, dan mode, lalu tekan Mulai.",
+   "Tahan Tarik atau Spasi supaya layangan naik.",
+   "Ulur dengan Shift saat tegangan benang tinggi.",
+   "Arahkan dengan WASD atau tombol panah, lalu Sentak dengan E.",
+   "Di HP, putar layar ke posisi mendatar."
+  ],
+  "image": "/anh/layangan.webp",
+  "shots": [
+   "/anh/layangan-1.webp",
+   "/anh/layangan-2.webp"
+  ],
+  "usia": "7+",
+  "sumber": "https://www.threads.com/@budiaf_intan/post/DhpBXjgkggH",
+  "addedAt": "2027-01-02T02:04:51.158Z"
+ },
+ {
+  "slug": "kabinet-simulator",
+  "name": "Kabinet Simulator",
+  "category": "Strategi",
+  "platforms": [
+   "Web"
+  ],
+  "play": "https://kabinetsimulator.pages.dev/",
+  "embed": "https://kabinetsimulator.pages.dev/",
+  "excerpt": "Kabinet Simulator mengajakmu ikut pemilu Republik Saraya, menepati janji debat, menyusun kabinet, dan menjaga rakyat, kas, koalisi, serta stabilitas.",
+  "about": "Kabinet Simulator adalah game politik naratif di Republik Saraya, negara fiktif yang sebentar lagi menggelar pemilu. Kamu menyiapkan calon presiden, memilih wakil, lalu menghadapi debat.\n\nSetelah menang, ketua partai datang membawa daftar calon menteri. Setiap keputusan menggeser empat angka: Rakyat, Kas, Koalisi, dan Stabilitas.",
+  "how": [
+   "Tekan Mulai Kabinet Baru.",
+   "Isi nama negara dan ibu kota, atau pilih Nanti Saja untuk memakai nama bawaan.",
+   "Tentukan latar calon, partai, dan wakilnya.",
+   "Jawab debat dengan hati-hati karena sebagian jawaban dicatat sebagai janji.",
+   "Susun kabinet sambil memantau empat indikator di atas."
+  ],
+  "image": "/anh/kabinet-simulator.webp",
+  "shots": [
+   "/anh/kabinet-simulator-1.webp",
+   "/anh/kabinet-simulator-2.webp"
+  ],
+  "usia": "13+",
+  "sumber": "https://www.threads.com/@arkanperdana/post/DhntQeoneoi",
+  "addedAt": "2027-01-02T02:04:50.158Z"
+ },
+ {
+  "slug": "sabet",
+  "name": "Sabet",
+  "category": "Pertarungan",
+  "platforms": [
+   "Web",
+   "Mobile",
+   "PC"
+  ],
+  "play": "https://sabet-wayang.pages.dev/",
+  "embed": "https://sabet-wayang.pages.dev/",
+  "excerpt": "Sabet mempertemukan tokoh wayang kulit dalam duel. Pilih Gatotkaca atau kesatria lain, jalani lakonnya, atau bertahan di Perang Brubuh.",
+  "about": "Sabet adalah game duel wayang kulit dengan sepuluh tokoh Mahabharata. Layarnya menyerupai kelir yang diterangi blencong, dan para Punakawan ikut mengomentari pertarungan.\n\nAda tiga mode: Lakon yang mengikuti kisah tiap tokoh, Duel bebas melawan komputer, dan Perang Brubuh yang mendatangkan lawan bergantian sampai kamu kalah.",
+  "how": [
+   "Klik atau ketuk layar untuk menyalakan blencong.",
+   "Pilih Mode Lakon, Duel bebas, atau Perang Brubuh.",
+   "Tentukan tokoh, lawan, dan tingkat Mudah, Sedang, atau Sulit.",
+   "Buka Latihan atau Kombo untuk mengenal jurus.",
+   "Kumpulkan kepeng untuk membuka tokoh yang masih terkunci."
+  ],
+  "image": "/anh/sabet.webp",
+  "shots": [
+   "/anh/sabet-1.webp",
+   "/anh/sabet-2.webp",
+   "/anh/sabet-3.webp"
+  ],
+  "usia": "13+",
+  "sumber": "https://www.threads.com/@bagascpambudi/post/DhpaALylg8i",
+  "addedAt": "2027-01-02T02:04:49.158Z"
+ },
+ {
+  "slug": "kang-parkir-minimarket",
+  "name": "Kang Parkir Minimarket",
+  "category": "Simulasi",
+  "platforms": [
+   "Web",
+   "Mobile",
+   "PC"
+  ],
+  "play": "https://parkir.nurasyrof.com/",
+  "embed": "https://parkir.nurasyrof.com/",
+  "excerpt": "Jaga parkiran minimarket pada malam hari di Kang Parkir Minimarket. Arahkan motor dan mobil ke petak yang pas, lalu kejar target uang tiap malam.",
+  "about": "Di Kang Parkir Minimarket kamu bertugas di halaman toko mulai pukul 19.00. Ketuk kendaraan yang datang, pilih petak, lalu tagih ongkos sebelum pemiliknya pergi.\n\nAda lima malam dengan target berbeda, ditambah mode Lembur tanpa jam tutup. Antrean yang terlalu panjang mengurangi bintang penilaianmu.",
+  "how": [
+   "Pilih malam pertama dan tekan Mulai jaga.",
+   "Ikuti latihan singkat dengan dua pelanggan kalau baru mencoba.",
+   "Ketuk kendaraan, lalu pilih petak motor atau mobil yang sesuai.",
+   "Ambil bayaran saat pengunjung selesai belanja.",
+   "Capai target uang sebelum giliran jaga berakhir."
+  ],
+  "image": "/anh/kang-parkir-minimarket.webp",
+  "shots": [
+   "/anh/kang-parkir-minimarket-1.webp",
+   "/anh/kang-parkir-minimarket-2.webp"
+  ],
+  "usia": "10+",
+  "sumber": "https://www.threads.com/@nurasyrofm/post/DhnfMokE51e",
+  "addedAt": "2027-01-02T02:04:48.158Z"
+ },
+ {
+  "slug": "warkop-tengah-malam",
+  "name": "Warkop Tengah Malam",
+  "category": "Memasak",
+  "developer": "AC Game Hub",
+  "platforms": [
+   "Web",
+   "Mobile",
+   "PC"
+  ],
+  "play": "https://gamehub.acmanport.my.id/games/warkop-tengah-malam/",
+  "embed": "https://gamehub.acmanport.my.id/games/warkop-tengah-malam/",
+  "excerpt": "Temani Aa Asep di Warkop Tengah Malam. Masak nasi goreng, mi, dan roti bakar, seduh minuman, lalu sajikan sebelum pelanggan pergi.",
+  "about": "Warkop Tengah Malam menaruhmu di balik meja Aa Asep. Satu orang memasak untuk banyak pelanggan, dari nasi goreng dan mi rebus sampai kopi serta bajigur.\n\nKamu membaca pesanan di balon, menyusun bahan, lalu mengangkat masakan saat jarumnya berada di warna hijau atau emas.",
+  "how": [
+   "Tekan Buka warkop dan baca pesanan pelanggan.",
+   "Ketuk bahan, bubur, atau minuman yang diminta.",
+   "Pilih goreng, rebus, atau bakar, lalu ketuk alat masaknya ketika jarum di hijau atau emas.",
+   "Taruh makanan di nampan dan cek apakah pesanan minta dibungkus.",
+   "Ketuk pelanggan untuk menyajikan."
+  ],
+  "image": "/anh/warkop-tengah-malam.webp",
+  "shots": [
+   "/anh/warkop-tengah-malam-1.webp",
+   "/anh/warkop-tengah-malam-2.webp"
+  ],
+  "usia": "7+",
+  "addedAt": "2027-01-02T02:04:47.158Z"
+ },
+ {
+  "slug": "time-on-his-hands",
+  "name": "Time on His Hands",
+  "category": "Petualangan",
+  "developer": "AC Game Hub",
+  "platforms": [
+   "Web"
+  ],
+  "play": "https://gamehub.acmanport.my.id/games/time-on-his-hands/",
+  "embed": "https://gamehub.acmanport.my.id/games/time-on-his-hands/",
+  "excerpt": "Time on His Hands adalah komedi dunia terbuka berbahasa Inggris. Jelajahi lembah bersama Wendell, ngobrol dengan warga, dan cari 45 tombol.",
+  "about": "Wendell Pockett akhirnya libur setelah sebelas tahun bekerja tanpa cuti. Ia punya waktu seharian dan satu lembah penuh untuk dijelajahi.\n\nTime on His Hands merupakan cerita sampingan dari One Minute to Lunch. Game komedi berbahasa Inggris ini ditujukan untuk orang dewasa dan meminta pemain memperhatikan perubahan di kota pada waktu berbeda.",
+  "how": [
+   "Tekan Start the day off.",
+   "Jelajahi kota dan dekati warga untuk membaca dialognya.",
+   "Kumpulkan tombol yang tersebar, jumlahnya 45.",
+   "Putar waktu, lalu kunjungi tempat yang sama untuk melihat bedanya."
+  ],
+  "image": "/anh/time-on-his-hands.webp",
+  "shots": [
+   "/anh/time-on-his-hands-1.webp",
+   "/anh/time-on-his-hands-2.webp"
+  ],
+  "usia": "13+",
+  "addedAt": "2027-01-02T02:04:46.158Z"
+ },
+ {
+  "slug": "berlayar",
+  "name": "Berlayar",
+  "category": "Balapan",
+  "developer": "Anri Dicky",
+  "platforms": [
+   "Web",
+   "Mobile"
+  ],
+  "play": "https://berlayar.dcknr.web.id/",
+  "embed": "https://berlayar.dcknr.web.id/",
+  "excerpt": "Nakhodai kapal kayu di Berlayar. Antar tamu antarpulau di Teluk Lampung, balapan melawan komputer, atau ajak teman bermain online.",
+  "about": "Berlayar berlatar Teluk Lampung. Datuk Umar pensiun dan mewariskan kapal kayu tua, utang di warung, serta buku log yang halamannya robek.\n\nKamu bisa membawa wisatawan ke pulau, ikut balapan, memancing, atau bermain bareng teman. Halaman buku log yang terkumpul membuka tujuan baru seperti Anak Krakatau.",
+  "how": [
+   "Pilih Wisata, Balapan, atau Bareng di menu utama.",
+   "Geser pilihan kapal dan bandingkan laju, lincah, kuat, serta muatannya.",
+   "Tekan Berangkat dan tentukan pulau tujuan.",
+   "Tekan Angkat jangkar, lalu antar tamu sebelum batas waktu.",
+   "Kumpulkan halaman buku log untuk membuka pulau lain."
+  ],
+  "image": "/anh/berlayar.webp",
+  "shots": [
+   "/anh/berlayar-1.webp",
+   "/anh/berlayar-2.webp",
+   "/anh/berlayar-3.webp"
+  ],
+  "usia": "10+",
+  "addedAt": "2027-01-02T02:04:45.158Z"
+ },
+ {
+  "slug": "alfaapril",
+  "name": "ALFAAPRIL",
+  "category": "Simulasi",
+  "developer": "MDR KREATIF",
+  "platforms": [
+   "Web",
+   "Mobile",
+   "PC"
+  ],
+  "play": "https://dazzling-madeleine-1706bd.netlify.app/",
+  "embed": "https://dazzling-madeleine-1706bd.netlify.app/",
+  "excerpt": "Jadi kasir minimarket di ALFAAPRIL. Pindai belanjaan, isi rak, atur gaji untuk bayar kos, dan jaga kondisi tubuh setelah jam kerja.",
+  "about": "ALFAAPRIL adalah simulator 3D tentang pegawai minimarket yang tinggal di kos. Hari pertamamu dimulai pukul 07.00 dengan uang Rp150.000 dan tugas belajar mesin kasir.\n\nSelain melayani pembeli dan mengisi stok, kamu harus memperhatikan lapar, haus, energi, serta kebersihan karakter.",
+  "how": [
+   "Tekan Mulai Game dan baca tugas di kiri atas.",
+   "Dekati meja kasir, lalu tekan E atau tombol Aksi untuk membukanya.",
+   "Layani tiga pelanggan pertama untuk menyelesaikan latihan.",
+   "Isi kembali rak yang kosong.",
+   "Sisihkan gaji untuk kos dan kebutuhan harian."
+  ],
+  "image": "/anh/alfaapril.webp",
+  "shots": [
+   "/anh/alfaapril-1.webp",
+   "/anh/alfaapril-2.webp"
+  ],
+  "usia": "10+",
+  "addedAt": "2027-01-02T02:04:44.158Z"
+ },
+ {
+  "slug": "survive-down-under",
+  "name": "Survive Down Under",
+  "category": "Kasual",
+  "developer": "Mas Melbourne",
+  "platforms": [
+   "Web",
+   "Mobile",
+   "PC"
+  ],
+  "play": "https://downunder.titoharis.com/",
+  "excerpt": "Survive Down Under berisi 56 mini game tentang kejutan budaya di Australia. Tebak apa yang harus dilakukan dalam lima detik.",
+  "about": "Survive Down Under merangkum pengalaman pendatang di Australia menjadi 56 mini game singkat. Kamu hanya mendapat satu petunjuk kecil dan lima detik untuk menebak tindakan yang benar.\n\nTemanya dekat dengan keseharian, seperti menyetir di kiri, bundaran jalan, dan burung magpie. Teks permainannya berbahasa Inggris.",
+  "how": [
+   "Pilih Play untuk bermain atau Practice untuk latihan.",
+   "Baca petunjuk singkat yang muncul.",
+   "Ketuk, klik, atau tekan Spasi pada saat yang tepat.",
+   "Ulangi untuk memperbaiki Best run."
+  ],
+  "image": "/anh/survive-down-under.webp",
+  "shots": [
+   "/anh/survive-down-under-1.webp"
+  ],
+  "usia": "7+",
+  "addedAt": "2027-01-02T02:04:43.158Z"
+ },
+ {
+  "slug": "ngojek",
+  "name": "NgOjeK",
+  "category": "Simulasi",
+  "developer": "AC Game Hub",
+  "platforms": [
+   "Web"
+  ],
+  "play": "https://gamehub.acmanport.my.id/games/ngojek/",
+  "embed": "https://gamehub.acmanport.my.id/games/ngojek/",
+  "excerpt": "Narik ojek di jalanan Jakarta lewat NgOjeK. Antar makanan dan penumpang, jaga pesanan tetap utuh, dan kumpulkan uang selama seminggu.",
+  "about": "NgOjeK menjadikanmu pengemudi ojek online di kawasan Sudirman dan Thamrin. Hari Senin dimulai dengan order makanan, lengkap dengan kuah yang tidak boleh tumpah.\n\nMode Narik seminggu memberimu tujuan: menabung Rp900.000 untuk laptop Sari. Penghasilan juga bisa dipakai di bengkel.",
+  "how": [
+   "Pilih mode, lokasi, dan motor di menu awal.",
+   "Tekan Mulai narik, baca tugas hari itu, lalu Berangkat.",
+   "Datangi titik penjemputan sebelum menuju alamat tujuan.",
+   "Gunakan rupiah yang terkumpul untuk sewa motor atau bengkel."
+  ],
+  "image": "/anh/ngojek.webp",
+  "shots": [
+   "/anh/ngojek-1.webp",
+   "/anh/ngojek-2.webp"
+  ],
+  "usia": "10+",
+  "addedAt": "2027-01-02T02:04:42.158Z"
+ },
+ {
+  "slug": "one-minute-to-lunch",
+  "name": "One Minute to Lunch",
+  "category": "Asah Otak",
+  "developer": "AC Game Hub",
+  "platforms": [
+   "Web"
+  ],
+  "play": "https://gamehub.acmanport.my.id/games/one-minute-to-lunch/",
+  "embed": "https://gamehub.acmanport.my.id/games/one-minute-to-lunch/",
+  "excerpt": "Jam kota berhenti di 11.59 dan tak seorang pun boleh makan. Bantu Wendell memperbaikinya di One Minute to Lunch, teka-teki komedi lima bab.",
+  "about": "Wendell Pockett baru sehari bekerja sebagai pemutar jam, lalu jam kotanya rusak. Selama lonceng siang belum berbunyi, seluruh warga Little Dithering belum boleh makan.\n\nOne Minute to Lunch adalah petualangan tunjuk dan klik berbahasa Inggris dalam lima bab. Pembuatnya menyebut humornya ditujukan untuk orang dewasa.",
+  "how": [
+   "Tekan Start the game atau pilih bab.",
+   "Klik benda dan tokoh untuk mencari petunjuk.",
+   "Gunakan List what's here kalau ada benda yang terlewat.",
+   "Cocokkan barang bawaan dengan masalah warga.",
+   "Buka Map untuk pindah tempat."
+  ],
+  "image": "/anh/one-minute-to-lunch.webp",
+  "shots": [
+   "/anh/one-minute-to-lunch-1.webp",
+   "/anh/one-minute-to-lunch-2.webp"
+  ],
+  "usia": "13+",
+  "addedAt": "2027-01-02T02:04:41.158Z"
+ },
+ {
+  "slug": "wengi",
+  "name": "WENGI",
+  "category": "Horor",
+  "developer": "IAAN",
+  "platforms": [
+   "Web",
+   "Mobile"
+  ],
+  "play": "https://wengithevillageholdsasecret.netlify.app/",
+  "embed": "https://wengithevillageholdsasecret.netlify.app/",
+  "excerpt": "WENGI adalah game horor 3D orang pertama di desa Yogyakarta karya IAAN. Telusuri desa, cari petunjuk, dan ungkap kisah satu keluarga.",
+  "about": "WENGI membawa kamu ke sebuah desa di Yogyakarta yang menyimpan rahasia lama. Dari sudut pandang orang pertama, kamu menjelajah dan mengumpulkan petunjuk tentang sebuah keluarga.\n\nGame ini dikembangkan secara independen oleh IAAN. Kamu bisa memainkannya di browser atau memasang versi Android.",
+  "how": [
+   "Tekan Mainkan WENGI untuk membuka versi browser.",
+   "Ketuk layar, lalu pilih Mulai permainan.",
+   "Jelajahi desa dan periksa petunjuk di sekitarnya.",
+   "Pakai Lanjutkan permainan untuk kembali ke cerita."
+  ],
+  "image": "/anh/wengi.webp",
+  "shots": [
+   "/anh/wengi-1.webp",
+   "/anh/wengi-2.webp"
+  ],
+  "usia": "13+",
+  "addedAt": "2027-01-02T02:04:40.158Z"
+ },
+ {
+  "slug": "game-angkot-kejar-setoran-90-detik",
+  "name": "Game Angkot: Kejar Setoran 90 Detik",
+  "category": "Simulasi",
+  "developer": "Game Angkot",
+  "platforms": [
+   "Web",
+   "Mobile",
+   "PC"
+  ],
+  "play": "https://gameangkot.com/",
+  "embed": "https://gameangkot.com/",
+  "excerpt": "Jadi sopir angkot 01 di Game Angkot: Kejar Setoran 90 Detik. Angkut penumpang, berhenti saat ada seruan Kiri, Bang, dan lunasi setoran.",
+  "about": "Game Angkot memberimu 90 detik untuk menarik penumpang di trayek 01. Pepet lajur kiri, berhenti di kotak kuning, lalu turunkan orang ketika terdengar seruan \"Kiri, Bang!\".\n\nSetoran hari pertama Rp40.000 dan naik setiap hari. Mulai hari ketiga, angkot bernomor 07 ikut memperebutkan penumpang.",
+  "how": [
+   "Tekan Main Game Angkot, lalu Narik hari 1.",
+   "Pindah lajur dengan panah, A dan D, atau geser layar.",
+   "Tahan Rem, Spasi, atau S sampai berhenti di kotak kuning.",
+   "Menepi ketika penumpang meminta turun.",
+   "Lunasi setoran sebelum 90 detik habis."
+  ],
+  "image": "/anh/game-angkot-kejar-setoran-90-detik.webp",
+  "shots": [
+   "/anh/game-angkot-kejar-setoran-90-detik-1.webp",
+   "/anh/game-angkot-kejar-setoran-90-detik-2.webp"
+  ],
+  "usia": "7+",
+  "addedAt": "2027-01-02T02:04:39.158Z"
+ },
+ {
+  "slug": "turun-gunung",
+  "name": "Turun Gunung",
+  "category": "Olahraga",
+  "developer": "AC Game Hub",
+  "platforms": [
+   "Web",
+   "Mobile",
+   "PC"
+  ],
+  "play": "https://gamehub.acmanport.my.id/games/turun-gunung/",
+  "embed": "https://gamehub.acmanport.my.id/games/turun-gunung/",
+  "excerpt": "Meluncur dengan longboard di jalan pegunungan lewat Turun Gunung. Kejar rival dari Jatiluwih, atur kecepatan, dan jangan telat menikung.",
+  "about": "Turun Gunung adalah game longboard menuruni jalan pegunungan Indonesia. Salah satu lintasannya Jatiluwih di Bali, yang bisa dijalani saat subuh, siang, senja, atau malam.\n\nRival sudah berada di depan sejak awal. Tugasmu menyusul sambil menghindari kendaraan dan menjaga papan tetap di jalan.",
+  "how": [
+   "Pilih waktu, gunung, dan pemain, lalu tekan Start descent.",
+   "Belokkan papan dengan tombol panah kiri dan kanan.",
+   "Tahan panah atas untuk merunduk dan menambah laju.",
+   "Tekan Spasi sebentar untuk menikung tajam, tahan untuk melambat.",
+   "Tekan R kalau ingin mengulang."
+  ],
+  "image": "/anh/turun-gunung.webp",
+  "shots": [
+   "/anh/turun-gunung-1.webp",
+   "/anh/turun-gunung-2.webp"
+  ],
+  "usia": "10+",
+  "addedAt": "2027-01-02T02:04:38.158Z"
+ },
+ {
+  "slug": "wengi-trowulan",
+  "name": "Wengi Trowulan",
+  "category": "Horor",
+  "developer": "MCPC Studio",
+  "platforms": [
+   "Web",
+   "Mobile",
+   "PC"
+  ],
+  "info": "https://wengitrowulan.my.id/",
+  "excerpt": "Wengi Trowulan adalah horor aksi berlatar Jawa dari MCPC Studio. Gerbangnya dijadwalkan terbuka untuk umum pada 4 Januari 2027.",
+  "about": "Dua belas orang masuk ke Alas Wengi, dan hanya karaktermu yang keluar. Wengi Trowulan memakai misteri itu sebagai pembuka horor aksi berlatar Jawa.\n\nSaat data ini dicatat, hanya penguji dengan kode yang bisa masuk. Halaman resminya menulis pembukaan untuk umum pada Senin, 4 Januari 2027, pukul 00.00 WIB.",
+  "how": [
+   "Buka halaman resmi untuk memeriksa status pembukaan.",
+   "Masukkan kode penguji kalau kamu sudah menerimanya.",
+   "Tanpa kode, tunggu jadwal untuk umum."
+  ],
+  "image": "/anh/wengi-trowulan.webp",
+  "shots": [
+   "/anh/wengi-trowulan-1.webp"
+  ],
+  "usia": "13+",
+  "addedAt": "2027-01-02T02:04:37.158Z"
+ },
+ {
+  "slug": "gas-tol",
+  "name": "Gas Tol",
+  "category": "Balapan",
+  "platforms": [
+   "Web",
+   "Mobile",
+   "PC"
+  ],
+  "play": "https://gastol.gamesantuy.site/",
+  "embed": "https://gastol.gamesantuy.site/",
+  "excerpt": "Berangkat dari BSD di Gas Tol, pilih rute ke Ancol, Priok, bandara, atau TMII. Jaga saldo e-toll dan balapan sampai empat orang.",
+  "about": "Gas Tol mengajakmu balapan di jalan tol Jabodetabek. Semua perjalanan dimulai dari BSD, dengan rute, tarif, dan gerbang yang berbeda menurut tujuan.\n\nKamu bisa mengejar waktu sendirian, melawan tiga mobil komputer, atau bermain dengan teman. Kecepatan saja tidak cukup, karena kartu e-toll juga harus terisi.",
+  "how": [
+   "Pilih Main sendiri atau Main bareng teman.",
+   "Tentukan tujuan, jalur, mode, dan panjang permainan.",
+   "Isi saldo e-toll kalau kurang dari tarif rute.",
+   "Kemudikan mobil dengan WASD atau panah, atau tombol sentuh di HP.",
+   "Berhenti di samping mesin tol sampai kartu terbaca."
+  ],
+  "image": "/anh/gas-tol.webp",
+  "shots": [
+   "/anh/gas-tol-1.webp",
+   "/anh/gas-tol-2.webp"
+  ],
+  "usia": "10+",
+  "sumber": "https://www.threads.com/@makaron_asin/post/Dhp6BrEGTd6",
+  "addedAt": "2027-01-02T02:04:36.158Z"
+ },
+ {
+  "slug": "rintis-4x4",
+  "name": "RINTIS 4x4",
+  "category": "Simulasi",
+  "platforms": [
+   "Web"
+  ],
+  "info": "https://rintis.arcelio.xyz/",
+  "excerpt": "RINTIS 4x4 adalah simulator offroad yang masih beta tertutup. Survei jalan berlumpur dengan jip, lalu kirim trafo ke Desa Sukateles.",
+  "about": "RINTIS 4x4 bercerita tentang tim yang membuka akses ke Desa Sukateles setelah bencana. Jip memeriksa jalur lebih dulu, lalu truk 6x6 menyusul membawa trafo listrik.\n\nPermainannya masih dalam tahap beta tertutup. Pendaftaran memakai akun Google, dan halaman resminya menyebut pemain bisa masuk selama kuota tersedia.",
+  "how": [
+   "Buka halaman resmi RINTIS 4x4.",
+   "Baca keterangan beta dan kuotanya.",
+   "Daftar dengan akun Google kalau kamu bersedia memakainya."
+  ],
+  "image": "/anh/rintis-4x4.webp",
+  "shots": [
+   "/anh/rintis-4x4-1.webp"
+  ],
+  "usia": "10+",
+  "sumber": "https://www.threads.com/@sae_pool/post/Dhm95NmE4ph",
+  "addedAt": "2027-01-02T02:04:35.158Z"
+ },
+ {
+  "slug": "asisten-killer-tycoon",
+  "name": "Asisten Killer Tycoon",
+  "category": "Simulasi",
+  "developer": "Illusory Tech",
+  "platforms": [
+   "Web"
+  ],
+  "play": "https://asisten-killer-tycoon.vercel.app/",
+  "excerpt": "Jadi asisten lab di Asisten Killer Tycoon. Ukur margin, cek tinta, beri stempel LOLOS, REVISI, atau NOL, lalu balas chat malam hari.",
+  "about": "Asisten Killer Tycoon adalah simulasi asisten laboratorium kampus selama 14 pekan. Siang hari kamu mengaudit laporan praktikum, dan malam hari pesan darurat mulai berdatangan.\n\nTiga nilai menentukan nasibmu: Kepatuhan, Simpati, dan Stamina. Kalau salah satunya habis, semestermu bisa berakhir lebih cepat.",
+  "how": [
+   "Tekan Mulai Semester Baru dan baca memo pekan itu.",
+   "Buka Meja Audit, lalu periksa sampul serta halaman laporan.",
+   "Pakai Penggaris dan alat lain untuk mencocokkan aturan.",
+   "Beri stempel LOLOS, REVISI, atau NOL.",
+   "Balas chat malam tanpa menguras stamina."
+  ],
+  "image": "/anh/asisten-killer-tycoon.webp",
+  "shots": [
+   "/anh/asisten-killer-tycoon-1.webp",
+   "/anh/asisten-killer-tycoon-2.webp"
+  ],
+  "usia": "13+",
+  "addedAt": "2027-01-02T02:04:34.158Z"
+ },
+ {
+  "slug": "lereng-3d",
+  "name": "Lereng 3D",
+  "category": "Balapan",
+  "developer": "HLG Luno",
+  "platforms": [
+   "Web",
+   "PC"
+  ],
+  "play": "https://lereng-jawa-mx.alertring16384.chatgpt.site/",
+  "embed": "https://lereng-jawa-mx.alertring16384.chatgpt.site/",
+  "excerpt": "Pacu sepeda menuruni gunung di Lereng 3D. Ada lintasan Merbabu, Gede, Sindoro, sampai Slamet, plus mode multiplayer dan lawan CPU.",
+  "about": "Lereng 3D adalah balap sepeda di jalur pegunungan dengan jurang di sisi jalan. Menu awalnya menampilkan sebelas lintasan, dari Merbabu via Selo sampai turunan bersalju.\n\nKamu bisa memilih Balap, Multiplayer, Jelajah, atau melawan CPU. Jatuh ke jurang langsung menghentikan percobaan, jadi pengereman sama pentingnya dengan kecepatan.",
+  "how": [
+   "Tekan tombol apa saja, lalu pilih lintasan dan mode.",
+   "Belok dengan panah kiri dan kanan.",
+   "Rem memakai panah bawah, dan boost memakai panah atas.",
+   "Tekan Spasi untuk melompat dan E untuk item.",
+   "Pilih Coba lagi setelah terjatuh."
+  ],
+  "image": "/anh/lereng-3d.webp",
+  "shots": [
+   "/anh/lereng-3d-1.webp",
+   "/anh/lereng-3d-2.webp",
+   "/anh/lereng-3d-3.webp"
+  ],
+  "usia": "10+",
+  "addedAt": "2027-01-02T02:04:33.158Z"
+ },
+ {
+  "slug": "kelana-dunia",
+  "name": "Kelana Dunia",
+  "category": "Edukasi",
+  "developer": "Farraas",
+  "platforms": [
+   "Web",
+   "Mobile"
+  ],
+  "play": "https://kelana-dunia.id/",
+  "excerpt": "Uji pengetahuan geografi dan sejarah di Kelana Dunia. Jawab tantangan harian tentang Indonesia, dunia, dan peradaban Islam, lalu isi paspormu.",
+  "about": "Kelana Dunia menyajikan kuis geografi dan sejarah dalam bentuk perjalanan antarpulau. Ada tiga tujuan: Indonesia, Dunia, dan Dunia Islam.\n\nSoalnya berganti setiap hari. Jawabanmu mengisi paspor, sementara menu Belajar dan Toko menemani perjalanan. Bahasanya bisa diganti antara Indonesia dan Inggris.",
+  "how": [
+   "Pilih bahasa ID atau EN di kanan atas.",
+   "Ketuk pulau Indonesia, Dunia, atau Dunia Islam.",
+   "Pecahkan soal dari petunjuk yang diberikan.",
+   "Lihat Paspor untuk mengecek kemajuan.",
+   "Datang lagi besok untuk soal baru."
+  ],
+  "image": "/anh/kelana-dunia.webp",
+  "shots": [
+   "/anh/kelana-dunia-1.webp"
+  ],
+  "usia": "Semua umur",
+  "addedAt": "2027-01-02T02:04:32.158Z"
+ },
+ {
+  "slug": "poker-tongkrongan",
+  "name": "Poker Tongkrongan",
+  "category": "Strategi",
+  "developer": "SIVORA STUDIO",
+  "platforms": [
+   "Web"
+  ],
+  "play": "https://main.pokertongkrongan.online/",
+  "excerpt": "Habiskan kartu lebih dulu di Poker Tongkrongan, tetapi jangan menutup dengan kartu 2. Main Ranked, lawan bot, atau bareng teman tanpa taruhan.",
+  "about": "Poker Tongkrongan adalah permainan kartu berebut habis. Kamu membalas kombinasi di meja dengan jenis yang sama dan nilai lebih tinggi, atau melewatkan giliran.\n\nLayar pembukanya menegaskan tidak ada taruhan uang dan menolak judi online. Kamu bisa ikut Ranked, mengundang teman dengan kode, atau berlatih melawan bot.",
+  "how": [
+   "Tekan Sip, kocok kartunya, lalu pilih Main.",
+   "Mulai melawan bot kalau belum hafal aturannya.",
+   "Balas kombinasi dengan jenis yang sama dan nilai lebih tinggi.",
+   "Pilih pass kalau ingin menyimpan kartu.",
+   "Habiskan kartu tanpa menutup memakai kartu 2."
+  ],
+  "image": "/anh/poker-tongkrongan.webp",
+  "shots": [
+   "/anh/poker-tongkrongan-1.webp"
+  ],
+  "usia": "13+",
+  "addedAt": "2027-01-02T02:04:31.158Z"
+ },
+ {
+  "slug": "simulator-crane",
+  "name": "Simulator Crane",
+  "category": "Simulasi",
+  "platforms": [
+   "Web",
+   "Mobile",
+   "PC"
+  ],
+  "play": "https://simulatorcrane.my.id/",
+  "excerpt": "Angkat palet, redam ayunan, dan lawan angin di Simulator Crane. Cobalah tower crane dan mobile crane, lalu rebut posisi di papan skor.",
+  "about": "Simulator Crane mengajakmu duduk di kabin operator proyek bangunan. Level pertama meminta palet bata dipindahkan ke lantai dua dengan tower crane kecil.\n\nBeban berayun mengikuti gerakan tuas dan angin. Tugas berikutnya memperkenalkan menara lebih tinggi, mobile crane, serta lokasi yang tertutup gedung.",
+  "how": [
+   "Isi nama pemain untuk papan skor.",
+   "Tekan Mulai main untuk membuka level pertama.",
+   "Gerakkan beban perlahan dan tunggu ayunannya reda.",
+   "Ikuti aba-aba rigger saat titik tujuan tidak terlihat.",
+   "Lulus level 3 untuk membuka Proyek Sampingan."
+  ],
+  "image": "/anh/simulator-crane.webp",
+  "shots": [
+   "/anh/simulator-crane-1.webp",
+   "/anh/simulator-crane-2.webp"
+  ],
+  "usia": "10+",
+  "sumber": "https://www.threads.com/@halozharr/post/DhqB7RZkoR6",
+  "addedAt": "2027-01-02T02:04:30.158Z"
+ },
+ {
+  "slug": "selepas-gelap",
+  "name": "Selepas Gelap",
+  "category": "Horor",
+  "developer": "Syech Pranata",
+  "platforms": [
+   "Web"
+  ],
+  "play": "https://selepasgelap.pages.dev/",
+  "embed": "https://selepasgelap.pages.dev/",
+  "excerpt": "Selepas Gelap mengumpulkan lima kisah horor interaktif karya Syech Pranata. Pilih bab mana pun, baca petunjuk, dan tentukan akhir ceritanya.",
+  "about": "Selepas Gelap adalah kumpulan lima bab horor karya Syech Pranata. Kamu bisa membuka bab mana saja sejak awal, dari kos tua sampai sentral telepon.\n\nBab terbarunya, Tungguin Bapak, Ya, mengikuti Wening yang menemani jenazah ayahnya. Dari dapur, ia mendengar suara yang seharusnya tidak ada lagi.",
+  "how": [
+   "Pilih satu bab, lalu tekan Buka bab.",
+   "Atur suara, teks, dan gerakan di Pengaturan.",
+   "Periksa benda dan baca petunjuk di setiap ruangan.",
+   "Tentukan pilihan yang memengaruhi akhir kisah.",
+   "Buka Jeda lalu Pilih Bab untuk pindah cerita."
+  ],
+  "image": "/anh/selepas-gelap.webp",
+  "shots": [
+   "/anh/selepas-gelap-1.webp"
+  ],
+  "usia": "16+",
+  "addedAt": "2027-01-02T02:04:29.158Z"
+ },
+ {
+  "slug": "hours-of-waste",
+  "name": "Hours of Waste",
+  "category": "Horor",
+  "developer": "Northive Studio",
+  "platforms": [
+   "Web",
+   "Mobile",
+   "PC"
+  ],
+  "play": "https://northivestudio.itch.io/the-hours-of-waste",
+  "excerpt": "Pilah sampah sampai pukul enam pagi di Hours of Waste. Satu kesalahan membuat Mr. Nap turun, dan kesalahan berikutnya bisa mengakhiri malammu.",
+  "about": "Hours of Waste mengurungmu di pabrik mainan tua milik Mr. Nap. Setiap malam, sampah jatuh ke meja dan harus dimasukkan ke tong organik, anorganik, atau medis.\n\nTampilannya hitam putih dengan gangguan gambar ala kaset VHS. Ada lima malam, 26 jenis sampah, serta pemadaman lampu yang harus ditangani dalam hitungan detik.",
+  "how": [
+   "Buka halaman itch.io, lalu tekan Run Hours of Waste.",
+   "Seret sampah ke tong yang benar.",
+   "Keringkan benda basah di kipas dan potong kabel dengan cutter.",
+   "Baca empat kertas di meja kalau ragu.",
+   "Saat lampu padam, bakar benda yang ada di daftar bakar."
+  ],
+  "image": "/anh/hours-of-waste.webp",
+  "shots": [
+   "/anh/hours-of-waste-1.webp",
+   "/anh/hours-of-waste-2.webp"
+  ],
+  "usia": "16+",
+  "addedAt": "2027-01-02T02:04:28.158Z"
+ },
+ {
+  "slug": "touring-fun",
+  "name": "Touring Fun",
+  "category": "Balapan",
+  "developer": "Valian Masdani",
+  "platforms": [
+   "Web",
+   "Mobile",
+   "PC"
+  ],
+  "play": "https://vmasdani.my.id/touring-fun",
+  "embed": "https://vmasdani.my.id/touring-fun",
+  "excerpt": "Keliling Indonesia naik motor di Touring Fun. Nikmati jalan desa, naik feri antarpulau, ambil foto, atau adu waktu di Sentul dan Mandalika.",
+  "about": "Touring Fun mengutamakan perjalanan. Pilih motor, tekan Berangkat, lalu susuri jalan dari Sabang sampai Lombok tanpa daftar misi.\n\nKamu bisa turun dari motor, berjalan kaki, dan memotret pemandangan. Kalau ingin lebih cepat, sirkuit Sentul, Gery Mang, dan Mandalika menyediakan papan waktu.",
+  "how": [
+   "Tunggu unduhan awal sekitar 56 MB selesai.",
+   "Pilih motor dan tekan Berangkat.",
+   "Gas dengan W atau panah atas, rem dengan S, belok dengan A dan D.",
+   "Aktifkan Auto steer kalau butuh bantuan.",
+   "Buka peta untuk pindah lokasi."
+  ],
+  "image": "/anh/touring-fun.webp",
+  "shots": [
+   "/anh/touring-fun-1.webp"
+  ],
+  "usia": "7+",
+  "sumber": "https://www.threads.com/@vmasdani/post/DhihkF-gXfj",
+  "addedAt": "2027-01-02T02:04:27.158Z"
+ },
+ {
+  "slug": "warkop-simulator-pak-karso",
+  "name": "Warkop Simulator",
+  "category": "Simulasi",
+  "developer": "Fivedev Studio",
+  "platforms": [
+   "Web",
+   "Mobile"
+  ],
+  "play": "https://play.warkopsimulator.com/",
+  "embed": "https://play.warkopsimulator.com/",
+  "excerpt": "Warkop Simulator karya Fivedev Studio mengajakmu meneruskan warung Bapak. Takar kopi, goreng camilan, bantu warga, lalu kembangkan usaha.",
+  "about": "Warung kopi peninggalan Bapak kini menjadi tanggunganmu. Di Warkop Simulator buatan Fivedev Studio, kamu menamai warung, memilih penjaga, dan melayani warga kampung di Jawa Timur.\n\nTakaran kopi dan warna gorengan memengaruhi bintang pesanan. Keuntungannya bisa dipakai untuk membuka cabang, konter HP, atau kos-kosan.",
+  "how": [
+   "Beri nama warung dan tekan Buka warung.",
+   "Pilih penjual, lalu isi namanya.",
+   "Tuang air dari ceret sesuai takaran.",
+   "Angkat gorengan saat berwarna kuning keemasan.",
+   "Gunakan laba untuk menambah usaha."
+  ],
+  "image": "/anh/warkop-simulator-pak-karso.webp",
+  "shots": [
+   "/anh/warkop-simulator-pak-karso-1.webp",
+   "/anh/warkop-simulator-pak-karso-2.webp"
+  ],
+  "usia": "10+",
+  "addedAt": "2027-01-02T02:04:26.158Z"
+ },
+ {
+  "slug": "ditanya-mulu",
+  "name": "Ditanya Mulu",
+  "category": "Simulasi",
+  "platforms": [
+   "Web"
+  ],
+  "play": "https://ditanyamulu.my.id/",
+  "embed": "https://ditanyamulu.my.id/",
+  "excerpt": "Hadapi Tante Maya, Om Doni, dan grup WA keluarga di Ditanya Mulu. Cari kerja, menabung, dan jaga kewarasan selama 52 minggu.",
+  "about": "Ditanya Mulu adalah simulator kumpul keluarga tentang lulusan baru yang terus ditanya soal kerja dan jodoh. Setiap jawaban bisa memengaruhi Kewarasan atau Restu keluarga.\n\nVersi gratis berisi satu tahun penuh atau 52 minggu tanpa daftar akun. Kelanjutan ceritanya tersedia sebagai pembelian Premium sekali bayar.",
+  "how": [
+   "Isi nama, pilih karakter, dan tentukan jurusan kuliah.",
+   "Jawab kerabat dengan Sabar, Ngeles, atau Balas nyinyir.",
+   "Cari kerja dan kumpulkan tabungan di antara acara.",
+   "Pantau Kewarasan supaya tidak habis."
+  ],
+  "image": "/anh/ditanya-mulu.webp",
+  "shots": [
+   "/anh/ditanya-mulu-1.webp",
+   "/anh/ditanya-mulu-2.webp"
+  ],
+  "usia": "13+",
+  "sumber": "https://www.threads.com/@ditanya.mulu/post/DhiCl1QAMM-",
+  "addedAt": "2027-01-02T02:04:25.158Z"
+ },
+ {
+  "slug": "streetball-basketball",
+  "name": "Streetball Basketball",
+  "category": "Olahraga",
+  "developer": "Roya Racer",
+  "platforms": [
+   "Web",
+   "Mobile",
+   "PC"
+  ],
+  "play": "https://muse.ai/s/streetball-basketball-xaxc7gb9xecxfmm/a0mB-fcvHp52VwFv7Hp2uRqCMENlns6Ct7Ne8wKqsgo",
+  "excerpt": "Main basket 3 lawan 3 di tepi pantai lewat Streetball Basketball. Ada duel online 1 lawan 1, kontes slam dunk, three point, dan latihan.",
+  "about": "Streetball Basketball membawa pertandingan tiga lawan tiga ke lapangan pantai. Kamu bisa mengoper, merebut bola, menembak dari jauh, atau melakukan slam dunk.\n\nSelain Quick match, tersedia duel online dengan kode ruang, Slam dunk contest, Three point, dan Free training. Kontrol layar sentuh, keyboard, serta gamepad didukung.",
+  "how": [
+   "Tunggu pemuatan awal, lalu pilih Quick match.",
+   "Tentukan durasi 2, 5, atau 10 menit.",
+   "Gerakkan pemain dengan joystick layar atau WASD.",
+   "Tahan tombol B dan lepas di zona hijau untuk menembak.",
+   "Dekati ring dan tekan A untuk slam dunk."
+  ],
+  "image": "/anh/streetball-basketball.webp",
+  "shots": [
+   "/anh/streetball-basketball-1.webp"
+  ],
+  "usia": "7+",
+  "addedAt": "2027-01-02T02:04:24.158Z"
+ },
+ {
+  "slug": "desa-gali-pov-setelah-phk",
+  "name": "Desa Gali",
+  "category": "Santai",
+  "developer": "Fried Banana Studio",
+  "platforms": [
+   "Web",
+   "PC"
+  ],
+  "play": "https://desagali.pages.dev/",
+  "embed": "https://desagali.pages.dev/",
+  "excerpt": "Pulang kampung setelah PHK di Desa Gali. Temui warga, pilih kartu aksi tiap hari, dan tentukan satu dari empat akhir cerita.",
+  "about": "Desa Gali menggabungkan simulasi hidup dan novel visual. Kamu kembali ke rumah Ibu setelah kena PHK, tetapi belum berani menceritakan alasannya.\n\nEmpat kartu aksi membatasi kegiatanmu setiap hari. Warga, pekerjaan, dan tingkat stres ikut membentuk cerita yang selesai dalam kira-kira empat jam.",
+  "how": [
+   "Pilih bahasa, lalu tekan Mulai.",
+   "Berjalan dengan WASD atau panah.",
+   "Tekan E untuk bicara atau masuk, dan M untuk membuka peta.",
+   "Gunakan kartu aksi siang dan malam.",
+   "Perhatikan stres saat memilih jawaban."
+  ],
+  "image": "/anh/desa-gali-pov-setelah-phk.webp",
+  "shots": [
+   "/anh/desa-gali-pov-setelah-phk-1.webp",
+   "/anh/desa-gali-pov-setelah-phk-2.webp"
+  ],
+  "usia": "13+",
+  "addedAt": "2027-01-02T02:04:23.158Z"
+ },
+ {
+  "slug": "cerita-5-gembel",
+  "name": "Cerita 5 Gembel",
+  "category": "Petualangan",
+  "developer": "Bujang Lapuk Production",
+  "platforms": [
+   "Web"
+  ],
+  "play": "https://cerita5gembel.vercel.app/",
+  "embed": "https://cerita5gembel.vercel.app/",
+  "excerpt": "Ikuti persahabatan Apip, Atal, Abdur, Dany, dan Om di Cerita 5 Gembel. Kisah piksel 12 bab dengan dialog bersuara dan gaple.",
+  "about": "Cerita 5 Gembel adalah game piksel tentang lima sahabat yang mulai sibuk dengan hidup masing-masing. Ada yang memikirkan pekerjaan, ada pula yang baru menjadi ayah.\n\nKamu bergantian memerankan mereka sepanjang prolog dan dua belas bab. Di sela cerita ada percakapan, jalan-jalan, naik motor, dan permainan gaple.",
+  "how": [
+   "Ketuk layar, lalu pilih Mulai baru.",
+   "Ikuti dialog dan tentukan tanggapanmu.",
+   "Mainkan kegiatan selingan seperti gaple atau naik motor.",
+   "Gunakan Pilih bab, Simpanan, dan Album untuk kembali ke bagian cerita."
+  ],
+  "image": "/anh/cerita-5-gembel.webp",
+  "shots": [
+   "/anh/cerita-5-gembel-1.webp"
+  ],
+  "usia": "13+",
+  "addedAt": "2027-01-02T02:04:22.158Z"
+ },
+ {
+  "slug": "main-pingpong",
+  "name": "Main Pingpong",
+  "category": "Olahraga",
+  "developer": "Semut Kecil Game Dev",
+  "platforms": [
+   "Web",
+   "Mobile"
+  ],
+  "play": "https://main-pingpong.netlify.app/",
+  "embed": "https://main-pingpong.netlify.app/",
+  "excerpt": "Ayun bet dan kejar poin di Main Pingpong. Lawan komputer dengan tiga tingkat kesulitan atau buat ruang untuk bermain berdua.",
+  "about": "Main Pingpong adalah tenis meja 3D yang bisa langsung dimainkan di browser. Kamu melihat meja dari belakang bet, sementara lawan menunggu di seberang net.\n\nPertandingan bisa memakai format terbaik dari tiga, lima, atau tujuh set. Tersedia permainan melawan komputer dan mode dua orang.",
+  "how": [
+   "Buka Pengaturan untuk memilih tingkat lawan dan jumlah set.",
+   "Tekan Mulai untuk melawan komputer.",
+   "Geser ke atas, lalu ayun untuk servis.",
+   "Pilih Main 2 Orang dan Buat Ruang untuk mengajak teman."
+  ],
+  "image": "/anh/main-pingpong.webp",
+  "shots": [
+   "/anh/main-pingpong-1.webp",
+   "/anh/main-pingpong-2.webp"
+  ],
+  "usia": "7+",
+  "addedAt": "2027-01-02T02:04:21.158Z"
+ },
+ {
+  "slug": "simulator-war-krl",
+  "name": "Simulator war KRL",
+  "category": "Simulasi",
+  "developer": "Din Akhdan",
+  "platforms": [
+   "Web",
+   "Mobile",
+   "PC"
+  ],
+  "play": "https://warkrl.pantauakh.web.id/",
+  "embed": "https://warkrl.pantauakh.web.id/",
+  "excerpt": "Rebut kursi sebelum kereta penuh di Simulator war KRL. Pilih penumpang dan stasiun, transit di Jabodetabek, lalu main bareng pemain lain.",
+  "about": "Simulator war KRL, yang di layar gamenya berjudul War Kursi KRL, mengubah perjalanan kereta Jabodetabek menjadi lomba mencari tempat duduk. Pemain lain bisa berada di kereta yang sama.\n\nKamu memilih penumpang, menentukan stasiun, lalu berlari, menyikut, dan transit sampai tujuan. Ada ruang pribadi untuk rombongan sendiri.",
+  "how": [
+   "Tekan Mulai, isi nama panggilan, dan atur penampilan.",
+   "Pilih stasiun asal dan tujuan.",
+   "Berjalan dengan WASD, lari dengan Shift, atau geser sisi kiri layar HP.",
+   "Dekati kursi kosong dan tekan E.",
+   "Tekan M untuk melihat peta."
+  ],
+  "image": "/anh/simulator-war-krl.webp",
+  "shots": [
+   "/anh/simulator-war-krl-1.webp",
+   "/anh/simulator-war-krl-2.webp"
+  ],
+  "usia": "10+",
+  "addedAt": "2027-01-02T02:04:20.158Z"
+ },
+ {
   "slug": "librecorsa",
   "name": "LibreCorsa",
   "category": "Balapan",
