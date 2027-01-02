@@ -88,8 +88,27 @@ if (start) {
   const [besar, kecil] = root.lang.startsWith('zh') ? ['放大', '顯示選單'] : ['Perbesar', 'Tampilkan menu'];
   max.id = 'max';
   max.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4H4v5M15 4h5v5M9 20H4v-5M15 20h5v-5"/><path d="M5 9l7 7 7-7"/></svg>';
+  // iPhone: Safari chỉ thu thanh địa chỉ khi người chơi tự vuốt trang, nên khi xoay ngang hiện lớp mời vuốt lên.
+  // Chạm một cái là bỏ qua. Mở từ màn hình chính hoặc thanh đã thu thì không hiện.
+  const geser = document.createElement('div');
+  geser.id = 'geser';
+  geser.hidden = true;
+  geser.innerHTML = `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20V5M5 12l7-7 7 7"/></svg><strong>${root.lang.startsWith('zh') ? '向上滑動，隱藏瀏覽器工具列' : 'Geser ke atas untuk menyembunyikan bilah browser'}</strong><span>${root.lang.startsWith('zh') ? '點一下可略過' : 'Ketuk untuk melewati'}</span>`;
+  document.body.append(geser);
+  let asal = null;
+  const ajak = () => {
+    const sempit = innerWidth > innerHeight && innerHeight <= 520 && innerHeight < Math.min(screen.width, screen.height) - 20;
+    geser.hidden = !(root.classList.contains('penuh') && sempit && !navigator.standalone && !Element.prototype.requestFullscreen);
+  };
+  const usai = () => { geser.hidden = true; game.focus({ preventScroll: true }); };
+  geser.addEventListener('touchend', () => { if (Math.abs(scrollY - asal) > 40) setTimeout(usai, 500); });
+  geser.addEventListener('click', usai);
+  addEventListener('orientationchange', () => setTimeout(ajak, 500));
   const penuh = (on) => {
+    if (on && asal === null) asal = scrollY;
     root.classList.toggle('penuh', on);
+    ajak();
+    if (!on && asal !== null) { scrollTo({ top: asal, behavior: 'instant' }); asal = null; }
     max.setAttribute('aria-label', on ? kecil : besar);
     max.title = on ? kecil : besar;
   };
@@ -99,7 +118,7 @@ if (start) {
     const on = !root.classList.contains('penuh');
     penuh(on);
     if (on && !document.fullscreenElement) poster.parentElement.requestFullscreen?.().catch(() => {});
-    game.focus();
+    game.focus({ preventScroll: true });
   });
   const fill = (on) => {
     root.classList.toggle('fill', on);
